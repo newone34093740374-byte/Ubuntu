@@ -1,0 +1,8 @@
+ftp.fmpilot2.net
+imap.fmpilot2.net
+smtp.fmpilot2.net
+mail.fmpilot2.net
+webmail.fmpilot2.net
+e.fmpilot2.net
+www.fmpilot2.net
+email.fmpilot2.net

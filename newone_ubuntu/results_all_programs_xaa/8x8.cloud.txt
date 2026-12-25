@@ -1,0 +1,6 @@
+*.8x8.cloud
+orgscope-mcp.8x8.cloud
+*.orgscope-mcp.8x8.cloud
+www.8x8.cloud
+maestro.8x8.cloud
+expenseiq.8x8.cloud
