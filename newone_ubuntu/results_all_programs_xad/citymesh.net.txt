@@ -1,0 +1,12 @@
+stagingrecordauth.citymesh.net
+ns2.citymesh.net
+www.citymesh.net
+signage.flex.citymesh.net
+stagingsoft.citymesh.net
+broker-mqtt.flex.citymesh.net
+stagingfleet.citymesh.net
+staginglogin.citymesh.net
+hostmaster.citymesh.net
+stagingrecord.citymesh.net
+mqtt-iot-production.citymesh.net
+mqtt-iot-staging.citymesh.net
