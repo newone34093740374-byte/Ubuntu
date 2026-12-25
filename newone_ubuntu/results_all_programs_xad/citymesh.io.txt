@@ -1,0 +1,7 @@
+worker-test.citymesh.io
+test.citymesh.io
+api.citymesh.io
+mqtt.citymesh.io
+*.citymesh.io
+*.streamwide.citymesh.io
+tech-radar.citymesh.io
