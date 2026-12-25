@@ -1,0 +1,11 @@
+www.corda.net
+docs.corda.net
+ide.corda.net
+discourse.corda.net
+www.slack.corda.net
+training.corda.net
+downloads.corda.net
+api.corda.net
+slack.corda.net
+go.corda.net
+www.downloads.corda.net
