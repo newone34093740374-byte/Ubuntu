@@ -1,0 +1,7 @@
+autodiscover.356bank.com
+mail.356bank.com
+cert.356bank.com
+online.356bank.com
+estatement.356bank.com
+www.356bank.com
+mailhost.356bank.com
