@@ -1,0 +1,8 @@
+www.firstffcu.com
+autodiscover.firstffcu.com
+mail.firstffcu.com
+cert.firstffcu.com
+online.firstffcu.com
+blog.firstffcu.com
+mdm.firstffcu.com
+legacy.firstffcu.com

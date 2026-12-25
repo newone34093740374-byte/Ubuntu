@@ -1,0 +1,11 @@
+mx.askjan.org
+webcast.askjan.org
+admin.askjan.org
+prod.askjan.org
+janrds.askjan.org
+chat.askjan.org
+www.askjan.org
+autodiscover.askjan.org
+meeting.askjan.org
+soar.askjan.org
+dev.askjan.org

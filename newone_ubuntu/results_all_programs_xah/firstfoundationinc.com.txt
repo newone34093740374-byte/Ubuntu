@@ -1,0 +1,9 @@
+staging.firstfoundationinc.com
+www.staging.firstfoundationinc.com
+thevault.firstfoundationinc.com
+merger.firstfoundationinc.com
+open.firstfoundationinc.com
+www.firstfoundationinc.com
+prod.firstfoundationinc.com
+aaa.firstfoundationinc.com
+originate-admin.firstfoundationinc.com

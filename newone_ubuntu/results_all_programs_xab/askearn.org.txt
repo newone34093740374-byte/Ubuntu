@@ -1,0 +1,9 @@
+www.askearn.org
+events.askearn.org
+*.askearn.org
+meili.askearn.org
+steps.askearn.org
+meilisearch.askearn.org
+www.steps.askearn.org
+retired.askearn.org
+o1.ptr7882.list.askearn.org

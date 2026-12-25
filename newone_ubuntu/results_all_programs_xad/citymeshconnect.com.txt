@@ -1,0 +1,14 @@
+es.citymeshconnect.com
+*.es.citymeshconnect.com
+fleetucaas.citymeshconnect.com
+ios.es.citymeshconnect.com
+softphone.citymeshconnect.com
+portal.citymeshconnect.com
+recording.citymeshconnect.com
+recordingauth.citymeshconnect.com
+dsg.citymeshconnect.com
+www.ios.es.citymeshconnect.com
+loginucaas.citymeshconnect.com
+*.citymeshconnect.com
+analyticsucaas.citymeshconnect.com
+fleet.citymeshconnect.com

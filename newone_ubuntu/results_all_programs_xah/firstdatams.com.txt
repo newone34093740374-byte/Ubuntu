@@ -1,0 +1,11 @@
+equ-accountmanager2.firstdatams.com
+accountmanager.firstdatams.com
+compliance.firstdatams.com
+www.compliance.firstdatams.com
+dr-accountmanager.firstdatams.com
+w.compliance.firstdatams.com
+www.firstdatams.com
+pr-accountmanager.firstdatams.com
+esh-accountmanager2.firstdatams.com
+accountmanager2.firstdatams.com
+w.firstdatams.com

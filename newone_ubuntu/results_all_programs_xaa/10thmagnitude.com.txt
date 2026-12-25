@@ -1,0 +1,11 @@
+www.dev.10thmagnitude.com
+*.10thmagnitude.com
+www.support.10thmagnitude.com
+go.10thmagnitude.com
+support.10thmagnitude.com
+test.10thmagnitude.com
+dev.10thmagnitude.com
+social.10thmagnitude.com
+www.10thmagnitude.com
+sip.10thmagnitude.com
+www.test.10thmagnitude.com

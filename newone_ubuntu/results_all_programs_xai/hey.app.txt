@@ -1,0 +1,2 @@
+www.hey.app
+*.hey.app

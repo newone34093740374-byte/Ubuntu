@@ -1,0 +1,3 @@
+tech-redmine.bril-sys.com
+tech-qip.bril-sys.com
+tech-gitlab.bril-sys.com

@@ -1,0 +1,9 @@
+mcdev.achatenligne.bricard.com
+macle-uat.bricard.com
+macle.bricard.com
+mcdev.macle.bricard.com
+mcstaging.macle.bricard.com
+mcstaging.achatenligne.bricard.com
+mcprod.macle.bricard.com
+www.bricard.com
+achatenligne.bricard.com

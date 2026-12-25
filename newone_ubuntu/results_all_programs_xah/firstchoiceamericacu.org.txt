@@ -1,0 +1,8 @@
+mail.firstchoiceamericacu.org
+pay.firstchoiceamericacu.org
+m.firstchoiceamericacu.org
+autodiscover.firstchoiceamericacu.org
+online.firstchoiceamericacu.org
+www.firstchoiceamericacu.org
+www.m.firstchoiceamericacu.org
+cert.firstchoiceamericacu.org

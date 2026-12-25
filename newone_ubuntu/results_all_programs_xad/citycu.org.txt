@@ -1,0 +1,13 @@
+adfs.citycu.org
+webchat.citycu.org
+airwatch-seg.citycu.org
+survey.citycu.org
+webmail.citycu.org
+onlinebanking.citycu.org
+cert.citycu.org
+autodiscover.citycu.org
+homebanking.citycu.org
+mail.citycu.org
+vpn.citycu.org
+www.citycu.org
+bizbanking.citycu.org

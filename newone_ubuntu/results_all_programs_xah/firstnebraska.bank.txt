@@ -1,0 +1,12 @@
+www.newapplications.firstnebraska.bank
+www.firstnebraska.bank
+enc4.firstnebraska.bank
+onboardadvisor.firstnebraska.bank
+*.firstnebraska.bank
+customerapplications-admin.firstnebraska.bank
+enc3.firstnebraska.bank
+www.onboardadvisor.firstnebraska.bank
+mail.firstnebraska.bank
+newapplications.firstnebraska.bank
+www.customerapplications-admin.firstnebraska.bank
+email.firstnebraska.bank

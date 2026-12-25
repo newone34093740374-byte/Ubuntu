@@ -1,0 +1,6 @@
+push.citushealth.ca
+app.citushealth.ca
+observe.aws.citushealth.ca
+observe.citushealth.ca
+metrics.citushealth.ca
+enroll-nkshealth.citushealth.ca
