@@ -1,0 +1,15 @@
+webdisk.salesforce.burgessrawson.marketing
+mail.burgessrawson.marketing
+cpcontacts.campaigns.burgessrawson.marketing
+webmail.campaigns.burgessrawson.marketing
+www.burgessrawson.marketing
+www.salesforce.burgessrawson.marketing
+clients.burgessrawson.marketing
+cpanel.salesforce.burgessrawson.marketing
+cpcalendars.campaigns.burgessrawson.marketing
+mail.salesforce.burgessrawson.marketing
+cpanel.campaigns.burgessrawson.marketing
+campaigns.burgessrawson.marketing
+salesforce.burgessrawson.marketing
+cpcalendars.salesforce.burgessrawson.marketing
+cpcontacts.salesforce.burgessrawson.marketing
