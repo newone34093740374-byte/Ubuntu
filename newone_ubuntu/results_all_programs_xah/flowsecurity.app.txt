@@ -1,0 +1,4 @@
+login.flowsecurity.app
+demo.flowsecurity.app
+dev.flowsecurity.app
+www.flowsecurity.app
