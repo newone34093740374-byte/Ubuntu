@@ -1,0 +1,17 @@
+api-launcher.buildstaging.com
+featureblipchat-app-vulcano.buildstaging.com
+help.buildstaging.com
+app-checkout-vue.buildstaging.com
+checkout.buildstaging.com
+api-abtest.buildstaging.com
+sso.buildstaging.com
+api-identification.buildstaging.com
+app-live-admin.buildstaging.com
+api-frontendchallenge.buildstaging.com
+api-security.buildstaging.com
+www.buildstaging.com
+app-connect.buildstaging.com
+app-vulcano.buildstaging.com
+schema.datahub.buildstaging.com
+blog.buildstaging.com
+app-club.buildstaging.com
