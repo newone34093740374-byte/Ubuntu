@@ -1,0 +1,12 @@
+www.cert.aurgroup.org
+www.Vox-Rec-21.aurgroup.org
+www.aurgroup.org
+Vox-Rec-21.aurgroup.org
+mobile.aurgroup.org
+agmail.aurgroup.org
+autodiscover.aurgroup.org
+cert.aurgroup.org
+selfservice.aurgroup.org
+www.online.aurgroup.org
+online.aurgroup.org
+mail.aurgroup.org
