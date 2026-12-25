@@ -1,0 +1,3 @@
+www.ip-renewals.com
+*.ip-renewals.com
+app.ip-renewals.com

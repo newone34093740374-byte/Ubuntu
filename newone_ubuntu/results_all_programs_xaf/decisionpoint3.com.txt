@@ -1,0 +1,7 @@
+ftp.decisionpoint3.com
+smtp.decisionpoint3.com
+demo.decisionpoint3.com
+prod.decisionpoint3.com
+prod1.decisionpoint3.com
+uat1.decisionpoint3.com
+uat.decisionpoint3.com
