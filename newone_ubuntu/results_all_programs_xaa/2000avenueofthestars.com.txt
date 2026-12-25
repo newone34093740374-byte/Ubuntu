@@ -1,0 +1,9 @@
+smtp.2000avenueofthestars.com
+ftp.2000avenueofthestars.com
+mail.2000avenueofthestars.com
+email.2000avenueofthestars.com
+imap.2000avenueofthestars.com
+www.2000avenueofthestars.com
+e.2000avenueofthestars.com
+webmail.2000avenueofthestars.com
+pop.2000avenueofthestars.com
