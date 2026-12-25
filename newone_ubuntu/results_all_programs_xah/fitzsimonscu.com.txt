@@ -1,0 +1,7 @@
+online.fitzsimonscu.com
+secure.fitzsimonscu.com
+vpn.fitzsimonscu.com
+chat.fitzsimonscu.com
+cert.fitzsimonscu.com
+www.fitzsimonscu.com
+autodiscover.fitzsimonscu.com
