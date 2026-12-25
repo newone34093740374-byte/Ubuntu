@@ -1,0 +1,15 @@
+cds.audible.it
+origin-sonos.audible.it
+origin-api.audible.it
+r.audible.it
+origin-www.audible.it
+api.audible.it
+blog.audible.it
+tp.b1fff9fa4-frontier.audible.it
+tp.cf0c53e37-frontier.audible.it
+sonos.audible.it
+tp.28ebafe22-frontier.audible.it
+tax.audible.it
+arya-pacman.audible.it
+tp.ba00b5b71-frontier.audible.it
+www.audible.it

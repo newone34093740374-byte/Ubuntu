@@ -1,0 +1,4 @@
+auth.hmh247.org
+app.hmh247.org
+help.hmh247.org
+www.hmh247.org
