@@ -1,0 +1,13 @@
+istio.app.ursa.sandbox.fiserv.dev
+portal.fiserv.dev
+email.fiserv.dev
+pre-prod.portal.fiserv.dev
+docs.fiserv.dev
+demo-tenant.app.ursa.sandbox.fiserv.dev
+int.portal.fiserv.dev
+support.fiserv.dev
+uat.fiserv.dev
+int.fiserv.dev
+uat.portal.fiserv.dev
+web.fiserv.dev
+blog.fiserv.dev
