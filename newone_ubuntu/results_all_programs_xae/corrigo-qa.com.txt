@@ -1,0 +1,2 @@
+*.corrigo-qa.com
+jira.corrigo-qa.com
