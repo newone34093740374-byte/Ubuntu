@@ -1,0 +1,15 @@
+vpn.1stsecuritybank.com
+passwordreset.1stsecuritybank.com
+naccts-admin.1stsecuritybank.com
+ldap.1stsecuritybank.com
+lyncdiscover.1stsecuritybank.com
+aw.1stsecuritybank.com
+naccts.1stsecuritybank.com
+ssl.1stsecuritybank.com
+test.1stsecuritybank.com
+www.1stsecuritybank.com
+meet.1stsecuritybank.com
+email.1stsecuritybank.com
+autodiscover.1stsecuritybank.com
+sip.1stsecuritybank.com
+dialin.1stsecuritybank.com
