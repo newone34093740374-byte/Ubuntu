@@ -1,0 +1,12 @@
+staging.dealreporter.com
+auth.www.dealreporter.com
+latestintelligence.dealreporter.com
+notifications.dealreporter.com
+usamail.dealreporter.com
+www.dealreporter.com
+mobile.dealreporter.com
+try.dealreporter.com
+aslive-www.dealreporter.com
+info.dealreporter.com
+aslive-info.dealreporter.com
+events.dealreporter.com
