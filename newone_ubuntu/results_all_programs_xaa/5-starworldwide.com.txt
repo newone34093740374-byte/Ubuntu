@@ -1,0 +1,9 @@
+www.5-starworldwide.com
+ftp.5-starworldwide.com
+mail.5-starworldwide.com
+e.5-starworldwide.com
+pop.5-starworldwide.com
+webmail.5-starworldwide.com
+imap.5-starworldwide.com
+smtp.5-starworldwide.com
+email.5-starworldwide.com
