@@ -1,0 +1,14 @@
+www.deanbank.com
+m.deanbank.com
+landing.deanbank.com
+smtp2.deanbank.com
+smtp1.deanbank.com
+mail.deanbank.com
+cert.deanbank.com
+webvpn.deanbank.com
+dbadfs.deanbank.com
+autodiscover.deanbank.com
+cwp.deanbank.com
+datamart.deanbank.com
+test.deanbank.com
+olb.deanbank.com
