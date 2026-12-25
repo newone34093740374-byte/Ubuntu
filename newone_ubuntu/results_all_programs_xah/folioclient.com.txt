@@ -1,0 +1,11 @@
+nsc.folioclient.com
+maintenance.folioclient.com
+www.folioclient.com
+ns1.folioclient.com
+fap.folioclient.com
+dap.folioclient.com
+autodiscover.folioclient.com
+ns2.folioclient.com
+eap.folioclient.com
+test.folioclient.com
+dev.folioclient.com
