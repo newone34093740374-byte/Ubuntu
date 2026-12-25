@@ -1,0 +1,5 @@
+cert.hificu.com
+online.hificu.com
+offers.hificu.com
+www.hificu.com
+mail.hificu.com

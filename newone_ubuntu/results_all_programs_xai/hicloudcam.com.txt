@@ -1,0 +1,17 @@
+ti.hicloudcam.com
+*.hicloudcam.com
+aliisgp.hicloudcam.com
+mail.hicloudcam.com
+usauth.hicloudcam.com
+isa.hicloudcam.com
+i.hicloudcam.com
+www.hicloudcam.com
+dev.hicloudcam.com
+iot.hicloudcam.com
+ieu.hicloudcam.com
+isgp.hicloudcam.com
+dev.sgp.hicloudcam.com
+tracking.ib20452.hicloudcam.com
+euauth.hicloudcam.com
+saauth.hicloudcam.com
+sgpauth.hicloudcam.com
