@@ -1,0 +1,8 @@
+www.flamecontrol.com
+mail.flamecontrol.com
+webmail.flamecontrol.com
+cpcontacts.flamecontrol.com
+cpanel.flamecontrol.com
+cpcalendars.flamecontrol.com
+webdisk.flamecontrol.com
+autodiscover.flamecontrol.com
