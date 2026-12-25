@@ -1,0 +1,3 @@
+help.fizzy.do
+app.fizzy.do
+www.fizzy.do

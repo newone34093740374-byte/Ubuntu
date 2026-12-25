@@ -1,0 +1,13 @@
+staging-cpa.buhlergroup.ai
+drymate.buhlergroup.ai
+staging-mont-blanc.buhlergroup.ai
+depositor.buhlergroup.ai
+mont-blanc.buhlergroup.ai
+plant-companion.buhlergroup.ai
+cpa.buhlergroup.ai
+gpt.buhlergroup.ai
+selflearn.buhlergroup.ai
+squirro-dev.buhlergroup.ai
+staging-gpt.buhlergroup.ai
+goldeneye.buhlergroup.ai
+squirro.buhlergroup.ai
