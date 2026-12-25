@@ -1,0 +1,14 @@
+www.1integrations.com
+auth.vault.1integrations.com
+oauth.prod.1integrations.com
+auth.staging.1integrations.com
+prod.1integrations.com
+vgs-api.staging.1integrations.com
+auth.vault.staging.1integrations.com
+staging.1integrations.com
+oauth.staging.1integrations.com
+*.staging.1integrations.com
+vgs-api.1integrations.com
+*.1integrations.com
+*.prod.1integrations.com
+auth.prod.1integrations.com
