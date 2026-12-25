@@ -1,0 +1,8 @@
+autodiscover.coosapinesfcu.org
+cert.coosapinesfcu.org
+vpn.coosapinesfcu.org
+newaccount-admin.coosapinesfcu.org
+newaccount.coosapinesfcu.org
+mail.coosapinesfcu.org
+www.coosapinesfcu.org
+online.coosapinesfcu.org

@@ -1,0 +1,5 @@
+00000-okta-idp.alpha.sso.app-west.firststerling.com
+mail.firststerling.com
+www.firststerling.com
+www.mail.firststerling.com
+mail2.firststerling.com
