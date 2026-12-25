@@ -1,0 +1,2 @@
+com.bumblebff.app
+localhost.bumblebff.app
