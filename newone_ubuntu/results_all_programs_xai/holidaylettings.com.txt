@@ -1,0 +1,12 @@
+origin-rentals-cdn.holidaylettings.com
+rentals-sandbox.holidaylettings.com
+www.holidaylettings.com
+*.holidaylettings.com
+rentals.holidaylettings.com
+help.holidaylettings.com
+rentals-cdn.holidaylettings.com
+marlo.holidaylettings.com
+rentals-hl.holidaylettings.com
+blog.holidaylettings.com
+rentals-fk.holidaylettings.com
+www.help.holidaylettings.com
