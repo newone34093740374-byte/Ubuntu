@@ -1,0 +1,6 @@
+newapplications.cornerstoneconnect.com
+customerapplications-admin.cornerstoneconnect.com
+mailsafe.cornerstoneconnect.com
+securemail.cornerstoneconnect.com
+autodiscover.cornerstoneconnect.com
+www.cornerstoneconnect.com

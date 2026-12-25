@@ -1,0 +1,6 @@
+patientgpt.atlantichealthvirtualcare.org
+app.atlantichealthvirtualcare.org
+clinic.k-test.atlantichealthvirtualcare.org
+patientgpt.k-test.atlantichealthvirtualcare.org
+app.k-test.atlantichealthvirtualcare.org
+*.atlantichealthvirtualcare.org
