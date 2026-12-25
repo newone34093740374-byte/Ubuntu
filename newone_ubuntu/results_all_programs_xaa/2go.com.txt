@@ -1,0 +1,14 @@
+billing-rc.2go.com
+gateway.2go.com
+rc.2go.com
+web.2go.com
+redirect.2go.com
+acct.2go.com
+account.2go.com
+business-rc.2go.com
+i.2go.com
+invoice.2go.com
+legacyassets.2go.com
+help.2go.com
+acct-rc.2go.com
+business.2go.com
