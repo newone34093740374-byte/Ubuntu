@@ -1,0 +1,5 @@
+help.flipkey.com
+www.flipkey.com
+helpcenter.flipkey.com
+secure2.flipkey.com
+secure.flipkey.com
