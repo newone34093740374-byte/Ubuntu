@@ -1,0 +1,4 @@
+1passwordscim.dbtlabs.com
+www.dbtlabs.com
+smart.dbtlabs.com
+hello.dbtlabs.com
