@@ -1,0 +1,4 @@
+autodiscover.bolderhealthcare.com
+owa.bolderhealthcare.com
+xmail.bolderhealthcare.com
+www.bolderhealthcare.com
