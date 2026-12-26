@@ -1,0 +1,5 @@
+cpanel.derwent.cf
+mail.derwent.cf
+webdisk.derwent.cf
+www.derwent.cf
+webmail.derwent.cf
