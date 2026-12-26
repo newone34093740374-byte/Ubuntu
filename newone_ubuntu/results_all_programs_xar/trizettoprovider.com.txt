@@ -1,0 +1,17 @@
+api.trizettoprovider.com
+sandbox.trizettoprovider.com
+testapi.trizettoprovider.com
+testportal.trizettoprovider.com
+www2.trizettoprovider.com
+claimlogicapi.trizettoprovider.com
+chelloapi.trizettoprovider.com
+chelloapitest.trizettoprovider.com
+connect.trizettoprovider.com
+txviewerapitest.trizettoprovider.com
+certapi.trizettoprovider.com
+tgnapissweb.trizettoprovider.com
+productionapi.trizettoprovider.com
+www.trizettoprovider.com
+filemanager.trizettoprovider.com
+developer.trizettoprovider.com
+client.trizettoprovider.com

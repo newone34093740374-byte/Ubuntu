@@ -1,0 +1,11 @@
+vr.telecash.shop
+*.telecash.shop
+www.spk.telecash.shop
+at.telecash.shop
+payved.telecash.shop
+db.telecash.shop
+pb.telecash.shop
+www.vr.telecash.shop
+fy.telecash.shop
+spk.telecash.shop
+www.telecash.shop
