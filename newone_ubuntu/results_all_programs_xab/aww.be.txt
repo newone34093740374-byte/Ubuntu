@@ -1,0 +1,8 @@
+rootca.aww.be
+autodiscover.aww.be
+reserved.aww.be
+mail.aww.be
+nfuse.aww.be
+*.aww.be
+www.aww.be
+bedrijf.aww.be
