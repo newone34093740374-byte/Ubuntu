@@ -1,0 +1,8 @@
+api.ifec-ground.com
+ground.fargate.preprod.ifec-ground.com
+ping-stg.ifec-ground.com
+ci.ifec-ground.com
+ground.fargate.ifec-ground.com
+viasat-demo.preprod.ifec-ground.com
+pac-demo.preprod.ifec-ground.com
+ping.ifec-ground.com
