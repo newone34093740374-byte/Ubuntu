@@ -1,0 +1,8 @@
+www.intranet.cbre.com.mx
+www.cbre.com.mx
+intranet.cbre.com.mx
+propiedades.cbre.com.mx
+ftp.cbre.com.mx
+autodiscover.cbre.com.mx
+myvpn.cbre.com.mx
+gvpn.cbre.com.mx
