@@ -8,3 +8,13 @@ app.horeko.com
 support.horeko.com
 viewer.horeko.com
 www.horeko.com
+login.horeko.com
+api-trial.horeko.com
+support.horeko.com
+app.horeko.com
+www.horeko.com
+api.horeko.com
+trial.horeko.com
+account.horeko.com
+viewer.horeko.com
+signalr.horeko.com

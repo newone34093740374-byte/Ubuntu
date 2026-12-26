@@ -1,0 +1,10 @@
+sre-bot.cdssandbox.xyz
+document.staging.notification.cdssandbox.xyz
+articles.cdssandbox.xyz
+dev.notification.cdssandbox.xyz
+strapi.cdssandbox.xyz
+staging.notification.cdssandbox.xyz
+forms-staging.cdssandbox.xyz
+documentation.staging.notification.cdssandbox.xyz
+api.staging.notification.cdssandbox.xyz
+assets.staging.notification.cdssandbox.xyz
