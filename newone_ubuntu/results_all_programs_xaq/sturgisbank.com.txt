@@ -3,3 +3,8 @@ www.sturgisbank.com
 mail.sturgisbank.com
 newaccts.sturgisbank.com
 newacctsadmin.sturgisbank.com
+newaccts.sturgisbank.com
+newacctsadmin.sturgisbank.com
+mail.sturgisbank.com
+www.sturgisbank.com
+mail2.sturgisbank.com

@@ -34,3 +34,17 @@ www.workplace.cbre.pl
 *.cbre.pl
 workplace.cbre.pl
 www.biuroprasowe.cbre.pl
+www.idealab.cbre.pl
+fte1-www.cbre.pl
+www.investmentproperties.cbre.pl
+idealab.cbre.pl
+biuroprasowe.cbre.pl
+test-workplace.cbre.pl
+www.biuroprasowe.cbre.pl
+career.cbre.pl
+kariera.cbre.pl
+investmentproperties.cbre.pl
+pressoffice.cbre.pl
+www.cbre.pl
+uat-www.cbre.pl
+workplace.cbre.pl
