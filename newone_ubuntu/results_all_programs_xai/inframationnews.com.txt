@@ -1,0 +1,9 @@
+alternate.inframationnews.com
+aslive.inframationnews.com
+aslive-notifications.mail.inframationnews.com
+cdn.inframationnews.com
+aslive-www.inframationnews.com
+infralogic.inframationnews.com
+notifications.mail.inframationnews.com
+staging-aslive.inframationnews.com
+www.inframationnews.com
