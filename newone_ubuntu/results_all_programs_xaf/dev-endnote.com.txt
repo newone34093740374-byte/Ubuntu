@@ -1,0 +1,7 @@
+web-uw2.qa2.dev-endnote.com
+web-uw2.int1.dev-endnote.com
+router-uw2.int1.dev-endnote.com
+router-uw2.qa2.dev-endnote.com
+router-uw2.qa1.dev-endnote.com
+web-uw2.qa1.dev-endnote.com
+*.dev-endnote.com
