@@ -1,0 +1,8 @@
+www.aimco.co.ke
+webdisk.aimco.co.ke
+cpcontacts.aimco.co.ke
+cpcalendars.aimco.co.ke
+autodiscover.aimco.co.ke
+cpanel.aimco.co.ke
+webmail.aimco.co.ke
+mail.aimco.co.ke

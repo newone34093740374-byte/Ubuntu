@@ -1,0 +1,4 @@
+dev.mjl.dev-scholarone.com
+api.spinnaker.dev-scholarone.com
+qa.mjl.dev-scholarone.com
+inbound.dev-scholarone.com
