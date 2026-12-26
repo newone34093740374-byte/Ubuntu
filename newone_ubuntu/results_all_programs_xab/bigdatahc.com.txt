@@ -1,3 +1,6 @@
 www.bigdatahc.com
 fuse.bigdatahc.com
 testing.bigdatahc.com
+fuse.bigdatahc.com
+www.bigdatahc.com
+testing.bigdatahc.com

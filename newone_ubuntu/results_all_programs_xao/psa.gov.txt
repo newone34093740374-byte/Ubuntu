@@ -7,3 +7,12 @@ services.psa.gov
 www.psa.gov
 voltage-pp-0000.psa.gov
 mws.psa.gov
+voltage-pp-0000.psa.gov
+www.psa.gov
+mws.psa.gov
+intactws.psa.gov
+services.psa.gov
+voltage-ps-0000.psa.gov
+mws-uat.psa.gov
+mws-dev.psa.gov
+mail.psa.gov
