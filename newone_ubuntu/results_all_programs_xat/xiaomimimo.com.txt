@@ -1,3 +1,6 @@
 aistudio-cdn.xiaomimimo.com
 mimo.xiaomimimo.com
 aistudio.xiaomimimo.com
+aistudio-cdn.xiaomimimo.com
+aistudio.xiaomimimo.com
+mimo.xiaomimimo.com

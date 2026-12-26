@@ -5,3 +5,10 @@ www.patientconnect.eu
 demo.patientconnect.eu
 api.patientconnect.eu
 services.patientconnect.eu
+rapid.patientconnect.eu
+api.patientconnect.eu
+www.patientconnect.eu
+services.patientconnect.eu
+demo.patientconnect.eu
+data.patientconnect.eu
+resource.patientconnect.eu

@@ -1,3 +1,11 @@
 online.gogmfcu.org
 cert.gogmfcu.org
 www.gogmfcu.org
+autorefi.gogmfcu.org
+homeequity.gogmfcu.org
+staff.gogmfcu.org
+www.gogmfcu.org
+cert.gogmfcu.org
+online.gogmfcu.org
+board.gogmfcu.org
+mortgages.gogmfcu.org

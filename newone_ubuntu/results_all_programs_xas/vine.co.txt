@@ -3,3 +3,8 @@ www.vine.co
 devel.vine.co
 admin.vine.co
 platform.vine.co
+devel.vine.co
+www.vine.co
+archive.vine.co
+admin.vine.co
+platform.vine.co
