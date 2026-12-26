@@ -1,0 +1,5 @@
+www.fraudarmorservice.com
+secure.fraudarmorservice.com
+www.secure.fraudarmorservice.com
+omp.secure.fraudarmorservice.com
+*.fraudarmorservice.com
