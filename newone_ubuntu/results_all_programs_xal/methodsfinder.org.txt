@@ -1,2 +1,5 @@
 www.methodsfinder.org
 www.methodsfinder.org
+stage.methodsfinder.org
+beta.methodsfinder.org
+www.methodsfinder.org

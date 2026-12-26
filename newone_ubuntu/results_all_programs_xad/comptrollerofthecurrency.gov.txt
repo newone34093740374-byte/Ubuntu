@@ -1,2 +1,4 @@
 www.comptrollerofthecurrency.gov
 *.comptrollerofthecurrency.gov
+www.comptrollerofthecurrency.gov
+*.comptrollerofthecurrency.gov
