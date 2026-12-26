@@ -1,0 +1,9 @@
+client.tmsbrokers.com
+www.tmsbrokers.com
+platform.tmsbrokers.com
+sm.tmsbrokers.com
+ml.tmsbrokers.com
+lp.tmsbrokers.com
+ns1.tmsbrokers.com
+nonstop.tmsbrokers.com
+en.tmsbrokers.com

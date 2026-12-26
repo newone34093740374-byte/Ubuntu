@@ -1,0 +1,11 @@
+outage-dr.fdms.gov
+rm-staging.fdms.gov
+restricted.fdms.gov
+www.fdms.gov
+filetransfer.fdms.gov
+registration.fdms.gov
+admin.fdms.gov
+rm-test.fdms.gov
+mail.fdms.gov
+outage.fdms.gov
+filetransfer-test.fdms.gov

@@ -1,0 +1,6 @@
+www.prinpay.com
+ns2.prinpay.com
+fts.prinpay.com
+ns1.prinpay.com
+amstd.prinpay.com
+amerigas.prinpay.com

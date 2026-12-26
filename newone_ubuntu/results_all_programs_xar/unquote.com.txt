@@ -1,0 +1,12 @@
+live.unquote.com
+www.try.unquote.com
+events.unquote.com
+awards.unquote.com
+email.unquote.com
+staging-subscriptions.unquote.com
+subscriptions.unquote.com
+notquitelive.unquote.com
+try.unquote.com
+*.unquote.com
+www.unquote.com
+www.subscriptions.unquote.com
