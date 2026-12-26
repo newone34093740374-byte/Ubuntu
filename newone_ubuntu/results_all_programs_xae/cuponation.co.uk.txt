@@ -1,0 +1,7 @@
+*.acceptance.cuponation.co.uk
+www.cuponation.co.uk
+*.staging.cuponation.co.uk
+staging.cuponation.co.uk
+acceptance.cuponation.co.uk
+auth.test.cuponation.co.uk
+*.cuponation.co.uk

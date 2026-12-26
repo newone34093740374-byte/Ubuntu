@@ -8,3 +8,12 @@ apidmi.cbreresidencial.com
 www.cbreresidencial.com
 dmi.cbreresidencial.com
 webapidmi.cbreresidencial.com
+mail.cbreresidencial.com
+webapidmi.cbreresidencial.com
+apidmi.cbreresidencial.com
+webmail.cbreresidencial.com
+www.cbreresidencial.com
+cpanel.cbreresidencial.com
+webdisk.cbreresidencial.com
+dmi.cbreresidencial.com
+docdmi.cbreresidencial.com
