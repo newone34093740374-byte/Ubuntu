@@ -1,0 +1,17 @@
+mail2.netmotionwireless.com
+go.netmotionwireless.com
+lyncweb.netmotionwireless.com
+meet.netmotionwireless.com
+dialin.netmotionwireless.com
+ns4.netmotionwireless.com
+sip.netmotionwireless.com
+autodiscover.netmotionwireless.com
+webconf.netmotionwireless.com
+discover.netmotionwireless.com
+lyncdiscover.netmotionwireless.com
+de.netmotionwireless.com
+ns2.netmotionwireless.com
+ns5.netmotionwireless.com
+mail.netmotionwireless.com
+webservices.netmotionwireless.com
+www.netmotionwireless.com
