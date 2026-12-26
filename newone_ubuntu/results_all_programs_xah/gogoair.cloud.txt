@@ -1,0 +1,6 @@
+services.bsg.prod.gogoair.cloud
+proxy.mgga.dev.gogoair.cloud
+dash.prod.gogoair.cloud
+dash.gogoair.cloud
+proxy.mgga.prod.gogoair.cloud
+services.bsg.stage.gogoair.cloud

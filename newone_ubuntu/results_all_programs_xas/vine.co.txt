@@ -1,0 +1,5 @@
+archive.vine.co
+www.vine.co
+devel.vine.co
+admin.vine.co
+platform.vine.co
