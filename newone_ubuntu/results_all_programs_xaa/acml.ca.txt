@@ -1,0 +1,10 @@
+mail1.acml.ca
+vendors.acml.ca
+dc-d4bb2142a7f1.acml.ca
+autodiscover.acml.ca
+mail2.acml.ca
+smtp.acml.ca
+email.acml.ca
+_dc-mx.eb90ee0ef52c.email.acml.ca
+www.acml.ca
+officevpn.acml.ca
