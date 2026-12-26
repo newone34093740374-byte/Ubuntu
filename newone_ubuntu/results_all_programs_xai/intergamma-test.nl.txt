@@ -1,0 +1,5 @@
+enterpriseregistration.intergamma-test.nl
+sip.intergamma-test.nl
+lyncdiscover.intergamma-test.nl
+enterpriseenrollment.intergamma-test.nl
+autodiscover.intergamma-test.nl
