@@ -1,2 +1,4 @@
 stage.infosec-iq.com
 learnersync-stage.infosec-iq.com
+stage.infosec-iq.com
+learnersync-stage.infosec-iq.com
