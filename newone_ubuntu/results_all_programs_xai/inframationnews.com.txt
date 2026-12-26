@@ -7,3 +7,12 @@ infralogic.inframationnews.com
 notifications.mail.inframationnews.com
 staging-aslive.inframationnews.com
 www.inframationnews.com
+alternate.inframationnews.com
+notifications.mail.inframationnews.com
+cdn.inframationnews.com
+www.inframationnews.com
+aslive-www.inframationnews.com
+aslive-notifications.mail.inframationnews.com
+staging-aslive.inframationnews.com
+aslive.inframationnews.com
+infralogic.inframationnews.com
