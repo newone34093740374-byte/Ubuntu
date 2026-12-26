@@ -1,0 +1,8 @@
+mynk-dash.ninjakiwi.me
+buildmachine-dundee.ninjakiwi.me
+rancher.ninjakiwi.me
+builds-dundee.ninjakiwi.me
+buildtracking.ninjakiwi.me
+api.ninjakiwi.me
+deploy.ninjakiwi.me
+chat-admin.ninjakiwi.me

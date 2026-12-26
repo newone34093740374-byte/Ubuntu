@@ -1,0 +1,14 @@
+sandbox.mturk.com
+tp.540fa7a0a-frontier.mturk.com
+tp.b59bf055c-frontier.mturk.com
+tp.2d87ca4fb-frontier.mturk.com
+tp.58a53164f-frontier.mturk.com
+r.mturk.com
+tp.bfc95ac57-frontier.mturk.com
+work.mturk.com
+workersandbox.mturk.com
+requestersandbox.mturk.com
+www.mturk.com
+blog.mturk.com
+requester.mturk.com
+worker.mturk.com
