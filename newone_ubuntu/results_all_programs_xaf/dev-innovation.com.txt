@@ -1,0 +1,9 @@
+*.dev-innovation.com
+uiredesign.dev-innovation.com
+qa1.dev-innovation.com
+fhwebsite.dev.dev-innovation.com
+dev.ui.dev-innovation.com
+automation.ui.dev-innovation.com
+qa2.ui.dev-innovation.com
+bastion.us-west-2.dev-innovation.com
+qa.ui.dev-innovation.com
