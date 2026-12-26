@@ -1,0 +1,6 @@
+www.scholaruniverse.com
+api.scholaruniverse.com
+webtest.scholaruniverse.com
+*.scholaruniverse.com
+cams.scholaruniverse.com
+cams2.scholaruniverse.com
