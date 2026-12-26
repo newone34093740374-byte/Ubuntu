@@ -1,0 +1,7 @@
+originate.banksjc.com
+www.onboardadvisor.banksjc.com
+onboardadvisor.banksjc.com
+originate-admin.banksjc.com
+www.originate.banksjc.com
+www.banksjc.com
+www.originate-admin.banksjc.com

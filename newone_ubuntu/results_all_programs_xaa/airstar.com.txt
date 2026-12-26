@@ -1,0 +1,4 @@
+www.airstar.com
+wan.cname.airstar.com
+digit.airstar.com
+fth.airstar.com
