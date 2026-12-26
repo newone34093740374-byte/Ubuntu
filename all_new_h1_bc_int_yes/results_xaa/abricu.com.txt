@@ -1,0 +1,8 @@
+cert.abricu.com
+offers.abricu.com
+messages.abricu.com
+online.abricu.com
+blog.abricu.com
+demo-online.abricu.com
+apex.abricu.com
+www.abricu.com

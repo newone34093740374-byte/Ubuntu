@@ -1,0 +1,3 @@
+speedtest-sydney.optusnet.com.au
+webmail.optusnet.com.au
+speedtest-brisbane.optusnet.com.au
