@@ -1,0 +1,5 @@
+embedded-dashboards.metronome.com
+api.metronome.com
+app.staging.metronome.com
+graphql.metronome.com
+www.metronome.com
