@@ -1,0 +1,15 @@
+www.cbre.com.cn
+pulse.cbre.com.cn
+admin.bjresidential.cbre.com.cn
+fte1-www.cbre.com.cn
+www.fte1-www.cbre.com.cn
+uat-www.cbre.com.cn
+plans-uat.cbre.com.cn
+owa.cbre.com.cn
+autodiscover.cbre.com.cn
+plans-dev.cbre.com.cn
+plans-pes.cbre.com.cn
+www.admin.bjresidential.cbre.com.cn
+www.uat-www.cbre.com.cn
+plans-test.cbre.com.cn
+www.plans-dev.cbre.com.cn
