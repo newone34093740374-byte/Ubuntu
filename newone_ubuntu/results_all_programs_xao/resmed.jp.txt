@@ -1,0 +1,13 @@
+image.email.resmed.jp
+view.email.resmed.jp
+sleepspot.resmed.jp
+sleepassessment.resmed.jp
+eudev-webinars.resmed.jp
+customer.resmed.jp
+eudev-www.resmed.jp
+hospitalsearch.resmed.jp
+click.email.resmed.jp
+cloud.email.resmed.jp
+mail.resmed.jp
+www.resmed.jp
+shop.resmed.jp

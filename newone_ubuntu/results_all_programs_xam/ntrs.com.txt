@@ -1,0 +1,9 @@
+int.iaa.amzext.ntrs.com
+uat.iaa.amzext.ntrs.com
+prod.fos.amzext.ntrs.com
+int.fos.amzext.ntrs.com
+dev.iaa.amzext.ntrs.com
+prod.iaa.amzext.ntrs.com
+sys.fos.amzext.ntrs.com
+uat.fos.amzext.ntrs.com
+dev.fos.amzext.ntrs.com
