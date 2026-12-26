@@ -1,0 +1,6 @@
+cld-stage.trsrecoveryservices.com
+test-www.trsrecoveryservices.com
+ams-dev-www.trsrecoveryservices.com
+ams-stage-www.trsrecoveryservices.com
+www.trsrecoveryservices.com
+ams-qa-www.trsrecoveryservices.com

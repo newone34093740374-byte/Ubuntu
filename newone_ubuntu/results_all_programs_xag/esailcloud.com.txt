@@ -1,0 +1,5 @@
+gw.esailcloud.com
+gw-sea.esailcloud.com
+public.esailcloud.com
+gw-alex.esailcloud.com
+gw-cpep.esailcloud.com
