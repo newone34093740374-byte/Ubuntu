@@ -1,0 +1,14 @@
+eko.hccbpl.in
+auth.hccbpl.in
+vpn.hccbpl.in
+www.hccbpl.in
+c1mdm.hccbpl.in
+workplace.hccbpl.in
+appsbih.hccbpl.in
+cola.hccbpl.in
+test.hccbpl.in
+edi.hccbpl.in
+citrix.hccbpl.in
+c1p.hccbpl.in
+apps.hccbpl.in
+c1d.hccbpl.in

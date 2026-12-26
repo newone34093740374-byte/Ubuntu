@@ -1,0 +1,14 @@
+monitor-qa.supplylogix.com
+secure.supplylogix.com
+documentation.supplylogix.com
+monitor.supplylogix.com
+track.supplylogix.com
+linking-ui.supplylogix.com
+mission-control-qa.supplylogix.com
+automation.supplylogix.com
+kaiser.supplylogix.com
+mission-control.supplylogix.com
+idp-qa.supplylogix.com
+ultradrugs-test.supplylogix.com
+qa.supplylogix.com
+www.supplylogix.com

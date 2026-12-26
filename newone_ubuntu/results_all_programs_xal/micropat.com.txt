@@ -11,3 +11,16 @@ wcstatic.micropat.com
 edison6.micropat.com
 egts-mpfh1.micropat.com
 iron2.micropat.com
+www.micropat.com
+mptickets.micropat.com
+pyro2.micropat.com
+art.micropat.com
+au2.micropat.com
+egts-mpfh1.micropat.com
+ihistatic.micropat.com
+wcstatic.micropat.com
+mpstatic.micropat.com
+alex.micropat.com
+aureka.micropat.com
+iron2.micropat.com
+edison6.micropat.com
