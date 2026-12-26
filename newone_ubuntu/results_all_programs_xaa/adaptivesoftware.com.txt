@@ -1,0 +1,3 @@
+ldi.adaptivesoftware.com
+master.adaptivesoftware.com
+www.adaptivesoftware.com
