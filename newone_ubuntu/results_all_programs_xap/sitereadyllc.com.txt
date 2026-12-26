@@ -1,0 +1,6 @@
+www.sitereadyllc.com
+ftp.sitereadyllc.com
+mail.sitereadyllc.com
+sip.sitereadyllc.com
+autodiscover.sitereadyllc.com
+lyncdiscover.sitereadyllc.com
