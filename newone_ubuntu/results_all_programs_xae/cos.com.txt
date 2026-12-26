@@ -1,0 +1,13 @@
+www.cos.com
+uat-www.cos.com
+sa.cos.com
+pivot.cos.com
+th.cos.com
+npr-www.cos.com
+ae.cos.com
+media.cos.com
+qa-smockin-www.cos.com
+qa-smockin-api-www.cos.com
+perf-www.cos.com
+qa-www.cos.com
+dev-www.cos.com

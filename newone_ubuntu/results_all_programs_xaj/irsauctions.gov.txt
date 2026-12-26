@@ -3,3 +3,8 @@ edit.irsauctions.gov
 stg.irsauctions.gov
 www.irsauctions.gov
 dev.irsauctions.gov
+uat.irsauctions.gov
+edit.irsauctions.gov
+stg.irsauctions.gov
+www.irsauctions.gov
+dev.irsauctions.gov
