@@ -1,0 +1,17 @@
+qadev.pay.gov
+qa.tcs.pay.gov
+qa.pay.gov
+mail2.pay.gov
+qacur.pay.gov
+tcs.pay.gov
+www.pay.gov
+mail1.pay.gov
+www.va.pay.gov
+www2.pay.gov
+va.pay.gov
+www.tcs.pay.gov
+qadev.fraudservice.pay.gov
+qacur.tcs.pay.gov
+qadev.tcs.pay.gov
+fraudservice.pay.gov
+qa.va.pay.gov

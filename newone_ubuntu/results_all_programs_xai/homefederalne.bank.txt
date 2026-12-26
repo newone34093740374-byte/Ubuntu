@@ -3,3 +3,14 @@ enc4.homefederalne.bank
 enc3.homefederalne.bank
 newaccounts.homefederalne.bank
 www.homefederalne.bank
+ir.homefederalne.bank
+www.newaccounts-admin.homefederalne.bank
+www.newaccounts.homefederalne.bank
+enc3.homefederalne.bank
+www.sharepoint.homefederalne.bank
+www.homefederalne.bank
+sharepoint.homefederalne.bank
+*.homefederalne.bank
+enc4.homefederalne.bank
+newaccounts-admin.homefederalne.bank
+newaccounts.homefederalne.bank

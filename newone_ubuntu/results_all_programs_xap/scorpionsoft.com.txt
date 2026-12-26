@@ -1,0 +1,13 @@
+lyncdiscover.scorpionsoft.com
+customer.scorpionsoft.com
+blog.scorpionsoft.com
+help.scorpionsoft.com
+meet.scorpionsoft.com
+insights.scorpionsoft.com
+sip.scorpionsoft.com
+lync.scorpionsoft.com
+storage.scorpionsoft.com
+corp.scorpionsoft.com
+www.scorpionsoft.com
+secure.scorpionsoft.com
+content.scorpionsoft.com
