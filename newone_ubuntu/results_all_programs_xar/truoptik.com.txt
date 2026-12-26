@@ -1,0 +1,17 @@
+lbhap_x18.truoptik.com
+cdn.truoptik.com
+www1-nyc1-do.truoptik.com
+ns2.truoptik.com
+cav.truoptik.com
+lb-hap-aws.truoptik.com
+preprod-cdn.truoptik.com
+sync-ny1-21.truoptik.com
+omc.truoptik.com
+info.truoptik.com
+dmp.truoptik.com
+api.truoptik.com
+uptime.truoptik.com
+www.truoptik.com
+lbhap.truoptik.com
+ns1.truoptik.com
+webflow.truoptik.com

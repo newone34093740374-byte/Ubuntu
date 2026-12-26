@@ -1,0 +1,5 @@
+mta-sts.apnic.foundation
+metrics.apnic.foundation
+www.apnic.foundation
+ec.apnic.foundation
+board.apnic.foundation
