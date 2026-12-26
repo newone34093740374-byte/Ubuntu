@@ -1,0 +1,3 @@
+acceptance.cuponation.no
+www.cuponation.no
+staging.cuponation.no

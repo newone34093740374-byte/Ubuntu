@@ -55,3 +55,14 @@ s3.gva2.infomaniak.cloud
 1a14085-cc0b-71ab-b153-b2bb3749b8fc.gva2b.swisstransfer.infomaniak.cloud
 1a1d5dd-f1cc-70ae-bf27-78aae608b9e0.sb05a.swisstransfer.infomaniak.cloud
 1a1b5dd-cb0e-701a-845f-d0d40e5cffcf.sb05b.swisstransfer.infomaniak.cloud
+710cfdd7169c43e7b8160075cae40718.s3.pub1.infomaniak.cloud
+docs.infomaniak.cloud
+s3.pub1.infomaniak.cloud
+api.pub1.infomaniak.cloud
+doc.infomaniak.cloud
+preprod-docs.infomaniak.cloud
+ns1.pub2.infomaniak.cloud
+ns2.pub2.infomaniak.cloud
+blog.ae8705357b274b1f9ddaf507a7c93546.s3.pub1.infomaniak.cloud
+ns1.pub1.infomaniak.cloud
+ns2.pub1.infomaniak.cloud
