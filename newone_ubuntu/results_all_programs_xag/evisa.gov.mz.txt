@@ -1,0 +1,3 @@
+*.evisa.gov.mz
+www.evisa.gov.mz
+online.evisa.gov.mz
