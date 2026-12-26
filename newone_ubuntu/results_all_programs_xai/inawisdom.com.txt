@@ -1,0 +1,7 @@
+aws-demo.inawisdom.com
+ssp-pm.api.ramp.inawisdom.com
+webserver.inawisdom.com
+api1.ramp.inawisdom.com
+datalake.ssp.ramp.inawisdom.com
+www.inawisdom.com
+bastion.devtest-appia.brit.ramp.inawisdom.com
