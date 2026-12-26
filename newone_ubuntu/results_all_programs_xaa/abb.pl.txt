@@ -1,0 +1,11 @@
+dns.abb.pl
+yeti.abb.pl
+e-service.abb.pl
+eservice.abb.pl
+www.you.abb.pl
+zoepia.abb.pl
+www.abb.pl
+eib.abb.pl
+los.abb.pl
+you.abb.pl
+zoe.abb.pl
