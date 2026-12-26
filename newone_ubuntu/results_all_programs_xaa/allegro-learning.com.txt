@@ -1,2 +1,4 @@
 commerce.allegro-learning.com
 www.allegro-learning.com
+commerce.allegro-learning.com
+www.allegro-learning.com
