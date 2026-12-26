@@ -1,0 +1,10 @@
+intranet.ipendonet.com
+sso.ipendonet.com
+ts.ipendonet.com
+remote.ipendonet.com
+login.uat.ipendonet.com
+uat.ipendonet.com
+sso-dev.ipendonet.com
+ipendosms.ipendonet.com
+api.ipendonet.com
+www.ipendonet.com

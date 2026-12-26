@@ -1,0 +1,16 @@
+developer.motorola.com.cn
+artifacts-cn.motorola.com.cn
+mail.motorola.com.cn
+image.motorola.com.cn
+bbs.motorola.com.cn
+mmcdn.motorola.com.cn
+passport.motorola.com.cn
+accounts.motorola.com.cn
+power.motorola.com.cn
+sdc.motorola.com.cn
+wwwtest.motorola.com.cn
+help.motorola.com.cn
+www.motorola.com.cn
+join.motorola.com.cn
+m.motorola.com.cn
+origin.motorola.com.cn
