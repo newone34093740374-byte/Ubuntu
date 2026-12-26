@@ -1,3 +1,6 @@
 ns1.helpwithmycreditcard.gov
 www.helpwithmycreditcard.gov
 ns2.helpwithmycreditcard.gov
+ns1.helpwithmycreditcard.gov
+www.helpwithmycreditcard.gov
+ns2.helpwithmycreditcard.gov

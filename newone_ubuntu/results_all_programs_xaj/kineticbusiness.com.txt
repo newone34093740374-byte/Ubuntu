@@ -12,3 +12,10 @@ dev-2.kineticbusiness.com
 stg-1.kineticbusiness.com
 test-2.kineticbusiness.com
 test-1.kineticbusiness.com
+dev-2.kineticbusiness.com
+www.kineticbusiness.com
+dev-1.kineticbusiness.com
+test-1.kineticbusiness.com
+test-2.kineticbusiness.com
+stg-1.kineticbusiness.com
+stg-2.kineticbusiness.com

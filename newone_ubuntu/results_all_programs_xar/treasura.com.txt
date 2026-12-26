@@ -1,0 +1,15 @@
+www.treasura.com
+config.treasura.com
+comms3.treasura.com
+portal.treasura.com
+sts.authtest.treasura.com
+mail1.treasura.com
+trweb.authtest.treasura.com
+comms.treasura.com
+aws.treasura.com
+demo.treasura.com
+democomms.treasura.com
+mail.treasura.com
+demoauth.treasura.com
+uat.treasura.com
+auth.treasura.com
