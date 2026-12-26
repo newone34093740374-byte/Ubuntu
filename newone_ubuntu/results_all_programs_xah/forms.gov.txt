@@ -1,0 +1,16 @@
+sign-dev.forms.gov
+api.forms.gov
+sign-test.forms.gov
+submission-dev.forms.gov
+portal.forms.gov
+api-test.forms.gov
+submission-prod.forms.gov
+submission.forms.gov
+submission-test.forms.gov
+portal-prod.forms.gov
+portal-test.forms.gov
+www.forms.gov
+sign.forms.gov
+portal-dev.forms.gov
+sign-prod.forms.gov
+api-dev.forms.gov

@@ -1,0 +1,10 @@
+login.horeko.com
+trial.horeko.com
+api-trial.horeko.com
+account.horeko.com
+api.horeko.com
+signalr.horeko.com
+app.horeko.com
+support.horeko.com
+viewer.horeko.com
+www.horeko.com
