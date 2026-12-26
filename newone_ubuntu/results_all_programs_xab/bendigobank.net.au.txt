@@ -1,0 +1,8 @@
+ns-edc.bendigobank.net.au
+ns-m2c.bendigobank.net.au
+www.bendigobank.net.au
+ns-bcc.bendigobank.net.au
+dns-edc.bendigobank.net.au
+dns-bcc.bendigobank.net.au
+mx2.wip.bendigobank.net.au
+mx2.bendigobank.net.au
