@@ -1,0 +1,9 @@
+internal.pricefinder.com.au
+portal-app.pricefinder.com.au
+help.pricefinder.com.au
+jenkins.pricefinder.com.au
+prod-www.pricefinder.com.au
+www.pricefinder.com.au
+admin-api-dev.pricefinder.com.au
+api.pricefinder.com.au
+api-dev.pricefinder.com.au

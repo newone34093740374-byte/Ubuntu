@@ -1,0 +1,5 @@
+webdisk.mtnlite.com
+cpanel.mtnlite.com
+www.mtnlite.com
+mail.mtnlite.com
+webmail.mtnlite.com
