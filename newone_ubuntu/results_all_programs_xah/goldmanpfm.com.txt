@@ -1,0 +1,5 @@
+origin.goldmanpfm.com
+go.goldmanpfm.com
+www.goldmanpfm.com
+uat.goldmanpfm.com
+uat.origin.goldmanpfm.com

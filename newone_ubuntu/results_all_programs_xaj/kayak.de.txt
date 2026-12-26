@@ -1,0 +1,16 @@
+airframe.kayak.de
+urlaubspiraten.kayak.de
+live.kayak.de
+www.kayak.de
+*.kayak.de
+m.kayak.de
+airframe.live.kayak.de
+shoophotels.kayak.de
+shoop.kayak.de
+work.kayak.de
+www.en.kayak.de
+urlaubsguru.kayak.de
+preisvergleich.kayak.de
+flynder.kayak.de
+focus.kayak.de
+fewo.kayak.de
