@@ -1,0 +1,9 @@
+www.1500quail.com
+smtp.1500quail.com
+e.1500quail.com
+ftp.1500quail.com
+webmail.1500quail.com
+mail.1500quail.com
+email.1500quail.com
+pop.1500quail.com
+imap.1500quail.com

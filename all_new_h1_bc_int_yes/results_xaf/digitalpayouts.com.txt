@@ -1,0 +1,9 @@
+preprod.digitalpayouts.com
+cat.digitalpayouts.com
+test-api.digitalpayouts.com
+qa-api.digitalpayouts.com
+www.digitalpayouts.com
+test-cdn.digitalpayouts.com
+api.digitalpayouts.com
+qa.digitalpayouts.com
+test.digitalpayouts.com

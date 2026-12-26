@@ -1,0 +1,8 @@
+www.secure.landon-ip.com
+www.consulting.landon-ip.com
+www.landon-ip.com
+remote.landon-ip.com
+consulting.landon-ip.com
+secure.landon-ip.com
+autodiscover.landon-ip.com
+cn.landon-ip.com
