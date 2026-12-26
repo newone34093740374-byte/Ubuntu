@@ -2,3 +2,7 @@ form.juntos.gov
 www.juntos.gov
 staging.juntos.gov
 staging-form.juntos.gov
+form.juntos.gov
+staging-form.juntos.gov
+www.juntos.gov
+staging.juntos.gov
