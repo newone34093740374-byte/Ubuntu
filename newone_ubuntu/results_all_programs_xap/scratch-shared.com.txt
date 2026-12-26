@@ -1,0 +1,2 @@
+*.scratch-shared.com
+cdx1.scratch-shared.com

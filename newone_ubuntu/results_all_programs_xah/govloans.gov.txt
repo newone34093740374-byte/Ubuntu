@@ -1,0 +1,15 @@
+origin-www.govloans.gov
+staging.govloans.gov
+en.staging.govloans.gov
+dev.govloans.gov
+test-preview.govloans.gov
+test.govloans.gov
+es.staging.govloans.gov
+www.govloans.gov
+es.dev.govloans.gov
+es.govloans.gov
+origin-staging.govloans.gov
+es.test.govloans.gov
+preview.govloans.gov
+staging-preview.govloans.gov
+dev-preview.govloans.gov
