@@ -1,0 +1,11 @@
+www.drs.ca
+frontendexch.drs.ca
+meet.drs.ca
+border.drs.ca
+lyncdiscover.drs.ca
+sipexternal.drs.ca
+sts.drs.ca
+cdnmoveit.drs.ca
+servicecatalog.drs.ca
+sip.drs.ca
+meg.drs.ca

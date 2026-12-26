@@ -1,0 +1,2 @@
+*.shopaon.com
+www.shopaon.com

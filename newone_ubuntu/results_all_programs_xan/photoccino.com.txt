@@ -1,0 +1,12 @@
+magic.photoccino.com
+www.photoccino.com
+atlantis.photoccino.com
+static.photoccino.com
+api.photoccino.com
+products.photoccino.com
+proxy.photoccino.com
+thumb.photoccino.com
+smarts.photoccino.com
+magicapi.photoccino.com
+sfly.photoccino.com
+container.photoccino.com
