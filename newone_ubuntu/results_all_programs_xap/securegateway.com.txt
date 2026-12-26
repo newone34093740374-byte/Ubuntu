@@ -7,3 +7,12 @@ sg1001.securegateway.com
 customsmofgoviq.securegateway.com
 sgfreezone.securegateway.com
 anycast.securegateway.com
+sandbox-royal.securegateway.com
+customsmofgoviq.securegateway.com
+sg1001.securegateway.com
+sg2001.securegateway.com
+sandbox.securegateway.com
+www.securegateway.com
+royal.securegateway.com
+sgfreezone.securegateway.com
+anycast.securegateway.com

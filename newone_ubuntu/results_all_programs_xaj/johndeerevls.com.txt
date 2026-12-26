@@ -7,3 +7,4 @@ upload.johndeerevls.com
 www.metadata.johndeerevls.com
 metadata.johndeerevls.com
 www.legacy.johndeerevls.com
+www.johndeerevls.com

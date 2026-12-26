@@ -24,3 +24,16 @@ dashboard.edition.in
 jumbo.edition.in
 admin.edition.in
 java.edition.in
+complete.edition.in
+minecraft.java.edition.in
+dev.edition.in
+dashboard.edition.in
+java.edition.in
+api.edition.in
+rome.complete.edition.in
+api-internal.edition.in
+jumbo.edition.in
+history.of.rome.complete.edition.in
+shop.edition.in
+old.edition.in
+admin.edition.in
