@@ -1,0 +1,13 @@
+mta-sts.watsons.vn
+mshare.watsons.vn
+www.watsons.vn
+sip.watsons.vn
+mcms.watsons.vn
+www10.watsons.vn
+interactive.watsons.vn
+api.watsons.vn
+o16.ptr4141.watsons.vn
+queue.watsons.vn
+medias.watsons.vn
+queue-api.watsons.vn
+image-supplierportaluat.watsons.vn

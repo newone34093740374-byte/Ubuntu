@@ -14,3 +14,11 @@ res.ek7.kinea.com.br
 r160.ek7.kinea.com.br
 hml.kinea.com.br
 m.ek7.kinea.com.br
+r161.ek7.kinea.com.br
+hml.kinea.com.br
+www.kinea.com.br
+r160.ek7.kinea.com.br
+res.ek7.kinea.com.br
+m.ek7.kinea.com.br
+t.ek7.kinea.com.br
+sip.kinea.com.br

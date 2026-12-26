@@ -2,3 +2,7 @@ absolute-it-p1-nms01.on.netmotioncloud.com
 dogfood.netmotioncloud.com
 aa2.netmotioncloud.com
 absolute.on.netmotioncloud.com
+absolute-it-p1-nms01.on.netmotioncloud.com
+absolute.on.netmotioncloud.com
+dogfood.netmotioncloud.com
+aa2.netmotioncloud.com
