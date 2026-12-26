@@ -1,0 +1,12 @@
+git.delegateip.com
+*.test.delegateip.com
+*.ren.delegateip.com
+staging.delegateip.com
+tesseract.staging.delegateip.com
+build.delegateip.com
+*.pages.delegateip.com
+ren.delegateip.com
+tesseract.delegateip.com
+www.delegateip.com
+cdn.delegateip.com
+*.delegateip.com
