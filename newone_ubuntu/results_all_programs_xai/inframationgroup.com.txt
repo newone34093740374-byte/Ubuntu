@@ -1,0 +1,9 @@
+info.inframationgroup.com
+www.inframationgroup.com
+www2.inframationgroup.com
+notifications.inframationgroup.com
+aslive-www.inframationgroup.com
+smtp.inframationgroup.com
+events.inframationgroup.com
+aslive-info.inframationgroup.com
+ptms.inframationgroup.com
