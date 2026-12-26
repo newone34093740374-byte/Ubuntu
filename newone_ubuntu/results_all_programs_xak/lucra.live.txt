@@ -1,0 +1,8 @@
+www.lucra.live
+support.lucra.live
+stream.lucra.live
+email.lucra.live
+live.lucra.live
+api.lucra.live
+beta.lucra.live
+cdn.lucra.live

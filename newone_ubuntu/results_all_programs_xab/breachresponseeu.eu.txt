@@ -1,0 +1,2 @@
+*.breachresponseeu.eu
+safeonline.breachresponseeu.eu
