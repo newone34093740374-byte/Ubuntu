@@ -1,0 +1,15 @@
+www.cvfcu.com
+ns1.cvfcu.com
+matrain4.msft.cvfcu.com
+cvfcucas1.msft.cvfcu.com
+testcuonline.cvfcu.com
+www.cvfcuops5.cvfcu.com
+secure.cuonline.cvfcu.com
+autodiscover.cvfcu.com
+cvfcucas2.msft.cvfcu.com
+cvfcuops5.cvfcu.com
+cualerts.cvfcu.com
+msft.cvfcu.com
+autodiscover.msft.cvfcu.com
+mailgateway.cvfcu.com
+cuonline.cvfcu.com
