@@ -1,0 +1,11 @@
+sherlock.kiwa.se
+www.kiwa.se
+application.kiwa.se
+idun.kiwa.se
+autodiscover.kiwa.se
+mimer.kiwa.se
+web2.kiwa.se
+mail.kiwa.se
+ekontoret.kiwa.se
+online.kiwa.se
+provportalen.kiwa.se

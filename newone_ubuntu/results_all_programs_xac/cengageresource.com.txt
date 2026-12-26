@@ -24,3 +24,16 @@ static.cengageresource.com
 stepup-aus.cengageresource.com
 doc.cengageresource.com
 lms01.cengageresource.com
+ngl-dev.cengageresource.com
+ngl.cengageresource.com
+gochineseindonesia.cengageresource.com
+doc.cengageresource.com
+clt.cengageresource.com
+static.cengageresource.com
+stepup-aus.cengageresource.com
+elt.cengageresource.com
+lms01.cengageresource.com
+r.cengageresource.com
+gochinesetc.cengageresource.com
+stepup.cengageresource.com
+gochinese.cengageresource.com

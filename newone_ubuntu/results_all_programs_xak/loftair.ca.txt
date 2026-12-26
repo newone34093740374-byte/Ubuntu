@@ -1,2 +1,4 @@
 www.loftair.ca
 staging1.loftair.ca
+staging1.loftair.ca
+www.loftair.ca

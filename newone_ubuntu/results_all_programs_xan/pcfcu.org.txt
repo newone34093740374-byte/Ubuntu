@@ -1,0 +1,17 @@
+ns2.pcfcu.org
+ns1.pcfcu.org
+originate.pcfcu.org
+endor.pcfcu.org
+mail.pcfcu.org
+loancierge.pcfcu.org
+www.pcfcu.org
+cert.pcfcu.org
+conference.pcfcu.org
+rast.pcfcu.org
+originate-admin.pcfcu.org
+mivccc.pcfcu.org
+autodiscover.pcfcu.org
+turn.pcfcu.org
+online.pcfcu.org
+zixgateway01.pcfcu.org
+mivc.pcfcu.org
