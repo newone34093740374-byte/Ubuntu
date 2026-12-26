@@ -1,0 +1,5 @@
+ip.west.abcspotdepot.com
+www.abcspotdepot.com
+west.abcspotdepot.com
+east.abcspotdepot.com
+ip.east.abcspotdepot.com
