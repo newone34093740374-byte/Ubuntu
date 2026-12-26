@@ -1,3 +1,6 @@
 staging.bettersearchreplace.com
 www.bettersearchreplace.com
 internal-reports.bettersearchreplace.com
+staging.bettersearchreplace.com
+internal-reports.bettersearchreplace.com
+www.bettersearchreplace.com

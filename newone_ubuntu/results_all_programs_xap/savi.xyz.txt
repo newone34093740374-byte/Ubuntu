@@ -19,3 +19,5 @@ mini-pay-rewards-ui.savi.xyz
 nostr.savi.xyz
 api.website-dev.savi.xyz
 static.savi.xyz
+static-dapp.savi.xyz
+static.savi.xyz
