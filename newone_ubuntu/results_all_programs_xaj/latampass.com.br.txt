@@ -1,0 +1,3 @@
+qa.latampass.com.br
+www.latampass.com.br
+dev.latampass.com.br

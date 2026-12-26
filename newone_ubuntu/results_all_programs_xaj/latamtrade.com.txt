@@ -1,0 +1,7 @@
+private.latamtrade.com
+pia-ri.latamtrade.com
+pia.intg.latamtrade.com
+pia-ri.intg.latamtrade.com
+author.latamtrade.com
+pia.devl.latamtrade.com
+www.latamtrade.com

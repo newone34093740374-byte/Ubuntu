@@ -1,0 +1,17 @@
+www.zurichbank.it
+mail.zurichbank.it
+smtp.info.zurichbank.it
+antispam.zurichbank.it
+mx1.info.zurichbank.it
+pop.info.zurichbank.it
+mx2.zurichbank.it
+pop.zurichbank.it
+mx1.zurichbank.it
+imap.info.zurichbank.it
+consulente.zurichbank.it
+fastmail.info.zurichbank.it
+smtp.zurichbank.it
+mx2.info.zurichbank.it
+info.zurichbank.it
+fastmail.zurichbank.it
+imap.zurichbank.it
