@@ -1,0 +1,2 @@
+core-api.staging.safetydrones.be
+www.safetydrones.be

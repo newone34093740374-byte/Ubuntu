@@ -1,0 +1,15 @@
+data.unrealtournament.com
+servers.unrealtournament.com
+accounts.unrealtournament.com
+downloads.unrealtournament.com
+old.unrealtournament.com
+trakt.unrealtournament.com
+www.unrealtournament.com
+tracking.unrealtournament.com
+learn.unrealtournament.com
+httpwww.unrealtournament.com
+stats.unrealtournament.com
+support.unrealtournament.com
+forums.unrealtournament.com
+testing.unrealtournament.com
+help.unrealtournament.com

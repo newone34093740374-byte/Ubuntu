@@ -1,0 +1,3 @@
+originate-admin.tnconnectcu.org
+originate.tnconnectcu.org
+www.tnconnectcu.org
