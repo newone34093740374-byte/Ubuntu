@@ -1,0 +1,7 @@
+onlinebanking.perufederalsavings.com
+autodiscover.perufederalsavings.com
+newapplications.perufederalsavings.com
+mail.perufederalsavings.com
+www.perufederalsavings.com
+customerapplications-admin.perufederalsavings.com
+remote.perufederalsavings.com

@@ -1,0 +1,7 @@
+cloud.nordlocker.com
+api.nordlocker.com
+join.nordlocker.com
+downloads.nordlocker.com
+cm.nordlocker.com
+api.cloudstorage.global.nordlocker.com
+www.nordlocker.com
