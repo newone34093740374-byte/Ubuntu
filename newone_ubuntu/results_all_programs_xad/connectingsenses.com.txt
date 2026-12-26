@@ -1,0 +1,2 @@
+*.connectingsenses.com
+www.connectingsenses.com

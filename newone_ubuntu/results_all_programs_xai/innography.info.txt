@@ -1,0 +1,3 @@
+smtp.secureserver.net.innography.info
+mailstore1.secureserver.net.innography.info
+www.innography.info
