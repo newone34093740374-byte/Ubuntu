@@ -1,0 +1,8 @@
+cpcontacts.solarc.com
+webdisk.solarc.com
+autodiscover.solarc.com
+www.solarc.com
+mail.solarc.com
+cpcalendars.solarc.com
+cpanel.solarc.com
+webmail.solarc.com

@@ -1,0 +1,13 @@
+hw70f395eb456e.staging.fedramp.gov
+demo.marketplace.fedramp.gov
+automate.fedramp.gov
+marketplace.fedramp.gov
+mta-sts.fedramp.gov
+staging.fedramp.gov
+www.fedramp.gov
+api.staging.fedramp.gov
+platform.fedramp.gov
+webapps.staging.fedramp.gov
+demo.fedramp.gov
+help.fedramp.gov
+tailored.fedramp.gov
