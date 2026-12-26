@@ -1,0 +1,8 @@
+observe.storebrand.se
+enterpriseregistration.storebrand.se
+securemail.storebrand.se
+autodiscover.storebrand.se
+mis.storebrand.se
+lyncdiscover.storebrand.se
+www.storebrand.se
+sip.storebrand.se
