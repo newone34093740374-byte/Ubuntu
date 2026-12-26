@@ -1,0 +1,11 @@
+cdn.cadelux.lu
+meet.cadelux.lu
+connect.cadelux.lu
+sip.cadelux.lu
+connect.acpt.cadelux.lu
+www.cadelux.lu
+sip2.cadelux.lu
+connect.dvlp.cadelux.lu
+lyncdiscover.cadelux.lu
+autodiscover.cadelux.lu
+assets.cadelux.lu
