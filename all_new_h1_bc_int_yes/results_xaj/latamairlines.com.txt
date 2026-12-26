@@ -1,0 +1,4 @@
+accounts.latamairlines.com
+static.rr.latamairlines.com
+www.latamairlines.com
+s.latamairlines.com

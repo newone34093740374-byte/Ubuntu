@@ -1,0 +1,5 @@
+signup.aws.com
+guestcheckout.payments.aws.com
+builder.aws.com
+time.aws.com
+insights.docs.aws.com

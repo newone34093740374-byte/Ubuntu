@@ -1,0 +1,14 @@
+repos-origin.slimdevices.com
+secure.slimdevices.com
+bugs.slimdevices.com
+downloads-origin.slimdevices.com
+debian-origin.slimdevices.com
+www.slimdevices.com
+forums.slimdevices.com
+cdn-origin.slimdevices.com
+update.slimdevices.com
+wiki.slimdevices.com
+lists.slimdevices.com
+downloads.slimdevices.com
+update-origin.slimdevices.com
+svn.slimdevices.com
