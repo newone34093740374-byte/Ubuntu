@@ -1,0 +1,9 @@
+smtp.92mountainview.com
+imap.92mountainview.com
+email.92mountainview.com
+mail.92mountainview.com
+ftp.92mountainview.com
+webmail.92mountainview.com
+www.92mountainview.com
+pop.92mountainview.com
+e.92mountainview.com
