@@ -7,3 +7,12 @@ o28.sg.notify.infojobs.it
 candidate-web.gw.infojobs.it
 www.infojobs.it
 candidate-mobile.gw.infojobs.it
+m.infojobs.it
+candidate-mobile.gw.infojobs.it
+candidate-web.gw.infojobs.it
+api.infojobs.it
+employer-mobile.gw.infojobs.it
+employer-web.gw.infojobs.it
+accounts.infojobs.it
+o28.sg.notify.infojobs.it
+www.infojobs.it

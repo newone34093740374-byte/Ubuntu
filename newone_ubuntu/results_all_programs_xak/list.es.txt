@@ -215,3 +215,5 @@ backend.list.es
 app.list.es
 com.example.todolist.ui.list.es
 mail.list.es
+mail.list.es
+www.list.es

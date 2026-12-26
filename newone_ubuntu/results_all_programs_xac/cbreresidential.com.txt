@@ -6,3 +6,7 @@ actualwww.cbreresidential.com
 uat.cbreresidential.com
 dev.cbreresidential.com
 www.cbreresidential.com
+actualwww.cbreresidential.com
+dev.cbreresidential.com
+uat.cbreresidential.com
+www.cbreresidential.com
