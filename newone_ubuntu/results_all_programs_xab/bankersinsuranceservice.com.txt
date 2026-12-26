@@ -1,0 +1,6 @@
+dev.bankersinsuranceservice.com
+www.bankersinsuranceservice.com
+staging.bankersinsuranceservice.com
+*.bankersinsuranceservice.com
+stage.bankersinsuranceservice.com
+landing.bankersinsuranceservice.com
