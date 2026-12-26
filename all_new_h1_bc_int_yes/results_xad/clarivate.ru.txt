@@ -1,0 +1,4 @@
+dev.clarivate.ru
+test.clarivate.ru
+www.clarivate.ru
+discover.clarivate.ru

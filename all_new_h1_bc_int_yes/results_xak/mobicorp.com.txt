@@ -1,0 +1,13 @@
+prepsecure.mobicorp.com
+secure.mobicorp.com
+shawtestapi.mobicorp.com
+demoapi.mobicorp.com
+stage-api.mobicorp.com
+stagesecure.mobicorp.com
+mobi-dev-techvision.mobicorp.com
+defenderstestapi.mobicorp.com
+demo.mobicorp.com
+www.mobicorp.com
+shawpreapi.mobicorp.com
+prep-idp.mobicorp.com
+idp.mobicorp.com

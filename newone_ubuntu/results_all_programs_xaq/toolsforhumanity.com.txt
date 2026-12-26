@@ -1,0 +1,9 @@
+app-support.toolsforhumanity.com
+app-backend.toolsforhumanity.com
+sg.toolsforhumanity.com
+support.toolsforhumanity.com
+staging-orbs.toolsforhumanity.com
+launch-gift.toolsforhumanity.com
+orbs.toolsforhumanity.com
+static.app-backend.toolsforhumanity.com
+stats.toolsforhumanity.com

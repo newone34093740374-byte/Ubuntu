@@ -1,0 +1,7 @@
+enc4.fblake.bank
+uat.lagos-api.fblake.bank
+depadmin.fblake.bank
+enc3.fblake.bank
+apply.fblake.bank
+www.fblake.bank
+lagos.fblake.bank
