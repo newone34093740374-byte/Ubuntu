@@ -1,0 +1,13 @@
+imap.digi.ro
+s.digi.ro
+wazuh.digi.ro
+sandbox.digi.ro
+ovpn.digi.ro
+webmail.digi.ro
+www.digi.ro
+mail.digi.ro
+skynet.digi.ro
+sso.digi.ro
+jabber.digi.ro
+dns.digi.ro
+mx.digi.ro
