@@ -1,0 +1,9 @@
+www.bybit.tr
+learn.bybit.tr
+stream.bybit.tr
+api.bybit.tr
+i.bybit.tr
+announcements.bybit.tr
+static.bybit.tr
+api2.bybit.tr
+public.bybit.tr
