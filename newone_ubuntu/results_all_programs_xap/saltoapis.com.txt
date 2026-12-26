@@ -1,3 +1,6 @@
 dev.wallethub.saltoapis.com
 dev.subscription.saltoapis.com
 dev.eval.flag.saltoapis.com
+dev.wallethub.saltoapis.com
+dev.subscription.saltoapis.com
+dev.eval.flag.saltoapis.com

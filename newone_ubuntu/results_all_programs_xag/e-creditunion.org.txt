@@ -2,3 +2,5 @@ weokie.e-creditunion.org
 *.e-creditunion.org
 www.e-creditunion.org
 creditsense.e-creditunion.org
+www.e-creditunion.org
+weokie.e-creditunion.org

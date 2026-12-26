@@ -13,3 +13,17 @@ www.houseoffun.com
 bong.houseoffun.com
 vipplus.houseoffun.com
 hof-akm.houseoffun.com
+hof-akm.houseoffun.com
+tech.houseoffun.com
+www.vipplus.houseoffun.com
+backoffice-ca1.houseoffun.com
+vipplus.houseoffun.com
+api-dev.houseoffun.com
+backoffice.houseoffun.com
+tech-va2.houseoffun.com
+bong.houseoffun.com
+vipplus-akm.houseoffun.com
+tech-ca1.houseoffun.com
+www.houseoffun.com
+bong-ca1.houseoffun.com
+tech-preprod.houseoffun.com

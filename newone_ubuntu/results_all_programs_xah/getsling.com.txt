@@ -8,3 +8,14 @@ api.getsling.com
 analytics.getsling.com
 login.getsling.com
 www.getsling.com
+app.getsling.com
+kiosk.getsling.com
+go.getsling.com
+support.getsling.com
+test-socket.getsling.com
+blog.getsling.com
+www.getsling.com
+socket.getsling.com
+api.getsling.com
+analytics.getsling.com
+login.getsling.com

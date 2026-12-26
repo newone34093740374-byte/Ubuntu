@@ -1,0 +1,11 @@
+staging.stytch.com
+api.staging.stytch.com
+www.stytch.com
+telemetry.stytch.com
+api.stytch.com
+test.stytch.com
+static.stytch.com
+js.stytch.com
+web.stytch.com
+eml.stytch.com
+customer-public-assets.stytch.com

@@ -6,3 +6,11 @@ www.gm01.benninghoven-gm.com
 gm02.benninghoven-gm.com
 gm01.benninghoven-gm.com
 fr.benninghoven-gm.com
+uk.benninghoven-gm.com
+mobile.benninghoven-gm.com
+de.benninghoven-gm.com
+gm01.benninghoven-gm.com
+test.benninghoven-gm.com
+fr.benninghoven-gm.com
+www.gm01.benninghoven-gm.com
+gm02.benninghoven-gm.com

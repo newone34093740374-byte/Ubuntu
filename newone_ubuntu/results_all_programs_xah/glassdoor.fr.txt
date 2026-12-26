@@ -13,3 +13,10 @@ img0.glassdoor.fr
 contentsvc.glassdoor.fr
 employeurs.glassdoor.fr
 rsapi.glassdoor.fr
+static.glassdoor.fr
+resources.glassdoor.fr
+contentservice.glassdoor.fr
+www.glassdoor.fr
+contentsvc.glassdoor.fr
+employeurs.glassdoor.fr
+aide.glassdoor.fr

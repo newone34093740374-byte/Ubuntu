@@ -13,3 +13,10 @@ testimonials.lemcal.com
 www.lemcal.com
 staging1.lemcal.com
 developer.lemcal.com
+cdn.lemcal.com
+assets.lemcal.com
+www.lemcal.com
+app.lemcal.com
+staging.lemcal.com
+assets.staging.lemcal.com
+videos.lemcal.com

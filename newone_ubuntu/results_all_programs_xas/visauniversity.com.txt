@@ -1,0 +1,15 @@
+prod.visauniversity.com
+1213119-origin.oce.visauniversity.com
+training.visauniversity.com
+myvu.visauniversity.com
+3220521-origin.occ.visauniversity.com
+staging-dt.visauniversity.com
+uat-dhl.visauniversity.com
+staging.visauniversity.com
+cte.visauniversity.com
+www.visauniversity.com
+uat-dpl.visauniversity.com
+uat.visauniversity.com
+cte-dpl.visauniversity.com
+qa.visauniversity.com
+staging-admin.visauniversity.com

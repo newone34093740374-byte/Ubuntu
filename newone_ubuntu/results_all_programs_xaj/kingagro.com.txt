@@ -1,0 +1,6 @@
+www.kingagro.com
+autodiscover.kingagro.com
+sip.kingagro.com
+mail.kingagro.com
+autoconfig.kingagro.com
+*.kingagro.com

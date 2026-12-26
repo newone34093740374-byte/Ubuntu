@@ -59,3 +59,7 @@ tenantc.idp.devng.myomnicell.com
 broker-0.kafka-dev.myomnicell.com
 broker-2.kafka-test.myomnicell.com
 zipkin.devng-kong.myomnicell.com
+www.myomnicell.com
+legacy-data-load.svc.c2dev.myomnicell.com
+okta.myomnicell.com
+data.stats.myomnicell.com

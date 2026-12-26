@@ -1,0 +1,7 @@
+newapp.energyone.org
+www.energyone.org
+newapp-admin.energyone.org
+cert.energyone.org
+mail.energyone.org
+online.energyone.org
+autodiscover.energyone.org

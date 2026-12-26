@@ -10,3 +10,14 @@ maintenance.johndeeretechinfo.com
 hitachi.johndeeretechinfo.com
 turf.johndeeretechinfo.com
 static.johndeeretechinfo.com
+static.johndeeretechinfo.com
+waratah.johndeeretechinfo.com
+maintenance.johndeeretechinfo.com
+publisher.johndeeretechinfo.com
+turf.johndeeretechinfo.com
+d01.johndeeretechinfo.com
+www.johndeeretechinfo.com
+cdn.johndeeretechinfo.com
+status.johndeeretechinfo.com
+hitachi.johndeeretechinfo.com
+barracuda1.johndeeretechinfo.com

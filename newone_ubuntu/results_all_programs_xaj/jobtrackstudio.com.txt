@@ -4,3 +4,15 @@ live.jobtrackstudio.com
 evo.jobtrackstudio.com
 azure-live.jobtrackstudio.com
 www.jobtrackstudio.com
+*.prod.jobtrackstudio.com
+azure-api.jobtrackstudio.com
+*.jobtrackstudio.com
+template.jobtrackstudio.com
+api.jobtrackstudio.com
+azure-live.jobtrackstudio.com
+www.jobtrackstudio.com
+azure-evo.jobtrackstudio.com
+prod.jobtrackstudio.com
+evo.jobtrackstudio.com
+pt.jobtrackstudio.com
+live.jobtrackstudio.com

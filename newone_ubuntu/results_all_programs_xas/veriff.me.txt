@@ -114,3 +114,14 @@ api-uso.veriff.me
 media.veriff.me
 sandbox-tase.veriff.me
 *.staging-3.veriff.me
+demo.veriff.me
+cdn.veriff.me
+default-ingress.lb.falcon-1-eu.veriff.me
+front-ingress.lb.saas-3-eu.veriff.me
+document-samples.veriff.me
+staging-media.veriff.me
+media.veriff.me
+station-ingress.lb.saas-3-eu.veriff.me
+magic.us.veriff.me
+default-ingress.lb.crow-eu.veriff.me
+magic.veriff.me

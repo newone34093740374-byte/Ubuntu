@@ -1,0 +1,4 @@
+www.yachak.com
+cpanel.yachak.com
+policy.yachak.com
+dev.yachak.com

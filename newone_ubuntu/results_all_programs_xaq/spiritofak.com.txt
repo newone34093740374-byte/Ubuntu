@@ -7,3 +7,12 @@ soafcu.spiritofak.com
 edocs.spiritofak.com
 edoc.spiritofak.com
 online.spiritofak.com
+webmail.spiritofak.com
+cert.spiritofak.com
+edoc.spiritofak.com
+mortgage.spiritofak.com
+edocs.spiritofak.com
+autodiscover.spiritofak.com
+www.spiritofak.com
+soafcu.spiritofak.com
+online.spiritofak.com

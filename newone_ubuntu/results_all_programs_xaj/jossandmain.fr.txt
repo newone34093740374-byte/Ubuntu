@@ -1,2 +1,4 @@
 www.jossandmain.fr
 secure.jossandmain.fr
+www.jossandmain.fr
+secure.jossandmain.fr

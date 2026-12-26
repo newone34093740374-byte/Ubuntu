@@ -4,3 +4,7 @@ preprodf.becuonlinebanking.org
 externaltransfers.becuonlinebanking.org
 www.becuonlinebanking.org
 estatements.becuonlinebanking.org
+preprodf.becuonlinebanking.org
+externaltransfers.becuonlinebanking.org
+estatements.becuonlinebanking.org
+www.becuonlinebanking.org

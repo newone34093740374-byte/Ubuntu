@@ -10,3 +10,10 @@ www.staging.sportinglife.com
 m.staging.sportinglife.com
 offers.sportinglife.com
 www.pick7.sportinglife.com
+stagings.sportinglife.com
+m.sportinglife.com
+staging.sportinglife.com
+example.sportinglife.com
+m.staging.sportinglife.com
+pick7.sportinglife.com
+www.sportinglife.com

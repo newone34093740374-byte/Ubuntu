@@ -1,2 +1,4 @@
 www.algosys.com
 ftp.algosys.com
+ftp.algosys.com
+www.algosys.com

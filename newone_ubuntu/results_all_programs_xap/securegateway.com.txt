@@ -1,0 +1,9 @@
+sandbox-royal.securegateway.com
+royal.securegateway.com
+www.securegateway.com
+sandbox.securegateway.com
+sg2001.securegateway.com
+sg1001.securegateway.com
+customsmofgoviq.securegateway.com
+sgfreezone.securegateway.com
+anycast.securegateway.com

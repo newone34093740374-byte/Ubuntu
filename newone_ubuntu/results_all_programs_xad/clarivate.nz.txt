@@ -1,2 +1,5 @@
 mx.www.clarivate.nz
 www.clarivate.nz
+mx.www.clarivate.nz
+www.clarivate.nz
+*.clarivate.nz

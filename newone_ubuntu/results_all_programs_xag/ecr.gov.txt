@@ -5,3 +5,10 @@ enterpriseregistration.ecr.gov
 training.ecr.gov
 projects.ecr.gov
 nativenetwork.ecr.gov
+roster.ecr.gov
+enterpriseregistration.ecr.gov
+nativenetwork.ecr.gov
+training.ecr.gov
+projects.ecr.gov
+sts.ecr.gov
+www.ecr.gov

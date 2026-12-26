@@ -2,3 +2,7 @@ autobot.hpa.services
 autobot.amfed.hpa.services
 hub.hpa.services
 www.hpa.services
+hub.hpa.services
+autobot.hpa.services
+autobot.amfed.hpa.services
+www.hpa.services

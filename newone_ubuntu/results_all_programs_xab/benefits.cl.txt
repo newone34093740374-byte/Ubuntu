@@ -16,3 +16,16 @@ administracionapp.benefits.cl
 cp01.benefits.cl
 mail.benefits.cl
 ns1.benefits.cl
+webdisk.benefits.cl
+www.benefits.cl
+www.cp.benefits.cl
+www.administracionapp.benefits.cl
+cpanel.benefits.cl
+ns1.benefits.cl
+test.benefits.cl
+www.operaciones.benefits.cl
+ns2.benefits.cl
+mail.benefits.cl
+administracionapp.benefits.cl
+cp01.benefits.cl
+cp.benefits.cl

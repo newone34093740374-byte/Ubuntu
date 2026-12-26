@@ -4,3 +4,9 @@ blog.parse.ly
 static.parse.ly
 www.parse.ly
 alpha.parse.ly
+alpha.parse.ly
+blog.parse.ly
+docs.parse.ly
+static.parse.ly
+gs.parse.ly
+www.parse.ly

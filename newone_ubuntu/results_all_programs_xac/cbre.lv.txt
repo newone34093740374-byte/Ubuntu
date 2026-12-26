@@ -2,3 +2,7 @@ sip.cbre.lv
 www.cbre.lv
 autodiscover.cbre.lv
 lyncdiscover.cbre.lv
+www.cbre.lv
+sip.cbre.lv
+autodiscover.cbre.lv
+lyncdiscover.cbre.lv

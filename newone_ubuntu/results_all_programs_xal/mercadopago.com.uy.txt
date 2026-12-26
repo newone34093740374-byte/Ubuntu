@@ -7,3 +7,16 @@ multidc.mercadopago.com.uy
 capturador.mercadopago.com.uy
 melidata.mercadopago.com.uy
 registration.mercadopago.com.uy
+r.mercadopago.com.uy
+capturador.mercadopago.com.uy
+analytics.mercadopago.com.uy
+multidc.mercadopago.com.uy
+link.mercadopago.com.uy
+matt.mercadopago.com.uy
+beta.mercadopago.com.uy
+auth.mercadopago.com.uy
+sandbox.mercadopago.com.uy
+cx-contact-button-dev.mercadopago.com.uy
+www.mercadopago.com.uy
+registration.mercadopago.com.uy
+melidata.mercadopago.com.uy

@@ -6,3 +6,11 @@ pricingtool.allegion.ca
 res1.mktg.allegion.ca
 res1.comms.allegion.ca
 t1.comms.allegion.ca
+t1.mktg.allegion.ca
+m1.comms.allegion.ca
+res1.comms.allegion.ca
+res1.mktg.allegion.ca
+www.allegion.ca
+m1.mktg.allegion.ca
+t1.comms.allegion.ca
+pricingtool.allegion.ca

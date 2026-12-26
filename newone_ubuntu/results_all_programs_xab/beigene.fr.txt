@@ -1,2 +1,4 @@
 www.beigene.fr
 staging.beigene.fr
+staging.beigene.fr
+www.beigene.fr

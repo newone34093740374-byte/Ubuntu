@@ -1,2 +1,6 @@
 beta.get.gov
 manage.get.gov
+www.get.gov
+manage.get.gov
+data.get.gov
+beta.get.gov

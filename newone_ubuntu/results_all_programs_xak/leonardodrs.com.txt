@@ -6,3 +6,11 @@ www.leonardodrs.com
 careers.leonardodrs.com
 investors.leonardodrs.com
 news.leonardodrs.com
+careers.leonardodrs.com
+sbc-east.leonardodrs.com
+sbc-west.leonardodrs.com
+cdn.leonardodrs.com
+news.leonardodrs.com
+dev.leonardodrs.com
+investors.leonardodrs.com
+www.leonardodrs.com

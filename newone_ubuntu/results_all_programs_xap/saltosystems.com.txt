@@ -55,3 +55,4 @@ saltoireland.lms.saltosystems.com
 space-host01.saltosystems.com
 artifactory.rnd.saltosystems.com
 grafana.rnd.saltosystems.com
+pardot.saltosystems.com

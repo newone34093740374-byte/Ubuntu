@@ -1,2 +1,4 @@
 mx.sportszelet.hu
 www.sportszelet.hu
+mx.sportszelet.hu
+www.sportszelet.hu

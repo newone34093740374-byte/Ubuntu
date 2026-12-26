@@ -22,3 +22,16 @@ nordkraft.cbre.dk
 estatetool.cbre.dk
 www.cbre.dk
 bms01.cbre.dk
+estatetool.cbre.dk
+localhost.cbre.dk
+nyheder.cbre.dk
+bms01.cbre.dk
+news.cbre.dk
+www.cbre.dk
+link.cbre.dk
+project.cbre.dk
+nordkraft.cbre.dk
+ejendomme.cbre.dk
+campaign.cbre.dk
+uat-www.cbre.dk
+aflaesning.cbre.dk

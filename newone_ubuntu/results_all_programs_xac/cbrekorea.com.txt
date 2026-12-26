@@ -2,3 +2,7 @@ uat-www.cbrekorea.com
 owa.cbrekorea.com
 autodiscover.cbrekorea.com
 www.cbrekorea.com
+owa.cbrekorea.com
+uat-www.cbrekorea.com
+autodiscover.cbrekorea.com
+www.cbrekorea.com

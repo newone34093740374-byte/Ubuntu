@@ -11,3 +11,16 @@ shop.edition.in
 api.edition.in
 admin.edition.in
 jumbo.edition.in
+api.edition.in
+minecraft.java.edition.in
+shop.edition.in
+old.edition.in
+rome.complete.edition.in
+dev.edition.in
+complete.edition.in
+history.of.rome.complete.edition.in
+api-internal.edition.in
+dashboard.edition.in
+jumbo.edition.in
+admin.edition.in
+java.edition.in

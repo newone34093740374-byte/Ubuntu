@@ -1,3 +1,6 @@
 www.becubillpay.org
 preprod.becubillpay.org
 onlinebanking.becubillpay.org
+onlinebanking.becubillpay.org
+www.becubillpay.org
+preprod.becubillpay.org

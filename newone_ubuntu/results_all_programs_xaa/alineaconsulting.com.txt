@@ -2,3 +2,6 @@ www.alineaconsulting.com
 autodiscover.alineaconsulting.com
 vpn.alineaconsulting.com
 remote.alineaconsulting.com
+www.alineaconsulting.com
+autodiscover.alineaconsulting.com
+remote.alineaconsulting.com

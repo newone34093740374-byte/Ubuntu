@@ -6,3 +6,11 @@ mx4.sameday.hu
 myaddress.sameday.hu
 mx2.sameday.hu
 delivery.sameday.hu
+mx2.sameday.hu
+delivery.sameday.hu
+mx1.sameday.hu
+mx3.sameday.hu
+mx4.sameday.hu
+myaddress.sameday.hu
+logistics.sameday.hu
+easy.sameday.hu

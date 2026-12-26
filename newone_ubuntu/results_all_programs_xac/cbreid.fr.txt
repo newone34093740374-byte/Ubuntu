@@ -4,3 +4,9 @@ smtp.cbreid.fr
 mail.cbreid.fr
 imap.cbreid.fr
 www.cbreid.fr
+ftp.cbreid.fr
+imap.cbreid.fr
+www.cbreid.fr
+pop3.cbreid.fr
+mail.cbreid.fr
+smtp.cbreid.fr

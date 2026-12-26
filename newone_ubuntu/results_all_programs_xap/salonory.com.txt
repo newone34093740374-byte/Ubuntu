@@ -1,2 +1,6 @@
 www.salonory.com
 studio.salonory.com
+www.blog.salonory.com
+studio.salonory.com
+employee.salonory.com
+www.salonory.com

@@ -1,3 +1,6 @@
 charlie.sam.gov
 alpha.sam.gov
 www.sam.gov
+www.sam.gov
+charlie.sam.gov
+alpha.sam.gov

@@ -2,3 +2,7 @@ qual.johndeereshop.com
 parts.johndeereshop.com
 www.johndeereshop.com
 prod.johndeereshop.com
+qual.johndeereshop.com
+parts.johndeereshop.com
+prod.johndeereshop.com
+www.johndeereshop.com

@@ -7,3 +7,12 @@ es.johndeerepanel.com
 en.johndeerepanel.com
 r4s.johndeerepanel.com
 de.johndeerepanel.com
+fr.johndeerepanel.com
+r4s.johndeerepanel.com
+r2s.johndeerepanel.com
+www.johndeerepanel.com
+en.johndeerepanel.com
+r3s.johndeerepanel.com
+de.johndeerepanel.com
+out.johndeerepanel.com
+es.johndeerepanel.com

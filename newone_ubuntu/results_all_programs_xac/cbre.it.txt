@@ -4,3 +4,9 @@ news.cbre.it
 uat.immobiliare.cbre.it
 www.immobiliare.cbre.it
 www.cbre.it
+uat-www.cbre.it
+uat.immobiliare.cbre.it
+www.cbre.it
+news.cbre.it
+www.immobiliare.cbre.it
+notizie.cbre.it

@@ -1,0 +1,13 @@
+images.bitmoji.com
+support.bitmoji.com
+test.bitmoji.com
+staging-preview.bitmoji.com
+connect.bitmoji.com
+preview.bitmoji.com
+me.bitmoji.com
+api.bitmoji.com
+sdk.bitmoji.com
+staging-connect.bitmoji.com
+star.bitmoji.com
+www2.bitmoji.com
+www.bitmoji.com

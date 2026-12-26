@@ -6,3 +6,8 @@ www.belvitasnacks.com
 *.giveasmile.belvitasnacks.com
 geo.belvitasnacks.com
 tagging.belvitasnacks.com
+giveasmile.belvitasnacks.com
+www.belvitasnacks.com
+tagging.belvitasnacks.com
+tagging-preview.belvitasnacks.com
+geo.belvitasnacks.com

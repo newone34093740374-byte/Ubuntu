@@ -1,3 +1,6 @@
 portal.allegionengage.com
 auth.allegionengage.com
 api.allegionengage.com
+api.allegionengage.com
+auth.allegionengage.com
+portal.allegionengage.com

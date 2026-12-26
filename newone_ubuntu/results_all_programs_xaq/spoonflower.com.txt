@@ -10,3 +10,15 @@ giveaways.spoonflower.com
 blog.spoonflower.com
 grow.spoonflower.com
 garden.spoonflower.com
+cdn.spoonflower.com
+help.spoonflower.com
+jobs.spoonflower.com
+api-gateway.spoonflower.com
+admin.spoonflower.com
+try.spoonflower.com
+giveaways.spoonflower.com
+garden.spoonflower.com
+www.spoonflower.com
+press.spoonflower.com
+blog.spoonflower.com
+grow.spoonflower.com

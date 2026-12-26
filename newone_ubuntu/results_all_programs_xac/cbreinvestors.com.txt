@@ -19,3 +19,15 @@ ns4.cbreinvestors.com
 sip.cbreinvestors.com
 ns2.cbreinvestors.com
 ntranet.cbreinvestors.com
+sip.cbreinvestors.com
+email3.cbreinvestors.com
+dmtest.cbreinvestors.com
+ebugs.cbreinvestors.com
+emaileu.cbreinvestors.com
+woz.cbreinvestors.com
+dm.cbreinvestors.com
+emailus.cbreinvestors.com
+ntranet.cbreinvestors.com
+aumtest.cbreinvestors.com
+epp.cbreinvestors.com
+mds.cbreinvestors.com

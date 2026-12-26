@@ -1,2 +1,4 @@
 tagging.gethalls.ca
 www.gethalls.ca
+www.gethalls.ca
+tagging.gethalls.ca

@@ -1,0 +1,6 @@
+stage.cognizantsoftvision.com
+www.cognizantsoftvision.com
+info.cognizantsoftvision.com
+cdn.cognizantsoftvision.com
+live.cognizantsoftvision.com
+qa.cognizantsoftvision.com

@@ -4,3 +4,9 @@ www.hotwirepartnercentral.com
 qa.hotwirepartnercentral.com
 login.hotwirepartnercentral.com
 www.qa.hotwirepartnercentral.com
+www.qa.hotwirepartnercentral.com
+qa.hotwirepartnercentral.com
+www-origin.hotwirepartnercentral.com
+www-origin.qa.hotwirepartnercentral.com
+login.hotwirepartnercentral.com
+www.hotwirepartnercentral.com

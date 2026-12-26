@@ -1,0 +1,12 @@
+analytics.cognizantgoc.com
+CMSemtcloud.cognizantgoc.com
+onecommunications.cognizantgoc.com
+dns2.cognizantgoc.com
+dns1.cognizantgoc.com
+registry.cognizantgoc.com
+cmsemtcloud.cognizantgoc.com
+slmfs.cognizantgoc.com
+smtp2.cognizantgoc.com
+ns2.cognizantgoc.com
+cisco.cognizantgoc.com
+smtp1.cognizantgoc.com

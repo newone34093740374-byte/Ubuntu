@@ -1,0 +1,12 @@
+homologacion.gire.yacare.com
+core.test.yacare.com
+core.demo.yacare.com
+ypunto.yacare.com
+hd.yacare.com
+demo.yacare.com
+core.yacare.com
+test.yacare.com
+produccion.gire.yacare.com
+api.yacare.com
+www.yacare.com
+servicios.yacare.com

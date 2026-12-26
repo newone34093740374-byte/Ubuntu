@@ -2,3 +2,7 @@ www.spiketrap.io
 app.spiketrap.io
 blog.spiketrap.io
 landing.spiketrap.io
+landing.spiketrap.io
+www.spiketrap.io
+blog.spiketrap.io
+app.spiketrap.io

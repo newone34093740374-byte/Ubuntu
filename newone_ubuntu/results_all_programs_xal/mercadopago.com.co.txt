@@ -12,3 +12,17 @@ auth.mercadopago.com.co
 www.mercadopago.com.co
 okta-cc-6-eo-17usc0.mercadopago.com.co
 multidc.mercadopago.com.co
+auth.mercadopago.com.co
+registration.mercadopago.com.co
+r.okta-cc-6-eo-17usc0.mercadopago.com.co
+zhaoyuan.mercadopago.com.co
+dllusingssl-1.mercadopago.com.co
+omp.e.mercadopago.com.co
+okta-cc-6-eo-17usc0.mercadopago.com.co
+r.active.mercadopago.com.co
+blog.mercadopago.com.co
+r.dllusingssl-1.mercadopago.com.co
+melidata.mercadopago.com.co
+www.mercadopago.com.co
+e.mercadopago.com.co
+multidc.mercadopago.com.co

@@ -2,3 +2,7 @@ www.lemwarm.com
 app.lemwarm.com
 staging.lemwarm.com
 admin.lemwarm.com
+www.lemwarm.com
+admin.lemwarm.com
+app.lemwarm.com
+staging.lemwarm.com

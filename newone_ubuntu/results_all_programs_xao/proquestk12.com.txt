@@ -1,2 +1,4 @@
 www.proquestk12.com
 auth.proquestk12.com
+www.proquestk12.com
+auth.proquestk12.com

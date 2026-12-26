@@ -5,3 +5,10 @@ pra.digital.gov
 touchpoints.digital.gov
 workflow.digital.gov
 standards.digital.gov
+workflow.digital.gov
+pra.digital.gov
+touchpoints.digital.gov
+standards.digital.gov
+www.digital.gov
+cms.digital.gov
+designsystem.digital.gov

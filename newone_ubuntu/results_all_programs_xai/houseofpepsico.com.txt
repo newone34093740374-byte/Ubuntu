@@ -1,2 +1,5 @@
 email.houseofpepsico.com
 www.houseofpepsico.com
+orders.houseofpepsico.com
+www.houseofpepsico.com
+email.houseofpepsico.com

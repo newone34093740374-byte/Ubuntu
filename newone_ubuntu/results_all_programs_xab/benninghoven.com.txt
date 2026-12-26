@@ -6,3 +6,11 @@ vpn-asa.benninghoven.com
 www.benninghoven.com
 mail.benninghoven.com
 enterpriseregistration.benninghoven.com
+lyncdiscover.benninghoven.com
+sip.benninghoven.com
+vpn-asa.benninghoven.com
+enterpriseregistration.benninghoven.com
+www.benninghoven.com
+enterpriseenrollment.benninghoven.com
+mail.benninghoven.com
+news.benninghoven.com

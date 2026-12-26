@@ -1,2 +1,7 @@
 www.tqs.ie
 ww.tqs.ie
+mail.tqs.ie
+mail.mail.tqs.ie
+www.tqs.ie
+*.tqs.ie
+www.mail.tqs.ie

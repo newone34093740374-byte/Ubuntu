@@ -2,3 +2,7 @@ dev.clarivate.ru
 www.clarivate.ru
 test.clarivate.ru
 discover.clarivate.ru
+dev.clarivate.ru
+test.clarivate.ru
+discover.clarivate.ru
+www.clarivate.ru

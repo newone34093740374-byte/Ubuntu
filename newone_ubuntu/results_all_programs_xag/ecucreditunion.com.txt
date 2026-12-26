@@ -2,3 +2,6 @@ applications.ecucreditunion.com
 m.ecucreditunion.com
 applications-admin.ecucreditunion.com
 www.ecucreditunion.com
+www.ecucreditunion.com
+applications.ecucreditunion.com
+applications-admin.ecucreditunion.com

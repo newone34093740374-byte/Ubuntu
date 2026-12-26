@@ -5,3 +5,10 @@ prod.fallstreak.speakyourmigraine.ca
 prep.fallstreak.speakyourmigraine.ca
 wwwwaf.speakyourmigraine.ca
 mta.email.speakyourmigraine.ca
+prod.fallstreak.speakyourmigraine.ca
+www.speakyourmigraine.ca
+mta.email.speakyourmigraine.ca
+inte.fallstreak.speakyourmigraine.ca
+prep.fallstreak.speakyourmigraine.ca
+wwwwaf.speakyourmigraine.ca
+email.speakyourmigraine.ca

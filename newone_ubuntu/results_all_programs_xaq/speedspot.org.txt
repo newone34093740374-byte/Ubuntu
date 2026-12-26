@@ -6,3 +6,9 @@ beta.speedspot.org
 api.speedspot.org
 www.speedspot.org
 forums.speedspot.org
+api.speedspot.org
+www.speedspot.org
+parse.speedspot.org
+www.api.speedspot.org
+cdn.speedspot.org
+db.speedspot.org

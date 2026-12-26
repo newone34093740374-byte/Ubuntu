@@ -1,3 +1,6 @@
 certification-pay.digitalpaymentnetwork.com
 pay.digitalpaymentnetwork.com
 test-pay.digitalpaymentnetwork.com
+test-pay.digitalpaymentnetwork.com
+certification-pay.digitalpaymentnetwork.com
+pay.digitalpaymentnetwork.com

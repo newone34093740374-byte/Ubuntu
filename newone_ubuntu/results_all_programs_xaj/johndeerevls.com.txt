@@ -1,1 +1,9 @@
 www.johndeerevls.com
+www.johndeerevls.com
+beta.johndeerevls.com
+*.johndeerevls.com
+legacy.johndeerevls.com
+upload.johndeerevls.com
+www.metadata.johndeerevls.com
+metadata.johndeerevls.com
+www.legacy.johndeerevls.com

@@ -1,3 +1,6 @@
 www.bemycu.org
 originate-admin.bemycu.org
 originate.bemycu.org
+originate.bemycu.org
+www.bemycu.org
+originate-admin.bemycu.org

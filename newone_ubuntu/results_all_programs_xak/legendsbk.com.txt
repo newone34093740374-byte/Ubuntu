@@ -4,3 +4,8 @@ checkimage.legendsbk.com
 mail.legendsbk.com
 merchant.legendsbk.com
 www.legendsbk.com
+newaccounts.legendsbk.com
+checkimage.legendsbk.com
+newaccounts-admin.legendsbk.com
+merchant.legendsbk.com
+www.legendsbk.com

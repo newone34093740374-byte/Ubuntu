@@ -1,0 +1,3 @@
+mail.cognizantfoundation.org
+uat.cognizantfoundation.org
+www.cognizantfoundation.org

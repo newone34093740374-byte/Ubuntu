@@ -1,3 +1,6 @@
 vpn.benninghoven.de
 www.benninghoven.de
 vpn-asa.benninghoven.de
+vpn.benninghoven.de
+vpn-asa.benninghoven.de
+www.benninghoven.de

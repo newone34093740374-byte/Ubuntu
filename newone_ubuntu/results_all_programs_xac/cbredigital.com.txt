@@ -14,3 +14,11 @@ mail.cbredigital.com
 webdisk.cbredigital.com
 www.webdisk.cbredigital.com
 www.mail.cbredigital.com
+cpanel.cbredigital.com
+webdisk.cbredigital.com
+www.mail.cbredigital.com
+www.cpanel.cbredigital.com
+webmail.cbredigital.com
+mail.cbredigital.com
+www.cbredigital.com
+www.webdisk.cbredigital.com

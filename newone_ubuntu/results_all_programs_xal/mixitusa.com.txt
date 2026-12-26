@@ -1,0 +1,4 @@
+marketing.mixitusa.com
+ftp2.mixitusa.com
+www.mixitusa.com
+tradehistory.mixitusa.com

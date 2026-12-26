@@ -5,3 +5,10 @@ uat-www.cbre.ie
 mail.cbre.ie
 www.cbre.ie
 www.commercial-listings.cbre.ie
+www.commercial-listings.cbre.ie
+www.cbre.ie
+mail.cbre.ie
+uat-www.cbre.ie
+commercial-listings.cbre.ie
+news.cbre.ie
+uat.commercial-listings.cbre.ie

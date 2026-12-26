@@ -1,0 +1,5 @@
+mail2.sturgisbank.com
+www.sturgisbank.com
+mail.sturgisbank.com
+newaccts.sturgisbank.com
+newacctsadmin.sturgisbank.com

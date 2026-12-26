@@ -7,3 +7,12 @@ investment.cbre.hu
 insights.cbre.hu
 uat-www.cbre.hu
 fte1-www.cbre.hu
+www.cbre.hu
+investment.cbre.hu
+uat-www.cbre.hu
+workplace.cbre.hu
+fte1-www.cbre.hu
+outlook.cbre.hu
+old.cbre.hu
+test-workplace.cbre.hu
+insights.cbre.hu

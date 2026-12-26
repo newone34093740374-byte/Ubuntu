@@ -1,3 +1,6 @@
 adfs-dtl.benbank.com.au
 www.benbank.com.au
 adfs-dtl.wip.benbank.com.au
+www.benbank.com.au
+adfs-dtl.benbank.com.au
+adfs-dtl.wip.benbank.com.au

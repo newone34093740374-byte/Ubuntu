@@ -5,3 +5,10 @@ social.lefties.com
 omp.news.lefties.com
 account.lefties.com
 news.lefties.com
+social.lefties.com
+omp.news.lefties.com
+account.lefties.com
+www.lefties.com
+news.lefties.com
+enterpriseenrollment.lefties.com
+static.lefties.com
