@@ -1,0 +1,11 @@
+ftp.cbre.kz
+webmail.cbre.kz
+www.cbre.kz
+www.ftp.cbre.kz
+webdisk.cbre.kz
+www.webdisk.cbre.kz
+www.cpanel.cbre.kz
+www.webmail.cbre.kz
+mail.cbre.kz
+www.mail.cbre.kz
+cpanel.cbre.kz
