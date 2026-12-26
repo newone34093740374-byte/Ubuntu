@@ -1,0 +1,11 @@
+azimutfondip.oasi-servizi.it
+sip.oasi-servizi.it
+lyncdiscover.oasi-servizi.it
+imogstg.oasi-servizi.it
+maps.oasi-servizi.it
+web.oasi-servizi.it
+tfs.oasi-servizi.it
+mft-gateway-prd-oasi.oasi-servizi.it
+fondip.oasi-servizi.it
+imog.oasi-servizi.it
+sslvpn.oasi-servizi.it
