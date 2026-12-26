@@ -1,0 +1,7 @@
+www.digi-belgium.be
+cal.digi-belgium.be
+stest2-dev1.digi-belgium.be
+webmail.digi-belgium.be
+dcim.digi-belgium.be
+odoo.digi-belgium.be
+sso.digi-belgium.be

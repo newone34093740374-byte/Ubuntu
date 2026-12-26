@@ -1,0 +1,13 @@
+uat-www.cbre.cz
+kratkodobepronajmy.cbre.cz
+sugar.cbre.cz
+events.cbre.cz
+novinky.cbre.cz
+retail.cbre.cz
+sugar-test.cbre.cz
+www.cbre.cz
+sugar-uat.cbre.cz
+pragueofficeadvisor.cbre.cz
+ftp.cbre.cz
+designbuild.cbre.cz
+news.cbre.cz

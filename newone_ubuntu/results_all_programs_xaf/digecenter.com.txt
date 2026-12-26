@@ -1,0 +1,8 @@
+archivev3.digecenter.com
+mobile.digecenter.com
+www.digecenter.com
+internal.digecenter.com
+reports2.digecenter.com
+archive.digecenter.com
+reports.digecenter.com
+mobiletest.digecenter.com
