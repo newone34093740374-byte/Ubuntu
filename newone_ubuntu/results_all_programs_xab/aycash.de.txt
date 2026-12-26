@@ -1,0 +1,4 @@
+hostmaster.aycash.de
+portal.aycash.de
+www.portal.aycash.de
+www.aycash.de
