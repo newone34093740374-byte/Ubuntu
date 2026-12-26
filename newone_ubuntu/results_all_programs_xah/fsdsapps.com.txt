@@ -1,0 +1,8 @@
+cat1.fsdsapps.com
+pl-www-chd.fsdsapps.com
+pl-www.fsdsapps.com
+www.fsdsapps.com
+www-chd.fsdsapps.com
+www-oma.fsdsapps.com
+pl-www-oma.fsdsapps.com
+pl-cat1.fsdsapps.com

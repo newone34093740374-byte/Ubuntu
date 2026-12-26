@@ -1,0 +1,13 @@
+qafcs.acquisition.gov
+www.acquisition.gov
+dev.acquisition.gov
+farwww.acquisition.gov
+devfcs.acquisition.gov
+pricespaid.acquisition.gov
+prodfcs.acquisition.gov
+login.staging.acquisition.gov
+staging.acquisition.gov
+login.acquisition.gov
+origin-www.acquisition.gov
+editor.acquisition.gov
+api.acquisition.gov
