@@ -1,0 +1,13 @@
+autodiscover.providerpay.com
+test340bdirect.providerpay.com
+dev.providerpay.com
+dr.providerpay.com
+test.providerpay.com
+www.providerpay.com
+w3.providerpay.com
+sip.providerpay.com
+mail8936.mail.providerpay.com
+securentrycorp-dr.providerpay.com
+lyncdiscover.providerpay.com
+securentrycorp.providerpay.com
+reports.providerpay.com
