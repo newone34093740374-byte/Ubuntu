@@ -1,0 +1,7 @@
+www.dial.plus
+admin.dial.plus
+app.dial.plus
+mx.www.dial.plus
+in.mail.dial.plus
+mx.dial.plus
+mail.dial.plus

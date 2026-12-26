@@ -1,0 +1,6 @@
+webscripts.test.geotabinc.com
+lat-lon-admin.test.geotabinc.com
+lb2.test2.geotabinc.com
+lb.test2.geotabinc.com
+app-con-q9.test.geotabinc.com
+lb.test.geotabinc.com
