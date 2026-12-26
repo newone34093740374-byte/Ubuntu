@@ -12,3 +12,11 @@ doc.kartaview.org
 organizations.kartaview.org
 3d.kartaview.org
 staging.kartaview.org
+cdn.kartaview.org
+organizations.kartaview.org
+store.kartaview.org
+api.kartaview.org
+staging.kartaview.org
+doc.kartaview.org
+www.kartaview.org
+3d.kartaview.org

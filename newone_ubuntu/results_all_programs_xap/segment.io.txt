@@ -1,0 +1,7 @@
+www.segment.io
+consul.segment.io
+cio.segment.io
+api.segment.io
+metadata.segment.io
+nsq.segment.io
+cdn.segment.io

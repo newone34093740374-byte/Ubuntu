@@ -14,3 +14,11 @@ cpanel.patentresources.org
 www.patentresources.org
 mail.patentresources.org
 autodiscover.patentresources.org
+webdisk.patentresources.org
+cpcalendars.patentresources.org
+cpcontacts.patentresources.org
+mail.patentresources.org
+autodiscover.patentresources.org
+webmail.patentresources.org
+cpanel.patentresources.org
+www.patentresources.org

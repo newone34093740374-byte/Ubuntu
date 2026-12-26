@@ -3,3 +3,9 @@ cms-unquote-avcj.mergermarketgroup.com
 www.mergermarketgroup.com
 eventive.mergermarketgroup.com
 www.eventive.mergermarketgroup.com
+www.eventive.mergermarketgroup.com
+*.mergermarketgroup.com
+eventive.mergermarketgroup.com
+www.mergermarketgroup.com
+cms-unquote-avcj.mergermarketgroup.com
+digital.mergermarketgroup.com
