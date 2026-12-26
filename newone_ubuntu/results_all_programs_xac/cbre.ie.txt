@@ -1,0 +1,7 @@
+uat.commercial-listings.cbre.ie
+commercial-listings.cbre.ie
+news.cbre.ie
+uat-www.cbre.ie
+mail.cbre.ie
+www.cbre.ie
+www.commercial-listings.cbre.ie

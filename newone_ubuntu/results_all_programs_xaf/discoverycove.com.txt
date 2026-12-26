@@ -1,0 +1,9 @@
+res.vacations.discoverycove.com
+res.beta.vacations.discoverycove.com
+qa2.discoverycove.com
+www.discoverycove.com
+sip.discoverycove.com
+vacations.discoverycove.com
+stage.discoverycove.com
+qa.discoverycove.com
+webmod.discoverycove.com
