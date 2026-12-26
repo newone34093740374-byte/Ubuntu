@@ -14,3 +14,11 @@ uat.escritorios.cbre.pt
 www.imoveis.cbre.pt
 uat.imoveis.cbre.pt
 uat-www.cbre.pt
+escritorios.cbre.pt
+noticias.cbre.pt
+uat.escritorios.cbre.pt
+news.cbre.pt
+uat.imoveis.cbre.pt
+www.cbre.pt
+www.imoveis.cbre.pt
+uat-www.cbre.pt

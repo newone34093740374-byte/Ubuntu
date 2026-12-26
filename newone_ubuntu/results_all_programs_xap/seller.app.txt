@@ -1,0 +1,4 @@
+mx.www.seller.app
+mx.seller.app
+www.seller.app
+hostmaster.seller.app

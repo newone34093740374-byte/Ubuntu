@@ -1,0 +1,10 @@
+autodiscover.vorexlogin.com
+apistaging.vorexlogin.com
+sip.vorexlogin.com
+ftp.vorexlogin.com
+lyncdiscover.vorexlogin.com
+staging.vorexlogin.com
+email.vorexlogin.com
+msoid.vorexlogin.com
+www.vorexlogin.com
+api.vorexlogin.com

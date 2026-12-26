@@ -1,0 +1,12 @@
+v2.cuponation.co.id
+*.cuponation.co.id
+cloud.email.cuponation.co.id
+*.staging.cuponation.co.id
+www.v2.cuponation.co.id
+*.cdn.cuponation.co.id
+acceptancev2.cuponation.co.id
+mta.email.cuponation.co.id
+staging.cuponation.co.id
+*.acceptance.cuponation.co.id
+acceptance-od.cuponation.co.id
+www.cuponation.co.id
