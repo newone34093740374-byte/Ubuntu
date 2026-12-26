@@ -1,0 +1,10 @@
+admin.shopifyinc.com
+cs.pci.shopifyinc.com
+us-central1.cs.pci.shopifyinc.com
+ww1.shopifyinc.com
+bourgeois.sox.shopifyinc.com
+russbot.sox.shopifyinc.com
+checkout.pci.shopifyinc.com
+us-east1.checkout.pci.shopifyinc.com
+us-central1.checkout.pci.shopifyinc.com
+us-east1.cs.pci.shopifyinc.com

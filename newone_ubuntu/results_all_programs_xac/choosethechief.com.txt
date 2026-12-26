@@ -1,0 +1,8 @@
+login.choosethechief.com
+newaccount-admin.choosethechief.com
+dsm-vpn.choosethechief.com
+intranet.choosethechief.com
+datamart.choosethechief.com
+www.choosethechief.com
+newaccount.choosethechief.com
+secure.choosethechief.com

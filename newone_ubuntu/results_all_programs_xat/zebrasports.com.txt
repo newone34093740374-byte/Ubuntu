@@ -1,0 +1,6 @@
+*.zebrasports.com
+nexus.zebrasports.com
+nexus-dev.zebrasports.com
+www.zebrasports.com
+dns2.zebrasports.com
+dns1.zebrasports.com
