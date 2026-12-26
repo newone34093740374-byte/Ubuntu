@@ -1,0 +1,7 @@
+dr.mocse.org
+online.mocse.org
+anyconnect.mocse.org
+cunexusext.mocse.org
+autodiscover.mocse.org
+cert.mocse.org
+www.mocse.org
