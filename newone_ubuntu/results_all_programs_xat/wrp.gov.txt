@@ -2,3 +2,8 @@ test.wrp.gov
 training.wrp.gov
 dev.wrp.gov
 www.wrp.gov
+training.wrp.gov
+test.wrp.gov
+dev.wrp.gov
+www.wrp.gov
+legacy.wrp.gov

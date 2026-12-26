@@ -11,3 +11,16 @@ test-workplace.cbre.nl
 compliance.cbre.nl
 huurderportaal.cbre.nl
 managingagent.cbre.nl
+dateplanner.cbre.nl
+huurderportaal.cbre.nl
+aanbod.cbre.nl
+test-workplace.cbre.nl
+nieuws.cbre.nl
+old.cbre.nl
+fte1-www.cbre.nl
+workplace.cbre.nl
+www.cbre.nl
+compliance.cbre.nl
+managingagent.cbre.nl
+www.aanbod.cbre.nl
+news.cbre.nl

@@ -2,3 +2,7 @@ stage.myskillsmyfuture.org
 www.myskillsmyfuture.org
 community.myskillsmyfuture.org
 stagepreview.myskillsmyfuture.org
+www.myskillsmyfuture.org
+stagepreview.myskillsmyfuture.org
+stage.myskillsmyfuture.org
+community.myskillsmyfuture.org
