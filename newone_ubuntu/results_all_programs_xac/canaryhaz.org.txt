@@ -1,0 +1,2 @@
+stagingtests.canaryhaz.org
+fargatetests.canaryhaz.org
