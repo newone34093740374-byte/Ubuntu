@@ -1,0 +1,12 @@
+forum.portswigger.net
+releases.portswigger.net
+telemetry.portswigger.net
+pro.portswigger.net
+perfdata2.portswigger.net
+blog.portswigger.net
+go.portswigger.net
+id.portswigger.net
+perfdata.portswigger.net
+login.portswigger.net
+www.portswigger.net
+support.portswigger.net

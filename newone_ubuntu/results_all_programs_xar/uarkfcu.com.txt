@@ -1,0 +1,4 @@
+cert.uarkfcu.com
+online.uarkfcu.com
+www.uarkfcu.com
+sw50.uarkfcu.com

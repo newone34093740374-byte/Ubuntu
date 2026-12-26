@@ -1,0 +1,9 @@
+cms-prod.ros.rockstargames.com
+view.rockstargames.com
+gamedownloads.rockstargames.com
+image.newsletter.rockstargames.com
+support.rockstargames.com
+techsupport.rockstargames.com
+prod.hosted.cloud.rockstargames.com
+scapi.rockstargames.com
+media.rockstargames.com
