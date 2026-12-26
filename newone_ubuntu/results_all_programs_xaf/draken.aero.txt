@@ -4,3 +4,8 @@ helpdesk-us.draken.aero
 hybrid.draken.aero
 www.draken.aero
 brand.draken.aero
+www.draken.aero
+autodiscover.draken.aero
+brand.draken.aero
+hybrid.draken.aero
+helpdesk-us.draken.aero

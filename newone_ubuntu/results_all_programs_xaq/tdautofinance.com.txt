@@ -1,0 +1,17 @@
+dev.tdautofinance.com
+s1ns1.tdautofinance.com
+test-www.tdautofinance.com
+s2ns2.tdautofinance.com
+s3ns3.tdautofinance.com
+?.tdautofinance.com
+dev-www.tdautofinance.com
+s4ns4.tdautofinance.com
+test.tdautofinance.com
+uat.tdautofinance.com
+www.tdautofinance.com
+keys.tdautofinance.com
+test-sftp.extra.tdautofinance.com
+sftp.extra.tdautofinance.com
+sip.tdautofinance.com
+dev-mobile.tdautofinance.com
+autodiscover.tdautofinance.com
