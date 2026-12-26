@@ -1,0 +1,2 @@
+www.kemahbeerfest.com
+*.kemahbeerfest.com
