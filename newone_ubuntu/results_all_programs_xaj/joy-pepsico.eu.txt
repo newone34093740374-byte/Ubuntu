@@ -1,0 +1,3 @@
+drop.joy-pepsico.eu
+www.joy-pepsico.eu
+autodiscover.joy-pepsico.eu
