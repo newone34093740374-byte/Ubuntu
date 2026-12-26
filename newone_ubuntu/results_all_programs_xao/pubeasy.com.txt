@@ -1,0 +1,17 @@
+updates.pubeasy.com
+www.pubeasy.com
+register.pubeasy.com
+beta.pubeasy.com
+exchange.pubeasy.com
+www.exchange.pubeasy.com
+soaptest.pubeasy.com
+test.register.pubeasy.com
+test.exchange.pubeasy.com
+stats.pubeasy.com
+test.pubeasy.com
+sandbox.pubeasy.com
+info.pubeasy.com
+test.stats.pubeasy.com
+test.beta.pubeasy.com
+soap.pubeasy.com
+staging.pubeasy.com
