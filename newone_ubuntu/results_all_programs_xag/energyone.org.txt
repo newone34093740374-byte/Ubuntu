@@ -5,3 +5,10 @@ cert.energyone.org
 mail.energyone.org
 online.energyone.org
 autodiscover.energyone.org
+autodiscover.energyone.org
+cert.energyone.org
+newapp.energyone.org
+online.energyone.org
+newapp-admin.energyone.org
+mail.energyone.org
+www.energyone.org
