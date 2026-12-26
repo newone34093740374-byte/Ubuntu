@@ -1,0 +1,8 @@
+api.dev.toyotamobility.com
+api.toyotamobility.com
+dev.toyotamobility.com
+www.toyotamobility.com
+api.www.toyotamobility.com
+api.www.uat.toyotamobility.com
+api.uat.toyotamobility.com
+uat.toyotamobility.com

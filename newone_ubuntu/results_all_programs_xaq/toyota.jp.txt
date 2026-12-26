@@ -1,0 +1,15 @@
+mta.shop-news.toyota.jp
+onetag.tws.toyota.jp
+id.toyota.jp
+c.toyota.jp
+cloud.shop-news.toyota.jp
+click.shop-news.toyota.jp
+stg.id.toyota.jp
+sgtm.toyota.jp
+form.toyota.jp
+mail.manual.toyota.jp
+view.shop-news.toyota.jp
+api.toyota.jp
+manual.toyota.jp
+shop-news.toyota.jp
+beacon.tws.toyota.jp
