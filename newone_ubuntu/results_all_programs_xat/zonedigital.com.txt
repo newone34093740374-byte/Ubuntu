@@ -1,0 +1,4 @@
+timezone.zonedigital.com
+www.zonedigital.com
+tzstaging.zonedigital.com
+tzbackup.zonedigital.com

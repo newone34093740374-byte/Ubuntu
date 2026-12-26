@@ -1,0 +1,14 @@
+ix.moobicast.com
+emailer.moobicast.com
+auth.moobicast.com
+www.moobicast.com
+apps.moobicast.com
+www.kir.moobicast.com
+auth2.moobicast.com
+edm-devt.moobicast.com
+v2c.moobicast.com
+mail.ix.moobicast.com
+login.moobicast.com
+ai.moobicast.com
+api2.moobicast.com
+auth-stag.moobicast.com
