@@ -1,0 +1,10 @@
+ns.allegrodev.com
+allegrodev8.allegrodev.com
+relay.allegrodev.com
+ex2013.allegrodev.com
+allegrodev3.allegrodev.com
+info.allegrodev.com
+useast.allegrodev.com
+www.allegrodev.com
+allegrodev7.allegrodev.com
+allegrodev6.allegrodev.com

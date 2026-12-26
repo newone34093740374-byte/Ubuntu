@@ -1,0 +1,3 @@
+www.allegro-dev.com
+mail.allegro-dev.com
+*.allegro-dev.com
