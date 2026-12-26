@@ -1,0 +1,3 @@
+api-auth.iii-net.us
+api.iii-net.us
+qa1-api.iii-net.us
