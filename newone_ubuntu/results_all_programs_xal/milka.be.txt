@@ -18,3 +18,13 @@ tagging.milka.be
 c.milka.be
 bakerypromo.milka.be
 www.cows.milka.be
+cows.milka.be
+cookiejar.milka.be
+easter.milka.be
+t.milka.be
+tagging.milka.be
+v.milka.be
+www.milka.be
+bakerypromo.milka.be
+c.milka.be
+www.cows.milka.be

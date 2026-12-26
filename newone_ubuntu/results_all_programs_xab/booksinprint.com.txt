@@ -1,0 +1,8 @@
+ratings.booksinprint.com
+qa.booksinprint.com
+dev.booksinprint.com
+qa-services.booksinprint.com
+stats.booksinprint.com
+preprod.booksinprint.com
+services.booksinprint.com
+www.booksinprint.com
