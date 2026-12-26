@@ -1,0 +1,17 @@
+admin.divvy.co
+myhome.divvy.co
+search.divvy.co
+com.divvy.co
+manager.divvy.co
+git-p1ap1.divvy.co
+local.divvy.co
+regione.divvy.co
+splunk-p1ap1.divvy.co
+class.divvy.co
+www.divvy.co
+apply.divvy.co
+www5c.divvy.co
+cs.divvy.co
+gitlab-pages.divvy.co
+h2.divvy.co
+splunk-dmz-hf.divvy.co
