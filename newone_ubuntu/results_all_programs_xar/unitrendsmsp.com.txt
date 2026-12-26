@@ -1,0 +1,10 @@
+join.unitrendsmsp.com
+enterpriseenrollment.unitrendsmsp.com
+enterpriseregistration.unitrendsmsp.com
+go.unitrendsmsp.com
+info.unitrendsmsp.com
+autodiscover.unitrendsmsp.com
+msoid.unitrendsmsp.com
+mysql.unitrendsmsp.com
+www.unitrendsmsp.com
+ww2.unitrendsmsp.com

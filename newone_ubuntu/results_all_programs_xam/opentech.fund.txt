@@ -1,0 +1,11 @@
+meet.opentech.fund
+archive.opentech.fund
+social.opentech.fund
+docs.opentech.fund
+old.opentech.fund
+report.opentech.fund
+we.opentech.fund
+guide.opentech.fund
+beta.opentech.fund
+gl.report.opentech.fund
+handbook.opentech.fund
