@@ -1,0 +1,7 @@
+www.developers.henkeldx.com
+auth.ltsd-dev.henkeldx.com
+qasalesapp.henkeldx.com
+developers.henkeldx.com
+www.qasalesapp.henkeldx.com
+api.ltsd-dev.henkeldx.com
+api.henkeldx.com

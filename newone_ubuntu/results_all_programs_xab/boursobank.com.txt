@@ -1,0 +1,8 @@
+www.boursobank.com
+dev-mobile.boursobank.com
+clients.boursobank.com
+ouvrir-un-compte.boursobank.com
+bourse.boursobank.com
+souscrire.boursobank.com
+tradingboard.boursobank.com
+api.boursobank.com
