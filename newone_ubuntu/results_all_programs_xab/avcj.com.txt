@@ -1,0 +1,12 @@
+subscriptions.avcj.com
+enews.event.avcj.com
+www.avcj.com
+mta.subs.avcj.com
+live.avcj.com
+mta.event.avcj.com
+email.avcj.com
+members.avcj.com
+staging.avcj.com
+m.avcj.com
+enews.subs.avcj.com
+www.subscriptions.avcj.com

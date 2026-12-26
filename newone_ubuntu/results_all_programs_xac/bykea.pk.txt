@@ -1,0 +1,8 @@
+cpcontacts.bykea.pk
+www.bykea.pk
+webdisk.bykea.pk
+mail.bykea.pk
+webmail.bykea.pk
+autodiscover.bykea.pk
+cpcalendars.bykea.pk
+cpanel.bykea.pk
