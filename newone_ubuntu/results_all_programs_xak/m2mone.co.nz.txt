@@ -1,0 +1,8 @@
+cpanel.m2mone.co.nz
+webdisk.m2mone.co.nz
+files.m2mone.co.nz
+support.m2mone.co.nz
+cpcontacts.m2mone.co.nz
+autodiscover.m2mone.co.nz
+cpcalendars.m2mone.co.nz
+www.m2mone.co.nz
