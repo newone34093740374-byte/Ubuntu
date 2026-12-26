@@ -1,0 +1,7 @@
+extranet.tristarups.com
+www.tristarups.com
+crm.tristarups.com
+sales.tristarups.com
+intranet.tristarups.com
+demo.tristarups.com
+ns.tristarups.com
