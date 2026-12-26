@@ -1,0 +1,2 @@
+com.hypr.one
+cloud.hypr.one
