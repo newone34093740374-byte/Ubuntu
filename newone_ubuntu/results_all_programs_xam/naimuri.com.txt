@@ -1,3 +1,6 @@
 hub.naimuri.com
 www.naimuri.com
 hito.naimuri.com
+www.naimuri.com
+hito.naimuri.com
+hub.naimuri.com
