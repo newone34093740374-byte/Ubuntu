@@ -7,3 +7,12 @@ jp-qa.individualis.com
 jp-dev.individualis.com
 jp.individualis.com
 distribution.individualis.com
+jp.individualis.com
+shop.individualis.com
+jp-dev.individualis.com
+distribution.individualis.com
+jp-qa.individualis.com
+jp-dr.individualis.com
+vet.individualis.com
+o10.sg.individualis.com
+www.individualis.com
