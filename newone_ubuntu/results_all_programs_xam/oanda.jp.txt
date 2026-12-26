@@ -1,0 +1,6 @@
+fxtrade.oanda.jp
+maintenance.oanda.jp
+fxtradepro.oanda.jp
+widget.oanda.jp
+www.oanda.jp
+practice.oanda.jp

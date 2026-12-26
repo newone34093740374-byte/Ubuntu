@@ -1,0 +1,3 @@
+static.polderroof.com
+api.polderroof.com
+portal.polderroof.com

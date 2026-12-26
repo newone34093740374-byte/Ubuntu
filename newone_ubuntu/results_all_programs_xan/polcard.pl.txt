@@ -1,0 +1,12 @@
+www.ankiety.polcard.pl
+ams-qa-www.polcard.pl
+www.integracje.polcard.pl
+integracje.polcard.pl
+pogoplatnosci.polcard.pl
+ams-stage-www.polcard.pl
+ams-dev-www.polcard.pl
+polwinarch01.polcard.pl
+test.pogoplatnosci.polcard.pl
+www.polcard.pl
+cld-stage-www.polcard.pl
+test.polcard.pl

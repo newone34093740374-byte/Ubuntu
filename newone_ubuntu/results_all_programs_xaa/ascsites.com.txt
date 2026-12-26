@@ -1,0 +1,4 @@
+enterpriseenrollment.ascsites.com
+enterpriseregistration.ascsites.com
+lyncdiscover.ascsites.com
+sip.ascsites.com

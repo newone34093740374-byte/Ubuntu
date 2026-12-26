@@ -1,0 +1,13 @@
+help-ar.ripio.com
+app.ripio.com
+community.ripio.com
+launchpad-br.ripio.com
+launchpad.ripio.com
+otc.ripio.com
+exchange.ripio.com
+www.ripio.com
+kyc.ripio.com
+help.ripio.com
+comunidade.ripio.com
+status.ripio.com
+moonbase.ripio.com
