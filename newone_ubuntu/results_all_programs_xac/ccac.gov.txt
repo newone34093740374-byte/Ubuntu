@@ -18,3 +18,14 @@ stg.ccac.gov
 wcmsmx1.ccac.gov
 www.ccac.gov
 dev.ccac.gov
+uat.ccac.gov
+edit.ccac.gov
+ns1.ccac.gov
+stg.ccac.gov
+wcmsmx2.ccac.gov
+ns2.ccac.gov
+*.ccac.gov
+wcmsmx1.ccac.gov
+www.ccac.gov
+dev.ccac.gov
+www.www.ccac.gov
