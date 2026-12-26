@@ -8,3 +8,12 @@ usim.preprod.kesimptahcp.com
 usim.bepreprod.kesimptahcp.com
 usim.bestage.kesimptahcp.com
 usim.uat.kesimptahcp.com
+usim.bestage.kesimptahcp.com
+usim.stage.kesimptahcp.com
+usim.beprod.kesimptahcp.com
+usim.prod.kesimptahcp.com
+usim.uat.kesimptahcp.com
+www.kesimptahcp.com
+usim.preprod.kesimptahcp.com
+usim.dsv2preprod.kesimptahcp.com
+usim.beuat.kesimptahcp.com

@@ -6,3 +6,12 @@ www.milka.sk
 sutaz.milka.sk
 povedztetopiesnou.milka.sk
 www.sutaz.milka.sk
+prod-cd-origin.milka.sk
+tagging.milka.sk
+povedztetopiesnou.milka.sk
+www.povedztetopiesnou.milka.sk
+sutaz.milka.sk
+www.natierka.milka.sk
+www.sutaz.milka.sk
+www.milka.sk
+natierka.milka.sk
