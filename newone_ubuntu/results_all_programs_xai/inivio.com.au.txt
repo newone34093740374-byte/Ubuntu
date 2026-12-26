@@ -5,3 +5,10 @@ secure.uat.inivio.com.au
 batch.inivio.com.au
 services.inivio.com.au
 eis-f5-ae.inivio.com.au
+www.inivio.com.au
+eis-f5-ae.inivio.com.au
+services.test.inivio.com.au
+secure.inivio.com.au
+services.inivio.com.au
+batch.inivio.com.au
+secure.uat.inivio.com.au

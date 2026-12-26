@@ -1,0 +1,9 @@
+telemetry.syfe.com
+careers.syfe.com
+invest.syfe.com
+email.syfe.com
+api.syfe.com
+blog.syfe.com
+help.syfe.com
+app.syfe.com
+www.syfe.com
