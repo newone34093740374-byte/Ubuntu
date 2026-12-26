@@ -1,0 +1,13 @@
+source.sciencebase.gov
+beta-doi.sciencebase.gov
+*.staging.sciencebase.gov
+staging.sciencebase.gov
+beta.sciencebase.gov
+blm.sciencebase.gov
+beta-blm.sciencebase.gov
+beta-api.sciencebase.gov
+www.sciencebase.gov
+api.sciencebase.gov
+fws.sciencebase.gov
+doi.sciencebase.gov
+*.sciencebase.gov
