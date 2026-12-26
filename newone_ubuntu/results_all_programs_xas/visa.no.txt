@@ -10,3 +10,5 @@ m.visa.no
 promo.visa.no
 email.promo.visa.no
 eunet-gw.visa.no
+eunet-gw.visa.no
+gw.visa.no

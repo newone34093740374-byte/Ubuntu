@@ -6,3 +6,7 @@ www.mynmcu.com
 start.mynmcu.com
 newapplications.mynmcu.com
 customerapplication-admin.mynmcu.com
+newapplications.mynmcu.com
+start.mynmcu.com
+www.mynmcu.com
+customerapplication-admin.mynmcu.com
