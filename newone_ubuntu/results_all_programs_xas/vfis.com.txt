@@ -1,0 +1,13 @@
+mutual-aid.vfis.com
+shop.vfis.com
+www.vfis.com
+risktools.vfis.com
+50years.vfis.com
+sso.gslb.vfis.com
+enterpriseenrollment.vfis.com
+dns.gslb.vfis.com
+insurance.vfis.com
+autodiscover.vfis.com
+broker-kit.vfis.com
+sso.vfis.com
+ssotest.vfis.com

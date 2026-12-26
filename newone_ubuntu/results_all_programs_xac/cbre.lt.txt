@@ -1,0 +1,4 @@
+autodiscover.cbre.lt
+www.cbre.lt
+sip.cbre.lt
+lyncdiscover.cbre.lt

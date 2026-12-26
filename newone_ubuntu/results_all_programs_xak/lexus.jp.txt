@@ -1,0 +1,16 @@
+click.members.lexus.jp
+stg.m.lexus.jp
+stg.cpo.lexus.jp
+stg.sp.lexus.jp
+m.lexus.jp
+sp.lexus.jp
+stg.id.lexus.jp
+id.lexus.jp
+cpo.lexus.jp
+trial-admin.lexus.jp
+view.members.lexus.jp
+mta.members.lexus.jp
+www.lexus.jp
+stg.trial-admin.lexus.jp
+ip.lexus.jp
+cloud.members.lexus.jp
