@@ -1,0 +1,8 @@
+beta.gsmarkets.de
+info.gsmarkets.de
+www.gsmarkets.de
+qa.gsmarkets.de
+flatex.gsmarkets.de
+qa.flatex.gsmarkets.de
+link.email.gsmarkets.de
+link.info.gsmarkets.de
