@@ -27,3 +27,6 @@ www.dnfsb.gov
 vcsc2.dnfsb.gov
 h1006vcecluster.dnfsb.gov
 dnfsbstg.dnfsb.gov
+vcse1.dnfsb.gov
+dnfsbdev.dnfsb.gov
+www.dnfsb.gov

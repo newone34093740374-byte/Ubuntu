@@ -6,3 +6,7 @@ sip.cbrenc.com
 autodiscover.cbrenc.com
 www.cbrenc.com
 lyncdiscover.cbrenc.com
+autodiscover.cbrenc.com
+lyncdiscover.cbrenc.com
+www.cbrenc.com
+sip.cbrenc.com

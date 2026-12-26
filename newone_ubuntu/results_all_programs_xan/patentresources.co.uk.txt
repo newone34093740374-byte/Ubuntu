@@ -1,3 +1,4 @@
 www.patentresources.co.uk
 www.patentresources.co.uk
 *.patentresources.co.uk
+www.patentresources.co.uk
