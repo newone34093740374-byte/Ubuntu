@@ -1,0 +1,14 @@
+internal-sso.tools.prod.prod-ffs.io
+bizops.tools.prod.prod-ffs.io
+galileo-ingress.prod.prod-ffs.io
+self-service.tools.prod.prod-ffs.io
+flex-instalment-sel.payments.e.prod.prod-ffs.io
+bizops-admin.tools.prod.prod-ffs.io
+web.prod.prod-ffs.io
+tools.prod.prod-ffs.io
+weblets.prod.prod-ffs.io
+okta-external.mpa.prod.prod-ffs.io
+mq.prod.prod-ffs.io
+supportal.tools.prod.prod-ffs.io
+openbanking.prod.prod-ffs.io
+acs.prod.prod-ffs.io

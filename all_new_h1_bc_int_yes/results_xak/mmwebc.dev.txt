@@ -1,0 +1,2 @@
+testbed.mmwebc.dev
+live.mmwebc.dev

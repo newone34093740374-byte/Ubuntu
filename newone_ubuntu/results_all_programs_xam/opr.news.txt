@@ -1,0 +1,5 @@
+in.opr.news
+id.opr.news
+www.opr.news
+s.opr.news
+*.opr.news
