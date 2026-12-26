@@ -3,3 +3,5 @@ mail.allegro-dev.com
 *.allegro-dev.com
 mail.allegro-dev.com
 www.allegro-dev.com
+www.allegro-dev.com
+mail.allegro-dev.com

@@ -19,3 +19,13 @@ www.allegrodev.com
 ex2013.allegrodev.com
 allegrodev3.allegrodev.com
 allegrodev7.allegrodev.com
+allegrodev6.allegrodev.com
+allegrodev7.allegrodev.com
+allegrodev8.allegrodev.com
+useast.allegrodev.com
+info.allegrodev.com
+ex2013.allegrodev.com
+allegrodev3.allegrodev.com
+ns.allegrodev.com
+www.allegrodev.com
+relay.allegrodev.com
