@@ -1,0 +1,10 @@
+cert.gencofcu.org
+espanol.gencofcu.org
+gfw.gencofcu.org
+membermortgage.gencofcu.org
+www.gencofcu.org
+velocity-dmz.gencofcu.org
+online.gencofcu.org
+vcu.gencofcu.org
+eservices.gencofcu.org
+mail.gencofcu.org
