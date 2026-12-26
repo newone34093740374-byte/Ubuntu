@@ -214,3 +214,4 @@ device1224184-5258e94a.list.es
 backend.list.es
 app.list.es
 com.example.todolist.ui.list.es
+mail.list.es

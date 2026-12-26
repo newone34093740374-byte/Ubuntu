@@ -6,3 +6,11 @@ sugar-uat.cbre.sk
 workplace.cbre.sk
 it.cbre.sk
 dev-workplace.cbre.sk
+workplace.cbre.sk
+it.cbre.sk
+dev-workplace.cbre.sk
+sugar.cbre.sk
+sugar-test.cbre.sk
+www.cbre.sk
+uat-www.cbre.sk
+sugar-uat.cbre.sk
