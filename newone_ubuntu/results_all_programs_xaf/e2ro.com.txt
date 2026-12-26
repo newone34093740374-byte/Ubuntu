@@ -1,0 +1,9 @@
+aar.security.e2ro.com
+registry.tools.e2ro.com
+devs.payments.e2ro.com
+admin.e2ro.com
+dev.payments.e2ro.com
+edge.e2ro.com
+ap.stage.payments.e2ro.com
+stages.payments.e2ro.com
+atlantis.atlantis.e2ro.com

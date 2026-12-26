@@ -1,0 +1,7 @@
+batch.ip-forecaster.com
+dev.ip-forecaster.com
+test.ip-forecaster.com
+stage.ip-forecaster.com
+qa.ip-forecaster.com
+preprod.ip-forecaster.com
+forecast-poc.ip-forecaster.com
