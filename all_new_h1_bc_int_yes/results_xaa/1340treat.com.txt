@@ -1,0 +1,9 @@
+imap.1340treat.com
+email.1340treat.com
+mail.1340treat.com
+ftp.1340treat.com
+e.1340treat.com
+www.1340treat.com
+webmail.1340treat.com
+smtp.1340treat.com
+pop.1340treat.com

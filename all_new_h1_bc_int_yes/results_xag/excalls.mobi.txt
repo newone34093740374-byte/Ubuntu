@@ -1,0 +1,7 @@
+share.excalls.mobi
+md.excalls.mobi
+rtapi-sg.excalls.mobi
+wta-api.excalls.mobi
+api.excalls.mobi
+static.excalls.mobi
+rtapi-hk.excalls.mobi
