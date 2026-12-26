@@ -26,3 +26,13 @@ mail.liquidpoint.com
 secure3.liquidpoint.com
 webconf.liquidpoint.com
 secure7.liquidpoint.com
+vpn2.liquidpoint.com
+secure.liquidpoint.com
+remote.liquidpoint.com
+vpn.liquidpoint.com
+mail.liquidpoint.com
+sip.liquidpoint.com
+www.liquidpoint.com
+legacy.liquidpoint.com
+autodiscover.liquidpoint.com
+diabolus.liquidpoint.com

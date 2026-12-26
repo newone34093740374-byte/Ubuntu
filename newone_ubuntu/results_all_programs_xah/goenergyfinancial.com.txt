@@ -1,3 +1,6 @@
 connect.goenergyfinancial.com
 www.goenergyfinancial.com
 appcontrol.goenergyfinancial.com
+www.goenergyfinancial.com
+appcontrol.goenergyfinancial.com
+connect.goenergyfinancial.com

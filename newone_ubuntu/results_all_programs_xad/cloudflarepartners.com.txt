@@ -1,2 +1,4 @@
 news.cloudflarepartners.com
 portal.cloudflarepartners.com
+news.cloudflarepartners.com
+portal.cloudflarepartners.com
