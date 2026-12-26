@@ -1,0 +1,15 @@
+usc2.digimobil.it
+www.digimobil.it
+parteneri.digimobil.it
+rdsdb.digimobil.it
+*.digimobil.it
+usc1.digimobil.it
+webtsisp1.digimobil.it
+webtsisp2.digimobil.it
+intern.digimobil.it
+stocuri.digimobil.it
+mioconto.digimobil.it
+mail.digimobil.it
+mnp.digimobil.it
+intranet.digimobil.it
+voice.dev.digimobil.it
