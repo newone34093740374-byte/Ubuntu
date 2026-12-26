@@ -1,0 +1,5 @@
+partner.steamgames.com
+forums.steamgames.com
+partner.staging.steamgames.com
+www.steamgames.com
+partner-linux.steamgames.com
