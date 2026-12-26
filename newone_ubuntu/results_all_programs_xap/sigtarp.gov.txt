@@ -1,0 +1,15 @@
+ientest.sigtarp.gov
+discovery.sigtarp.gov
+test.sigtarp.gov
+fyirev.sigtarp.gov
+www.sigtarp.gov
+edit.sigtarp.gov
+concordance.sigtarp.gov
+auth.sigtarp.gov
+stg.sigtarp.gov
+uat.sigtarp.gov
+ien.sigtarp.gov
+origins.sigtarp.gov
+dev.sigtarp.gov
+auth2.sigtarp.gov
+ci.sigtarp.gov
