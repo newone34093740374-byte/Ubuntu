@@ -1,0 +1,8 @@
+*.ktfcu1.org
+online.ktfcu1.org
+www.cert.ktfcu1.org
+www.ktfcu1.org
+www.apex1.ktfcu1.org
+apex1.ktfcu1.org
+cert.ktfcu1.org
+www.online.ktfcu1.org

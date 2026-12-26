@@ -1,0 +1,7 @@
+stories-d.apexnews.com
+news.apexnews.com
+www.apexnews.com
+legal.apexnews.com
+open.apexnews.com
+content.apexnews.com
+legal.route53.apexnews.com

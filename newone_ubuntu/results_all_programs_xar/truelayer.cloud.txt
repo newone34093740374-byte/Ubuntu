@@ -1,0 +1,4 @@
+es.truelayer.cloud
+kibana-monitoring.truelayer.cloud
+kibana.truelayer.cloud
+www.truelayer.cloud
