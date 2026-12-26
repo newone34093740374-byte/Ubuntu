@@ -1,0 +1,6 @@
+www.wirtgenindia.com
+guest1.wirtgenindia.com
+guest2.wirtgenindia.com
+servicecrm.wirtgenindia.com
+testcrm.wirtgenindia.com
+vpn-gp.wirtgenindia.com
