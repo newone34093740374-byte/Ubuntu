@@ -1,0 +1,12 @@
+fameco2821.famecoretail.com
+autodiscover.famecoretail.com
+mail.famecoretail.com
+exch2008.famecoretail.com
+www.fameco2821.famecoretail.com
+www.mail.famecoretail.com
+conf.famecoretail.com
+www.famecoretail.com
+looplink.famecoretail.com
+*.famecoretail.com
+famecopm.famecoretail.com
+www.exch2008.famecoretail.com
