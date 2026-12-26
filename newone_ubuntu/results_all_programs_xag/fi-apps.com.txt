@@ -1,0 +1,7 @@
+netbranch.fi-apps.com
+virtuoso.gslb.fi-apps.com
+virtuoso-cert.fi-apps.com
+mobile.fi-apps.com
+netbranch.gslb.fi-apps.com
+mobile.gslb.fi-apps.com
+virtuoso.fi-apps.com
