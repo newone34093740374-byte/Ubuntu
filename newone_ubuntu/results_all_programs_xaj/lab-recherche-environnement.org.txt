@@ -1,0 +1,4 @@
+www-prp.lab-recherche-environnement.org
+smtp1.lab-recherche-environnement.org
+www.lab-recherche-environnement.org
+smtp2.lab-recherche-environnement.org

@@ -1,0 +1,10 @@
+se-report.tescoplc.com
+bankcms.tescoplc.com
+bank.tescoplc.com
+cms.tescoplc.com
+innovation.tescoplc.com
+www.tescoplc.com
+cr2010.tescoplc.com
+ar2010.tescoplc.com
+loopback.tescoplc.com
+sustainability.tescoplc.com
