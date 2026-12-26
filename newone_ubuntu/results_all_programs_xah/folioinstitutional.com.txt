@@ -1,0 +1,9 @@
+dap.folioinstitutional.com
+info.folioinstitutional.com
+dev.folioinstitutional.com
+uat.folioinstitutional.com
+www.folioinstitutional.com
+eap.folioinstitutional.com
+autodiscover.folioinstitutional.com
+email.folioinstitutional.com
+maintenance.folioinstitutional.com

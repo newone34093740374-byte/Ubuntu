@@ -1,0 +1,17 @@
+devverificationservice.folioidentity.com
+*.folioidentity.com
+devverification.folioidentity.com
+previewverification.folioidentity.com
+dapverificationservice.folioidentity.com
+dapverification.folioidentity.com
+dapidentityservice.folioidentity.com
+devidentityservice.folioidentity.com
+uat.folioidentity.com
+eapverification.folioidentity.com
+preview.folioidentity.com
+eap.folioidentity.com
+verification.folioidentity.com
+dev.folioidentity.com
+uatverification.folioidentity.com
+www.folioidentity.com
+dap.folioidentity.com
