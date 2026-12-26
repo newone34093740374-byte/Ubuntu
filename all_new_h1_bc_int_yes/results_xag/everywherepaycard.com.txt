@@ -1,0 +1,11 @@
+mbd.everywherepaycard.com
+cert.walmart.everywherepaycard.com
+prepaid.everywherepaycard.com
+card.everywherepaycard.com
+www.walmart.everywherepaycard.com
+cert-mbd.everywherepaycard.com
+www.everywherepaycard.com
+cert.totalpay.everywherepaycard.com
+totalpay.everywherepaycard.com
+cert.everywherepaycard.com
+cert-prepaid.everywherepaycard.com
