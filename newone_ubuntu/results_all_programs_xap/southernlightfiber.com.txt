@@ -1,0 +1,7 @@
+alpha.southernlightfiber.com
+dns2.southernlightfiber.com
+beta.southernlightfiber.com
+border.southernlightfiber.com
+www.southernlightfiber.com
+dns1.southernlightfiber.com
+dns3.southernlightfiber.com
