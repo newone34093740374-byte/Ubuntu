@@ -1,0 +1,9 @@
+multidc.mercadopago.cl
+blog.mercadopago.cl
+auth.mercadopago.cl
+analytics.mercadopago.cl
+ludospro.mercadopago.cl
+g.mercadopago.cl
+www.mercadopago.cl
+melidata.mercadopago.cl
+matt.mercadopago.cl
