@@ -1,0 +1,8 @@
+perseo.furycloud.io
+frontendtraffic-mlb.furycloud.io
+web.furycloud.io
+perseo-cloud-controller.furycloud.io
+web-legacy.furycloud.io
+frontendtraffic.furycloud.io
+android.artifacts.furycloud.io
+workforce.furycloud.io
