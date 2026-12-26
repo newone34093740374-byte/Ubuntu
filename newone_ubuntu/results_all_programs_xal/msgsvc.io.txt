@@ -1,0 +1,9 @@
+live.msgsvc.io
+dev.ui.msgsvc.io
+ui.msgsvc.io
+live.ui.msgsvc.io
+dev.msgsvc.io
+jamesr-1.dev.msgsvc.io
+ui.dev.msgsvc.io
+test.ui.msgsvc.io
+test.msgsvc.io
