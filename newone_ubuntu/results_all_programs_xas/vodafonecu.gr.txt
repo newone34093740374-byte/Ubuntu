@@ -1,0 +1,12 @@
+arstage.vodafonecu.gr
+dev2.vodafonecu.gr
+gamecms.vodafonecu.gr
+www.vodafonecu.gr
+ardev2.vodafonecu.gr
+dev1.vodafonecu.gr
+stage.vodafonecu.gr
+smetrics.vodafonecu.gr
+ardev1.vodafonecu.gr
+app.vodafonecu.gr
+ardev3.vodafonecu.gr
+game.vodafonecu.gr

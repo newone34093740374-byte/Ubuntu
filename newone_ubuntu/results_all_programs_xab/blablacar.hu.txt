@@ -1,0 +1,8 @@
+auth.blablacar.hu
+www.blablacar.hu
+booking.blablacar.hu
+blog.blablacar.hu
+cmkt.blablacar.hu
+booking-demo.blablacar.hu
+edge.blablacar.hu
+m.blablacar.hu

@@ -1,0 +1,8 @@
+test.blablacar.in
+blog.blablacar.in
+cmkt.blablacar.in
+edge.blablacar.in
+m.blablacar.in
+auth.blablacar.in
+static2.blablacar.in
+static.blablacar.in
