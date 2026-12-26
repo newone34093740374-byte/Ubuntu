@@ -1,0 +1,7 @@
+pf.mrg.net
+support.mrg.net
+svsptest.text.mrg.net
+dataminer2.mrg.net
+secure.mrg.net
+upsilon.mrg.net
+www.mrg.net

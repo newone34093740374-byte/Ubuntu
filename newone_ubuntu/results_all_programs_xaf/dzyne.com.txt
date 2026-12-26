@@ -1,0 +1,10 @@
+hostmaster.dzyne.com
+vcsa-02.dzyne.com
+*.dzyne.com
+em5059.dzyne.com
+service.dzyne.com
+va-appgate-ctrl1.dzyne.com
+vcsa-01.dzyne.com
+vcsa.dzyne.com
+service.portal.dzyne.com
+www.dzyne.com
