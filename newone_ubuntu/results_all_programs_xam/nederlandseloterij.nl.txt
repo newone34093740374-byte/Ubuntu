@@ -12,3 +12,17 @@ api-eu-west-1.prd.gateway.nederlandseloterij.nl
 bff.dev.gateway.nederlandseloterij.nl
 api-eu-central-1.pre.gateway.nederlandseloterij.nl
 miljoenenspel.nederlandseloterij.nl
+krasloten.nederlandseloterij.nl
+api-eu-central-1.pre.gateway.nederlandseloterij.nl
+api-eu-central-1.prd.gateway.nederlandseloterij.nl
+www.nederlandseloterij.nl
+lotto-cdn.nederlandseloterij.nl
+api.tst.gateway.nederlandseloterij.nl
+webshop.nederlandseloterij.nl
+bff-eu-central-1.pre.gateway.nederlandseloterij.nl
+bff-eu-west-1.prd.gateway.nederlandseloterij.nl
+api-central.pre.gateway.nederlandseloterij.nl
+bff-eu-central-1.prd.gateway.nederlandseloterij.nl
+miljoenenspel.nederlandseloterij.nl
+api-eu-west-1.prd.gateway.nederlandseloterij.nl
+bff.dev.gateway.nederlandseloterij.nl

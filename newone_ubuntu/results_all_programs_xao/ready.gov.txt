@@ -1,0 +1,17 @@
+edit.testint.ready.gov
+staging-beta.ready.gov
+edit-testint-beta.ready.gov
+staging.ready.gov
+search.ready.gov
+m.ready.gov
+faq.ready.gov
+static.ready.gov
+testint.ready.gov
+edit-staging-beta.ready.gov
+beta.ready.gov
+edit-beta.ready.gov
+mobile.ready.gov
+edit.ready.gov
+edit.staging.ready.gov
+www.ready.gov
+testint-beta.ready.gov

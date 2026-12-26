@@ -1,0 +1,6 @@
+data.usage.usgene.sequencebase.com
+content.usage.usgene.sequencebase.com
+www.sequencebase.com
+usgene.sequencebase.com
+import.sequencebase.com
+www.usgene.sequencebase.com
