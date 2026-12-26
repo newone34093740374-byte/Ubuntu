@@ -1,2 +1,7 @@
 www.mywritenote.com
 www.mywritenote.com
+office.mywritenote.com
+trials.mywritenote.com
+beta.mywritenote.com
+betasitetwo.mywritenote.com
+www.mywritenote.com

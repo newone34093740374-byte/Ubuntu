@@ -22,3 +22,15 @@ webdisk.patentresources.com
 www.examware.patentresources.com
 events.patentresources.com
 webmail.patentresources.com
+webdisk.patentresources.com
+cpcontacts.patentresources.com
+webmail.patentresources.com
+events.patentresources.com
+examware.patentresources.com
+cpanel.patentresources.com
+vod.patentresources.com
+dev.patentresources.com
+www.examware.patentresources.com
+www.patentresources.com
+cpcalendars.patentresources.com
+www.events.patentresources.com

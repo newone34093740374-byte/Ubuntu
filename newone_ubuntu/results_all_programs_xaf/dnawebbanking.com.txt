@@ -8,3 +8,8 @@ dnawebtest.dnawebbanking.com
 mobilebizapi.dnawebbanking.com
 qabtat2.dnawebbanking.com
 mobiledataexchange.dnawebbanking.com
+qabtat2.dnawebbanking.com
+mobilebizapi.dnawebbanking.com
+dnapfm1.dnawebbanking.com
+dnawebtest.dnawebbanking.com
+mobiledataexchange.dnawebbanking.com
