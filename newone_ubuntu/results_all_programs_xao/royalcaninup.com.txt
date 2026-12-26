@@ -1,0 +1,8 @@
+qrdemo.royalcaninup.com
+dev2.royalcaninup.com
+www.royalcaninup.com
+demo.royalcaninup.com
+uat.royalcaninup.com
+preprod.royalcaninup.com
+oktadev.royalcaninup.com
+dev.royalcaninup.com
