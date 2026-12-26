@@ -1,0 +1,4 @@
+www.pelawreport.com
+notifications.pelawreport.com
+*.pelawreport.com
+aslive-www.pelawreport.com

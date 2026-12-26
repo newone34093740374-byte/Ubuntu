@@ -1,0 +1,6 @@
+postmaster.test.enviso.shop
+postmaster.qa-test.enviso.shop
+postmaster.enviso.shop
+production.enviso.shop
+qa-test.enviso.shop
+test.enviso.shop
