@@ -1,0 +1,15 @@
+canjetiendasonline.latampass.com
+portal.api.latampass.com
+api1.latampass.com
+api.latampass.com
+canjetiendasonlineqa.latampass.com
+dev.latampass.com
+qa.latampass.com
+reservehoteisqa.latampass.com
+troquepontosqa.latampass.com
+reservehoteis.latampass.com
+blog.latampass.com
+aluguecarros.latampass.com
+troquepontos.latampass.com
+www.latampass.com
+mqa.latampass.com

@@ -1,0 +1,3 @@
+qa.gsmarkets.be
+beta.gsmarkets.be
+www.gsmarkets.be
