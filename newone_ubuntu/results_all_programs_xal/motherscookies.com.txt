@@ -1,0 +1,4 @@
+www.motherscookies.com
+dev-identity-us.motherscookies.com
+qa.motherscookies.com
+prod.motherscookies.com

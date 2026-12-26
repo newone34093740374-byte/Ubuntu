@@ -1,0 +1,10 @@
+mongodb1-0.dfw.simperium.com
+status.simperium.com
+auth.simperium.com
+blog.simperium.com
+backups35.dca.simperium.com
+admin.simperium.com
+api.simperium.com
+email.simperium.com
+www.simperium.com
+js.simperium.com
