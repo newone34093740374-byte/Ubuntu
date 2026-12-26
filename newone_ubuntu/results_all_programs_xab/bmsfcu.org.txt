@@ -1,0 +1,12 @@
+cert.bmsfcu.org
+www.bmsfcu.org
+www.vpn.bmsfcu.org
+online.bmsfcu.org
+www.online.bmsfcu.org
+mortgages.bmsfcu.org
+customerapplications-admin.bmsfcu.org
+vpn.bmsfcu.org
+newapplications.bmsfcu.org
+www.newapplications.bmsfcu.org
+www.customerapplications-admin.bmsfcu.org
+www.cert.bmsfcu.org

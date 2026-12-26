@@ -4,3 +4,9 @@ link.infodefender.ca
 payment.infodefender.ca
 www.infodefender.ca
 myaccount.infodefender.ca
+ms99437178.msv1.invalid.infodefender.ca
+www.infodefender.ca
+payment.infodefender.ca
+forward.infodefender.ca
+myaccount.infodefender.ca
+link.infodefender.ca

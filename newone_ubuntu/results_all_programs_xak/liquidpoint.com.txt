@@ -36,3 +36,13 @@ www.liquidpoint.com
 legacy.liquidpoint.com
 autodiscover.liquidpoint.com
 diabolus.liquidpoint.com
+vpn.liquidpoint.com
+autodiscover.liquidpoint.com
+mail.liquidpoint.com
+secure.liquidpoint.com
+vpn2.liquidpoint.com
+sip.liquidpoint.com
+remote.liquidpoint.com
+diabolus.liquidpoint.com
+www.liquidpoint.com
+legacy.liquidpoint.com
