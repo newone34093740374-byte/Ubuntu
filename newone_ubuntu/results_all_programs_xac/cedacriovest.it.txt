@@ -24,3 +24,16 @@ doc1.cedacriovest.it
 rsvt.cedacriovest.it
 documenti.cedacriovest.it
 mail.cedacriovest.it
+bancamediolanum.cedacriovest.it
+router1.cedacriovest.it
+coweb2.cedacriovest.it
+rsvt.cedacriovest.it
+doc1.cedacriovest.it
+ftp.cedacriovest.it
+testhost2.cedacriovest.it
+www.cedacriovest.it
+testhost.cedacriovest.it
+coweb1.cedacriovest.it
+mail.cedacriovest.it
+documenti.cedacriovest.it
+relay1.cedacriovest.it

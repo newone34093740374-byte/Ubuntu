@@ -1,0 +1,8 @@
+docs.ampagency.digital
+ola.ampagency.digital
+stage.ampagency.digital
+measurement.ampagency.digital
+experiments.ampagency.digital
+www.ampagency.digital
+node.ampagency.digital
+knowledge.ampagency.digital

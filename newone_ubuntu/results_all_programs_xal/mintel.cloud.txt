@@ -32,3 +32,9 @@ grafana.mintel.cloud
 prometheus.svc.us-dev-monitoring1.dev.mintel.cloud
 prometheus.dev.mintel.cloud
 server-inventory.svc.eu-qa1.qa.mintel.cloud
+prometheus.dev.mintel.cloud
+grafana.mintel.cloud
+cds.svc.eu-prod2.prod.mintel.cloud
+server-inventory.svc.eu-qa1.qa.mintel.cloud
+grafana.svc.us-monitoring1.logs.mintel.cloud
+prometheus.svc.us-dev-monitoring1.dev.mintel.cloud

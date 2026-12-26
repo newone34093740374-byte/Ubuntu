@@ -6,3 +6,7 @@ autodiscover.cedacrinternational.md
 mail.cedacrinternational.md
 mail1.cedacrinternational.md
 www.cedacrinternational.md
+autodiscover.cedacrinternational.md
+mail.cedacrinternational.md
+www.cedacrinternational.md
+mail1.cedacrinternational.md
