@@ -1,0 +1,5 @@
+smtp4.mtnbusiness.com.gh
+smtp3.mtnbusiness.com.gh
+smtp.mtnbusiness.com.gh
+smtp2.mtnbusiness.com.gh
+www.mtnbusiness.com.gh
