@@ -1,0 +1,6 @@
+email-test.had.dnsops.gov
+leres.lbl.dnsops.gov
+main.dnsops.gov
+monitor.dnsops.gov
+snip1v6.dnsops.gov
+www.dnsops.gov
