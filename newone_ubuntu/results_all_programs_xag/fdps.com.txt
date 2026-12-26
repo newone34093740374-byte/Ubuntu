@@ -1,0 +1,17 @@
+rcwebclient.fdps.com
+cert.cms.fdps.com
+msrcp.fdps.com
+rcwebclientdr.fdps.com
+wft.fdps.com
+rcmsuat.fdps.com
+fgcat.fdps.com
+rcwebclientuat.fdps.com
+rcubsuat.fdps.com
+testwft.fdps.com
+rcwebtest.fdps.com
+cms.fdps.com
+fg.fdps.com
+rcweb.fdps.com
+www.cms.fdps.com
+rcms.fdps.com
+test.fg.fdps.com
