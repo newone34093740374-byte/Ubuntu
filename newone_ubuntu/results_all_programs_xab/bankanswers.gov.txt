@@ -1,3 +1,7 @@
 www.bankanswers.gov
 ns1.bankanswers.gov
 ns2.bankanswers.gov
+www.bankanswers.gov
+ns1.bankanswers.gov
+*.bankanswers.gov
+ns2.bankanswers.gov
