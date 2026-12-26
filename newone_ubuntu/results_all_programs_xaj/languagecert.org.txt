@@ -1,0 +1,14 @@
+incapsula.languagecert.org
+passport.languagecert.org
+cn.languagecert.org
+cm-selt.languagecert.org
+future.languagecert.org
+selt.languagecert.org
+cdone.languagecert.org
+results.languagecert.org
+www.languagecert.org
+incapsula-www.languagecert.org
+ovs.languagecert.org
+incapsula-selt.languagecert.org
+cm.languagecert.org
+candidate.languagecert.org

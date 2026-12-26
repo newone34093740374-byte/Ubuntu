@@ -1,0 +1,5 @@
+edit.manufacturing.gov
+*.manufacturing.gov
+stg.manufacturing.gov
+dev.manufacturing.gov
+www.manufacturing.gov
