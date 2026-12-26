@@ -1,0 +1,4 @@
+mail1.ipendo.com
+online.eu.ipendo.com
+platform.eu.ipendo.com
+mail.ipendo.com
