@@ -1,0 +1,16 @@
+mta-sts.delegate.com
+w.delegate.com
+sibosmautic.delegate.com
+uat.delegate.com
+stats.delegate.com
+o4.stats.delegate.com
+onsite.delegate.com
+worldeoy.delegate.com
+www.delegate.com
+qa.delegate.com
+hotel.delegate.com
+www5.delegate.com
+www3.delegate.com
+c463784f45193eff33029f30bfc9cc6.delegate.com
+www0.delegate.com
+o15.stats.delegate.com
