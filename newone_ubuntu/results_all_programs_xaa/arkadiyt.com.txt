@@ -1,0 +1,2 @@
+tor.arkadiyt.com
+mta-sts.arkadiyt.com

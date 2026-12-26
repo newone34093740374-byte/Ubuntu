@@ -1,0 +1,11 @@
+dev.whiskas.com
+stage.whiskas.com
+www.whiskas.com
+origin.whiskas.com
+live.whiskas.com
+qa.whiskas.com
+origin.stage.whiskas.com
+migration.whiskas.com
+mta.email.whiskas.com
+test.whiskas.com
+dmta1.email.whiskas.com
