@@ -1,0 +1,7 @@
+app.lemcal.com
+assets.lemcal.com
+staging.lemcal.com
+assets.staging.lemcal.com
+www.lemcal.com
+videos.lemcal.com
+cdn.lemcal.com

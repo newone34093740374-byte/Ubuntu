@@ -1,0 +1,14 @@
+*.shs.doccleservices.eu
+*.prd.doccleservices.eu
+vpn.doccleservices.eu
+*.matomo.doccleservices.eu
+*.dev.doccleservices.eu
+*.sbx.doccleservices.eu
+*.tst.doccleservices.eu
+*.acc.doccleservices.eu
+matomo.doccleservices.eu
+eerlijkverdelen.proxy.doccleservices.eu
+www.plugin.doccleservices.eu
+plugin.doccleservices.eu
+*.doccleservices.eu
+logs.proxy.doccleservices.eu
