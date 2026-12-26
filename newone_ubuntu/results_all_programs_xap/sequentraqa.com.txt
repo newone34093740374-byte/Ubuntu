@@ -1,0 +1,4 @@
+uat2.sequentraqa.com
+demo.sequentraqa.com
+mail.sequentraqa.com
+www.sequentraqa.com

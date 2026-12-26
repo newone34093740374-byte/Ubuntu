@@ -10,3 +10,11 @@ www.ccac.gov
 wcmsmx2.ccac.gov
 wcmsmx1.ccac.gov
 www.ccac.gov
+uat.ccac.gov
+edit.ccac.gov
+wcmsmx2.ccac.gov
+stg.ccac.gov
+*.ccac.gov
+wcmsmx1.ccac.gov
+www.ccac.gov
+dev.ccac.gov

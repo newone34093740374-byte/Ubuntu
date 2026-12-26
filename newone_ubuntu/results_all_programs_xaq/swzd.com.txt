@@ -1,0 +1,17 @@
+www2.swzd.com
+staging.swzd.com
+vpn.swzd.com
+www.swzd.com
+mktg.swzd.com
+a.swzd.com
+api-staging.swzd.com
+data.swzd.com
+go.swzd.com
+assets.swzd.com
+partnerportal.swzd.com
+zd2outbound06.notify.swzd.com
+dsar.swzd.com
+pages.swzd.com
+api.swzd.com
+hosteddocs.swzd.com
+vpn-eu.swzd.com
