@@ -3,3 +3,8 @@ www.visa.com.lk
 9334716-origin.www.visa.com.lk
 dev.visa.com.lk
 staging.visa.com.lk
+9334716-origin.www.visa.com.lk
+www.visa.com.lk
+staging.visa.com.lk
+dev.visa.com.lk
+5208976-origin.staging.visa.com.lk

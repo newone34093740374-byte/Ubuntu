@@ -2,3 +2,7 @@ notification.assistance.cds-snc.ca
 assistance.cds-snc.ca
 status-statut.cds-snc.ca
 covid.assistance.cds-snc.ca
+covid.assistance.cds-snc.ca
+assistance.cds-snc.ca
+notification.assistance.cds-snc.ca
+status-statut.cds-snc.ca
