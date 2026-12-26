@@ -1,0 +1,15 @@
+resources.glassdoor.fr
+img1.glassdoor.fr
+rscdn.glassdoor.fr
+aide.glassdoor.fr
+www.glassdoor.fr
+static.glassdoor.fr
+img3.glassdoor.fr
+contentservice.glassdoor.fr
+www-qa.glassdoor.fr
+rsdp.glassdoor.fr
+www2.glassdoor.fr
+img0.glassdoor.fr
+contentsvc.glassdoor.fr
+employeurs.glassdoor.fr
+rsapi.glassdoor.fr

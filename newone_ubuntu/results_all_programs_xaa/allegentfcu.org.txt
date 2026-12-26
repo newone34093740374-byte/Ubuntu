@@ -1,0 +1,5 @@
+cert.allegentfcu.org
+mail.allegentfcu.org
+www.allegentfcu.org
+online.allegentfcu.org
+virtuoso.allegentfcu.org

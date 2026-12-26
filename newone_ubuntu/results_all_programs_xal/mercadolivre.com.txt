@@ -1,0 +1,16 @@
+melidata.mercadolivre.com
+pmstrk.mercadolivre.com
+smartad.mercadolivre.com
+celulares.mercadolivre.com
+analytics.mercadolivre.com
+produto.mercadolivre.com
+ideias.mercadolivre.com
+lista.mercadolivre.com
+www.mercadolivre.com
+domssl.mercadolivre.com
+developers.mercadolivre.com
+mail.mercadolivre.com
+esportes.mercadolivre.com
+cadastro.mercadolivre.com
+pesquisa.mercadolivre.com
+universidadevirtual.mercadolivre.com

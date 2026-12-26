@@ -5,3 +5,10 @@ cpanel.highland-international.com
 cpcontacts.highland-international.com
 webdisk.highland-international.com
 mail.highland-international.com
+www.highland-international.com
+webdisk.highland-international.com
+cpanel.highland-international.com
+cpcalendars.highland-international.com
+cpcontacts.highland-international.com
+mail.highland-international.com
+webmail.highland-international.com

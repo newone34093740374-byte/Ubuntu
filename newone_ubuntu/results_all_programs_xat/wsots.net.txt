@@ -1,0 +1,6 @@
+vpn2.wsots.net
+mail1.wsots.net
+smtp.wsots.net
+wip.wsots.net
+eagle.wsots.net
+www.wsots.net

@@ -1,0 +1,10 @@
+greenroom.disneyauditions.com
+cdn.media.disneyauditions.com
+prod.disneyauditions.com
+checkin.disneyauditions.com
+www.checkin.disneyauditions.com
+kiosk.disneyauditions.com
+profile.disneyauditions.com
+www.kiosk.disneyauditions.com
+www.disneyauditions.com
+www.profile.disneyauditions.com
