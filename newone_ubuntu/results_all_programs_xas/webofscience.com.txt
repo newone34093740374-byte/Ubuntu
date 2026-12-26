@@ -1,0 +1,15 @@
+reviewerlocator.webofscience.com
+mws.webofscience.com
+www-internal.webofscience.com
+usagereports.webofscience.com
+content.pendo.webofscience.com
+wos-help.webofscience.com
+websupp-eu.webofscience.com
+roaming.webofscience.com
+www-eu.webofscience.com
+www-us.webofscience.com
+websupp.webofscience.com
+recognition.webofscience.com
+www.webofscience.com
+assets.webofscience.com
+data.pendo.webofscience.com
