@@ -1,0 +1,9 @@
+image.seekpass.co
+app.seekpass.co
+*.seekpass.co
+internal.seekpass.co
+help.seekpass.co
+auth.seekpass.co
+business.seekpass.co
+*.internal.seekpass.co
+candidate-docs.seekpass.co

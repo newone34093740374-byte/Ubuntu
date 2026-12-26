@@ -16,3 +16,12 @@ y.dns.eu
 x.dns.eu
 be.dns.eu
 nl.dns.eu
+be.dns.eu
+cz.dns.eu
+z.dns.eu
+x.dns.eu
+y.dns.eu
+si.dns.eu
+nl.dns.eu
+w.dns.eu
+uk.dns.eu

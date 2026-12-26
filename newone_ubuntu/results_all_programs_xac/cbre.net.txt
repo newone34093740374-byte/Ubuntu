@@ -3,3 +3,12 @@ uscdcctm19.us.cbre.net
 gbrdcappp052.emea.cbre.net
 gbrdcappp050.emea.cbre.net
 uscdcuco01.us.cbre.net
+evault8.us.cbre.net
+mail.cbre.net
+www.mail.cbre.net
+usidcccd02-web.us.cbre.net
+cbmail.cbre.net
+uscdcfct06.us.cbre.net
+us.cbre.net
+uscdcwsf01.us.cbre.net
+uscdcfct08.us.cbre.net
