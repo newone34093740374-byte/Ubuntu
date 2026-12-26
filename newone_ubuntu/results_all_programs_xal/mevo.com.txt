@@ -24,3 +24,16 @@ cdn.mevo.com
 www.mevo.com
 uk.shop.mevo.com
 buy.mevo.com
+mail.mevo.com
+uk.mevo.com
+uk.shop.mevo.com
+buy.mevo.com
+eu.mevo.com
+eu.shop.mevo.com
+multicam.mevo.com
+shop.mevo.com
+www.mevo.com
+help.mevo.com
+cdn.mevo.com
+app.mevo.com
+calendar.mevo.com
