@@ -1,0 +1,10 @@
+static.au.intercomassets.com
+static.intercomassets.com
+gtm.intercomassets.com
+developer-home.intercomassets.com
+blog-staging.intercomassets.com
+au.intercomassets.com
+store.intercomassets.com
+billing-admin.intercomassets.com
+blog.intercomassets.com
+marketing.intercomassets.com

@@ -1,0 +1,9 @@
+pop.1540bdwy.com
+ftp.1540bdwy.com
+mail.1540bdwy.com
+smtp.1540bdwy.com
+www.1540bdwy.com
+webmail.1540bdwy.com
+e.1540bdwy.com
+email.1540bdwy.com
+imap.1540bdwy.com

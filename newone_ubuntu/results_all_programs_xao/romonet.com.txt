@@ -1,0 +1,17 @@
+www.romonet.com
+demo.portal.romonet.com
+globalswitch.portal.romonet.com
+customer.portal.office.romonet.com
+customer.romonet.com
+info.romonet.com
+license.romonet.com
+dlr.portal.romonet.com
+blog.romonet.com
+portal.romonet.com
+equinix.portal.romonet.com
+fujitsu.portal.romonet.com
+office.romonet.com
+auth.romonet.com
+sat.romonet.com
+uat.license.romonet.com
+support.romonet.com
