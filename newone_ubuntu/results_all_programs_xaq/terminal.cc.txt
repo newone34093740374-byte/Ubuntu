@@ -1,0 +1,8 @@
+aycash.terminal.cc
+db-telecash.terminal.cc
+www.hostmaster.terminal.cc
+hostmaster.terminal.cc
+spk-telecash.terminal.cc
+yescash.terminal.cc
+cash4less.terminal.cc
+www.terminal.cc

@@ -1,0 +1,4 @@
+prod.web.kwsdose.be
+dev.web.kwsdose.be
+dev.api.kwsdose.be
+prod.api.kwsdose.be

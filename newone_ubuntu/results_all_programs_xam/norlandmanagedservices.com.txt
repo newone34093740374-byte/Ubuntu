@@ -1,0 +1,14 @@
+owa.norlandmanagedservices.com
+officewebapp.norlandmanagedservices.com
+apps.norlandmanagedservices.com
+lyncdiscover.norlandmanagedservices.com
+fmcloud.norlandmanagedservices.com
+autodiscover.norlandmanagedservices.com
+webmail.norlandmanagedservices.com
+cmpext.norlandmanagedservices.com
+mail.norlandmanagedservices.com
+www.norlandmanagedservices.com
+staff.norlandmanagedservices.com
+sip.norlandmanagedservices.com
+smtp.norlandmanagedservices.com
+cmpint.norlandmanagedservices.com
