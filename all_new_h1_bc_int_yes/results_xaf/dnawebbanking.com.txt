@@ -1,0 +1,5 @@
+qabtat2.dnawebbanking.com
+dnapfm1.dnawebbanking.com
+mobiledataexchange.dnawebbanking.com
+dnawebtest.dnawebbanking.com
+mobilebizapi.dnawebbanking.com

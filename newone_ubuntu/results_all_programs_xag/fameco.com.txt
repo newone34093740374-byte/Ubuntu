@@ -1,0 +1,4 @@
+autodiscover.fameco.com
+www.autodiscover.fameco.com
+www.fameco.com
+mail.fameco.com
