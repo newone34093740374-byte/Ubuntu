@@ -2,3 +2,10 @@ www.xd.gov
 bias.xd.gov
 bias.xd.gov
 www.xd.gov
+syft.ungp.xd.gov
+azexpafw01-wjb.ungp.xd.gov
+ai-toolkit.xd.gov
+www.xd.gov
+sra.ungp.xd.gov
+*.xd.gov
+bias.xd.gov

@@ -1,0 +1,10 @@
+smtp1.radiosawa.com
+media.radiosawa.com
+webmail.radiosawa.com
+www.radiosawa.com
+tags.radiosawa.com
+m.radiosawa.com
+smtp2.radiosawa.com
+mobile.radiosawa.com
+pangea.radiosawa.com
+ssc.radiosawa.com
