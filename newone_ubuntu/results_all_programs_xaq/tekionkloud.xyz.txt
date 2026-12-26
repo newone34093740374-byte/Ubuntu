@@ -1,0 +1,11 @@
+pfarc.tekionkloud.xyz
+perf-map.tekionkloud.xyz
+nwpfarc.tekionkloud.xyz
+perf-tpay-sdk.tekionkloud.xyz
+perf1-jenkins.tekionkloud.xyz
+consumer-digitial-retail.tekionkloud.xyz
+app.tekionkloud.xyz
+global-scheduling.tekionkloud.xyz
+perf-tpay-kibana.tekionkloud.xyz
+integrations-bifrost-perf-api.tekionkloud.xyz
+zipkin.tekionkloud.xyz
