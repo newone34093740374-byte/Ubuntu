@@ -21,3 +21,15 @@ cdn.johndeeretechinfo.com
 status.johndeeretechinfo.com
 hitachi.johndeeretechinfo.com
 barracuda1.johndeeretechinfo.com
+maintenance.johndeeretechinfo.com
+hitachi.johndeeretechinfo.com
+static.johndeeretechinfo.com
+status.johndeeretechinfo.com
+turf.johndeeretechinfo.com
+waratah.johndeeretechinfo.com
+d01.johndeeretechinfo.com
+www.johndeeretechinfo.com
+barracuda1.johndeeretechinfo.com
+w.johndeeretechinfo.com
+cdn.johndeeretechinfo.com
+publisher.johndeeretechinfo.com

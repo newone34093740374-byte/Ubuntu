@@ -14,3 +14,11 @@ tilat.cbre.fi
 toimitilat.cbre.fi
 projectcoal.cbre.fi
 uat.tilat.cbre.fi
+toimitilat.cbre.fi
+tilat.cbre.fi
+www.toimitilat.cbre.fi
+uat-www.cbre.fi
+www.cbre.fi
+projectcoal.cbre.fi
+www.tilat.cbre.fi
+uat.tilat.cbre.fi

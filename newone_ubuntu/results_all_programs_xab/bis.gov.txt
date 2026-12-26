@@ -2,3 +2,7 @@ oicts.bis.gov
 media.bis.gov
 www.bis.gov
 beta.bis.gov
+media.bis.gov
+beta.bis.gov
+oicts.bis.gov
+www.bis.gov

@@ -14,3 +14,11 @@ mail.johndeeretimberskills.com
 rest.johndeeretimberskills.com
 www.timberoffice.johndeeretimberskills.com
 updater.johndeeretimberskills.com
+socket.johndeeretimberskills.com
+mail.johndeeretimberskills.com
+timberoffice.johndeeretimberskills.com
+updater.johndeeretimberskills.com
+www.johndeeretimberskills.com
+www.timberoffice.johndeeretimberskills.com
+ng.johndeeretimberskills.com
+rest.johndeeretimberskills.com
