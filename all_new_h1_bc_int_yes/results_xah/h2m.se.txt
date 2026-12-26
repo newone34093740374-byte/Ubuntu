@@ -1,0 +1,16 @@
+autodiscover.h2m.se
+www.test.h2m.se
+h2mextras.h2m.se
+media.h2m.se
+intra.h2m.se
+media1.h2m.se
+www.media1.h2m.se
+www.se.h2m.se
+ftp.h2m.se
+www.h2m.se
+exchange.h2m.se
+docunote.h2m.se
+www.intra.h2m.se
+sip.h2m.se
+www.media.h2m.se
+test.h2m.se
