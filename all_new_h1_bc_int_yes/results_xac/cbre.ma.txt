@@ -1,0 +1,10 @@
+pop.cbre.ma
+www.commerciallistings.cbre.ma
+ftp.cbre.ma
+commerciallistings.cbre.ma
+uat.commerciallistings.cbre.ma
+imap.cbre.ma
+webmail.cbre.ma
+www.cbre.ma
+uat-www.cbre.ma
+smtp.cbre.ma
