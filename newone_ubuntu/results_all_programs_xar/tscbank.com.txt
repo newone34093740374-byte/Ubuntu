@@ -1,0 +1,10 @@
+www.tscbank.com
+ironport1.tscbank.com
+autodiscover.tscbank.com
+connect.tscbank.com
+ir.tscbank.com
+mail.tscbank.com
+welcome.tscbank.com
+drvpn.tscbank.com
+myaccess.tscbank.com
+www2.tscbank.com
