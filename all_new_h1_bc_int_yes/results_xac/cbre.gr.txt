@@ -1,0 +1,6 @@
+ftp.cbre.gr
+autodiscover.cbre.gr
+mail.cbre.gr
+www.cbre.gr
+lyncdiscover.cbre.gr
+sip.cbre.gr
