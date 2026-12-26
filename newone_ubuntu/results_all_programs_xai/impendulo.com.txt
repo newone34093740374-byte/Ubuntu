@@ -1,0 +1,15 @@
+dual.impendulo.com
+ftp.impendulo.com
+ttr.impendulo.com
+testing.impendulo.com
+chubb.impendulo.com
+howden.impendulo.com
+generali.impendulo.com
+convex.impendulo.com
+portal.impendulo.com
+volante.impendulo.com
+innovisk.impendulo.com
+www.impendulo.com
+o1.news.impendulo.com
+*.impendulo.com
+www.portal.impendulo.com
