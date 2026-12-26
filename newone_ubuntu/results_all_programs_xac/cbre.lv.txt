@@ -1,0 +1,4 @@
+sip.cbre.lv
+www.cbre.lv
+autodiscover.cbre.lv
+lyncdiscover.cbre.lv

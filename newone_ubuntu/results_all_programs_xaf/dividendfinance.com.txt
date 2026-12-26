@@ -1,0 +1,17 @@
+customer.dividendfinance.com
+api.dividendfinance.com
+login.dividendfinance.com
+ops-staging.dividendfinance.com
+ops-dev.dividendfinance.com
+partner.dividendfinance.com
+api-dev.dividendfinance.com
+login-dev.dividendfinance.com
+partner-dev.dividendfinance.com
+partner-staging.dividendfinance.com
+api-staging.dividendfinance.com
+go.dividendfinance.com
+ops.dividendfinance.com
+logrocket.dividendfinance.com
+o360.ptr9320.dividendfinance.com
+www.dividendfinance.com
+login-staging.dividendfinance.com

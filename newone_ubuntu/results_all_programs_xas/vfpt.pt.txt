@@ -1,0 +1,2 @@
+test.securenet.vfpt.pt
+app.vfpt.pt
