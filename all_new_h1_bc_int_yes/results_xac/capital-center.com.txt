@@ -1,0 +1,9 @@
+pop.capital-center.com
+imap.capital-center.com
+smtp.capital-center.com
+e.capital-center.com
+mail.capital-center.com
+www.capital-center.com
+email.capital-center.com
+ftp.capital-center.com
+webmail.capital-center.com

@@ -1,0 +1,2 @@
+*.tiendamondelez.com.co
+www.tiendamondelez.com.co

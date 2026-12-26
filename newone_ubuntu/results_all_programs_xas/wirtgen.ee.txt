@@ -1,0 +1,3 @@
+mail.wirtgen.ee
+www.wirtgen.ee
+vpn-gp.wirtgen.ee

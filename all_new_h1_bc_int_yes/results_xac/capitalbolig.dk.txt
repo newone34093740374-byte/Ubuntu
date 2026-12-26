@@ -1,0 +1,5 @@
+www.capitalbolig.dk
+autoconfig.capitalbolig.dk
+ftp.capitalbolig.dk
+autodiscover.capitalbolig.dk
+dev.capitalbolig.dk
