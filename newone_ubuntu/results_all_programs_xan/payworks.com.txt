@@ -1,0 +1,13 @@
+mail.payworks.com
+staging.payworks.com
+prd.payworks.com
+sip.payworks.com
+www.payworks.com
+lyncdiscover.payworks.com
+mail-test.payworks.com
+us.shop.payworks.com
+eu.shop.payworks.com
+releasor.payworks.com
+status.payworks.com
+office-gw.payworks.com
+docs.staging.payworks.com

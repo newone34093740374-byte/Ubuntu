@@ -1,2 +1,15 @@
 www.kiwaimpact.com
 app.kiwaimpact.com
+testapp.kiwaimpact.com
+www.kiwaimpact.com
+adlogin.kiwaimpact.com
+analyticspro.kiwaimpact.com
+app.kiwaimpact.com
+testapi.kiwaimpact.com
+loadapp.kiwaimpact.com
+analytics.kiwaimpact.com
+api.kiwaimpact.com
+*.kiwaimpact.com
+queue.kiwaimpact.com
+loadapi.kiwaimpact.com
+staging.kiwaimpact.com

@@ -1,2 +1,4 @@
 hostmaster.endnote-x8.at
 www.endnote-x8.at
+hostmaster.endnote-x8.at
+www.endnote-x8.at
