@@ -2,3 +2,7 @@ www.gplafcu.com
 mx.gplafcu.com
 online.gplafcu.com
 cert.gplafcu.com
+mx.gplafcu.com
+www.gplafcu.com
+online.gplafcu.com
+cert.gplafcu.com

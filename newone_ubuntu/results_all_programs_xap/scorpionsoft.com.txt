@@ -11,3 +11,16 @@ corp.scorpionsoft.com
 www.scorpionsoft.com
 secure.scorpionsoft.com
 content.scorpionsoft.com
+content.scorpionsoft.com
+customer.scorpionsoft.com
+www.scorpionsoft.com
+lync.scorpionsoft.com
+sip.scorpionsoft.com
+help.scorpionsoft.com
+meet.scorpionsoft.com
+insights.scorpionsoft.com
+blog.scorpionsoft.com
+lyncdiscover.scorpionsoft.com
+secure.scorpionsoft.com
+storage.scorpionsoft.com
+corp.scorpionsoft.com

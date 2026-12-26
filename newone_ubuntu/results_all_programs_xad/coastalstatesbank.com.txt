@@ -7,3 +7,12 @@ vpn.coastalstatesbank.com
 www.coastalstatesbank.com
 newacctapp.coastalstatesbank.com
 lb.coastalstatesbank.com
+vpn.coastalstatesbank.com
+store.coastalstatesbank.com
+newacctapp.coastalstatesbank.com
+newacctapp-admin.coastalstatesbank.com
+sts.coastalstatesbank.com
+lb.coastalstatesbank.com
+wls.coastalstatesbank.com
+www.coastalstatesbank.com
+autodiscover.coastalstatesbank.com

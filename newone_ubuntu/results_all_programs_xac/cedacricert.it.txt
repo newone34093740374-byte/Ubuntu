@@ -1,3 +1,6 @@
 ldap.cedacricert.it
 www.cedacricert.it
 mail.cedacricert.it
+mail.cedacricert.it
+ldap.cedacricert.it
+www.cedacricert.it
