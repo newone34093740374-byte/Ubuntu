@@ -1,0 +1,15 @@
+info.trademark.com
+dev.beta.trademark.com
+www.acpt.trademark.com
+test.trademark.com
+www.dev.trademark.com
+beta.trademark.com
+acpt.trademark.com
+preferences.trademark.com
+dev.trademark.com
+www.trademark.com
+app.trademark.com
+www.test.trademark.com
+pgg3fj.notify.trademark.com
+test.beta.trademark.com
+app-dev.trademark.com
