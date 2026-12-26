@@ -1,0 +1,9 @@
+pha.simplepoll.rocks
+content.simplepoll.rocks
+www.simplepoll.rocks
+help.simplepoll.rocks
+retool.simplepoll.rocks
+static-s3.simplepoll.rocks
+blog.simplepoll.rocks
+biztools.simplepoll.rocks
+metabase.simplepoll.rocks
