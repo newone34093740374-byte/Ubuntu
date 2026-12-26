@@ -1,0 +1,9 @@
+rebalance.swaps.xyz
+www.swaps.xyz
+ghost.swaps.xyz
+scan.swaps.xyz
+*.swaps.xyz
+console.swaps.xyz
+api-v2.swaps.xyz
+docs.swaps.xyz
+dev.swaps.xyz
