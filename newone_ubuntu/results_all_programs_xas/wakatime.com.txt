@@ -1,0 +1,6 @@
+mail.wakatime.com
+status.wakatime.com
+eu.wakatime.com
+www.wakatime.com
+s.wakatime.com
+api.wakatime.com

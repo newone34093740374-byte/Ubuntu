@@ -1,0 +1,6 @@
+enterpriseregistration.surepointelectronics.com
+sip.surepointelectronics.com
+lyncdiscover.surepointelectronics.com
+enterpriseenrollment.surepointelectronics.com
+www.surepointelectronics.com
+autodiscover.surepointelectronics.com

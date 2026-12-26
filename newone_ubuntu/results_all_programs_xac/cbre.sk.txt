@@ -14,3 +14,11 @@ sugar-test.cbre.sk
 www.cbre.sk
 uat-www.cbre.sk
 sugar-uat.cbre.sk
+sugar.cbre.sk
+dev-workplace.cbre.sk
+sugar-uat.cbre.sk
+it.cbre.sk
+uat-www.cbre.sk
+sugar-test.cbre.sk
+www.cbre.sk
+workplace.cbre.sk
