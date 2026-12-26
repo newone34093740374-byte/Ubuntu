@@ -12,3 +12,7 @@ cert.censusfcu.com
 online.censusfcu.com
 remote.censusfcu.com
 aticonnect.censusfcu.com
+aticonnect.censusfcu.com
+remote.censusfcu.com
+online.censusfcu.com
+cert.censusfcu.com
