@@ -1,0 +1,14 @@
+graylog.itauunibancoclube.com.br
+www.itauunibancoclube.com.br
+app-hml.itauunibancoclube.com.br
+appadmin.itauunibancoclube.com.br
+payment-service.itauunibancoclube.com.br
+grafana.itauunibancoclube.com.br
+app-dev.itauunibancoclube.com.br
+payment-service-hml.itauunibancoclube.com.br
+appadmin-dev.itauunibancoclube.com.br
+appadmin-hml.itauunibancoclube.com.br
+sonar.itauunibancoclube.com.br
+app.itauunibancoclube.com.br
+api.itauunibancoclube.com.br
+payment-service-dev.itauunibancoclube.com.br
