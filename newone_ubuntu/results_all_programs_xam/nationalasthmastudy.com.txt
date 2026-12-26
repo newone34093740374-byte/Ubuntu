@@ -3,3 +3,8 @@ hostmaster.hostmaster.hostmaster.www.nationalasthmastudy.com
 hostmaster.hostmaster.hostmaster.nationalasthmastudy.com
 www.nationalasthmastudy.com
 hostmaster.hostmaster.www.nationalasthmastudy.com
+hostmaster.hostmaster.www.nationalasthmastudy.com
+www.nationalasthmastudy.com
+hostmaster.www.nationalasthmastudy.com
+hostmaster.hostmaster.hostmaster.nationalasthmastudy.com
+hostmaster.hostmaster.hostmaster.www.nationalasthmastudy.com

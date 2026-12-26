@@ -11,3 +11,14 @@ api.sciencebase.gov
 fws.sciencebase.gov
 doi.sciencebase.gov
 *.sciencebase.gov
+staging.sciencebase.gov
+source.sciencebase.gov
+www.sciencebase.gov
+beta-blm.sciencebase.gov
+beta.sciencebase.gov
+fws.sciencebase.gov
+beta-doi.sciencebase.gov
+doi.sciencebase.gov
+api.sciencebase.gov
+beta-api.sciencebase.gov
+blm.sciencebase.gov

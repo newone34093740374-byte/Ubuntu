@@ -7,3 +7,12 @@ online.cbronline.net
 cbrcw.cbronline.net
 mail.cbronline.net
 www.cbronline.net
+online.cbronline.net
+www.selfservice.cbronline.net
+vpn.cbronline.net
+originate.cbronline.net
+mail.cbronline.net
+cbrcw.cbronline.net
+originate-admin.cbronline.net
+www.cbronline.net
+selfservice.cbronline.net
