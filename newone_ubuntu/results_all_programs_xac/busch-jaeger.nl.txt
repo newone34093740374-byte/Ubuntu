@@ -1,0 +1,7 @@
+support.busch-jaeger.nl
+community.busch-jaeger.nl
+my.busch-jaeger.nl
+www.busch-jaeger.nl
+*.busch-jaeger.nl
+configurator.busch-jaeger.nl
+tu-configurator.busch-jaeger.nl
