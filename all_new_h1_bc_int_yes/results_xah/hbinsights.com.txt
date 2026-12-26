@@ -1,0 +1,4 @@
+mail.hbinsights.com
+www.hbinsights.com
+url1912.hbinsights.com
+webmail.hbinsights.com
