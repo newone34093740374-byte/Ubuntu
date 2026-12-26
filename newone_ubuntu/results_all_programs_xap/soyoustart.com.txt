@@ -1,0 +1,13 @@
+eu.api.soyoustart.com
+us.soyoustart.com
+forum.soyoustart.com
+eu.soyoustart.com
+community.soyoustart.com
+api.soyoustart.com
+ca.soyoustart.com
+ca.api.soyoustart.com
+www.forum.soyoustart.com
+www.api.soyoustart.com
+news.soyoustart.com
+www.soyoustart.com
+services.soyoustart.com
