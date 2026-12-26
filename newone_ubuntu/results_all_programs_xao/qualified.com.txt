@@ -1,0 +1,17 @@
+events.qualified.com
+js.qualified.com
+customer-assets.qualified.com
+messenger-assets.qualified.com
+app.qualified.com
+sales.qualified.com
+pipelinesummitregistration.qualified.com
+status.qualified.com
+ws9.qualified.com
+email.qualified.com
+api.qualified.com
+ws2.qualified.com
+beta.qualified.com
+assets.qualified.com
+university.qualified.com
+www.qualified.com
+ws.qualified.com

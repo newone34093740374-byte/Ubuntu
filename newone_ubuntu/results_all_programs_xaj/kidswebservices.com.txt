@@ -1,0 +1,12 @@
+epic-devportal.kidswebservices.com
+verification.staging.kidswebservices.com
+analytics.kidswebservices.com
+parents.innersloth.kidswebservices.com
+parents.v1staging.kidswebservices.com
+dev.kidswebservices.com
+verification.kidswebservices.com
+consent.kidswebservices.com
+branding.kidswebservices.com
+www.kidswebservices.com
+api.kidswebservices.com
+sso.niantic.kidswebservices.com

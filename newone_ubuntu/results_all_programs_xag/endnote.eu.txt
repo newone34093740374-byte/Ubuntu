@@ -1,0 +1,6 @@
+hostmaster.endnote.eu
+uk.endnote.eu
+www.uk.endnote.eu
+de.endnote.eu
+www.endnote.eu
+www.de.endnote.eu

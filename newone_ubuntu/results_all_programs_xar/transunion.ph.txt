@@ -1,0 +1,6 @@
+portal.transunion.ph
+newsroom.transunion.ph
+cmsstage.transunion.ph
+uatapps.transunion.ph
+apps.transunion.ph
+www.transunion.ph

@@ -1,0 +1,9 @@
+newacctapp-admin.coastalstatesbank.com
+autodiscover.coastalstatesbank.com
+wls.coastalstatesbank.com
+sts.coastalstatesbank.com
+store.coastalstatesbank.com
+vpn.coastalstatesbank.com
+www.coastalstatesbank.com
+newacctapp.coastalstatesbank.com
+lb.coastalstatesbank.com
