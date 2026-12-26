@@ -35,3 +35,8 @@ hlth.research.xiaomiwear.com
 watch.xiaomiwear.com
 hlth.xiaomiwear.com
 staging-hlthopen.xiaomiwear.com
+watch-appstore.xiaomiwear.com
+hlth.xiaomiwear.com
+hlthopen.xiaomiwear.com
+region-cdn-fds.xiaomiwear.com
+watch.xiaomiwear.com
