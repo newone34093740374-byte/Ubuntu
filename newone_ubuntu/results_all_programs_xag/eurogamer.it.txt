@@ -1,0 +1,5 @@
+community.eurogamer.it
+easports-summercup.eurogamer.it
+eurogamer-it.eurogamer.it
+www.eurogamer.it
+static.eurogamer.it

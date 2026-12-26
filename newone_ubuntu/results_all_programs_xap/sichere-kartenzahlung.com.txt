@@ -1,0 +1,4 @@
+bestellungtelecash.pb.sichere-kartenzahlung.com
+bestellungtelecash.fy.sichere-kartenzahlung.com
+bestellungtelecash.db.sichere-kartenzahlung.com
+hostmaster.sichere-kartenzahlung.com

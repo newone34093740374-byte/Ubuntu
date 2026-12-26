@@ -1,0 +1,7 @@
+autodiscover.ttfr.com
+pda.ttfr.com
+lyncdiscover.ttfr.com
+sip.ttfr.com
+msoid.ttfr.com
+mail.ttfr.com
+www.ttfr.com

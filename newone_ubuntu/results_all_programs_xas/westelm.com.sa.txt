@@ -1,0 +1,3 @@
+links.mail.westelm.com.sa
+www.westelm.com.sa
+data.westelm.com.sa
