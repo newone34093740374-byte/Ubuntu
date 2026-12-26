@@ -4,3 +4,9 @@ www.wpscan.com
 enterprise-data.wpscan.com
 blog.wpscan.com
 www.blog.wpscan.com
+rabbitmq.wpscan.com
+blog.wpscan.com
+status.wpscan.com
+www.wpscan.com
+enterprise-data.wpscan.com
+www.blog.wpscan.com

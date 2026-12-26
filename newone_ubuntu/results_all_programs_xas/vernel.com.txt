@@ -1,3 +1,6 @@
 www.vernel.com
 www.qr.vernel.com
 qr.vernel.com
+www.vernel.com
+qr.vernel.com
+www.qr.vernel.com

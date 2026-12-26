@@ -1,1 +1,6 @@
 persi.metatext.com
+qa.metatext.com
+persi.metatext.com
+commerce.metatext.com
+pubqa.metatext.com
+www.metatext.com

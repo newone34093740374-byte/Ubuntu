@@ -5,3 +5,16 @@ slht-dms2.sanluisresort.com
 spa.sanluisresort.com
 specials.sanluisresort.com
 reservations.sanluisresort.com
+reservations.sanluisresort.com
+htng.sanluisresort.com
+slht-dms2.sanluisresort.com
+www.htng.sanluisresort.com
+www.sanluisresort.com
+*.sanluisresort.com
+slht-lmswebui.sanluisresort.com
+www.rgpreservations.sanluisresort.com
+spa.sanluisresort.com
+rgpreservations.sanluisresort.com
+reserve.sanluisresort.com
+www.reservations.sanluisresort.com
+specials.sanluisresort.com
