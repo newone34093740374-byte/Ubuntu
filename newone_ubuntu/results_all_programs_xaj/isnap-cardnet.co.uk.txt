@@ -1,0 +1,11 @@
+connect.isnap-cardnet.co.uk
+relconnect.isnap-cardnet.co.uk
+daentmail.isnap-cardnet.co.uk
+relconnect3.isnap-cardnet.co.uk
+uatconnect.isnap-cardnet.co.uk
+relconnect2.isnap-cardnet.co.uk
+release.isnap-cardnet.co.uk
+*.isnap-cardnet.co.uk
+release2.isnap-cardnet.co.uk
+uat.isnap-cardnet.co.uk
+release3.isnap-cardnet.co.uk
