@@ -1,0 +1,5 @@
+enterpriseregistration.hamm-external.eu
+autodiscover.hamm-external.eu
+enterpriseenrollment.hamm-external.eu
+sip.hamm-external.eu
+lyncdiscover.hamm-external.eu

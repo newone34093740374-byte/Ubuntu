@@ -1,0 +1,9 @@
+webconf.cbcfcu.coop
+corilliantest.cbcfcu.coop
+securemail.cbcfcu.coop
+micollab.cbcfcu.coop
+dmz.cbcfcu.coop
+corillianlive.cbcfcu.coop
+fs.cbcfcu.coop
+lc.cbcfcu.coop
+www.cbcfcu.coop

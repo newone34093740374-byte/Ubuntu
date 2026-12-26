@@ -1,0 +1,15 @@
+autodiscover.hamm.eu
+piwik.hamm.eu
+enterpriseregistration.hamm.eu
+sip.hamm.eu
+lyncdiscover.hamm.eu
+enterpriseenrollment.hamm.eu
+webmail.hamm.eu
+www.hamm.eu
+sbc.hamm.eu
+app.hamm.eu
+sidebyside.hamm.eu
+news.hamm.eu
+portal.hamm.eu
+mail.hamm.eu
+gastportal.hamm.eu
