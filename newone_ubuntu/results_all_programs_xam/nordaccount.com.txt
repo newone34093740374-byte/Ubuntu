@@ -1,0 +1,9 @@
+c.nordaccount.com
+auth.nordaccount.com
+d.nordaccount.com
+cm.nordaccount.com
+tlinks.nordaccount.com
+s1.nordaccount.com
+order.nordaccount.com
+collect.nordaccount.com
+my.nordaccount.com

@@ -1,0 +1,11 @@
+ptech-docs.personio.tools
+skf-dev.sec.personio.tools
+kpis.personio.tools
+nmbrs.personio.tools
+catalog.personio.tools
+dx-insights.personio.tools
+docs.personio.tools
+test.personio.tools
+docs-dev.personio.tools
+skf.sec.personio.tools
+tpf-insights.personio.tools

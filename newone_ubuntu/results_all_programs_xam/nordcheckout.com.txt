@@ -1,0 +1,4 @@
+account.nordcheckout.com
+cm.nordcheckout.com
+d.nordcheckout.com
+portal.nordcheckout.com
