@@ -1,0 +1,13 @@
+cat.fdgcos.com
+cat-wlp.fdgcos.com
+chd-www.fdgcos.com
+stress.fdgcos.com
+dev-wlp.fdgcos.com
+dev.fdgcos.com
+wlp.fdgcos.com
+www.fdgcos.com
+qa-wlp.fdgcos.com
+www2.fdgcos.com
+qa.fdgcos.com
+chd-wlp.fdgcos.com
+stress-wlp.fdgcos.com

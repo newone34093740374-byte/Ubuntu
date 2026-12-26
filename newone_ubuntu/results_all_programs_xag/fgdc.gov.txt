@@ -1,0 +1,11 @@
+staging.fgdc.gov
+app.fgdc.gov
+preview.fgdc.gov
+mma.fgdc.gov
+amerigeoss2.fgdc.gov
+lists.fgdc.gov
+dev.fgdc.gov
+statuschecker.fgdc.gov
+registry.fgdc.gov
+www.fgdc.gov
+amerigeoss1.fgdc.gov
