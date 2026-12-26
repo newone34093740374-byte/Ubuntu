@@ -11,3 +11,16 @@ mail.elguardia.net
 mytravel-test-perf.elguardia.net
 meb.elguardia.net
 eesentry.elguardia.net
+mail.elguardia.net
+eesentry.elguardia.net
+eecore.elguardia.net
+c1-service-cloud.elguardia.net
+meb.elguardia.net
+netmodapp3.elguardia.net
+sa34asa.elguardia.net
+hybrid.elguardia.net
+github.elguardia.net
+www.elguardia.net
+www1w.elguardia.net
+mx.elguardia.net
+mytravel-test-perf.elguardia.net
