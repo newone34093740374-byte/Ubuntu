@@ -1,0 +1,2 @@
+www.horizonchase.com.br
+*.horizonchase.com.br
