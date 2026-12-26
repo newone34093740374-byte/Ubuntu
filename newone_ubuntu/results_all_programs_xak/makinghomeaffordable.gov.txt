@@ -1,0 +1,9 @@
+dev.makinghomeaffordable.gov
+ci.makinghomeaffordable.gov
+test.makinghomeaffordable.gov
+www.makinghomeaffordable.gov
+uat.makinghomeaffordable.gov
+edit.makinghomeaffordable.gov
+auth.makinghomeaffordable.gov
+stg.makinghomeaffordable.gov
+ns1.makinghomeaffordable.gov

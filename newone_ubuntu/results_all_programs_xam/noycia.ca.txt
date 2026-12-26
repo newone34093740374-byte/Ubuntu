@@ -1,0 +1,5 @@
+dev.dol.noycia.ca
+uat.dol.noycia.ca
+qa.dol.noycia.ca
+prod.dol.noycia.ca
+www.noycia.ca
