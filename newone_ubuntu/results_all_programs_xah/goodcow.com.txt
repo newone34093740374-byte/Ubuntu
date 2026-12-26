@@ -1,0 +1,3 @@
+www.goodcow.com
+mail.goodcow.com
+www.mail.goodcow.com

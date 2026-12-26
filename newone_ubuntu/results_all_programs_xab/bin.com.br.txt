@@ -1,0 +1,11 @@
+ams-qa-www.bin.com.br
+ams-stage-www.bin.com.br
+portal.bin.com.br
+autodiscover.bin.com.br
+test.bin.com.br
+ams-dev-www.bin.com.br
+www.bin.com.br
+access.bin.com.br
+frauddetect.bin.com.br
+i-frauddetect.bin.com.br
+api-frauddetect.bin.com.br

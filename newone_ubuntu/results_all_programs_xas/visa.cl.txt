@@ -1,0 +1,5 @@
+autodiscover.cashbackvisa.visa.cl
+cashback.visa.cl
+cashbackvisa.visa.cl
+www.visa.cl
+2100073-origin.visa.cl
