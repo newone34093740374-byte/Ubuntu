@@ -9,3 +9,14 @@ helpdesk.dotgov.gov
 domains.dotgov.gov
 gsa.dotgov.gov
 www2.dotgov.gov
+helpdesk2.dotgov.gov
+www3.dotgov.gov
+home.dotgov.gov
+gsa.dotgov.gov
+csr.dotgov.gov
+domains.dotgov.gov
+registry.dotgov.gov
+www2.dotgov.gov
+www.dotgov.gov
+trustanchor.dotgov.gov
+helpdesk.dotgov.gov
