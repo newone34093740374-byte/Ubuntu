@@ -1,0 +1,11 @@
+service.canadagoose.com
+experiences.enews.canadagoose.com
+support.canadagoose.com
+generations.canadagoose.com
+dev.canadagoose.com
+click.enews.canadagoose.com
+www.canadagoose.com
+shoplive.canadagoose.com
+mta.enews.canadagoose.com
+view.enews.canadagoose.com
+api.canadagoose.com

@@ -1,0 +1,14 @@
+vault.thomsoninnovation.com
+www.thomsoninnovation.com
+stdocdelivery.thomsoninnovation.com
+stcharting.thomsoninnovation.com
+services.thomsoninnovation.com
+clips.thomsoninnovation.com
+docdelivery.thomsoninnovation.com
+_dc-mx.400fcfecad53.thomsoninnovation.com
+origin-charting.thomsoninnovation.com
+spring.thomsoninnovation.com
+charting.thomsoninnovation.com
+origin-spring.thomsoninnovation.com
+origin-docdelivery.thomsoninnovation.com
+origin-www.thomsoninnovation.com
