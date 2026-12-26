@@ -4,3 +4,9 @@ help.gluh.co
 roadmap.gluh.co
 post.gluh.co
 www.gluh.co
+help.gluh.co
+post.gluh.co
+api.gluh.co
+roadmap.gluh.co
+demo.gluh.co
+www.gluh.co
