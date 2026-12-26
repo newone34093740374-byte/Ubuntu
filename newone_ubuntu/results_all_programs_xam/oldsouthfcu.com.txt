@@ -1,0 +1,4 @@
+autodiscover.oldsouthfcu.com
+securetext.oldsouthfcu.com
+www.oldsouthfcu.com
+mailsafe.oldsouthfcu.com
