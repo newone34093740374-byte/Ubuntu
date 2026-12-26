@@ -1,0 +1,7 @@
+shiftlog.aviationweather.gov
+testbed-cp.aviationweather.gov
+www.aviationweather.gov
+cdm.aviationweather.gov
+bcaws.aviationweather.gov
+nam.aviationweather.gov
+testbed.aviationweather.gov
