@@ -1,0 +1,3 @@
+edcisigate.isihost.com
+charts.isihost.com
+images.isihost.com
