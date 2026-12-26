@@ -1,0 +1,4 @@
+ns2.lloydsbanking.co.uk
+ns6.lloydsbanking.co.uk
+ns8.lloydsbanking.co.uk
+securepay.test.lloydsbanking.co.uk

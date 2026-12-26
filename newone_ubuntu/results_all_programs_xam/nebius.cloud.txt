@@ -1,0 +1,2 @@
+pictures-storage.storage.eu-north1.nebius.cloud
+cloudapps-static.storage.eu-north1.nebius.cloud
