@@ -1,0 +1,5 @@
+cert.mffcu.org
+server.mffcu.org
+online.mffcu.org
+www.mffcu.org
+autodiscover.mffcu.org
