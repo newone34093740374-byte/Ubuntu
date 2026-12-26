@@ -1,0 +1,2 @@
+static.transaxgateway.com
+gateway.transaxgateway.com

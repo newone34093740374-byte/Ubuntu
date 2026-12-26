@@ -1,0 +1,7 @@
+www.localwp.com
+hub-staging.localwp.com
+hub.localwp.com
+build.localwp.com
+community.localwp.com
+cdn.localwp.com
+mail.localwp.com
