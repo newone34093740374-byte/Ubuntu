@@ -1,0 +1,14 @@
+portal.perfectinfo.com
+sftp.perfectinfo.com
+email.perfectinfo.com
+www.perfectinfo.com
+aslive-info.perfectinfo.com
+api.download.perfectinfo.com
+reply.email.perfectinfo.com
+fedownload.perfectinfo.com
+staging.perfectinfo.com
+mail4237.email.perfectinfo.com
+events.perfectinfo.com
+file.perfectinfo.com
+info.perfectinfo.com
+auth.perfectinfo.com
