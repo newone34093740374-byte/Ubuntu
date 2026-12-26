@@ -1,0 +1,10 @@
+qa-2.godirect.gov
+qa.godirect.gov
+ficorp.godirect.gov
+ust.godirect.gov
+qa.ficorp.godirect.gov
+qa-2.godirect.gov
+qa.godirect.gov
+ficorp.godirect.gov
+ust.godirect.gov
+qa.ficorp.godirect.gov
