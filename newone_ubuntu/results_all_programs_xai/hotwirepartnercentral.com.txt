@@ -1,0 +1,6 @@
+www-origin.hotwirepartnercentral.com
+www-origin.qa.hotwirepartnercentral.com
+www.hotwirepartnercentral.com
+qa.hotwirepartnercentral.com
+login.hotwirepartnercentral.com
+www.qa.hotwirepartnercentral.com

@@ -1,0 +1,10 @@
+beta.fpds.gov
+www.fpds.gov
+vpn.coop.fpds.gov
+vpn.adev.fpds.gov
+mail1.fpds.gov
+coop.fpds.gov
+abeta.fpds.gov
+vpn.aprod.fpds.gov
+mail.abeta.fpds.gov
+beta2.fpds.gov

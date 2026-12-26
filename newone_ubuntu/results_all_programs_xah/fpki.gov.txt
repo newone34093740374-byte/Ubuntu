@@ -1,0 +1,10 @@
+dns1.fpki.gov
+ldap.fpki.gov
+cite.fpki.gov
+cdn.http.fpki.gov
+omon2.fpki.gov
+omon1.fpki.gov
+http.fpki.gov
+omon.fpki.gov
+repo.fpki.gov
+dns2.fpki.gov
