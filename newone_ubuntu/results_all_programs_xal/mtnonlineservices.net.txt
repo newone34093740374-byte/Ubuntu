@@ -1,0 +1,5 @@
+www.mtnonlineservices.net
+ns1.mtnonlineservices.net
+ns4.mtnonlineservices.net
+ns3.mtnonlineservices.net
+ns2.mtnonlineservices.net
