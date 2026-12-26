@@ -1,0 +1,8 @@
+cpcalendars.patentresourcesgroup.org
+webmail.patentresourcesgroup.org
+cpcontacts.patentresourcesgroup.org
+www.patentresourcesgroup.org
+autodiscover.patentresourcesgroup.org
+webdisk.patentresourcesgroup.org
+cpanel.patentresourcesgroup.org
+mail.patentresourcesgroup.org
