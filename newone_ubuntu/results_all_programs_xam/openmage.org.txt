@@ -1,0 +1,5 @@
+migrate.openmage.org
+demo.openmage.org
+mail.openmage.org
+docs.openmage.org
+www.openmage.org
