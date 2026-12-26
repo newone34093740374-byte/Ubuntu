@@ -1,3 +1,6 @@
 mx.cbre-midsouth.com
 autodiscover.cbre-midsouth.com
 mail.cbre-midsouth.com
+mx.cbre-midsouth.com
+mail.cbre-midsouth.com
+autodiscover.cbre-midsouth.com

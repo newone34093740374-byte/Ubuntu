@@ -12,3 +12,17 @@ suporte.jovemdefuturo.org.br
 ava3dev.jovemdefuturo.org.br
 www.jovemdefuturo.org.br
 suportesgp.jovemdefuturo.org.br
+ftp-hmg.jovemdefuturo.org.br
+suportesgp.jovemdefuturo.org.br
+ava.jovemdefuturo.org.br
+ava3dev.jovemdefuturo.org.br
+ftp.jovemdefuturo.org.br
+suporte.jovemdefuturo.org.br
+sgp.jovemdefuturo.org.br
+presencafacil.jovemdefuturo.org.br
+ava3.jovemdefuturo.org.br
+gestaonacrise.jovemdefuturo.org.br
+presencafacilhmg01.jovemdefuturo.org.br
+presencafacildev01.jovemdefuturo.org.br
+www.jovemdefuturo.org.br
+ava3homolog.jovemdefuturo.org.br
