@@ -1,0 +1,9 @@
+analytics.podsights.com
+beta.podsights.com
+help.podsights.com
+new.podsights.com
+dash.podsights.com
+adtech.podsights.com
+research.podsights.com
+pro.podsights.com
+admin.podsights.com
