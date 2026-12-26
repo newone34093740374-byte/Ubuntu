@@ -1,0 +1,14 @@
+epipreprod.delphibank.com.au
+info.delphibank.com.au
+forms.delphibank.com.au
+ib-auth.delphibank.com.au
+ibp-auth.delphibank.com.au
+mail.info.delphibank.com.au
+epiprod.delphibank.com.au
+ib.delphibank.com.au
+img.info.delphibank.com.au
+autodiscover.delphibank.com.au
+ib-api.delphibank.com.au
+www.delphibank.com.au
+webmail.delphibank.com.au
+epiint.delphibank.com.au
