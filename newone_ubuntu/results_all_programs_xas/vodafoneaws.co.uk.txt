@@ -1,0 +1,17 @@
+analytics-plive2.waf.digital-prod.vodafoneaws.co.uk
+qlik-alb.preprod.bigdata-preprod.svc.vodafoneaws.co.uk
+www.vodafoneaws.co.uk
+shop-live.waf.digital-prod.vodafoneaws.co.uk
+components.vodafoneaws.co.uk
+forms-plive2.waf.digital-prod.vodafoneaws.co.uk
+www-live.waf.digital-prod.vodafoneaws.co.uk
+login-prod1.waf.digital-prod.vodafoneaws.co.uk
+voxi-prod1.waf.digital-prod.vodafoneaws.co.uk
+vbp-prod1.waf.digital-prod.vodafoneaws.co.uk
+assets-live.waf.digital-prod.vodafoneaws.co.uk
+mvax-preprod.waf.digital-prod.vodafoneaws.co.uk
+search-live.waf.digital-prod.vodafoneaws.co.uk
+voxi-plive1.waf.digital-prod.vodafoneaws.co.uk
+mvax.mvax-preprod.svc.vodafoneaws.co.uk
+myaccount-prod1.waf.digital-prod.vodafoneaws.co.uk
+mvax-prod1.waf.digital-prod.vodafoneaws.co.uk

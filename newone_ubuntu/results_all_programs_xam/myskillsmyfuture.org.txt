@@ -6,3 +6,8 @@ www.myskillsmyfuture.org
 stagepreview.myskillsmyfuture.org
 stage.myskillsmyfuture.org
 community.myskillsmyfuture.org
+www.myskillsmyfuture.org
+stage.myskillsmyfuture.org
+webservices.myskillsmyfuture.org
+community.myskillsmyfuture.org
+stagepreview.myskillsmyfuture.org

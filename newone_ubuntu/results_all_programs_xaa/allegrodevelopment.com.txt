@@ -8,3 +8,8 @@ dalkbase01.allegrodevelopment.com
 dotnet3.allegrodevelopment.com
 www.allegrodevelopment.com
 dalucedge.allegrodevelopment.com
+www.allegrodevelopment.com
+sftp.allegrodevelopment.com
+dalkbase01.allegrodevelopment.com
+dotnet3.allegrodevelopment.com
+dalucedge.allegrodevelopment.com
