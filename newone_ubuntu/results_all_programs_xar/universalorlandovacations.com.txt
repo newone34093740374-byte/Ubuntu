@@ -1,0 +1,8 @@
+osimg.universalorlandovacations.com
+www.universalorlandovacations.com
+alpha.universalorlandovacations.com
+beta.universalorlandovacations.com
+contenteditor.universalorlandovacations.com
+res.universalorlandovacations.com
+res.beta.universalorlandovacations.com
+res.alpha.universalorlandovacations.com
