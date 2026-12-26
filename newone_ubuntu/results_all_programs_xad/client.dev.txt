@@ -1,3 +1,6 @@
 access.client.dev
 staging.client.dev
 hub.client.dev
+hub.client.dev
+staging.client.dev
+access.client.dev

@@ -3,3 +3,8 @@ view.clienteitau.co
 image.clienteitau.co
 mta.clienteitau.co
 cloud.clienteitau.co
+view.clienteitau.co
+image.clienteitau.co
+cloud.clienteitau.co
+www.clienteitau.co
+mta.clienteitau.co

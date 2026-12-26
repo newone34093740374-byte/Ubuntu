@@ -1,1 +1,3 @@
 www.elastic.wtf
+*.elastic.wtf
+www.elastic.wtf

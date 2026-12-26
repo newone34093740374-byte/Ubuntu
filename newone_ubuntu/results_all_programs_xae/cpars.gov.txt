@@ -3,3 +3,8 @@ www.alpha.cpars.gov
 alpha.cpars.gov
 www.cpars.gov
 cpars.cpars.gov
+cpars.cpars.gov
+www.alpha.cpars.gov
+www.cpars.gov
+beta.cpars.gov
+alpha.cpars.gov
