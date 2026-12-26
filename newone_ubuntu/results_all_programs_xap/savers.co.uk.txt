@@ -1,0 +1,6 @@
+email.savers.co.uk
+m.email.savers.co.uk
+campaign.savers.co.uk
+res.email.savers.co.uk
+t.email.savers.co.uk
+www.savers.co.uk
