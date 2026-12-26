@@ -13,3 +13,4 @@ sendy.myteksi.com
 o1.newsletter.myteksi.com
 campaigns.myteksi.com
 zendesk1.myteksi.com
+www.myteksi.com
