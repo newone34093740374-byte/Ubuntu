@@ -1,0 +1,8 @@
+service-test.eshop-henkel-adhesives.cn
+Auth.eshop-henkel-adhesives.cn
+www.eshop-henkel-adhesives.cn
+www.service.eshop-henkel-adhesives.cn
+www.auth.eshop-henkel-adhesives.cn
+auth.eshop-henkel-adhesives.cn
+service.eshop-henkel-adhesives.cn
+www.service-test.eshop-henkel-adhesives.cn
