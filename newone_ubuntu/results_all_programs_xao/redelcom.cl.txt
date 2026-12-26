@@ -1,0 +1,17 @@
+clientes.redelcom.cl
+visitas.redelcom.cl
+gw.redelcom.cl
+soporte.redelcom.cl
+api.redelcom.cl
+qpos.redelcom.cl
+logistica.redelcom.cl
+dev.redelcom.cl
+dev-nayax.redelcom.cl
+marketing.redelcom.cl
+mail.redelcom.cl
+sw.redelcom.cl
+web-dev.redelcom.cl
+api-dev.redelcom.cl
+compra.redelcom.cl
+www.redelcom.cl
+dev2.redelcom.cl

@@ -1,0 +1,11 @@
+alpha.wealthmonitor.com
+aslive-app.wealthmonitor.com
+dev.wealthmonitor.com
+autodiscover.wealthmonitor.com
+info.wealthmonitor.com
+aslive-info.wealthmonitor.com
+app.wealthmonitor.com
+www.wealthmonitor.com
+aslive-www.wealthmonitor.com
+notifications.wealthmonitor.com
+staging.wealthmonitor.com

@@ -2,3 +2,7 @@ www.yachak.com
 cpanel.yachak.com
 policy.yachak.com
 dev.yachak.com
+dev.yachak.com
+www.yachak.com
+cpanel.yachak.com
+policy.yachak.com

@@ -2,3 +2,7 @@ mail.endnote-students.com
 hostmaster.endnote-students.com
 webmail.endnote-students.com
 www.endnote-students.com
+webmail.endnote-students.com
+mail.endnote-students.com
+hostmaster.endnote-students.com
+www.endnote-students.com

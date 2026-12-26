@@ -9,3 +9,8 @@ www.kingagro.com
 autoconfig.kingagro.com
 sip.kingagro.com
 mail.kingagro.com
+sip.kingagro.com
+www.kingagro.com
+autoconfig.kingagro.com
+autodiscover.kingagro.com
+mail.kingagro.com
