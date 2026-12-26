@@ -5,3 +5,10 @@ live.dovechocolate.com
 dev.dovechocolate.com
 instagrants.dovechocolate.com
 test.dovechocolate.com
+test.dovechocolate.com
+live.dovechocolate.com
+www.dovechocolate.com
+shop.dovechocolate.com
+dev.dovechocolate.com
+qa.dovechocolate.com
+instagrants.dovechocolate.com

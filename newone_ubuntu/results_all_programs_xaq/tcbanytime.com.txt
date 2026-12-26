@@ -1,0 +1,8 @@
+vpn.tcbanytime.com
+securemail.tcbanytime.com
+customerapplications-admin.tcbanytime.com
+outbound.tcbanytime.com
+mail.tcbanytime.com
+www.tcbanytime.com
+exchange.tcbanytime.com
+newapplications.tcbanytime.com
