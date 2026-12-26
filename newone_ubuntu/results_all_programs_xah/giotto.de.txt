@@ -1,0 +1,4 @@
+dev-identity-de.giotto.de
+prod-identity-de.giotto.de
+qa-identity-de.giotto.de
+www.giotto.de

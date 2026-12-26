@@ -1,0 +1,14 @@
+mx1.sameday.bg
+cpanel.sameday.bg
+cpcontacts.sameday.bg
+webdisk.sameday.bg
+cpcalendars.sameday.bg
+mailforward.sameday.bg
+mx3.sameday.bg
+eawb.sameday.bg
+mx2.sameday.bg
+appgw.sameday.bg
+mx4.sameday.bg
+www.sameday.bg
+autodiscover.sameday.bg
+mail.sameday.bg
