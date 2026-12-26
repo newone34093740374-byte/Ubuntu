@@ -1,0 +1,7 @@
+newaccount.stannes.com
+mail2po.stannes.com
+webmail.stannes.com
+sacuconference.stannes.com
+www.stannes.com
+m.stannes.com
+newaccount-admin.stannes.com
