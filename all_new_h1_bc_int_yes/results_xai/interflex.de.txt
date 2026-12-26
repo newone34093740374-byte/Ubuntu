@@ -1,0 +1,8 @@
+autodiscover.interflex.de
+jenkins.interflex.de
+dhn-sv-mdm02.interflex.de
+showroom.interflex.de
+dns.interflex.de
+www.showroom.interflex.de
+dhn-sv-mdm01.interflex.de
+www.interflex.de
