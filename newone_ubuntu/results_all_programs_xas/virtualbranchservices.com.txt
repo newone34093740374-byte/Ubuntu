@@ -1,0 +1,17 @@
+test.virtualbranchservices.com
+qa.virtualbranchservices.com
+qa.rds.virtualbranchservices.com
+www.vbcert.virtualbranchservices.com
+cert.virtualbranchservices.com
+ia.virtualbranchservices.com
+ftp.virtualbranchservices.com
+www.btat.virtualbranchservices.com
+h253a.virtualbranchservices.com
+www.virtualbranchservices.com
+smallbusiness.gslb.virtualbranchservices.com
+smallbusiness.virtualbranchservices.com
+qa.secure.virtualbranchservices.com
+qa.admin.virtualbranchservices.com
+mail.virtualbranchservices.com
+btat.virtualbranchservices.com
+billpay.virtualbranchservices.com
