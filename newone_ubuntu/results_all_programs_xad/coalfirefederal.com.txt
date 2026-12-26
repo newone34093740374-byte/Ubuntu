@@ -1,3 +1,6 @@
 staging.coalfirefederal.com
 vpn.coalfirefederal.com
 www.coalfirefederal.com
+staging.coalfirefederal.com
+vpn.coalfirefederal.com
+www.coalfirefederal.com
