@@ -1,0 +1,7 @@
+dev.zdperformancemarketing.com
+network.zdperformancemarketing.com
+zd2outbound05.notify.zdperformancemarketing.com
+notify.zdperformancemarketing.com
+dsar.zdperformancemarketing.com
+staging.zdperformancemarketing.com
+www.zdperformancemarketing.com

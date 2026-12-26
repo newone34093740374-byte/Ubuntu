@@ -1,0 +1,4 @@
+www2.researchinview.de
+www.researchinview.de
+www4.researchinview.de
+grafana.researchinview.de

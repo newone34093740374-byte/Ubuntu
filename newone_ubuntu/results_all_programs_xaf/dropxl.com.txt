@@ -1,0 +1,10 @@
+sandbox.b2b.dropxl.com
+www.sandbox.help.dropxl.com
+*.dropxl.com
+sandbox.help.dropxl.com
+www.dropxl.com
+e.dropxl.com
+staging.dropxl.com
+help.dropxl.com
+development.dropxl.com
+b2b.dropxl.com
