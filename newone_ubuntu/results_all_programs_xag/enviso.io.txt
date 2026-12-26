@@ -1,0 +1,6 @@
+login.enviso.io
+widget.enviso.io
+cloud.enviso.io
+trade.enviso.io
+www.enviso.io
+api.enviso.io

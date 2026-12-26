@@ -1,0 +1,10 @@
+assets.lovable.dev
+email.lovable.dev
+virtualevents.lovable.dev
+launched.lovable.dev
+rules.lovable.dev
+api.lovable.dev
+rs.lovable.dev
+docs.lovable.dev
+www.lovable.dev
+auth.lovable.dev
