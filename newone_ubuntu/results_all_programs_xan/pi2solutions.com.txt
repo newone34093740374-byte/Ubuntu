@@ -1,0 +1,14 @@
+clic.pi2solutions.com
+purdue.pi2solutions.com
+eisai-pld-prod.pi2solutions.com
+fph.pi2solutions.com
+aws-i-06d02901a09aadef1.pi2solutions.com
+pfizer-dst39-prod.pi2solutions.com
+msd-csrm-dst310-prod-aws.pi2solutions.com
+pfizer-dst-uat.pi2solutions.com
+purdue-pld-prod.pi2solutions.com
+aws-i-02e0d7f04408cf244.pi2solutions.com
+pfizer.pi2solutions.com
+www.pi2solutions.com
+msd-csrm-dst310-uat-aws.pi2solutions.com
+pfizer-aws-prod.pi2solutions.com

@@ -1,0 +1,3 @@
+yumrepo.zebramwe.com
+registry.zebramwe.com
+www.zebramwe.com
