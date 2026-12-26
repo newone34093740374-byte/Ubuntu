@@ -1,0 +1,10 @@
+res.email.openbank.us
+t.email.openbank.us
+email.openbank.us
+m.email.openbank.us
+verifyexternalaccount.openbank.us
+tags.openbank.us
+www.openbank.us
+assets.openbank.us
+preverifyexternalaccount.openbank.us
+sv.openbank.us
