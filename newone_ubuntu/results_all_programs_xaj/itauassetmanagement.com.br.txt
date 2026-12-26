@@ -1,0 +1,6 @@
+tr.itauassetmanagement.com.br
+www.itauassetmanagement.com.br
+bounces.itauassetmanagement.com.br
+app1.itauassetmanagement.com.br
+app.itauassetmanagement.com.br
+app2.itauassetmanagement.com.br
