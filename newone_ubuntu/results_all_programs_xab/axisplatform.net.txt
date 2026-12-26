@@ -1,0 +1,9 @@
+smtp.axisplatform.net
+ftp.axisplatform.net
+e.axisplatform.net
+webmail.axisplatform.net
+email.axisplatform.net
+mail.axisplatform.net
+imap.axisplatform.net
+www.axisplatform.net
+pop.axisplatform.net
