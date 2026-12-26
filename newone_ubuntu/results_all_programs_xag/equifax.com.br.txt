@@ -1,0 +1,3 @@
+consumer.equifax.com.br
+consulta.equifax.com.br
+www.equifax.com.br

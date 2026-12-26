@@ -1,0 +1,12 @@
+trade.luminor.lv
+join.luminor.lv
+ib.luminor.lv
+www.luminor.lv
+business-remote.luminor.lv
+old.luminor.lv
+onboarding.luminor.lv
+business-onboarding.luminor.lv
+test.luminor.lv
+remote.luminor.lv
+business-videocall.luminor.lv
+stage.luminor.lv
