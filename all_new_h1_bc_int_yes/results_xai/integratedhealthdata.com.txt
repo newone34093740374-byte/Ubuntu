@@ -1,0 +1,2 @@
+*.integratedhealthdata.com
+www.integratedhealthdata.com

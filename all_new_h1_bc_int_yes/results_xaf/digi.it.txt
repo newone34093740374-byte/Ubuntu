@@ -1,0 +1,15 @@
+*.tests.sso.digi.it
+mail.digi.it
+ticket.digi.it
+www.iag.digi.it
+*.tests.www.digi.it
+*.digi.it
+cyberark.digi.it
+supportoaci.digi.it
+iag.digi.it
+www.cyberark.digi.it
+www.digi.it
+www.mail.digi.it
+supportocobo.digi.it
+support.digi.it
+supportots.digi.it

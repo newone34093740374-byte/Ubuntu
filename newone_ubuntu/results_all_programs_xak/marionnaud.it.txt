@@ -1,0 +1,16 @@
+paygtw.marionnaud.it
+app.marionnaud.it
+campaign.marionnaud.it
+app-cc.marionnaud.it
+mobileironsentry.marionnaud.it
+webmail.marionnaud.it
+www.marionnaud.it
+ecom-data.marionnaud.it
+mail.marionnaud.it
+mobileironsentry2.marionnaud.it
+mta-sts.crm.marionnaud.it
+ejournal.marionnaud.it
+mta-sts.marionnaud.it
+mx2.marionnaud.it
+prod-cc.marionnaud.it
+mobileironcore.marionnaud.it
