@@ -1,0 +1,8 @@
+blog.teamfortress.com
+store.teamfortress.com
+wiki.teamfortress.com
+smtp.wiki.teamfortress.com
+preview.teamfortress.com
+beta.teamfortress.com
+admin.wiki.teamfortress.com
+www.teamfortress.com
