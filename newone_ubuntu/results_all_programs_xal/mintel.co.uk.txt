@@ -5,3 +5,10 @@ fep-chi-dc5.mintel.co.uk
 fep-chi-dc4.mintel.co.uk
 fep-chi-dc1.mintel.co.uk
 fep-lon-off.mintel.co.uk
+fep-chi-dc5.mintel.co.uk
+fep-chi-dc4.mintel.co.uk
+fep-lon-off.mintel.co.uk
+fep-lon-dc1.mintel.co.uk
+fep-chi-dc1.mintel.co.uk
+fep-chi-dc2.mintel.co.uk
+www.mintel.co.uk

@@ -1,3 +1,9 @@
 mail.cnbbankdirect.com
 originate.cnbbankdirect.com
 originate-admin.cnbbankdirect.com
+originate.cnbbankdirect.com
+originate-admin.cnbbankdirect.com
+www.cnbbankdirect.com
+www.originate-admin.cnbbankdirect.com
+www.originate.cnbbankdirect.com
+mail.cnbbankdirect.com
