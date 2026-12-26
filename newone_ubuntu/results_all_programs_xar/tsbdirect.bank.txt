@@ -1,0 +1,13 @@
+mta-sts.tsbdirect.bank
+newaccounts.tsbdirect.bank
+tsbsecuredocs.tsbdirect.bank
+www.newaccounts-admin.tsbdirect.bank
+www.prologue.tsbdirect.bank
+www.tsbdirect.bank
+www.ls-pro22.tsbdirect.bank
+ls-pro22.tsbdirect.bank
+prologue.tsbdirect.bank
+www.newaccounts.tsbdirect.bank
+emergency.tsbdirect.bank
+live.tsbdirect.bank
+newaccounts-admin.tsbdirect.bank

@@ -1,0 +1,4 @@
+smartcount.zebrainventory.com
+devapi.zebrainventory.com
+www.zebrainventory.com
+smartcountdamagestest.zebrainventory.com

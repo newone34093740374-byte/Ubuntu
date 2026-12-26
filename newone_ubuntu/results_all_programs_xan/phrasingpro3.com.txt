@@ -1,0 +1,10 @@
+master-support-preview.phrasingpro3.com
+staging-classroom-preview.phrasingpro3.com
+contentful-preview-master.phrasingpro3.com
+staging-craft-preview.phrasingpro3.com
+dev-craft-preview.phrasingpro3.com
+dev-noncf.phrasingpro3.com
+staging-eng-preview.phrasingpro3.com
+pos-craft-preview.phrasingpro3.com
+contentful-preview-dev.phrasingpro3.com
+contentful-dev.phrasingpro3.com
