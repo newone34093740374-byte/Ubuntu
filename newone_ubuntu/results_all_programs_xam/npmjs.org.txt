@@ -1,0 +1,12 @@
+scratch.npmjs.org
+docs.npmjs.org
+status.npmjs.org
+blog-test-2.npmjs.org
+blog.npmjs.org
+registry.npmjs.org
+packages.npmjs.org
+blog-test.npmjs.org
+www.npmjs.org
+couch.npmjs.org
+yarn.npmjs.org
+api.npmjs.org
