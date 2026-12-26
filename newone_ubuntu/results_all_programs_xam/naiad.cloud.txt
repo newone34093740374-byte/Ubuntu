@@ -1,0 +1,8 @@
+aqora-run.naiad.cloud
+blaze.naiad.cloud
+aqora-static.naiad.cloud
+pulse.naiad.cloud
+buzz.naiad.cloud
+ignite.naiad.cloud
+aqora.naiad.cloud
+aqora-api.naiad.cloud

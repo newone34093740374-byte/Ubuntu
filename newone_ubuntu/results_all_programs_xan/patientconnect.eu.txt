@@ -1,0 +1,7 @@
+data.patientconnect.eu
+rapid.patientconnect.eu
+resource.patientconnect.eu
+www.patientconnect.eu
+demo.patientconnect.eu
+api.patientconnect.eu
+services.patientconnect.eu
