@@ -1,0 +1,5 @@
+*.fspnc.com
+remote.fspnc.com
+www.staging4.fspnc.com
+staging4.fspnc.com
+www.fspnc.com

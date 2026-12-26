@@ -1,0 +1,17 @@
+*.intl2.babycenter.ca
+dev.babycenter.ca
+www.smetrics.babycenter.ca
+qa-branch.babycenter.ca
+qa-branch.intl2.babycenter.ca
+smetrics.babycenter.ca
+integ.babycenter.ca
+www.babycenter.ca
+qa-trunk.babycenter.ca
+*.babycenter.ca
+stag.intl2.babycenter.ca
+qa.babycenter.ca
+stag.babycenter.ca
+boards.babycenter.ca
+integ.intl2.babycenter.ca
+static-prod.babycenter.ca
+qa-trunk.intl2.babycenter.ca
