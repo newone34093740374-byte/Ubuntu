@@ -1,0 +1,17 @@
+assets.ort-one-pingone.com
+api.ort-one-pingone.com
+ohi-routingsvc.ort-one-pingone.com
+oauth.ort-one-pingone.com
+admin.ort-one-pingone.com
+ohi-authenticator.ort-one-pingone.com
+srs.ort-one-pingone.com
+connect365.ort-one-pingone.com
+authenticator.ort-one-pingone.com
+console.ort-one-pingone.com
+auth.ort-one-pingone.com
+directory-api.ort-one-pingone.com
+ore-authenticator.ort-one-pingone.com
+ore-routingsvc.ort-one-pingone.com
+apps.ort-one-pingone.com
+desktop.ort-one-pingone.com
+admin-api.ort-one-pingone.com
