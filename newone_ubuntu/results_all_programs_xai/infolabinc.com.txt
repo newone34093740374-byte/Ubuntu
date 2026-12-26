@@ -8,3 +8,13 @@ email.infolabinc.com
 testadmin.infolabinc.com
 test.infolabinc.com
 salesteam.infolabinc.com
+testadmin.infolabinc.com
+salesteam.infolabinc.com
+mail.infolabinc.com
+email.infolabinc.com
+web2.infolabinc.com
+webmail.infolabinc.com
+test.infolabinc.com
+www.infolabinc.com
+ftp.infolabinc.com
+vpn.infolabinc.com
