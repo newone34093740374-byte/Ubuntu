@@ -1,2 +1,6 @@
 music.clorets.jp
 www.clorets.jp
+test.clorets.jp
+www.clorets.jp
+www2.clorets.jp
+music.clorets.jp
