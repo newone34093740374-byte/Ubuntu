@@ -6,3 +6,11 @@ buzz.naiad.cloud
 ignite.naiad.cloud
 aqora.naiad.cloud
 aqora-api.naiad.cloud
+aqora-api.naiad.cloud
+pulse.naiad.cloud
+aqora-run.naiad.cloud
+aqora-static.naiad.cloud
+aqora.naiad.cloud
+buzz.naiad.cloud
+blaze.naiad.cloud
+ignite.naiad.cloud

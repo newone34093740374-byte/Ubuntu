@@ -2,3 +2,7 @@ cov-www.cbre.ua
 email.cbre.ua
 autodiscover.cbre.ua
 www.cbre.ua
+www.cbre.ua
+autodiscover.cbre.ua
+cov-www.cbre.ua
+email.cbre.ua

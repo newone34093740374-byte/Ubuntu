@@ -7,3 +7,13 @@ rpcarg.amanco.com
 rpcrca.amanco.com
 rpcve.amanco.com
 owape.amanco.com
+rpcarg.amanco.com
+rpcve.amanco.com
+mail1.amanco.com
+www.amanco.com
+bim.amanco.com
+mail2.amanco.com
+rpcrca.amanco.com
+rpcandino.amanco.com
+owape.amanco.com
+owarca.amanco.com

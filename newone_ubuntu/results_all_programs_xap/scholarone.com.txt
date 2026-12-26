@@ -37,3 +37,7 @@ v2.scholarone.com
 manuscriptcentral.scholarone.com
 rmtssupport.scholarone.com
 www.help.scholarone.com
+help.scholarone.com
+web.scholarone.com
+www.help.scholarone.com
+www.scholarone.com
