@@ -1,1 +1,4 @@
 api.kisan.app
+web.kisan.app
+api.kisan.app
+connect.kisan.app

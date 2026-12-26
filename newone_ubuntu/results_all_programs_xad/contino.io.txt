@@ -1,0 +1,9 @@
+test.dashboard.contino.io
+drive.contino.io
+dashboard.contino.io
+auth.dashboard.contino.io
+mta-sts.contino.io
+mail.contino.io
+www10.contino.io
+www.contino.io
+calendar.contino.io
