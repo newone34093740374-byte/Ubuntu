@@ -1,0 +1,16 @@
+carriercentral.amazon.cl
+origin-dl.amazon.cl
+dl.amazon.cl
+data.amazon.cl
+fls-na.amazon.cl
+brandregistry.amazon.cl
+advertising.amazon.cl
+vender.amazon.cl
+affiliate-program.amazon.cl
+sellercentral.amazon.cl
+transient.amazon.cl
+www.amazon.cl
+origin-www.amazon.cl
+vendorcentral.amazon.cl
+unagi.amazon.cl
+tp.c050d83f9-frontier.amazon.cl
