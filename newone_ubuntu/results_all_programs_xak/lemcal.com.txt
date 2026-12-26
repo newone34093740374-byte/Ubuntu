@@ -20,3 +20,10 @@ app.lemcal.com
 staging.lemcal.com
 assets.staging.lemcal.com
 videos.lemcal.com
+assets.staging.lemcal.com
+app.lemcal.com
+videos.lemcal.com
+assets.lemcal.com
+www.lemcal.com
+staging.lemcal.com
+cdn.lemcal.com

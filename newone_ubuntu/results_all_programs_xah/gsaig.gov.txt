@@ -1,0 +1,11 @@
+lft.gsaig.gov
+mail3.gsaig.gov
+vpn.gsaig.gov
+www.gsaig.gov
+ln-hub-e01.gsaig.gov
+websense.gsaig.gov
+support.gsaig.gov
+ln-traveler-e02.gsaig.gov
+st-proxy.gsaig.gov
+mail1.gsaig.gov
+mail2.gsaig.gov
