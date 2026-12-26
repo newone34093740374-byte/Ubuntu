@@ -1,0 +1,10 @@
+docstore-ak.indusappstore.com
+developer.indusappstore.com
+spectra.indusappstore.com
+support.indusappstore.com
+www.indusappstore.com
+docstore.indusappstore.com
+delivery.indusappstore.com
+docstore2.indusappstore.com
+stg-docstore.indusappstore.com
+api.indusappstore.com
