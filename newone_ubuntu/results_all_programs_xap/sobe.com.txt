@@ -1,0 +1,12 @@
+policy.sobe.com
+www.sobe.com
+social.sobe.com
+e.sobe.com
+m.sobe.com
+shop.sobe.com
+assets.sobe.com
+secure.sobe.com
+signup.sobe.com
+origin-www.sobe.com
+21stbirthdaysweeps.sobe.com
+account.sobe.com

@@ -1,0 +1,7 @@
+dev.clarivate.jp
+interest.clarivate.jp
+resources.clarivate.jp
+motool.incites.clarivate.jp
+www.clarivate.jp
+test.clarivate.jp
+info.clarivate.jp
