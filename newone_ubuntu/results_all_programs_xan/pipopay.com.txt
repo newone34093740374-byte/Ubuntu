@@ -1,0 +1,16 @@
+cashier-my.pipopay.com
+api-game-sg.pipopay.com
+pay19-normal-useast1a.pipopay.com
+api-game-va.pipopay.com
+risk-sg.pipopay.com
+pay22-normal-useast1a.pipopay.com
+game-va.pipopay.com
+fp-va.pipopay.com
+api16-normal-bnpl.pipopay.com
+pay-usp.pipopay.com
+callback-sg-itau.pipopay.com
+api22-normal-bnpl-alisg.pipopay.com
+cashier-my4a.pipopay.com
+onboarding.pipopay.com
+pay16-normal-useast1a.pipopay.com
+api16-game-sg.pipopay.com

@@ -1,0 +1,3 @@
+eudev-www.resmed.dk
+autodiscover.resmed.dk
+mail.resmed.dk
