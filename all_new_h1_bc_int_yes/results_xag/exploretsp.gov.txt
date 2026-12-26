@@ -1,0 +1,8 @@
+ns-va01.exploretsp.gov
+ns3.exploretsp.gov
+ns-pa01.exploretsp.gov
+ns4.exploretsp.gov
+ns-pa02.exploretsp.gov
+*.exploretsp.gov
+www.exploretsp.gov
+ns-va02.exploretsp.gov
