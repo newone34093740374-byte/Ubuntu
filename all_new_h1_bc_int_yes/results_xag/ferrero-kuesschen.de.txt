@@ -1,0 +1,5 @@
+dev-identity-de.ferrero-kuesschen.de
+qa-identity-de.ferrero-kuesschen.de
+quality.ferrero-kuesschen.de
+www.ferrero-kuesschen.de
+prod-identity-de.ferrero-kuesschen.de

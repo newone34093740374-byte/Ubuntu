@@ -1,0 +1,4 @@
+uat.marrtool.com
+dev.marrtool.com
+www.marrtool.com
+test.marrtool.com
