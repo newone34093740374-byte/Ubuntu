@@ -1,0 +1,12 @@
+git.ncentric.com
+internet.ncentric.com
+staging.ncentric.com
+www.ncentric.com
+streaming.ncentric.com
+orbit-staging.ncentric.com
+directory.ncentric.com
+seehub.ncentric.com
+support.ncentric.com
+delta.ncentric.com
+odoo.ncentric.com
+www2.ncentric.com
