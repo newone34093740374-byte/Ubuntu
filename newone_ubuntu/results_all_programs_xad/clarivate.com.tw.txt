@@ -1,0 +1,3 @@
+test.clarivate.com.tw
+dev.clarivate.com.tw
+www.clarivate.com.tw
