@@ -1,0 +1,2 @@
+heytap.health.international
+com.heytap.health.international
