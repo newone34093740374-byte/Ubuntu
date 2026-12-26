@@ -1,0 +1,5 @@
+www.cbre.com.mx
+ftp.cbre.com.mx
+myvpn.cbre.com.mx
+autodiscover.cbre.com.mx
+gvpn.cbre.com.mx
