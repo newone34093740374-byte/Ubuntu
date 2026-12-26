@@ -1,0 +1,6 @@
+msg.ex2b.com
+pwapi.ex2b.com
+c2g.ex2b.com
+npw-acs-asia-slb5.ex2b.com
+chat-mapper.ex2b.com
+chat.ex2b.com
