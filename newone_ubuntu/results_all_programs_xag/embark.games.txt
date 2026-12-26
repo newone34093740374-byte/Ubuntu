@@ -3,3 +3,9 @@ ark-setup.embark.games
 cdn.embark.games
 id.embark.games
 www.embark.games
+*.embark.games
+ark-setup.embark.games
+rw1iyxjriele.embark.games
+id.embark.games
+cdn.embark.games
+www.embark.games
