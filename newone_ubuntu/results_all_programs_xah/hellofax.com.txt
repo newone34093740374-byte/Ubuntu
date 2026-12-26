@@ -1,0 +1,9 @@
+web-lb.hellofax.com
+mail.hellofax.com
+mail-p1.mail.hellofax.com
+status.hellofax.com
+app.hellofax.com
+www.hellofax.com
+blog.hellofax.com
+api.hellofax.com
+marketing.hellofax.com

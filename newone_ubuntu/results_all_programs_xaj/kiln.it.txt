@@ -21,3 +21,7 @@ prometheus.staging.kiln.it
 data.kiln.it
 wheretheystarted.staging.kiln.it
 webhooks.staging.kiln.it
+webhooks.staging.kiln.it
+wheretheystarted.staging.kiln.it
+prometheus.staging.kiln.it
+data.kiln.it
