@@ -1,3 +1,6 @@
 registration.mercadopago.com.ve
 www.mercadopago.com.ve
 r.mercadopago.com.ve
+www.mercadopago.com.ve
+registration.mercadopago.com.ve
+r.mercadopago.com.ve

@@ -30,3 +30,17 @@ cla-assistant.lgsinnovations.com
 sigplot.lgsinnovations.com
 adfs.lgsinnovations.com
 vdi.lgsinnovations.com
+vpn-east.lgsinnovations.com
+vdt.lgsinnovations.com
+mail01.lgsinnovations.com
+server.lgsinnovations.com
+sigplot.lgsinnovations.com
+vdt.gslb.lgsinnovations.com
+mattermost.lgsinnovations.com
+vdi.lgsinnovations.com
+www.lgsinnovations.com
+cla-assistant.lgsinnovations.com
+gitlab.lgsinnovations.com
+vdi.gslb.lgsinnovations.com
+adfs.lgsinnovations.com
+mail02.lgsinnovations.com

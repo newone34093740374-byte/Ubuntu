@@ -20,3 +20,12 @@ cx-contact-button-dev.mercadopago.com.uy
 www.mercadopago.com.uy
 registration.mercadopago.com.uy
 melidata.mercadopago.com.uy
+capturador.mercadopago.com.uy
+melidata.mercadopago.com.uy
+sandbox.mercadopago.com.uy
+r.mercadopago.com.uy
+link.mercadopago.com.uy
+registration.mercadopago.com.uy
+cx-contact-button-dev.mercadopago.com.uy
+multidc.mercadopago.com.uy
+www.mercadopago.com.uy

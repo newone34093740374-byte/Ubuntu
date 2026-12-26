@@ -4,3 +4,6 @@ autodiscover.joy-pepsico.eu
 autodiscover.joy-pepsico.eu
 drop.joy-pepsico.eu
 www.joy-pepsico.eu
+drop.joy-pepsico.eu
+autodiscover.joy-pepsico.eu
+www.joy-pepsico.eu
