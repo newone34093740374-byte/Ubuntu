@@ -1,0 +1,11 @@
+kickstarter.healthwarrior.com
+store.healthwarrior.com
+wholesale.healthwarrior.com
+www.healthwarrior.com
+mm.healthwarrior.com
+www.store.healthwarrior.com
+*.healthwarrior.com
+blog.healthwarrior.com
+shop.healthwarrior.com
+healthwarrior.com.healthwarrior.com
+www.healthwarrior.com.healthwarrior.com

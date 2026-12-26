@@ -18,3 +18,13 @@ dev.notification.cdssandbox.xyz
 api.staging.notification.cdssandbox.xyz
 document.staging.notification.cdssandbox.xyz
 strapi.cdssandbox.xyz
+staging.notification.cdssandbox.xyz
+strapi.cdssandbox.xyz
+forms-staging.cdssandbox.xyz
+api.staging.notification.cdssandbox.xyz
+document.staging.notification.cdssandbox.xyz
+assets.staging.notification.cdssandbox.xyz
+articles.cdssandbox.xyz
+documentation.staging.notification.cdssandbox.xyz
+dev.notification.cdssandbox.xyz
+sre-bot.cdssandbox.xyz

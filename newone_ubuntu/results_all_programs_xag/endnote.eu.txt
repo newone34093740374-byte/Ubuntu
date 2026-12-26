@@ -4,3 +4,9 @@ www.uk.endnote.eu
 de.endnote.eu
 www.endnote.eu
 www.de.endnote.eu
+hostmaster.endnote.eu
+de.endnote.eu
+www.de.endnote.eu
+www.uk.endnote.eu
+uk.endnote.eu
+www.endnote.eu
