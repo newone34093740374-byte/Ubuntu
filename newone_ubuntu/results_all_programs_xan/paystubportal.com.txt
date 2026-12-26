@@ -1,0 +1,4 @@
+www-oma-waf.paystubportal.com
+www-chd-waf.paystubportal.com
+www.paystubportal.com
+cert.paystubportal.com

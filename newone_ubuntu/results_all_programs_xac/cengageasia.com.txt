@@ -14,3 +14,12 @@ prod.cengageasia.com
 stepup-aus.cengageasia.com
 singaexpress-e.cengageasia.com
 emarketing.cengageasia.com
+niwota.cengageasia.com
+singaexpress-e.cengageasia.com
+collab-edge.cengageasia.com
+www.cengageasia.com
+emarketing.cengageasia.com
+stepup.cengageasia.com
+prod.cengageasia.com
+access.cengageasia.com
+stepup-aus.cengageasia.com

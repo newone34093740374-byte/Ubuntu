@@ -1,0 +1,15 @@
+dev.henkel-adhesives.com.cn
+uat-aip.henkel-adhesives.com.cn
+www.preview.henkel-adhesives.com.cn
+www.uat-smart-han-backoffice.henkel-adhesives.com.cn
+www.uat-smart-han.henkel-adhesives.com.cn
+dev-aip.henkel-adhesives.com.cn
+www.henkel-adhesives.com.cn
+uat-smart-han.henkel-adhesives.com.cn
+smart-han.henkel-adhesives.com.cn
+smart-han-backoffice.henkel-adhesives.com.cn
+aip.henkel-adhesives.com.cn
+uat-smart-han-backoffice.henkel-adhesives.com.cn
+www.smart-han-backoffice.henkel-adhesives.com.cn
+preview.henkel-adhesives.com.cn
+www.dev.henkel-adhesives.com.cn
