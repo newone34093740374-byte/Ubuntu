@@ -1,0 +1,14 @@
+launchpadqas.orbiaglobal.com
+guestisolation.orbiaglobal.com
+clearpass.orbiaglobal.com
+files.orbiaglobal.com
+adminsellos.orbiaglobal.com
+wavintools-test.orbiaglobal.com
+launchpaddev.orbiaglobal.com
+guest.orbiaglobal.com
+launchpadsbx.orbiaglobal.com
+azweuxaprdsec14.orbiaglobal.com
+customerportal.orbiaglobal.com
+launchpad.orbiaglobal.com
+captive-portal.orbiaglobal.com
+launchpadprepro.orbiaglobal.com

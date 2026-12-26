@@ -1,0 +1,8 @@
+www.newworld.com
+beta.newworld.com
+preview.newworld.com
+map.newworld.com
+forums.newworld.com
+gamma.newworld.com
+preview.gamma.newworld.com
+prod.newworld.com
