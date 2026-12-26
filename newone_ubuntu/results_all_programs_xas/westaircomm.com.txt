@@ -1,0 +1,4 @@
+training.westaircomm.com
+originate-admin.westaircomm.com
+originate.westaircomm.com
+www.westaircomm.com

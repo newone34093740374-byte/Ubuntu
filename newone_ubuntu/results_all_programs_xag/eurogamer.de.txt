@@ -1,0 +1,6 @@
+*.eurogamer.de
+www.eurogamer.de
+community.eurogamer.de
+www.community.eurogamer.de
+static.eurogamer.de
+eurogamer-de.eurogamer.de
