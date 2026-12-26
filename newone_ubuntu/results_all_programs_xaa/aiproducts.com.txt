@@ -1,0 +1,10 @@
+mail.aiproducts.com
+catalog.aiproducts.com
+webdr.aiproducts.com
+crmhost.aiproducts.com
+admin.apps.aiproducts.com
+w.aiproducts.com
+www.aiproducts.com
+apps.aiproducts.com
+devapps.aiproducts.com
+crm.aiproducts.com
