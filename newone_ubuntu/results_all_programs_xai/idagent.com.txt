@@ -1,0 +1,15 @@
+it.idagent.com
+support.idagent.com
+msoid.idagent.com
+click.idagent.com
+msp.idagent.com
+mail1.mail.idagent.com
+myspotlightid.idagent.com
+mail2.mail.idagent.com
+www.idagent.com
+go.idagent.com
+info.idagent.com
+secure.idagent.com
+click1.mail.idagent.com
+lp.idagent.com
+ops.idagent.com
