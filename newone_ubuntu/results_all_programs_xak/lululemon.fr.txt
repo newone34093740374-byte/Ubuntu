@@ -1,0 +1,4 @@
+www.lululemon.fr
+smetrics.lululemon.fr
+qa.lululemon.fr
+metrics.lululemon.fr

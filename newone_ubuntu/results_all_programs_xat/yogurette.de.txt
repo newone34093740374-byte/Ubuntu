@@ -1,0 +1,7 @@
+prod-identity-de.yogurette.de
+www.yogurette.de
+quality.yogurette.de
+quality-new.yogurette.de
+qa-identity-de.yogurette.de
+dev-identity-de.yogurette.de
+test.yogurette.de
