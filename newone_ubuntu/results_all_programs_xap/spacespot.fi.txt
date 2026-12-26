@@ -1,0 +1,4 @@
+test.spacespot.fi
+www.spacespot.fi
+dev.spacespot.fi
+uat.spacespot.fi

@@ -1,2 +1,4 @@
 *.helpwithmymortgagebank.gov
 www.helpwithmymortgagebank.gov
+*.helpwithmymortgagebank.gov
+www.helpwithmymortgagebank.gov
