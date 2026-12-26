@@ -1,0 +1,12 @@
+business.tiktokshop.com
+tts-metric-center.tiktokshop.com
+partner.eu.tiktokshop.com
+eu.tiktokshop.com
+api-verification-useast1a.tiktokshop.com
+api-partner-va.tiktokshop.com
+api-verification-useast5a.tiktokshop.com
+solution.tiktokshop.com
+us.tiktokshop.com
+api-verification-useast8a.tiktokshop.com
+partner.tiktokshop.com
+brandportal.tiktokshop.com

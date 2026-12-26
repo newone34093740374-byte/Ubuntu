@@ -1,0 +1,3 @@
+qa.gsmarkets.at
+qa.flatex.gsmarkets.at
+flatex.gsmarkets.at

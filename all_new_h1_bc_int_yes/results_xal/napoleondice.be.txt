@@ -1,0 +1,10 @@
+stage.web.napoleondice.be
+apps.napoleondice.be
+www.napoleondice.be
+silent.web.napoleondice.be
+en-gb.napoleondice.be
+www.dev.web.napoleondice.be
+nl-be.napoleondice.be
+qa.web.napoleondice.be
+fr-be.napoleondice.be
+dev.web.napoleondice.be
