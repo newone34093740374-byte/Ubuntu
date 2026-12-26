@@ -1,0 +1,9 @@
+apps.visa.ca
+9173130-origin.visa.ca
+56512910-origin.review.visa.ca
+d.ns.em.visa.ca
+mail.visa.ca
+link.em.visa.ca
+em.visa.ca
+www.visa.ca
+review.visa.ca
