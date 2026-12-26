@@ -7,3 +7,12 @@ cz.dns.eu
 w.dns.eu
 si.dns.eu
 z.dns.eu
+uk.dns.eu
+cz.dns.eu
+w.dns.eu
+z.dns.eu
+si.dns.eu
+y.dns.eu
+x.dns.eu
+be.dns.eu
+nl.dns.eu

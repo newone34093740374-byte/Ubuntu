@@ -11,3 +11,16 @@ autodiscover.vfis.com
 broker-kit.vfis.com
 sso.vfis.com
 ssotest.vfis.com
+autodiscover.vfis.com
+shop.vfis.com
+sso.vfis.com
+ssotest.vfis.com
+www.vfis.com
+mutual-aid.vfis.com
+enterpriseenrollment.vfis.com
+sso.gslb.vfis.com
+broker-kit.vfis.com
+risktools.vfis.com
+50years.vfis.com
+insurance.vfis.com
+dns.gslb.vfis.com

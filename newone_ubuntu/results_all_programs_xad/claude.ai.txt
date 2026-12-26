@@ -6,3 +6,11 @@ www.claude.ai
 a-cdn.claude.ai
 api.claude.ai
 status.claude.ai
+api.claude.ai
+www.claude.ai
+staging.claude.ai
+assets.claude.ai
+preview.claude.ai
+status.claude.ai
+a-cdn.claude.ai
+downloads.claude.ai

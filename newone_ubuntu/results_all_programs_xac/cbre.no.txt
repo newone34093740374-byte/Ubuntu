@@ -1,0 +1,14 @@
+blog.cbre.no
+info.cbre.no
+uat-www.cbre.no
+email.cbre.no
+media.cbre.no
+sip.cbre.no
+compliance.cbre.no
+uat.commerciallistings.cbre.no
+lyncdiscover.cbre.no
+www.commerciallistings.cbre.no
+mail.cbre.no
+hig48.cbre.no
+www.hig48.cbre.no
+www.cbre.no

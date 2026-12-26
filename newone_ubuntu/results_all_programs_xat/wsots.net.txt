@@ -4,3 +4,9 @@ smtp.wsots.net
 wip.wsots.net
 eagle.wsots.net
 www.wsots.net
+vpn2.wsots.net
+mail1.wsots.net
+wip.wsots.net
+smtp.wsots.net
+www.wsots.net
+eagle.wsots.net

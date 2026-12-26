@@ -5,3 +5,10 @@ www.sppfonder.se
 securemail.sppfonder.se
 sip.sppfonder.se
 autodiscover.sppfonder.se
+www.sppfonder.se
+hallbarhetsrapport.sppfonder.se
+lyncdiscover.sppfonder.se
+enterpriseregistration.sppfonder.se
+securemail.sppfonder.se
+sip.sppfonder.se
+autodiscover.sppfonder.se
