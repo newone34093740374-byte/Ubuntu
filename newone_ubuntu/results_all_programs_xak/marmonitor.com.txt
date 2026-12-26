@@ -1,0 +1,3 @@
+ns1.marmonitor.com
+www.marmonitor.com
+hostmaster.marmonitor.com
