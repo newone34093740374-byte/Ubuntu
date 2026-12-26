@@ -12,3 +12,10 @@ anico-acpt.mywc3.net
 fiserv.mywc3.net
 samlauth-acpt.mywc3.net
 pnmac-acpt.mywc3.net
+boa-acpt.mywc3.net
+anico-acpt.mywc3.net
+pnmac-acpt.mywc3.net
+fiserv.mywc3.net
+samlauth-cert.mywc3.net
+www.mywc3.net
+samlauth-acpt.mywc3.net

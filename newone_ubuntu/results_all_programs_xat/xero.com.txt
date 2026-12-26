@@ -61,3 +61,13 @@ ngx-tools-internal.tpz.xero.com
 telemetry.ext.platformdevelopment.xero.com
 support.xero.com
 product-analytics-bff.xero.com
+ngx-practice-public.tpz.xero.com
+ngx-tools-internal.tpz.xero.com
+authorisation-alb.global.xero.com
+store.xero.com
+ecooutboundingress.eco-api.xero.com
+ngx-platdev-public.tpz.xero.com
+productivity.internalsystems.xero.com
+support.xero.com
+login.livestage6.test.xero.com
+ngx-external-public.tpz.xero.com
