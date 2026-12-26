@@ -1,0 +1,3 @@
+*.sensorfact.fr
+app.sensorfact.fr
+www.sensorfact.fr

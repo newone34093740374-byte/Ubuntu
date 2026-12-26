@@ -4,3 +4,6 @@ secure2.patrawin.com
 www.patrawin.com
 secure.patrawin.com
 secure2.patrawin.com
+www.patrawin.com
+secure.patrawin.com
+secure2.patrawin.com

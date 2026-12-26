@@ -1,0 +1,6 @@
+staging.surfdome.fr
+dev.surfdome.fr
+www.dev.surfdome.fr
+new.surfdome.fr
+www.surfdome.fr
+old.surfdome.fr

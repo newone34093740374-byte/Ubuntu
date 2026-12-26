@@ -16,3 +16,14 @@ www.emakina.nl
 bamboo.emakina.nl
 blog.emakina.nl
 monitor.emakina.nl
+naviweb.emakina.nl
+rituals-demo.emakina.nl
+jira.emakina.nl
+stash.emakina.nl
+bamboo.emakina.nl
+alt.emakina.nl
+monitor.emakina.nl
+confluence.emakina.nl
+vpn.emakina.nl
+www.emakina.nl
+blog.emakina.nl

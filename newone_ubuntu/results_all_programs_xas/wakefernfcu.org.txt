@@ -1,0 +1,3 @@
+cert.wakefernfcu.org
+online.wakefernfcu.org
+www.wakefernfcu.org
