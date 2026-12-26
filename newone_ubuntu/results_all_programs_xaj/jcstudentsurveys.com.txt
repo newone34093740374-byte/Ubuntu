@@ -1,0 +1,9 @@
+cpanel.jcstudentsurveys.com
+farm2schoolcensus.jcstudentsurveys.com
+autodiscover.jcstudentsurveys.com
+www.jcstudentsurveys.com
+cpcalendars.jcstudentsurveys.com
+webmail.jcstudentsurveys.com
+mail.jcstudentsurveys.com
+webdisk.jcstudentsurveys.com
+cpcontacts.jcstudentsurveys.com
