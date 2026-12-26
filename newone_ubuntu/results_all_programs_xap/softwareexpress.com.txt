@@ -1,0 +1,14 @@
+carat-proxy.softwareexpress.com
+sitefexpress-mx.softwareexpress.com
+sitefexpress-mx-uat.softwareexpress.com
+sitefexpressadm-mx-uat.softwareexpress.com
+auth.softwareexpress.com
+irsaadm.softwareexpress.com
+sitefexpressadmsc-mx.softwareexpress.com
+sitefexpressadm-mx.softwareexpress.com
+wsconsultatrnla.softwareexpress.com
+irsa.softwareexpress.com
+sitefexpressadmsc-mx-uat.softwareexpress.com
+carat.softwareexpress.com
+carat-static.softwareexpress.com
+olvidemicontrasena.softwareexpress.com

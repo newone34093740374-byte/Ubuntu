@@ -1,0 +1,6 @@
+teammso.fedidcard.gov
+portal.fedidcard.gov
+www.fedidcard.gov
+forum.fedidcard.gov
+vpn.fedidcard.gov
+mail.fedidcard.gov
