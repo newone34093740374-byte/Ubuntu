@@ -1,0 +1,8 @@
+www.ipfolio.com
+sipo.ipfolio.com
+sipo2.ipfolio.com
+sipo-upload-staging.ipfolio.com
+email.ipfolio.com
+info.ipfolio.com
+blog.ipfolio.com
+test-sipo.ipfolio.com

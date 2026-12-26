@@ -1,0 +1,5 @@
+api.operafootball.com
+act.operafootball.com
+cms.operafootball.com
+lite.operafootball.com
+www.operafootball.com
