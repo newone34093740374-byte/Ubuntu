@@ -1,0 +1,2 @@
+*.osite99.com
+s-odx.osite99.com

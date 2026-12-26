@@ -1,0 +1,6 @@
+blog.oslo.io
+stage.oslo.io
+email.oslo.io
+cdn.oslo.io
+mail.oslo.io
+www.oslo.io
