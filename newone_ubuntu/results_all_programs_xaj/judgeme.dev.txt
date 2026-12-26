@@ -14,3 +14,11 @@ tracking.staging.judgeme.dev
 www.judgeme.dev
 www.linh-ss.judgeme.dev
 cdn.stagingc.judgeme.dev
+www.judgeme.dev
+tracking.staging.judgeme.dev
+staging.judgeme.dev
+cdn.stagingc.judgeme.dev
+shopify-test-store.judgeme.dev
+duda.staging.judgeme.dev
+www.linh-ss.judgeme.dev
+linh-ss.judgeme.dev

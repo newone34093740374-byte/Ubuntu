@@ -14,3 +14,11 @@ apex-testing.dev.e-it.nz
 sms.dev.e-it.nz
 eit-vpn.e-it.nz
 dev.e-it.nz
+sms.dev.e-it.nz
+eit-vpn-2.e-it.nz
+eit-vpn.e-it.nz
+dev.e-it.nz
+apex-demo.dev.e-it.nz
+apex.dev.e-it.nz
+eit-apex.e-it.nz
+apex-testing.dev.e-it.nz

@@ -1,0 +1,17 @@
+edn-exp-e.securityfirstcu.com
+online.securityfirstcu.com
+preview.securityfirstcu.com
+remote.securityfirstcu.com
+ironport2.securityfirstcu.com
+emcopticallive.securityfirstcu.com
+ftp.securityfirstcu.com
+ironport.securityfirstcu.com
+www.edn-uccx.securityfirstcu.com
+aus-uccx.securityfirstcu.com
+www.aus-uccx.securityfirstcu.com
+edn-uccx.securityfirstcu.com
+calyxpds.securityfirstcu.com
+ip-c190.securityfirstcu.com
+cert.securityfirstcu.com
+www.emcopticallive.securityfirstcu.com
+www.securityfirstcu.com
