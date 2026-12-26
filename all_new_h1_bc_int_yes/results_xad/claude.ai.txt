@@ -1,0 +1,8 @@
+staging.claude.ai
+api.claude.ai
+a-cdn.claude.ai
+www.claude.ai
+preview.claude.ai
+assets.claude.ai
+status.claude.ai
+downloads.claude.ai

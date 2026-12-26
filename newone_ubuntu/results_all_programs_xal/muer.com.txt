@@ -1,0 +1,5 @@
+www.private-dining.muer.com
+private-dining.muer.com
+*.muer.com
+specials.muer.com
+www.muer.com

@@ -1,0 +1,3 @@
+lyncdiscover.cbreinvestmentmanagement.com
+autodiscover.cbreinvestmentmanagement.com
+sip.cbreinvestmentmanagement.com

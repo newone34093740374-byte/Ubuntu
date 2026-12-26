@@ -1,0 +1,10 @@
+help.monarchmoney.com
+join.monarchmoney.com
+o1.ptr8005.monarchmoney.com
+o2170.abmail.updates.monarchmoney.com
+ablink.email.monarchmoney.com
+api.monarchmoney.com
+o2171.abmail.email.monarchmoney.com
+www.monarchmoney.com
+ablink.updates.monarchmoney.com
+segment-api.monarchmoney.com
