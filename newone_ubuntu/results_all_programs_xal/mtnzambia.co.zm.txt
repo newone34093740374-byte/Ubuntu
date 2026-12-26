@@ -1,0 +1,16 @@
+dealerportal.mtnzambia.co.zm
+ngage.mtnzambia.co.zm
+ngage1.mtnzambia.co.zm
+sslvpn.mtnzambia.co.zm
+store.business.mtnzambia.co.zm
+evd.mtnzambia.co.zm
+customerregistration.mtnzambia.co.zm
+ngage2.mtnzambia.co.zm
+legacy.mtnzambia.co.zm
+partner.mtnzambia.co.zm
+autodiscover.mtnzambia.co.zm
+zmopexcas01.internal.mtnzambia.co.zm
+zmopexcas02.internal.mtnzambia.co.zm
+zmopttcoweb02.mtnzambia.co.zm
+zmopttcoweb01.mtnzambia.co.zm
+webmail.mtnzambia.co.zm

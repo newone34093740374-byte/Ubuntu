@@ -1,0 +1,9 @@
+mtnmomo.mtn.zm
+www.mtn.zm
+selfservice.mtn.zm
+mtnid.mtn.zm
+partnergui.mtn.zm
+www.mtnmomo.mtn.zm
+home.mtn.zm
+auth.mtn.zm
+speedtest.mtn.zm

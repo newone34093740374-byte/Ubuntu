@@ -1,0 +1,8 @@
+quality.fiestaferrero.it
+app.fiestaferrero.it
+fiestasceglime.fiestaferrero.it
+qa-identity-it.fiestaferrero.it
+prod-identity-it.fiestaferrero.it
+DDA_https___www.fiestaferrero.it
+dev-identity-it.fiestaferrero.it
+www.fiestaferrero.it

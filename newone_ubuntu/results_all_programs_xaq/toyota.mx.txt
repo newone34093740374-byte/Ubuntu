@@ -1,0 +1,14 @@
+comonuevos.toyota.mx
+dev-tmex.aemcs.toyota.mx
+servicioalcliente.toyota.mx
+tmex-preview.aemcs.toyota.mx
+staging.toyota.mx
+dev-tmex-preview.aemcs.toyota.mx
+tmex.aemcs.toyota.mx
+www.toyota.mx
+pressroom-manager.toyota.mx
+rde-tmex.aemcs.toyota.mx
+stage-tmex.aemcs.toyota.mx
+stage-tmex-preview.aemcs.toyota.mx
+manager.toyota.mx
+pressroom.toyota.mx
