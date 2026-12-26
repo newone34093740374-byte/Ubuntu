@@ -1,0 +1,12 @@
+perfinteghub.sharedinvestigator.com
+api.sharedinvestigator.com
+sipidmvalidation.sharedinvestigator.com
+sipidmvalidation1.sharedinvestigator.com
+sipidm.sharedinvestigator.com
+validation1.sharedinvestigator.com
+val1integhub.sharedinvestigator.com
+sipidmperformance.sharedinvestigator.com
+sipidmvalidation2.sharedinvestigator.com
+training1.sharedinvestigator.com
+validation2.sharedinvestigator.com
+validation.sharedinvestigator.com

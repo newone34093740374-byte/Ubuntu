@@ -1,0 +1,12 @@
+get.reposify.com
+app.reposify.com
+blog.reposify.com
+housekeeper.reposify.com
+mta-sts.reposify.com
+static.reposify.com
+docs.reposify.com
+support.reposify.com
+monitor.reposify.com
+salesloft.reposify.com
+hey.reposify.com
+go.reposify.com
