@@ -1,0 +1,4 @@
+dns4.studioistolia.net
+dns2.studioistolia.net
+dns3.studioistolia.net
+dns1.studioistolia.net
