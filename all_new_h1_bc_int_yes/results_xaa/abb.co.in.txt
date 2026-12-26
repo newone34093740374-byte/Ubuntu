@@ -1,0 +1,12 @@
+apps.abb.co.in
+machsense.abb.co.in
+ssl.vpn.abb.co.in
+www.abb.co.in
+service.abb.co.in
+www.you.abb.co.in
+you.abb.co.in
+sra.vpn.abb.co.in
+admin.abb.co.in
+staging.abb.co.in
+trms.abb.co.in
+ftp.abb.co.in

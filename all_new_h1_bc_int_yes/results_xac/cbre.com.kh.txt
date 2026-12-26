@@ -1,0 +1,9 @@
+webdisk.cbre.com.kh
+cbrewebsite.cbre.com.kh
+mail.cbre.com.kh
+dev.cbre.com.kh
+www.cbre.com.kh
+cov-www.cbre.com.kh
+images.cbre.com.kh
+webmail.cbre.com.kh
+cpanel.cbre.com.kh
