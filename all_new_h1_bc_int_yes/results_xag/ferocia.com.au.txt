@@ -1,0 +1,12 @@
+ops.ferocia.com.au
+babl-demo.ferocia.com.au
+dev.ferocia.com.au
+ferocia-maestro.ferocia.com.au
+www.ferocia.com.au
+datadog.ferocia.com.au
+test.ferocia.com.au
+demo.ferocia.com.au
+leap.ferocia.com.au
+cua.ferocia.com.au
+maestro.ferocia.com.au
+up-chit-chat.ferocia.com.au

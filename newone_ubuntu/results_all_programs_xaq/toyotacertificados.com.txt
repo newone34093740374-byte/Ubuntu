@@ -1,0 +1,7 @@
+staging.touch.toyotacertificados.com
+touch.toyotacertificados.com
+www.toyotacertificados.com
+origin.www.toyotacertificados.com
+staging.toyotacertificados.com
+origin.staging.toyotacertificados.com
+origin.staging.touch.toyotacertificados.com

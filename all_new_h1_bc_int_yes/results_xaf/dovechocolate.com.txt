@@ -1,0 +1,7 @@
+www.dovechocolate.com
+live.dovechocolate.com
+shop.dovechocolate.com
+dev.dovechocolate.com
+test.dovechocolate.com
+qa.dovechocolate.com
+instagrants.dovechocolate.com

@@ -1,0 +1,17 @@
+dhcqn.testnet.rpc.hemi.network
+rpc.hemi.network
+50398daf.rpc.hemi.network
+fhnad.testnet.rpc.hemi.network
+a725c80b.rpc.hemi.network
+cce913ce.rpc.hemi.network
+pqfjf.testnet.rpc.hemi.network
+8deb9c0b.rpc.hemi.network
+9277255a.rpc.hemi.network
+5b610dab.rpc.hemi.network
+5c4acb36.testnet.rpc.hemi.network
+7e57304f.rpc.hemi.network
+7b2732e5.rpc.hemi.network
+4ce0d01c.testnet.rpc.hemi.network
+testnet.rpc.hemi.network
+f5413107.rpc.hemi.network
+8e222aab.rpc.hemi.network

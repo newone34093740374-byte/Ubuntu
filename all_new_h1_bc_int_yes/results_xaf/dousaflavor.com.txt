@@ -1,0 +1,12 @@
+albertsons.dousaflavor.com
+*.dousaflavor.com
+email.mg2.dousaflavor.com
+bgc.dousaflavor.com
+cdn.dousaflavor.com
+staging-app.dousaflavor.com
+app.dousaflavor.com
+staging.dousaflavor.com
+www.dousaflavor.com
+ahold.dousaflavor.com
+bigy.dousaflavor.com
+assets.dousaflavor.com
