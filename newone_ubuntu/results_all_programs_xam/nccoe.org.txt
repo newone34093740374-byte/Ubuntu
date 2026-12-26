@@ -18,3 +18,13 @@ ep1.dpc.nccoe.org
 fed.dpc.nccoe.org
 mi-core.cdm-lab.nccoe.org
 tls.nccoe.org
+sentry.dpc.nccoe.org
+mi-core.govt.mdse.nccoe.org
+mi-core.cdm-lab.nccoe.org
+dpc.nccoe.org
+tls.nccoe.org
+fed.dpc.nccoe.org
+core.dpc.nccoe.org
+mi-sentry.govt.mdse.nccoe.org
+ep1.dpc.nccoe.org
+www.nccoe.org

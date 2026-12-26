@@ -1,2 +1,4 @@
 *.mi.health
 www.mi.health
+*.mi.health
+www.mi.health

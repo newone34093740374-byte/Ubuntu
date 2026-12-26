@@ -8,3 +8,8 @@ cert.kembafcu.org
 online.kembafcu.org
 www.kembafcu.org
 prod.kembafcu.org
+www.kembafcu.org
+online.kembafcu.org
+test.kembafcu.org
+prod.kembafcu.org
+cert.kembafcu.org

@@ -1,0 +1,3 @@
+*.sensorfact.tools
+sf-signature.sensorfact.tools
+teleport.sensorfact.tools
