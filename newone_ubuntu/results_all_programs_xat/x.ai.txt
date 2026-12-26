@@ -43,3 +43,5 @@ data.x.ai
 console.x.ai
 fte5-v2-fast-embedding-0806-api.us-east-1.models.x.ai
 sso-auth.x.ai
+imagine-public.x.ai
+media.x.ai

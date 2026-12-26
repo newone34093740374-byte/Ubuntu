@@ -6,3 +6,11 @@ autodiscover.patentresourcesgroup.org
 webdisk.patentresourcesgroup.org
 cpanel.patentresourcesgroup.org
 mail.patentresourcesgroup.org
+mail.patentresourcesgroup.org
+cpcontacts.patentresourcesgroup.org
+www.patentresourcesgroup.org
+cpanel.patentresourcesgroup.org
+cpcalendars.patentresourcesgroup.org
+webmail.patentresourcesgroup.org
+autodiscover.patentresourcesgroup.org
+webdisk.patentresourcesgroup.org

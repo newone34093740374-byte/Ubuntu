@@ -4,3 +4,9 @@ metabase.gmelius.io
 test.gmelius.io
 zoom-deauth-staging.gmelius.io
 zoom-deauth.gmelius.io
+www.gmelius.io
+metabase.gmelius.io
+staging.gmelius.io
+zoom-deauth.gmelius.io
+zoom-deauth-staging.gmelius.io
+test.gmelius.io

@@ -7,3 +7,12 @@ qa-db.vidaxl.io
 qa.vidaxl.io
 apigateway.vidaxl.io
 drone.vidaxl.io
+qa1-apigateway.vidaxl.io
+staging-db.vidaxl.io
+staging.vidaxl.io
+qa-db.vidaxl.io
+qa.vidaxl.io
+apigateway.vidaxl.io
+app.vidaxl.io
+drone.vidaxl.io
+staging-apigateway.vidaxl.io
