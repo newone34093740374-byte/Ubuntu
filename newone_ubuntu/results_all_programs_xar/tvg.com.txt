@@ -1,0 +1,14 @@
+pabets.tvg.com
+ablink.promotions.tvg.com
+mobile.tvg.com
+community.tvg.com
+service.tvg.com
+www-qa.tvg.com
+service-qa.tvg.com
+www-staging.tvg.com
+restrict.tvg.com
+us.tvg.com
+basic.tvg.com
+ia.tvg.com
+touch.tvg.com
+promos.tvg.com

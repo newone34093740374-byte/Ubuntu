@@ -1,0 +1,4 @@
+agent-app-api.pontualmt.com
+www.pontualmt.com
+wp.pontualmt.com
+agent-app.pontualmt.com
