@@ -1,0 +1,6 @@
+int.beamitmobile.com
+*.beamitmobile.com
+www.beamitmobile.com
+cebu-api.beamitmobile.com
+makati.beamitmobile.com
+davao-api.beamitmobile.com
