@@ -1,0 +1,9 @@
+insiders.stripe.dev
+www.checkout.stripe.dev
+www.roastery.stripe.dev
+www.stripe.dev
+baas.stripe.dev
+roastery.stripe.dev
+bfcm.stripe.dev
+checkout.stripe.dev
+c.stripe.dev

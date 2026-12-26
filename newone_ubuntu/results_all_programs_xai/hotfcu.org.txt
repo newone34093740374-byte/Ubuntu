@@ -4,3 +4,9 @@ online.hotfcu.org
 www.hotfcu.org
 mail.hotfcu.org
 www.zixvpm.hotfcu.org
+mail.hotfcu.org
+www.hotfcu.org
+online.hotfcu.org
+cert.hotfcu.org
+www.zixvpm.hotfcu.org
+zixvpm.hotfcu.org
