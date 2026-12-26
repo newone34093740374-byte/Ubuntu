@@ -1,0 +1,12 @@
+hhh.fundacaoitausocial.org.br
+comunidadepresente.fundacaoitausocial.org.br
+enderecosbrasil.fundacaoitausocial.org.br
+sgm.fundacaoitausocial.org.br
+dw.fundacaoitausocial.org.br
+hhh.dw-interface.fundacaoitausocial.org.br
+www.fundacaoitausocial.org.br
+hhh.dw.fundacaoitausocial.org.br
+hhh.comunidadepresente.fundacaoitausocial.org.br
+hhh.sgm.fundacaoitausocial.org.br
+hhh.projetodw.fundacaoitausocial.org.br
+*.fundacaoitausocial.org.br
