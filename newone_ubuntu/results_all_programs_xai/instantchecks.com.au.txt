@@ -1,0 +1,4 @@
+testing.instantchecks.com.au
+admin.instantchecks.com.au
+testingadmin.instantchecks.com.au
+www.instantchecks.com.au
