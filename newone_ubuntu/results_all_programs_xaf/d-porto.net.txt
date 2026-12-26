@@ -1,2 +1,4 @@
 www.d-porto.net
 mail.d-porto.net
+www.d-porto.net
+mail.d-porto.net
