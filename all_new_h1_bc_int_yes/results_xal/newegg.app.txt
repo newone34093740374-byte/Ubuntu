@@ -1,0 +1,2 @@
+com.newegg.app
+www.newegg.app

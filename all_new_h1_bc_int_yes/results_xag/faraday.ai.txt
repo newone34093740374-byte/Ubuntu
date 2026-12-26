@@ -1,0 +1,11 @@
+vault2.faraday.ai
+beta-cdn.faraday.ai
+app.faraday.ai
+devadmin.faraday.ai
+sdk.faraday.ai
+dev.faraday.ai
+api.faraday.ai
+brand.faraday.ai
+login.faraday.ai
+beta.faraday.ai
+static.faraday.ai
