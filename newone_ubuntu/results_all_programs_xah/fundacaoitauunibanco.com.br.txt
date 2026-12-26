@@ -1,0 +1,6 @@
+lpcar4.fundacaoitauunibanco.com.br
+*.fundacaoitauunibanco.com.br
+lpcar2.fundacaoitauunibanco.com.br
+lpcar1.fundacaoitauunibanco.com.br
+www.fundacaoitauunibanco.com.br
+lpcar3.fundacaoitauunibanco.com.br

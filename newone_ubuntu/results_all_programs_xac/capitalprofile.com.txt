@@ -1,0 +1,4 @@
+www.capitalprofile.com
+aslive-www.capitalprofile.com
+app.capitalprofile.com
+staging.capitalprofile.com
