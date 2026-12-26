@@ -1,0 +1,13 @@
+assets.paystack.com
+go.paystack.com
+www.paystack.com
+dashboard.paystack.com
+blog.paystack.com
+support.paystack.com
+status.paystack.com
+dashboardnext.paystack.com
+slack.paystack.com
+beta.paystack.com
+docs-v2.paystack.com
+checkout.paystack.com
+developers.paystack.com

@@ -4,3 +4,6 @@ autodiscover.kingagro.com.ar
 autoconfig.kingagro.com.ar
 www.kingagro.com.ar
 autodiscover.kingagro.com.ar
+autoconfig.kingagro.com.ar
+autodiscover.kingagro.com.ar
+www.kingagro.com.ar

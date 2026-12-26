@@ -1,0 +1,8 @@
+wix.paystackintegrations.com
+plugin-tracker.paystackintegrations.com
+xero.paystackintegrations.com
+www.paystackintegrations.com
+fundfcmbaccount.paystackintegrations.com
+shopify.paystackintegrations.com
+demobank.paystackintegrations.com
+bigcommerce.paystackintegrations.com
