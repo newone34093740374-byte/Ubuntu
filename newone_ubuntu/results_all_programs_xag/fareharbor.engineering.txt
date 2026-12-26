@@ -1,0 +1,5 @@
+otel-hfo.fareharbor.engineering
+teleport-eks.fareharbor.engineering
+events.fareharbor.engineering
+events-test.fareharbor.engineering
+teleport.fareharbor.engineering

@@ -1,0 +1,17 @@
+cn.sso.lenovo.com
+approval-akamai-test.cochat.lenovo.com
+capital.lenovo.com
+downloads.uat.mp.gdi.lenovo.com
+renewals.lenovo.com
+dds.lenovo.com
+techtoday.lenovo.com
+mail.naea1.uds-dev.lenovo.com
+techworld21.lenovo.com
+api-cui.euwe1.uds.lenovo.com
+ts.lenovo.com
+pre-america-mds.lenovo.com
+us.sso.lenovo.com
+api-cui.naea1.uds.lenovo.com
+mailus.lenovo.com
+waf.naea1.uds.lenovo.com
+console.thinksmart.lenovo.com

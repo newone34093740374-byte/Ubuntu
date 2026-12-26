@@ -1,0 +1,4 @@
+partners.ezshield.biz
+offline.ezshield.biz
+www.ezshield.biz
+beta.ezshield.biz

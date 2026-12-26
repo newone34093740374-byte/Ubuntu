@@ -1,0 +1,11 @@
+indiaskill.eziot.com
+ez-design.eziot.com
+www.eziot.com
+iot.eziot.com
+dump.eziot.com
+ezcpcloudiot.eziot.com
+help.eziot.com
+skill.eziot.com
+resource.eziot.com
+*.eziot.com
+api.eziot.com
