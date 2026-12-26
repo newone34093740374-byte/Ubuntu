@@ -4,3 +4,6 @@ uat-www.cbre.lu
 www.cbre.lu
 uat-www.cbre.lu
 futureproofoffices.cbre.lu
+futureproofoffices.cbre.lu
+uat-www.cbre.lu
+www.cbre.lu
