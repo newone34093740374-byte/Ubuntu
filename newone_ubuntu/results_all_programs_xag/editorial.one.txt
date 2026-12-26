@@ -1,0 +1,17 @@
+status.editorial.one
+*.editorial.one
+*.internal.dev.editorial.one
+internal.editorial.one
+internal.prd.editorial.one
+stg.editorial.one
+*.prd.editorial.one
+*.dev.editorial.one
+internal.stg.editorial.one
+*.stg.editorial.one
+internal.dev.editorial.one
+www.editorial.one
+prd.editorial.one
+*.internal.editorial.one
+*.internal.prd.editorial.one
+dev.editorial.one
+*.internal.stg.editorial.one
