@@ -3,3 +3,8 @@ www.centricity.org
 mail.centricity.org
 remote.centricity.org
 newaccount.centricity.org
+www.centricity.org
+remote.centricity.org
+admin-newaccount.centricity.org
+mail.centricity.org
+newaccount.centricity.org

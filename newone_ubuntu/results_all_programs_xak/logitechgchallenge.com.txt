@@ -1,0 +1,14 @@
+cpanel.admin.server.logitechgchallenge.com
+whm.admin.server.logitechgchallenge.com
+cpanel.logitechgchallenge.com
+cdn.logitechgchallenge.com
+webmail.admin.server.logitechgchallenge.com
+www.logitechgchallenge.com
+mail.logitechgchallenge.com
+webmail.logitechgchallenge.com
+webdisk.admin.server.logitechgchallenge.com
+mail.admin.server.logitechgchallenge.com
+italy.logitechgchallenge.com
+webdisk.logitechgchallenge.com
+admin.server.logitechgchallenge.com
+server.logitechgchallenge.com

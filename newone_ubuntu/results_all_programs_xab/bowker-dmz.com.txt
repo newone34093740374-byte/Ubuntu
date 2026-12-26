@@ -1,0 +1,7 @@
+dc4.bowker-dmz.com
+cscdns.net.bowker-dmz.com
+test.cosmos.dc4.bowker-dmz.com
+dev.congressional.dc4.bowker-dmz.com
+mta-sts.custmx.cscdns.net.bowker-dmz.com
+custmx.cscdns.net.bowker-dmz.com
+iappobi201.dc4.bowker-dmz.com
