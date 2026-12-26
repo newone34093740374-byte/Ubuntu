@@ -1,0 +1,3 @@
+beta.remote.bo2.acurisdatasolutions.com
+remote.bo2.acurisdatasolutions.com
+*.acurisdatasolutions.com

@@ -1,0 +1,17 @@
+devhln.hyattconnect.com
+hln.hyattconnect.com
+brandexperiences.hyattconnect.com
+dev.hyattconnect.com
+origin-preview.hyattconnect.com
+origin-www.hyattconnect.com
+collaborate.hyattconnect.com
+hcm9.hyattconnect.com
+devhlntrain.hyattconnect.com
+hlntrain.hyattconnect.com
+w.hyattconnect.com
+outage.hyattconnect.com
+www.collaborate.hyattconnect.com
+www.hyattconnect.com
+devcollaborate.hyattconnect.com
+devpreview.hyattconnect.com
+preview.hyattconnect.com
