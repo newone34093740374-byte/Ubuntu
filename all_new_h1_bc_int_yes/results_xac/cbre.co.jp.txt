@@ -1,0 +1,10 @@
+www.cbre.co.jp
+autodiscover.cbre.co.jp
+jptyoexe01.cbre.co.jp
+uat-www.cbre.co.jp
+jptyoexe02.cbre.co.jp
+www.cms.cbre.co.jp
+creis.cbre.co.jp
+fte1-www.cbre.co.jp
+cms.cbre.co.jp
+jptyoexe.cbre.co.jp

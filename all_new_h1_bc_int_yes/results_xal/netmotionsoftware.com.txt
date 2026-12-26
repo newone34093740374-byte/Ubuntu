@@ -1,0 +1,14 @@
+discover.netmotionsoftware.com
+sbapi.netmotionsoftware.com
+help.netmotionsoftware.com
+event.netmotionsoftware.com
+support.netmotionsoftware.com
+portal.netmotionsoftware.com
+test-api.netmotionsoftware.com
+www.netmotionsoftware.com
+autodiscover.netmotionsoftware.com
+api.netmotionsoftware.com
+lyncdiscover.netmotionsoftware.com
+cdn.netmotionsoftware.com
+sip.netmotionsoftware.com
+helpdesk.netmotionsoftware.com

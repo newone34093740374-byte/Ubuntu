@@ -1,0 +1,7 @@
+remote.woodlandsmed.com
+doctor.woodlandsmed.com
+www.woodlandsmed.com
+mail.woodlandsmed.com
+pacs.woodlandsmed.com
+credentialing.woodlandsmed.com
+webdisk.woodlandsmed.com
