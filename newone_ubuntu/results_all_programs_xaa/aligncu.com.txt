@@ -1,0 +1,15 @@
+webmail.aligncu.com
+cert.aligncu.com
+chat.aligncu.com
+o55.emailsgip.aligncu.com
+exchange2.aligncu.com
+olb.aligncu.com
+vpn2.aligncu.com
+www.aligncu.com
+vpn.aligncu.com
+eas.aligncu.com
+autodiscover.aligncu.com
+next.aligncu.com
+exchange.aligncu.com
+contact.aligncu.com
+demo-olb.aligncu.com

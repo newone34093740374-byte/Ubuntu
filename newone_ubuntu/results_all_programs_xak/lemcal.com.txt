@@ -1,0 +1,15 @@
+email.lemcal.com
+api.lemcal.com
+*.ondemand.lemcal.com
+app.lemcal.com
+*.lemcal.com
+cdn.lemcal.com
+videos.lemcal.com
+staging.lemcal.com
+assets.staging.lemcal.com
+help.lemcal.com
+assets.lemcal.com
+testimonials.lemcal.com
+www.lemcal.com
+staging1.lemcal.com
+developer.lemcal.com
