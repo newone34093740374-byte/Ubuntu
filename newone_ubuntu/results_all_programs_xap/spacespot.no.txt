@@ -1,0 +1,5 @@
+uat.spacespot.no
+test.spacespot.no
+pes.spacespot.no
+dev.spacespot.no
+www.spacespot.no
