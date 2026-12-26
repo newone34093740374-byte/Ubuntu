@@ -11,3 +11,16 @@ welcome.storspelare.se
 evolivecasino.storspelare.se
 livechat.storspelare.se
 www-dev.storspelare.se
+www-ci1.storspelare.se
+api.storspelare.se
+www-qa1.storspelare.se
+welcome.storspelare.se
+livechat.storspelare.se
+evolivecasino.storspelare.se
+www-dev.storspelare.se
+valkommen.storspelare.se
+payment.storspelare.se
+www.storspelare.se
+www-si1.storspelare.se
+a.ns.storspelare.se
+eum.storspelare.se

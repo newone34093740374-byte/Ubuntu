@@ -8,3 +8,8 @@ virtuoso.allegentfcu.org
 www.allegentfcu.org
 cert.allegentfcu.org
 mail.allegentfcu.org
+online.allegentfcu.org
+mail.allegentfcu.org
+www.allegentfcu.org
+virtuoso.allegentfcu.org
+cert.allegentfcu.org

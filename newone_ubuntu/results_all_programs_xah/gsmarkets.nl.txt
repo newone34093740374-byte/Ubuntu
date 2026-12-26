@@ -1,0 +1,15 @@
+link.email.gsmarkets.nl
+stream.gsmarkets.nl
+preview.gsmarkets.nl
+beta.gsmarkets.nl
+api.gsmarkets.nl
+email.gsmarkets.nl
+cdn.gsmarkets.nl
+link.info.gsmarkets.nl
+qa.gsmarkets.nl
+www.gsmarkets.nl
+brokerstream2.gsmarkets.nl
+stream2.gsmarkets.nl
+brokerstream1.gsmarkets.nl
+brokerstream.gsmarkets.nl
+stream1.gsmarkets.nl
