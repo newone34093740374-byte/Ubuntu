@@ -1,2 +1,4 @@
 cat.transactionverify.com
 www.transactionverify.com
+cat.transactionverify.com
+www.transactionverify.com

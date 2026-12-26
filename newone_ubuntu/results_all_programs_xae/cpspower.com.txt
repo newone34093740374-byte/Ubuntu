@@ -1,3 +1,6 @@
 autodiscover.cpspower.com
 www.cpspower.com
 mail.cpspower.com
+mail.cpspower.com
+autodiscover.cpspower.com
+www.cpspower.com

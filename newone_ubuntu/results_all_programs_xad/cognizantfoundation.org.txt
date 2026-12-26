@@ -1,3 +1,6 @@
 mail.cognizantfoundation.org
 uat.cognizantfoundation.org
 www.cognizantfoundation.org
+www.cognizantfoundation.org
+mail.cognizantfoundation.org
+uat.cognizantfoundation.org

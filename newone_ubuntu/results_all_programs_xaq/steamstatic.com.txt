@@ -12,3 +12,17 @@ clientconfig.akamai.steamstatic.com
 community.cloudflare.steamstatic.com
 cdn.cloudflare.steamstatic.com
 store.akamai.steamstatic.com
+video.steamstatic.com
+store.steamstatic.com
+cdn.akamai.steamstatic.com
+cdn.origin.steamstatic.com
+store.cloudflare.steamstatic.com
+community.akamai.steamstatic.com
+cdn.cloudflare.steamstatic.com
+cdn.steamstatic.com
+clan.steamstatic.com
+store.akamai.steamstatic.com
+clientconfig.akamai.steamstatic.com
+community.fastly.steamstatic.com
+shared.steamstatic.com
+community.cloudflare.steamstatic.com

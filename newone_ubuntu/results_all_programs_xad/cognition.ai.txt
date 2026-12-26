@@ -5,3 +5,11 @@ mail.cognition.ai
 trust.cognition.ai
 cms-preview.cognition.ai
 www.cognition.ai
+auth.cognition.ai
+mail.cognition.ai
+cms-preview.cognition.ai
+www.cognition.ai
+test.cognition.ai
+trust.cognition.ai
+docs.cognition.ai
+url9189.cognition.ai

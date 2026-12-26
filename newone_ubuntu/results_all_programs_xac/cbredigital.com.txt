@@ -22,3 +22,11 @@ webmail.cbredigital.com
 mail.cbredigital.com
 www.cbredigital.com
 www.webdisk.cbredigital.com
+webdisk.cbredigital.com
+www.webdisk.cbredigital.com
+cpanel.cbredigital.com
+mail.cbredigital.com
+www.cpanel.cbredigital.com
+www.mail.cbredigital.com
+webmail.cbredigital.com
+www.cbredigital.com

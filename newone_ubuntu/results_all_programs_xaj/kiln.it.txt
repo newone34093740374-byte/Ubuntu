@@ -17,3 +17,7 @@ iied.live.kiln.it
 carbontracker.live.kiln.it
 scidev.live.kiln.it
 lse.live.kiln.it
+prometheus.staging.kiln.it
+data.kiln.it
+wheretheystarted.staging.kiln.it
+webhooks.staging.kiln.it

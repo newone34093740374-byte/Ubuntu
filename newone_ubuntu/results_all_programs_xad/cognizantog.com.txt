@@ -3,3 +3,8 @@ access.cognizantog.com
 lyncdiscover.cognizantog.com
 sip.cognizantog.com
 partners-mfa.cognizantog.com
+lyncdiscover.cognizantog.com
+sip.cognizantog.com
+access.cognizantog.com
+msfs.cognizantog.com
+partners-mfa.cognizantog.com

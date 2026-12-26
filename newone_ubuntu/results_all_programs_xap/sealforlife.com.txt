@@ -1,2 +1,10 @@
 mail.sealforlife.com
 www.sealforlife.com
+lms.sealforlife.com
+joe.sealforlife.com
+acceptatie.sealforlife.com
+www.sealforlife.com
+sirenita.sealforlife.com
+mail.sealforlife.com
+us-vpn.sealforlife.com
+europe-vpn.sealforlife.com

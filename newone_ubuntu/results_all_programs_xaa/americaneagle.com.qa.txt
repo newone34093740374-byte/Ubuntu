@@ -1,3 +1,6 @@
 commerce.americaneagle.com.qa
 www.americaneagle.com.qa
 data.americaneagle.com.qa
+data.americaneagle.com.qa
+www.americaneagle.com.qa
+commerce.americaneagle.com.qa

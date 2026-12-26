@@ -10,3 +10,15 @@ www.credicentrocoop.com
 vpn.credicentrocoop.com
 cpanel.credicentrocoop.com
 cpcontacts.credicentrocoop.com
+ftp.credicentrocoop.com
+cpcalendars.credicentrocoop.com
+online.credicentrocoop.com
+cpcontacts.credicentrocoop.com
+www.credicentrocoop.com
+webdisk.credicentrocoop.com
+mail.credicentrocoop.com
+vpn.credicentrocoop.com
+cpanel.credicentrocoop.com
+webmail.credicentrocoop.com
+estados.credicentrocoop.com
+cert.credicentrocoop.com

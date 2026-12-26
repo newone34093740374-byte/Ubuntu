@@ -1,3 +1,5 @@
 www.qmlservices.com
 mail.qmlservices.com
 autodiscover.qmlservices.com
+www.qmlservices.com
+mail.qmlservices.com

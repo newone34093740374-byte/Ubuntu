@@ -10,3 +10,12 @@ www.cocoalife.org
 www.training-indonesia.cocoalife.org
 fr.cocoalife.org
 es.cocoalife.org
+br.cocoalife.org
+de.cocoalife.org
+tagging.cocoalife.org
+fr.cocoalife.org
+training-indonesia.cocoalife.org
+www.cocoalife.org
+www.training-indonesia.cocoalife.org
+es.cocoalife.org
+pt.cocoalife.org

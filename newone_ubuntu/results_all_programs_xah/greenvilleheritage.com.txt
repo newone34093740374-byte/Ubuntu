@@ -1,0 +1,6 @@
+mailserver1.greenvilleheritage.com
+webmail.greenvilleheritage.com
+www.greenvilleheritage.com
+autodiscover.greenvilleheritage.com
+newaccounts-admin.greenvilleheritage.com
+newmember.greenvilleheritage.com

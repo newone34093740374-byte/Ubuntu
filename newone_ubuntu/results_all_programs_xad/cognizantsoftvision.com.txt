@@ -4,3 +4,15 @@ info.cognizantsoftvision.com
 cdn.cognizantsoftvision.com
 live.cognizantsoftvision.com
 qa.cognizantsoftvision.com
+www.cognizantsoftvision.com
+www-elb.cognizantsoftvision.com
+brand.cognizantsoftvision.com
+live.cognizantsoftvision.com
+rnode.cognizantsoftvision.com
+info.cognizantsoftvision.com
+stage.cognizantsoftvision.com
+cdn.cognizantsoftvision.com
+sales.cognizantsoftvision.com
+untold.cognizantsoftvision.com
+careers-romania.cognizantsoftvision.com
+qa.cognizantsoftvision.com

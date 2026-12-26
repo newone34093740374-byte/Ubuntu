@@ -10,3 +10,15 @@ dell-diag.qanmw.com
 as-diag.2012r2.qanmw.com
 eng-smtp.qanmw.com
 as-ios.2012r2.qanmw.com
+narwhal.qanmw.com
+dell-sds.qanmw.com
+eng-smtp.qanmw.com
+aste-330.2012r2.qanmw.com
+as-diag.2012r2.qanmw.com
+manatee.qanmw.com
+cameo.qanmw.com
+dell-diag.qanmw.com
+eng-smtp-test.qanmw.com
+as-fastpath.2012r2.qanmw.com
+platypus.qanmw.com
+as-ios.2012r2.qanmw.com

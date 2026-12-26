@@ -8,3 +8,13 @@ www.steamcommunity.com
 beta.steamcommunity.com
 preview.steamcommunity.com
 mta2.steamcommunity.com
+cdn.steamcommunity.com
+preview.steamcommunity.com
+origin.steamcommunity.com
+mta2.steamcommunity.com
+media.steamcommunity.com
+static.steamcommunity.com
+beta.steamcommunity.com
+www.steamcommunity.com
+staging.steamcommunity.com
+smtp.steamcommunity.com

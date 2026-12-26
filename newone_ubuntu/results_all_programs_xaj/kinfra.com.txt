@@ -3,3 +3,8 @@ ww5.kinfra.com
 ww17.kinfra.com
 ww16.kinfra.com
 www.kinfra.com
+admin.kinfra.com
+ww5.kinfra.com
+ww16.kinfra.com
+ww17.kinfra.com
+www.kinfra.com

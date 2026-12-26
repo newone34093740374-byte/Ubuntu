@@ -12,3 +12,10 @@ standards.digital.gov
 www.digital.gov
 cms.digital.gov
 designsystem.digital.gov
+cms.digital.gov
+www.digital.gov
+workflow.digital.gov
+standards.digital.gov
+designsystem.digital.gov
+touchpoints.digital.gov
+pra.digital.gov

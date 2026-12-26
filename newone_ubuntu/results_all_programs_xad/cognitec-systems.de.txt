@@ -5,3 +5,10 @@ broadcast-ext.cognitec-systems.de
 aldebaran-int.cognitec-systems.de
 broadcast-srv.cognitec-systems.de
 www.cognitec-systems.de
+broadcast-ext.cognitec-systems.de
+aldebaran.cognitec-systems.de
+aldebaran-int.cognitec-systems.de
+broadcast-link.cognitec-systems.de
+aldebaran-srv.cognitec-systems.de
+www.cognitec-systems.de
+broadcast-srv.cognitec-systems.de

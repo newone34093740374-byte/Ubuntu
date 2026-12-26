@@ -4,3 +4,12 @@ api.visa.com.sg
 staging.visa.com.sg
 8288431-origin.www.visa.com.sg
 www.visa.com.sg
+www.thai.visa.com.sg
+api.visa.com.sg
+8288431-origin.www.visa.com.sg
+www.visa.com.sg
+localhost.visa.com.sg
+staging.visa.com.sg
+1492957-origin.staging.visa.com.sg
+www.ica.visa.com.sg
+www.vietnam.visa.com.sg

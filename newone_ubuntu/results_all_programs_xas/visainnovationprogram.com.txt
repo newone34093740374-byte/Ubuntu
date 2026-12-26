@@ -8,3 +8,13 @@ www.visainnovationprogram.com
 webdisk.visainnovationprogram.com
 cpanel.visainnovationprogram.com
 localhost.visainnovationprogram.com
+autoconfig.visainnovationprogram.com
+cpcalendars.visainnovationprogram.com
+localhost.visainnovationprogram.com
+cpcontacts.visainnovationprogram.com
+mail.visainnovationprogram.com
+webdisk.visainnovationprogram.com
+cpanel.visainnovationprogram.com
+www.visainnovationprogram.com
+www.soinventure.visainnovationprogram.com
+autodiscover.visainnovationprogram.com

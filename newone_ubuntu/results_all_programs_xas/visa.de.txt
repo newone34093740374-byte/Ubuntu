@@ -7,3 +7,9 @@ infoportal.visa.de
 my-preprod.visa.de
 promo.visa.de
 my-preprod-next.visa.de
+email.promo.visa.de
+7282343-rackspaceorgin.visa.de
+www.visa.de
+promo.visa.de
+mail.visa.de
+infoportal.visa.de

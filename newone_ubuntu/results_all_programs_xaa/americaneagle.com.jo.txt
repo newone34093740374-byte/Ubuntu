@@ -1,2 +1,4 @@
 data.americaneagle.com.jo
 www.americaneagle.com.jo
+data.americaneagle.com.jo
+www.americaneagle.com.jo

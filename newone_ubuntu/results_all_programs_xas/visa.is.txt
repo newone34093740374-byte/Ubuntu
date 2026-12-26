@@ -4,3 +4,11 @@ ssl.visa.is
 www.visa.is
 7282343-rackspaceorgin.visa.is
 gamma.visa.is
+autodiscover.visa.is
+vefur.visa.is
+s1-exch-p1.visa.is
+test.visa.is
+7282343-rackspaceorgin.visa.is
+ssl.visa.is
+gamma.visa.is
+www.visa.is

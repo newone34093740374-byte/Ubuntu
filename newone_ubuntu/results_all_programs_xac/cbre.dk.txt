@@ -35,3 +35,11 @@ ejendomme.cbre.dk
 campaign.cbre.dk
 uat-www.cbre.dk
 aflaesning.cbre.dk
+www.cbre.dk
+ejendomme.cbre.dk
+nyheder.cbre.dk
+estatetool.cbre.dk
+localhost.cbre.dk
+aflaesning.cbre.dk
+news.cbre.dk
+uat-www.cbre.dk

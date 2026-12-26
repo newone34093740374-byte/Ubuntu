@@ -3,3 +3,8 @@ tmv.docs.ceeq.info
 lb7.ceeq.info
 wiki.ceeq.info
 l7.lb.ceeq.info
+test.docs.ceeq.info
+l7.lb.ceeq.info
+tmv.docs.ceeq.info
+lb7.ceeq.info
+wiki.ceeq.info

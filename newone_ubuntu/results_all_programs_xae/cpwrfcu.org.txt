@@ -2,3 +2,7 @@ online.cpwrfcu.org
 www.cpwrfcu.org
 vpn.cpwrfcu.org
 cert.cpwrfcu.org
+cert.cpwrfcu.org
+online.cpwrfcu.org
+www.cpwrfcu.org
+vpn.cpwrfcu.org

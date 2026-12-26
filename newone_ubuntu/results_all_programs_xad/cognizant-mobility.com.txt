@@ -6,3 +6,10 @@ www.cognizant-mobility.com
 *.cognizant-mobility.com
 cloud.cognizant-mobility.com
 mail.cognizant-mobility.com
+cloud.cognizant-mobility.com
+ns1.cognizant-mobility.com
+china.cognizant-mobility.com
+ns0.cognizant-mobility.com
+www.cognizant-mobility.com
+autodiscover.cognizant-mobility.com
+mail.cognizant-mobility.com

@@ -1,3 +1,9 @@
 filter.biosis.com
 www.biosis.com
 smtp.biosis.com
+smtp.biosis.com
+www.biosis.com
+ww.biosis.com
+w.biosis.com
+filter.biosis.com
+ltdwww.biosis.com

@@ -10,3 +10,16 @@ smtp2.cognizantgoc.com
 ns2.cognizantgoc.com
 cisco.cognizantgoc.com
 smtp1.cognizantgoc.com
+registry.cognizantgoc.com
+dns2.cognizantgoc.com
+slmfs.cognizantgoc.com
+cisco.cognizantgoc.com
+ns2.cognizantgoc.com
+CMSemtcloud.cognizantgoc.com
+smtp1.cognizantgoc.com
+dns1.cognizantgoc.com
+onecommunications.cognizantgoc.com
+nuanceneurouat.cognizantgoc.com
+smtp2.cognizantgoc.com
+analytics.cognizantgoc.com
+cmsemtcloud.cognizantgoc.com

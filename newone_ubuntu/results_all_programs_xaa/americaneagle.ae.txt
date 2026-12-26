@@ -1,2 +1,4 @@
 data.americaneagle.ae
 www.americaneagle.ae
+www.americaneagle.ae
+data.americaneagle.ae

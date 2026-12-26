@@ -1,3 +1,6 @@
 admin.miui.gallery
 com.miui.gallery
 3721.miui.gallery
+admin.miui.gallery
+com.miui.gallery
+3721.miui.gallery

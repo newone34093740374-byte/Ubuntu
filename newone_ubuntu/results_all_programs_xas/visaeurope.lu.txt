@@ -1,3 +1,6 @@
 promo.visaeurope.lu
 www.visaeurope.lu
 email.promo.visaeurope.lu
+www.visaeurope.lu
+promo.visaeurope.lu
+email.promo.visaeurope.lu

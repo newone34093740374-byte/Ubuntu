@@ -1,2 +1,6 @@
 www.americaneagle.com.sa
 data.americaneagle.com.sa
+www.americaneagle.com.sa
+data.americaneagle.com.sa
+*.americaneagle.com.sa
+locations.americaneagle.com.sa

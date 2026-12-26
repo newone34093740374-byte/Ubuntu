@@ -8,3 +8,13 @@ www.york.biosis.org
 york.biosis.org
 in2001.biosis.org
 select.biosis.org
+www.biosis.org
+york.biosis.org
+in2002.biosis.org
+pipex-gw.york.biosis.org
+in2001.biosis.org
+dns.biosis.org
+www.york.biosis.org
+select.biosis.org
+cruachan.york.biosis.org
+mail.york.biosis.org

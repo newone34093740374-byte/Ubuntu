@@ -8,3 +8,13 @@ mi-sentry.govt.mdse.nccoe.org
 tls.nccoe.org
 fed.dpc.nccoe.org
 ep1.dpc.nccoe.org
+dpc.nccoe.org
+sentry.dpc.nccoe.org
+mi-core.govt.mdse.nccoe.org
+core.dpc.nccoe.org
+mi-sentry.govt.mdse.nccoe.org
+www.nccoe.org
+ep1.dpc.nccoe.org
+fed.dpc.nccoe.org
+mi-core.cdm-lab.nccoe.org
+tls.nccoe.org

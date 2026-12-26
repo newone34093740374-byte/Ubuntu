@@ -2,3 +2,7 @@ www.pullandbear.cn
 static.pullandbear.cn
 sttc-stage.pullandbear.cn
 extranetecommerce.pullandbear.cn
+static.pullandbear.cn
+www.pullandbear.cn
+extranetecommerce.pullandbear.cn
+sttc-stage.pullandbear.cn
