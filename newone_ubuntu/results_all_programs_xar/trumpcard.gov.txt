@@ -1,0 +1,17 @@
+cb.trumpcard.gov
+www.trumpcard.gov
+pc-cl-api.trumpcard.gov
+*.elis.int.trumpcard.gov
+cbp-cb.int.trumpcard.gov
+*.int.trumpcard.gov
+*.stg.elis.int.trumpcard.gov
+*.stg.cbp.int.trumpcard.gov
+*.elis.stg.int.trumpcard.gov
+test.trumpcard.gov
+*.stg.dos.int.trumpcard.gov
+*.trumpcard.gov
+*.cbp.int.trumpcard.gov
+*.dos.int.trumpcard.gov
+e-queue-fin.int.trumpcard.gov
+e-queue.int.trumpcard.gov
+beta.trumpcard.gov

@@ -1,0 +1,8 @@
+open-production.apiture.com
+liveoak-production.apiture.com
+devbank.apiture.com
+production.api.apiture.com
+open-integration.apiture.com
+open-sandbox-team1.apiture.com
+developer.apiture.com
+liveoak-uat.apiture.com

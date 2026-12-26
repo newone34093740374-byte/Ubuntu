@@ -1,0 +1,8 @@
+appdrglv.drogas.lv
+isa.drogas.lv
+eskola.drogas.lv
+insite.drogas.lv
+suppliers.drogas.lv
+www.drogas.lv
+testi.drogas.lv
+paygtw.drogas.lv
