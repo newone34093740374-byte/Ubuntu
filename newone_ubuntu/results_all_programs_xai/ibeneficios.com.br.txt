@@ -1,0 +1,5 @@
+api.ibeneficios.com.br
+www.ibeneficios.com.br
+concierge.ibeneficios.com.br
+mail.ibeneficios.com.br
+o2.mail.ibeneficios.com.br
