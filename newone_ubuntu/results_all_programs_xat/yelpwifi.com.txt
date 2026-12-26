@@ -1,0 +1,12 @@
+images.dev.yelpwifi.com
+app.yelpwifi.com
+www.yelpwifi.com
+support.yelpwifi.com
+images-dev.yelpwifi.com
+edge.yelpwifi.com
+images.yelpwifi.com
+stage.yelpwifi.com
+api.dev.yelpwifi.com
+portal.yelpwifi.com
+try.yelpwifi.com
+blog.yelpwifi.com

@@ -1,0 +1,3 @@
+autodiscover.pepsicoschoolsource.com
+www.pepsicoschoolsource.com
+static.pepsicoschoolsource.com

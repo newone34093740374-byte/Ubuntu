@@ -1,0 +1,3 @@
+chat-admin.ninjakiwi.me
+rancher.ninjakiwi.me
+mynk-dash.ninjakiwi.me
