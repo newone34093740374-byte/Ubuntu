@@ -1,0 +1,7 @@
+auth.singlestore.com
+docs.singlestore.com
+bifrost.singlestore.com
+www.singlestore.com
+portal.singlestore.com
+forum.singlestore.com
+authsvc.singlestore.com

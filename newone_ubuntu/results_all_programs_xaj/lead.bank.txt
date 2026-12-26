@@ -1,0 +1,16 @@
+citrix.lead.bank
+apply.lead.bank
+api.lead.bank
+www.lead.bank
+ns2.lead.bank
+exp-edge.lead.bank
+autodiscover.lead.bank
+enc4.lead.bank
+ns4.lead.bank
+newapplication-admin.lead.bank
+ns3.lead.bank
+auth.lead.bank
+mail.lead.bank
+mail1.lead.bank
+ns1.lead.bank
+enc3.lead.bank

@@ -1,0 +1,11 @@
+ayuda.zurichseguros.com.ec
+comunicaciones.zurichseguros.com.ec
+balanceador.zurichseguros.com.ec
+jira.zurichseguros.com.ec
+oficinavirtual.zurichseguros.com.ec
+www.zurichseguros.com.ec
+vehiculos.zurichseguros.com.ec
+renovaciones.zurichseguros.com.ec
+talleres.zurichseguros.com.ec
+ecuador.zurichseguros.com.ec
+comunicados.zurichseguros.com.ec

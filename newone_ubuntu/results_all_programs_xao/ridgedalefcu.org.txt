@@ -1,0 +1,2 @@
+cert.ridgedalefcu.org
+online.ridgedalefcu.org
