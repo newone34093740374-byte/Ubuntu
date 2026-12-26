@@ -1,0 +1,2 @@
+console.estccdn.com
+kibana.estccdn.com
