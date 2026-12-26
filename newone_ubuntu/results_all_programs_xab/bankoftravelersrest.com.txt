@@ -1,0 +1,10 @@
+newaccount.bankoftravelersrest.com
+www.btr-sql02.bankoftravelersrest.com
+www.bankoftravelersrest.com
+www.cardwizard.bankoftravelersrest.com
+mail.bankoftravelersrest.com
+sslvpn.bankoftravelersrest.com
+mailsafe.bankoftravelersrest.com
+offer.bankoftravelersrest.com
+open.bankoftravelersrest.com
+newaccount-admin.bankoftravelersrest.com

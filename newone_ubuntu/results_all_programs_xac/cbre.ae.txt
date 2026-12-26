@@ -1,0 +1,5 @@
+blog.cbre.ae
+uat.commercial-listings.cbre.ae
+www.commercial-listings.cbre.ae
+www.cbre.ae
+uat-www.cbre.ae
