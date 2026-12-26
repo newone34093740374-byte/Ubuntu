@@ -1,0 +1,6 @@
+narval.resmed.no
+eudev-www.resmed.no
+mail.resmed.no
+autodiscover.resmed.no
+origin.resmed.no
+www.resmed.no

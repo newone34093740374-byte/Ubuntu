@@ -1,0 +1,5 @@
+cert.wesla.org
+www.immteaserver18.wesla.org
+homebanking.wesla.org
+www.wesla.org
+online.wesla.org

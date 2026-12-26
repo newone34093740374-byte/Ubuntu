@@ -1,0 +1,6 @@
+newaccount.wesaveyou.com
+newaccount-admin.wesaveyou.com
+mail.wesaveyou.com
+www.wesaveyou.com
+online.wesaveyou.com
+cert.wesaveyou.com
