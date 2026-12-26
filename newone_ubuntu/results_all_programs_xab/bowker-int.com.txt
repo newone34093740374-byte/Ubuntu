@@ -1,0 +1,6 @@
+cscdns.net.bowker-int.com
+mta-sts.custmx.cscdns.net.bowker-int.com
+www.bowker-int.com
+bms-dev.bowker-int.com
+custmx.cscdns.net.bowker-int.com
+tami.bowker-int.com

@@ -1,2 +1,4 @@
 time.newsig.com
 www.newsig.com
+time.newsig.com
+www.newsig.com

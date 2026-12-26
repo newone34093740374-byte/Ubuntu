@@ -1,0 +1,15 @@
+content.logitechmusic.com
+apollo.logitechmusic.com
+www.logitechmusic.com
+services.logitechmusic.com
+dns.eu-w1.logitechmusic.com
+decibel.logitechmusic.com
+partner.logitechmusic.com
+dns.us-e1.logitechmusic.com
+dev.logitechmusic.com
+beta.logitechmusic.com
+dns.us-w2.logitechmusic.com
+mh.logitechmusic.com
+lb02.eu-w1.logitechmusic.com
+config.logitechmusic.com
+belsonic.logitechmusic.com
