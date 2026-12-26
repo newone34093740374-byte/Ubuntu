@@ -3,3 +3,8 @@ dns1.studioistolia.com
 www.studioistolia.com
 dns3.studioistolia.com
 dns2.studioistolia.com
+dns1.studioistolia.com
+dns3.studioistolia.com
+dns2.studioistolia.com
+www.studioistolia.com
+dns4.studioistolia.com

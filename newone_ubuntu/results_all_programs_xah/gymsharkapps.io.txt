@@ -1,0 +1,2 @@
+ingress.olympus.gymsharkapps.io
+support.olympus.gymsharkapps.io
