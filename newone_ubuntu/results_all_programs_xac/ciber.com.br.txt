@@ -1,0 +1,17 @@
+cibimage.ciber.com.br
+lyncdiscover.ciber.com.br
+gwpoa.ciber.com.br
+gwpoa-backup.ciber.com.br
+portal.ciber.com.br
+sip.ciber.com.br
+webmail.ciber.com.br
+ciblink.ciber.com.br
+ns2.ciber.com.br
+autodiscover.ciber.com.br
+ciber.com.brwww.ciber.com.br
+web.ciber.com.br
+enterpriseenrollment.ciber.com.br
+mail.ciber.com.br
+www.ciber.com.br
+enterpriseregistration.ciber.com.br
+news.ciber.com.br
