@@ -1,0 +1,12 @@
+autodiscover.cmccreditunion.org
+www.mail.cmccreditunion.org
+datacard.cmccreditunion.org
+onlineapplications.cmccreditunion.org
+www.cmccreditunion.org
+*.cmccreditunion.org
+mail.cmccreditunion.org
+datacard.api.cmccreditunion.org
+www.onlineapplications.cmccreditunion.org
+fwww.cmccreditunion.org
+onlineapplications-admin.cmccreditunion.org
+www.onlineapplications-admin.cmccreditunion.org
