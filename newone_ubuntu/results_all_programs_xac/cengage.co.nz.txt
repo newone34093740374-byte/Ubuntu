@@ -4,3 +4,6 @@ s2.cengage.co.nz
 s2.cengage.co.nz
 qa-www.cengage.co.nz
 www.cengage.co.nz
+www.cengage.co.nz
+qa-www.cengage.co.nz
+s2.cengage.co.nz

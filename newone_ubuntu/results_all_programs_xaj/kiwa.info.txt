@@ -13,3 +13,13 @@ vcanederland.kiwa.info
 clientarea-es.kiwa.info
 kiwatraining.kiwa.info
 scm.kiwa.info
+ncp.kiwa.info
+scm.kiwa.info
+engagement.kiwa.info
+cp.kiwa.info
+mobile.kiwa.info
+clientarea-es.kiwa.info
+intranet.kiwa.info
+portal.kiwa.info
+rds.kiwa.info
+citrix.kiwa.info

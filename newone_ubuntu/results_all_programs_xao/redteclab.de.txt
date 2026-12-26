@@ -1,0 +1,6 @@
+letsencrypt-prod.redteclab.de
+letsencrypt-qs.redteclab.de
+powerbi-qs.redteclab.de
+shop-apotheke-com-qs.redteclab.de
+www.redteclab.de
+shared-services-prod.redteclab.de

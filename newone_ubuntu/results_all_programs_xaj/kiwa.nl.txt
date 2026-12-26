@@ -12,3 +12,17 @@ datastore.kiwa.nl
 vpn.kiwa.nl
 werkplanner.kiwa.nl
 www.kiwa.nl
+quote.kiwa.nl
+sbr.kiwa.nl
+vpn.kiwa.nl
+panta.kiwa.nl
+werkplanner.kiwa.nl
+receptie.kiwa.nl
+lyncdiscover.kiwa.nl
+panta-staging.kiwa.nl
+csg.kiwa.nl
+datastore.kiwa.nl
+livelink.kiwa.nl
+formulieren.kiwa.nl
+www.kiwa.nl
+diensten.kiwa.nl
