@@ -2,3 +2,7 @@ autodiscover.joypepsico.com
 cr.joypepsico.com
 cl.joypepsico.com
 cl.auth.joypepsico.com
+cr.joypepsico.com
+cl.joypepsico.com
+cl.auth.joypepsico.com
+autodiscover.joypepsico.com

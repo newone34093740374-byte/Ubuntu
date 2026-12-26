@@ -23,3 +23,6 @@ sip.ext.bershka.com
 ir.bershka.com
 payments.bershka.com
 discoverReceiver.bershka.com
+onstage.bershka.com
+news.bershka.com
+www.bershka.com

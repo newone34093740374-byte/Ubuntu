@@ -10,3 +10,15 @@ qat.clarusonesourcing.com
 pb.clarusonesourcing.com
 lyncdiscover.clarusonesourcing.com
 qab.clarusonesourcing.com
+qat.clarusonesourcing.com
+dev-ark.clarusonesourcing.com
+pa.clarusonesourcing.com
+sip.clarusonesourcing.com
+ark.clarusonesourcing.com
+pb.clarusonesourcing.com
+www.clarusonesourcing.com
+qab.clarusonesourcing.com
+pt.clarusonesourcing.com
+uat-ark.clarusonesourcing.com
+qaa.clarusonesourcing.com
+lyncdiscover.clarusonesourcing.com

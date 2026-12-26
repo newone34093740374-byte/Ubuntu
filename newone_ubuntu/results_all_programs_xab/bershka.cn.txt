@@ -2,3 +2,7 @@ static.bershka.cn
 extranetecommerce.bershka.cn
 sttc-stage.bershka.cn
 www.bershka.cn
+www.bershka.cn
+static.bershka.cn
+sttc-stage.bershka.cn
+extranetecommerce.bershka.cn
