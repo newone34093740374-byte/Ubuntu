@@ -1,0 +1,9 @@
+employer-web.gw.infojobs.it
+api.infojobs.it
+accounts.infojobs.it
+m.infojobs.it
+employer-mobile.gw.infojobs.it
+o28.sg.notify.infojobs.it
+candidate-web.gw.infojobs.it
+www.infojobs.it
+candidate-mobile.gw.infojobs.it

@@ -5,3 +5,9 @@ api.alphagary.com
 careers.alphagary.com
 mail2.alphagary.com
 www.alphagary.com
+mail1.alphagary.com
+www.alphagary.com
+webmail.alphagary.com
+admin.alphagary.com
+mail2.alphagary.com
+api.alphagary.com

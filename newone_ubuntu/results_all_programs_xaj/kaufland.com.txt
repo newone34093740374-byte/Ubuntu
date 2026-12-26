@@ -73,3 +73,5 @@ consumer-ro.ec.aemaacs.kaufland.com
 jobs.kaufland.com
 consumer-de.ac.aemaacs.kaufland.com
 consumer-de.fc.aemaacs.kaufland.com
+sellerapi.kaufland.com
+account.kaufland.com
