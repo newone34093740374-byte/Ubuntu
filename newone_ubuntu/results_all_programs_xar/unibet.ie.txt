@@ -1,0 +1,8 @@
+support-qa1.unibet.ie
+welcome.unibet.ie
+support.unibet.ie
+support-si1.unibet.ie
+*.unibet.ie
+payment.unibet.ie
+www.unibet.ie
+evolivecasino.unibet.ie
