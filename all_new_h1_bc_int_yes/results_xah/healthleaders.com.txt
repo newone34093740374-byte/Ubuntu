@@ -1,0 +1,5 @@
+pat.healthleaders.com
+mail.healthleaders.com
+www.healthleaders.com
+attgate.healthleaders.com
+mailfilter.healthleaders.com

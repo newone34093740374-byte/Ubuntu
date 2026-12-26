@@ -1,0 +1,5 @@
+www.sonantic.io
+downloads.sonantic.io
+o1.ptr370.sonantic.io
+app.sonantic.io
+mlflow.sonantic.io

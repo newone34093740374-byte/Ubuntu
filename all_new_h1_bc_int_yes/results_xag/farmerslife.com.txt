@@ -1,0 +1,14 @@
+www.farmerslife.com
+esb.farmerslife.com
+dev1.esb.farmerslife.com
+extservicestest3.farmerslife.com
+www-temp.farmerslife.com
+qa2.esb.farmerslife.com
+qa3.esb.farmerslife.com
+qa4.esb.farmerslife.com
+extservicestest.farmerslife.com
+extservicesqc.farmerslife.com
+extservicestest1.farmerslife.com
+qa1.esb.farmerslife.com
+extservices.farmerslife.com
+extservicestest2.farmerslife.com
