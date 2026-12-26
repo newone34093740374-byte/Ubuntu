@@ -1,0 +1,7 @@
+sip.candourgroup.co
+home.candourgroup.co
+news.candourgroup.co
+autodiscover.candourgroup.co
+www.candourgroup.co
+lyncdiscover.candourgroup.co
+email.candourgroup.co
