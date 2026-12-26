@@ -4,3 +4,11 @@ integrity.prous.com
 buy.journals.prous.com
 www.prous.com
 integritymetrics.prous.com
+journals.prous.com
+cmsportal.prous.com
+rtmp.prous.com
+integritymetrics.prous.com
+*.prous.com
+webcasts.prous.com
+integrity.prous.com
+buy.journals.prous.com
