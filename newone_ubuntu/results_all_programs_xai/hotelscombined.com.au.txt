@@ -3,3 +3,8 @@ travel.hotelscombined.com.au
 stellar.hotelscombined.com.au
 press.hotelscombined.com.au
 www.hotelscombined.com.au
+travel.hotelscombined.com.au
+kayak.hotelscombined.com.au
+stellar.hotelscombined.com.au
+www.hotelscombined.com.au
+press.hotelscombined.com.au

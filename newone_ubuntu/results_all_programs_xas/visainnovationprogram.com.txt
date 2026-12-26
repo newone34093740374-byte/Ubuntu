@@ -1,0 +1,10 @@
+autodiscover.visainnovationprogram.com
+www.soinventure.visainnovationprogram.com
+autoconfig.visainnovationprogram.com
+mail.visainnovationprogram.com
+cpcalendars.visainnovationprogram.com
+cpcontacts.visainnovationprogram.com
+www.visainnovationprogram.com
+webdisk.visainnovationprogram.com
+cpanel.visainnovationprogram.com
+localhost.visainnovationprogram.com
