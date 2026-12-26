@@ -1,0 +1,7 @@
+migration.stage.marschocolate.com
+origin.stage.marschocolate.com
+wwww.marschocolate.com
+migration.marschocolate.com
+stage.marschocolate.com
+origin.marschocolate.com
+www.marschocolate.com
