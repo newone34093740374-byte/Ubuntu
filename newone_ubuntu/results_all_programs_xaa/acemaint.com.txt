@@ -1,0 +1,5 @@
+sip.acemaint.com
+www-test.acemaint.com
+lyncdiscover.acemaint.com
+autodiscover.acemaint.com
+www.acemaint.com
