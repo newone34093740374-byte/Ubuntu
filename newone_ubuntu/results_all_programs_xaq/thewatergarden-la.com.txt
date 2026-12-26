@@ -1,0 +1,8 @@
+ftp.thewatergarden-la.com
+imap.thewatergarden-la.com
+pop.thewatergarden-la.com
+webmail.thewatergarden-la.com
+mail.thewatergarden-la.com
+email.thewatergarden-la.com
+www.thewatergarden-la.com
+e.thewatergarden-la.com

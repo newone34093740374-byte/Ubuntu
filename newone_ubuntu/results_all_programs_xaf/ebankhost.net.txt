@@ -1,0 +1,12 @@
+mail.ebankhost.net
+files.iwpasp.ebankhost.net
+forms.ebankhost.net
+files001.ebankhost.net
+ws.ebankhost.net
+wp.ebankhost.net
+*.ebankhost.net
+san.ebankhost.net
+www.ebankhost.net
+maildr.ebankhost.net
+files001-web.ebankhost.net
+ns.ebankhost.net

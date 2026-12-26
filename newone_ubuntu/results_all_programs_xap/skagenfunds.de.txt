@@ -1,0 +1,6 @@
+www.skagenfunds.de
+observe-t.skagenfunds.de
+observe.skagenfunds.de
+test-www.skagenfunds.de
+sip.skagenfunds.de
+lyncdiscover.skagenfunds.de
