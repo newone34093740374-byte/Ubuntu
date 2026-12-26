@@ -1,0 +1,3 @@
+hostmaster.endnote.org.uk
+www.endnote.org.uk
+webmail.endnote.org.uk

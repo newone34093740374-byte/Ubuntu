@@ -1,0 +1,11 @@
+payment.cocubes.com
+smtp-1.cocubes.com
+azsmtp2.cocubes.com
+smtp2.cocubes.com
+www.cocubes.com
+static.cocubes.com
+azsmtp1.cocubes.com
+beta2.cocubes.com
+assess.cocubes.com
+authenticate.cocubes.com
+scripts.cocubes.com
