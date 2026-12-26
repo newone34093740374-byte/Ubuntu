@@ -5,3 +5,10 @@ argocd.ask.indriver.io
 teammate.indriver.io
 oymyakon.indriver.io
 dev.indriver.io
+argocd.ask.indriver.io
+academy.indriver.io
+ninjio.indriver.io
+oymyakon.indriver.io
+teammate.indriver.io
+start.indriver.io
+dev.indriver.io

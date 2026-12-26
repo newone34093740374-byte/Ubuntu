@@ -1,0 +1,6 @@
+*.staging.cuponation.com.au
+*.cuponation.com.au
+acceptance.cuponation.com.au
+www.cuponation.com.au
+*.acceptance.cuponation.com.au
+staging.cuponation.com.au

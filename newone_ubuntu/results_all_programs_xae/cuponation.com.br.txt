@@ -1,0 +1,4 @@
+mail.cuponation.com.br
+acceptance.cuponation.com.br
+staging.cuponation.com.br
+www.cuponation.com.br
