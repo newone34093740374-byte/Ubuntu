@@ -1,0 +1,12 @@
+connect.cadelam.be
+connect.dvlp.cadelam.be
+autodiscover.cadelam.be
+www.cadelam.be
+assets.cadelam.be
+mail.cadelam.be
+meet.cadelam.be
+connect.acpt.cadelam.be
+cdn.cadelam.be
+sip.cadelam.be
+lyncdiscover.cadelam.be
+sip2.cadelam.be

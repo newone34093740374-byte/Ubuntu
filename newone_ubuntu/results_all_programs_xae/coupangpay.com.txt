@@ -1,0 +1,13 @@
+external-mtls.coupangpay.com
+mydata-dev.coupangpay.com
+shop.coupangpay.com
+sellerwallet.coupangpay.com
+rocket.coupangpay.com
+*.coupangpay.com
+www.mydata-dev.coupangpay.com
+mydata.coupangpay.com
+www.external.coupangpay.com
+www.mydata.coupangpay.com
+www.coupangpay.com
+payment.coupangpay.com
+external.coupangpay.com
