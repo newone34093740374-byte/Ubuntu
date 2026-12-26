@@ -1,0 +1,4 @@
+qa.static.mplu.com.br
+staticqa.mplu.com.br
+www.mplu.com.br
+static.mplu.com.br
