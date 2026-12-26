@@ -1,0 +1,15 @@
+prometheus.gocardless-banking.io
+form3-webhooks.gocardless-banking.io
+deployments-event-listener.gocardless-banking.io
+alertmanager.gocardless-banking.io
+cdn-logos.gocardless-banking.io
+deploys.gocardless-banking.io
+ob-gcp.gocardless-banking.io
+ob-connectivity-internal.gocardless-banking.io
+bankaccountdata.gocardless-banking.io
+nexus-que.gocardless-banking.io
+ob.gocardless-banking.io
+bankaccountdata-internal.gocardless-banking.io
+ob-gcp-internal.gocardless-banking.io
+payops-dashboard.gocardless-banking.io
+ob-connectivity.gocardless-banking.io
