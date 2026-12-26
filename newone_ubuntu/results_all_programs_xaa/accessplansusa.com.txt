@@ -1,0 +1,5 @@
+affinity.accessplansusa.com
+ns2.accessplansusa.com
+ftp.accessplansusa.com
+partners.accessplansusa.com
+www.accessplansusa.com
