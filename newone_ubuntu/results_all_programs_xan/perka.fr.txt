@@ -1,0 +1,17 @@
+home.perka.fr
+mail.perka.fr
+www.home.perka.fr
+pve001.home.perka.fr
+traefik.home.perka.fr
+test.perka.fr
+www.perka.fr
+torrent.home.perka.fr
+autoconfig.perka.fr
+pfsense.home.perka.fr
+whoami.perka.fr
+autodiscover.perka.fr
+has001.home.perka.fr
+lldap.home.perka.fr
+fwl001.home.perka.fr
+portainer.home.perka.fr
+*.perka.fr
