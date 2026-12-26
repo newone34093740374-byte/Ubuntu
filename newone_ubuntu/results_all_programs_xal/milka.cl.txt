@@ -14,3 +14,11 @@ cpcontacts.milka.cl
 cpanel.milka.cl
 www.milka.cl
 cpcalendars.milka.cl
+mail.milka.cl
+cpanel.milka.cl
+cpcalendars.milka.cl
+www.milka.cl
+webdisk.milka.cl
+webmail.milka.cl
+cpcontacts.milka.cl
+links.e.milka.cl

@@ -1,3 +1,6 @@
 pipeline.transparency.gov
 www.transparency.gov
 *.transparency.gov
+pipeline.transparency.gov
+www.transparency.gov
+*.transparency.gov

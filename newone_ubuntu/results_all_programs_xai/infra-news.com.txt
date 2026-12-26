@@ -1,2 +1,4 @@
 www.infra-news.com
 smtp.infra-news.com
+www.infra-news.com
+smtp.infra-news.com
