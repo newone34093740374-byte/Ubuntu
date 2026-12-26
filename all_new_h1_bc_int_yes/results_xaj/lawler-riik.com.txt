@@ -1,0 +1,8 @@
+autodiscover.lawler-riik.com
+ftp.lawler-riik.com
+mail.lawler-riik.com
+enterpriseregistration.lawler-riik.com
+enterpriseenrollment.lawler-riik.com
+sip.lawler-riik.com
+lyncdiscover.lawler-riik.com
+www.lawler-riik.com

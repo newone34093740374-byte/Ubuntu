@@ -1,0 +1,11 @@
+heroes.guardianscu.coop
+redirect.guardianscu.coop
+olb.guardianscu.coop
+api.guardianscu.coop
+www.guardianscu.coop
+zelle.guardianscu.coop
+test.guardianscu.coop
+intranet.guardianscu.coop
+signal.guardianscu.coop
+portal.guardianscu.coop
+assets.guardianscu.coop
