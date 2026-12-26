@@ -5,3 +5,10 @@ stg-sitecorebf-cd.cloud-effem.com
 dev-sitecorebf-cd.cloud-effem.com
 int-sitecorebf-cd.cloud-effem.com
 cmp-pl.cloud-effem.com
+superforecast.cloud-effem.com
+dev-sitecorebf-cd.cloud-effem.com
+int-sitecorebf-cd.cloud-effem.com
+prod-newsitecorebf-cd.cloud-effem.com
+stg-sitecorebf-cd.cloud-effem.com
+www.prod-sitecorebf-cd.cloud-effem.com
+cmp-pl.cloud-effem.com

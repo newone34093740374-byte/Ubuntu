@@ -1,0 +1,2 @@
+*.patentum.com
+www.patentum.com
