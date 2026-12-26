@@ -1,0 +1,10 @@
+server2.latentzero.com
+gwk-uat.latentzero.com
+registry.latentzero.com
+www.latentzero.com
+gwk.latentzero.com
+www.eu-west-1.gui.latentzero.com
+mail.latentzero.com
+eu-west-1.gui.latentzero.com
+us-east-1.gui.latentzero.com
+lzaxe.latentzero.com

@@ -1,0 +1,16 @@
+support.latchapp.com
+email.latchapp.com
+clm.latchapp.com
+staging.latchapp.com
+staging.umami-analytics-nsw.latchapp.com
+app.latchapp.com
+trust.latchapp.com
+demo.latchapp.com
+www.latchapp.com
+umami-analytics-cal.latchapp.com
+api-staging.staging.latchapp.com
+staging.lawbot.latchapp.com
+staging.api.latchapp.com
+ca.api.latchapp.com
+api.latchapp.com
+lawbot.latchapp.com
