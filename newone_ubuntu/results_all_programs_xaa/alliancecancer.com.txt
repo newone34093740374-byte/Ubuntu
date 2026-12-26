@@ -1,2 +1,6 @@
 www.alliancecancer.com
 www.alliancecancer.com
+www.alliancecancer.com
+referral.alliancecancer.com
+ftp.alliancecancer.com
+*.alliancecancer.com

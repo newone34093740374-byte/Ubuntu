@@ -1,2 +1,4 @@
 test.dev.mytdfinancing.com
 www.mytdfinancing.com
+test.dev.mytdfinancing.com
+www.mytdfinancing.com

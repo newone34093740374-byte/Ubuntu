@@ -1,0 +1,5 @@
+sandbox.store.gx.me
+api.sandbox.gx.me
+store.gx.me
+api.gx.me
+www.gx.me

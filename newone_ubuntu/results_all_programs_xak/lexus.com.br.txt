@@ -7,3 +7,7 @@ www.lexus.com.br
 mail.lexus.com.br
 i.lexus.com.br
 mail2.lexus.com.br
+www.lexus.com.br
+mail2.lexus.com.br
+mail.lexus.com.br
+i.lexus.com.br
