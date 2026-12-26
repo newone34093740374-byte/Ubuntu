@@ -1,0 +1,15 @@
+*.cuponation.se
+acceptance.cuponation.se
+mail.cuponation.se
+rea.cuponation.se
+clickout.cuponation.se
+mta.email.cuponation.se
+www.blog.cuponation.se
+www.cuponation.se
+*.acceptance.cuponation.se
+backend.cuponation.se
+staging.cuponation.se
+blog.cuponation.se
+www.ci.cuponation.se
+static.cuponation.se
+*.staging.cuponation.se
