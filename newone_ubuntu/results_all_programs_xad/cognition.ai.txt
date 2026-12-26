@@ -1,0 +1,7 @@
+auth.cognition.ai
+docs.cognition.ai
+test.cognition.ai
+mail.cognition.ai
+trust.cognition.ai
+cms-preview.cognition.ai
+www.cognition.ai
