@@ -1,0 +1,4 @@
+fi.aonaqua.io
+auth.aonaqua.io
+uk.aonaqua.io
+auth-dev.aonaqua.io
