@@ -1,0 +1,17 @@
+voxi-drop.voxi.co.uk
+www.voxi.co.uk
+go.voxi.co.uk
+help.voxi.co.uk
+join.voxi.co.uk
+refer.voxi.co.uk
+staging.auth.voxi.co.uk
+eyes-on.voxi.co.uk
+nuance.voxi.co.uk
+offers.voxi.co.uk
+email.voxi.co.uk
+dit.offers.voxi.co.uk
+info.voxi.co.uk
+pre.offers.voxi.co.uk
+preprod.auth.voxi.co.uk
+plive-www.voxi.co.uk
+stg.offers.voxi.co.uk

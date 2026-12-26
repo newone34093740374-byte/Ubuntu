@@ -8,3 +8,5 @@ delivery.indusappstore.com
 docstore2.indusappstore.com
 stg-docstore.indusappstore.com
 api.indusappstore.com
+docstore.indusappstore.com
+www.indusappstore.com

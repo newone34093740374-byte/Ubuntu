@@ -1,0 +1,4 @@
+mta.email.cuponation.com.sg
+cdn.cuponation.com.sg
+www.cuponation.com.sg
+staging.cuponation.com.sg

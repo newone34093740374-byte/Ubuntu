@@ -8,3 +8,8 @@ employee.elevi.net
 gateway.elevi.net
 www.elevi.net
 vpn.elevi.net
+vpn.elevi.net
+employee.elevi.net
+gateway.elevi.net
+www.elevi.net
+smtp.elevi.net

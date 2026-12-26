@@ -9,3 +9,8 @@ online.mffcu.org
 autodiscover.mffcu.org
 www.mffcu.org
 server.mffcu.org
+cert.mffcu.org
+server.mffcu.org
+www.mffcu.org
+autodiscover.mffcu.org
+online.mffcu.org

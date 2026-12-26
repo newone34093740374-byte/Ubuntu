@@ -1,0 +1,8 @@
+*.staging.cuponation.com.my
+cloud.email.cuponation.com.my
+www.cuponation.com.my
+*.acceptance.cuponation.com.my
+staging.cuponation.com.my
+*.cuponation.com.my
+cdn.cuponation.com.my
+*.cdn.cuponation.com.my
