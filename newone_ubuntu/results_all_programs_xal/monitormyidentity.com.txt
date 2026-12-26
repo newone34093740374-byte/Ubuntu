@@ -1,0 +1,6 @@
+www.monitormyidentity.com
+mail1.mail.monitormyidentity.com
+beta-enrollment.monitormyidentity.com
+enrollment.monitormyidentity.com
+mail.monitormyidentity.com
+mail2.mail.monitormyidentity.com
