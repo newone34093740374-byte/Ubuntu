@@ -20,3 +20,14 @@ vpn.efficientforms.com
 demo.efficientforms.com
 appoint.efficientforms.com
 qa-ephr.efficientforms.com
+gnss-endpoint.efficientforms.com
+app.efficientforms.com
+demo.efficientforms.com
+gnss.efficientforms.com
+vpn.efficientforms.com
+secure.efficientforms.com
+travelers.efficientforms.com
+vpn2.efficientforms.com
+appoint.efficientforms.com
+qa-ephr.efficientforms.com
+www.efficientforms.com
