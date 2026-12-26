@@ -22,3 +22,15 @@ ge.customercare.cat.emessenger-fd.com
 mail2.emessenger-fd.com
 citizen.cat.emsgws.emessenger-fd.com
 dr.citizen.emsgws.emessenger-fd.com
+customercare.intg.emessenger-fd.com
+citizen.cat.customercare.emessenger-fd.com
+citizen.cat.emsgws.emessenger-fd.com
+dr.citizen.emsgws.emessenger-fd.com
+ge.customercare.cat.emessenger-fd.com
+customercare.cat.emessenger-fd.com
+dr.customercare.emessenger-fd.com
+emsgws.emessenger-fd.com
+dr.emsgws.emessenger-fd.com
+mail2.emessenger-fd.com
+kohls.customercare.emessenger-fd.com
+cat.emsgws.emessenger-fd.com

@@ -1,0 +1,2 @@
+dns-leak.cyberghost.app
+dns-test.cyberghost.app
