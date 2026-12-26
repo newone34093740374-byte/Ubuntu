@@ -1,2 +1,4 @@
 kt-522.scatec.io
 rc.scatec.io
+kt-522.scatec.io
+rc.scatec.io

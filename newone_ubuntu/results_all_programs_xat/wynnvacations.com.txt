@@ -2,3 +2,7 @@ www.wynnvacations.com
 alpha.wynnvacations.com
 reservations.wynnvacations.com
 beta.wynnvacations.com
+www.wynnvacations.com
+beta.wynnvacations.com
+alpha.wynnvacations.com
+reservations.wynnvacations.com

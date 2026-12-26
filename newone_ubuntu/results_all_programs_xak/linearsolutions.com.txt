@@ -5,3 +5,10 @@ etransx.linearsolutions.com
 ns1.linearsolutions.com
 secure.linearsolutions.com
 ns2.linearsolutions.com
+etransx.linearsolutions.com
+owa.linearsolutions.com
+www.linearsolutions.com
+ns1.linearsolutions.com
+barracuda.linearsolutions.com
+secure.linearsolutions.com
+ns2.linearsolutions.com
