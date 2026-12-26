@@ -1,3 +1,6 @@
 localhost.hiltonlocalbiz.com
 australasia.hiltonlocalbiz.com
 www.hiltonlocalbiz.com
+australasia.hiltonlocalbiz.com
+localhost.hiltonlocalbiz.com
+www.hiltonlocalbiz.com

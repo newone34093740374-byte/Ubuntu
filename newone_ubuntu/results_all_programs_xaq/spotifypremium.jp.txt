@@ -1,0 +1,4 @@
+mail.spotifypremium.jp
+admin.spotifypremium.jp
+www.spotifypremium.jp
+*.spotifypremium.jp
