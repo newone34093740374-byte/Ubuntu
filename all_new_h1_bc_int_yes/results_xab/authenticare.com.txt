@@ -1,0 +1,8 @@
+www.authenticare.com
+www-chd.authenticare.com
+uat3.authenticare.com
+www-oma.authenticare.com
+uat2.authenticare.com
+uat.authenticare.com
+uat1.authenticare.com
+uatftp.authenticare.com
