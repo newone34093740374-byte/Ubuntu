@@ -1,0 +1,11 @@
+files.ipfolios.com
+www.ipfolios.com
+fax.ipfolios.com
+ftp.ipfolios.com
+pop.ipfolios.com
+mobilemail.ipfolios.com
+email.ipfolios.com
+imap.ipfolios.com
+calendar.ipfolios.com
+smtp.ipfolios.com
+mail.ipfolios.com

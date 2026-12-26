@@ -1,0 +1,17 @@
+www.nexus.e2ctechnology.com
+demo-dialogflow-intent-handler.nexus.e2ctechnology.com
+nexus.e2ctechnology.com
+nexhub.e2ctechnology.com
+www.build.e2ctechnology.com
+user-service.dev.e2ctechnology.com
+www.demo-dialogflow-intent-handler.nexus.e2ctechnology.com
+www.charts-data-handler.dev.e2ctechnology.com
+www.registry.build.e2ctechnology.com
+dialogflow-intent-handler.dev.e2ctechnology.com
+www.mail.e2ctechnology.com
+www.dialogflow-intent-handler.dev.e2ctechnology.com
+mail.e2ctechnology.com
+charts-data-handler.dev.e2ctechnology.com
+www.e2ctechnology.com
+build.e2ctechnology.com
+registry.build.e2ctechnology.com

@@ -1,0 +1,3 @@
+*.oboy.eu
+tagging.oboy.eu
+www.oboy.eu

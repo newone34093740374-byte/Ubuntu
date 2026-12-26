@@ -1,0 +1,13 @@
+chat.windstreamenterprise.com
+officesuite-uat.windstreamenterprise.com
+www-dev.windstreamenterprise.com
+www.windstreamenterprise.com
+fuelforthought.windstreamenterprise.com
+ok.windstreamenterprise.com
+ftp.windstreamenterprise.com
+email.windstreamenterprise.com
+dev.windstreamenterprise.com
+officesuite.windstreamenterprise.com
+communities.windstreamenterprise.com
+officesuite-dev.windstreamenterprise.com
+api.windstreamenterprise.com
