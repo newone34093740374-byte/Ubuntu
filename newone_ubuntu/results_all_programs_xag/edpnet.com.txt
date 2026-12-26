@@ -24,3 +24,11 @@ extra.edpnet.com
 go.edpnet.com
 smtp.edpnet.com
 nl.wiki.edpnet.com
+www.career.edpnet.com
+wr-backup.edpnet.com
+www.edpnet.com
+go.edpnet.com
+smtp.edpnet.com
+backup.edpnet.com
+bc-backup.edpnet.com
+career.edpnet.com

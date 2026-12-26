@@ -1,0 +1,15 @@
+shared.gsafleet.gov
+store.gsafleet.gov
+asset.gsafleet.gov
+web.gsafleet.gov
+components.gsafleet.gov
+vms.gsafleet.gov
+shared-public.gsafleet.gov
+mnr.gsafleet.gov
+str.gsafleet.gov
+auth.gsafleet.gov
+marketplace.gsafleet.gov
+bm.gsafleet.gov
+es.gsafleet.gov
+tools.gsafleet.gov
+catalog.gsafleet.gov
