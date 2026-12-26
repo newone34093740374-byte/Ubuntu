@@ -1,0 +1,5 @@
+api.cfninsight.com
+www.api.cfninsight.com
+www.cfninsight.com
+auth.cfninsight.com
+www.auth.cfninsight.com
