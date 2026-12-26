@@ -1,0 +1,5 @@
+enterpriseenrollment.klubcinema.fr
+sip.klubcinema.fr
+sgtm.klubcinema.fr
+www.klubcinema.fr
+tickets.klubcinema.fr
