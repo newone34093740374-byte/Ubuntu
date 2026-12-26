@@ -4,3 +4,7 @@ www.reset.hhphysicians.org
 reset.hhphysicians.org
 webmail.hhphysicians.org
 www.secure.hhphysicians.org
+secure.hhphysicians.org
+reset.hhphysicians.org
+webmail.hhphysicians.org
+www.hhphysicians.org
