@@ -4,3 +4,6 @@ analysis-1.cmrinteract.com
 analysis.cmrinteract.com
 beta.cmrinteract.com
 www.cmrinteract.com
+analysis-1.cmrinteract.com
+www.cmrinteract.com
+analysis.cmrinteract.com
