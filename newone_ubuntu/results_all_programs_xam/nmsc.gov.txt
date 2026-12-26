@@ -1,0 +1,8 @@
+camits.nmsc.gov
+dod.nmsc.gov
+camitssql01.ad.camits.nmsc.gov
+mail.nmsc.gov
+ns3.nmsc.gov
+spam.nmsc.gov
+ns1.nmsc.gov
+ns2.nmsc.gov

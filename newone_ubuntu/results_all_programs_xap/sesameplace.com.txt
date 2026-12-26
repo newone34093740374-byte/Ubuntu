@@ -1,0 +1,11 @@
+autodiscover.sesameplace.com
+www.sesameplace.com
+qa.sesameplace.com
+beta.vacations.sesameplace.com
+qa2.sesameplace.com
+vacations.sesameplace.com
+dev.sesameplace.com
+res.beta.vacations.sesameplace.com
+res.vacations.sesameplace.com
+sip.sesameplace.com
+stage.sesameplace.com

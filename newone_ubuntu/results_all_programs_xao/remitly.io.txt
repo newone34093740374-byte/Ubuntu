@@ -1,0 +1,17 @@
+passbook-api.remitly.io
+api.remitly.io
+galileo-preprod.remitly.io
+parasol.remitly.io
+media.remitly.io
+partner-webhook.remitly.io
+partner-webhook-staging.remitly.io
+hub-api.remitly.io
+uel.remitly.io
+parakeet.remitly.io
+puffin-preprod.remitly.io
+locations-preprod.remitly.io
+sftp.remitly.io
+cards.remitly.io
+cf.remitly.io
+incontact.remitly.io
+locations.remitly.io
