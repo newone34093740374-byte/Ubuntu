@@ -1,0 +1,7 @@
+moneytalk.moneypatrol.com
+fidatanonprod.moneypatrol.com
+download.moneypatrol.com
+app.moneypatrol.com
+cdn.moneypatrol.com
+www.moneypatrol.com
+fidataprod.moneypatrol.com
