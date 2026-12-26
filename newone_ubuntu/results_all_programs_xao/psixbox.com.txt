@@ -2,3 +2,7 @@ www.psixbox.com
 cass.psixbox.com
 remote.psixbox.com
 autodiscover.psixbox.com
+autodiscover.psixbox.com
+www.psixbox.com
+cass.psixbox.com
+remote.psixbox.com
