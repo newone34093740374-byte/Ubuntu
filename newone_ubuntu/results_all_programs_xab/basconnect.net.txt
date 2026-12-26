@@ -1,0 +1,5 @@
+support.basconnect.net
+sophos03.basconnect.net
+*.basconnect.net
+phymed-tn.basconnect.net
+help.basconnect.net
