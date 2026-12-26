@@ -17,3 +17,5 @@ nd2.micromedia.ca
 www.micromedia.ca
 aqua.micromedia.ca
 autologin.micromedia.ca
+saturn.micromedia.ca
+www.micromedia.ca
