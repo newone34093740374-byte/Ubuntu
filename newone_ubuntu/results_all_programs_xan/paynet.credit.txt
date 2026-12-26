@@ -1,0 +1,11 @@
+netmail.paynet.credit
+ntp1.paynet.credit
+www.paynet.credit
+broadcast-ip.paynet.credit
+onea-ebay-images.s3.paynet.credit
+root.paynet.credit
+oldwww.paynet.credit
+de.paynet.credit
+sites.paynet.credit
+0-s3--sa--east--1-amazonaws-com-0.cdn.paynet.credit
+business.paynet.credit
