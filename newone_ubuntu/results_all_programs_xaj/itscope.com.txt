@@ -1,0 +1,15 @@
+microservice-workshop-secured.eval.dev.k8s.platform.itscope.com
+cdn.itscope.com
+www2.itscope.com
+www.itscope.com
+jira.local.itscope.com
+argocd.eval.dev.k8s.platform.itscope.com
+api.itscope.com
+microservice-workshop-secure.eval.dev.k8s.platform.itscope.com
+kibanalocal.itscope.com
+microservice-workshop.eval.dev.k8s.platform.itscope.com
+media.itscope.com
+boilerplate-mock.storefront.platform.staging.local.itscope.com
+datasheet.itscope.com
+microservice-workshop-global.eval.dev.k8s.platform.itscope.com
+jenkins.local.itscope.com

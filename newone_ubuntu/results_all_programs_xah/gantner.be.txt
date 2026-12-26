@@ -1,0 +1,6 @@
+portal.gantner.be
+qa-webshop.gantner.be
+www.gantner.be
+qaenviso-ticketingwidget.gantner.be
+confluence.gantner.be
+bitbucket.gantner.be
