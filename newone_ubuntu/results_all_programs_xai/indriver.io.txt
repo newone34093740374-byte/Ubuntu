@@ -1,0 +1,7 @@
+start.indriver.io
+academy.indriver.io
+ninjio.indriver.io
+argocd.ask.indriver.io
+teammate.indriver.io
+oymyakon.indriver.io
+dev.indriver.io
