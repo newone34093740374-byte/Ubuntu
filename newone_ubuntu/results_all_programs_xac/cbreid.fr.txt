@@ -1,0 +1,6 @@
+pop3.cbreid.fr
+ftp.cbreid.fr
+smtp.cbreid.fr
+mail.cbreid.fr
+imap.cbreid.fr
+www.cbreid.fr

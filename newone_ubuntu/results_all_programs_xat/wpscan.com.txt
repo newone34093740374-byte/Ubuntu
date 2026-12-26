@@ -1,0 +1,6 @@
+status.wpscan.com
+rabbitmq.wpscan.com
+www.wpscan.com
+enterprise-data.wpscan.com
+blog.wpscan.com
+www.blog.wpscan.com

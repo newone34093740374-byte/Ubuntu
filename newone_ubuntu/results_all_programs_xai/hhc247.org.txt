@@ -10,3 +10,4 @@ links.email.app.k-test.hhc247.org
 support.hhc247.org
 secure.hhc247.org
 *.hhc247.org
+auth.hhc247.org
