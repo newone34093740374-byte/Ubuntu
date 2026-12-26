@@ -1,0 +1,5 @@
+images-staging.everydayhealth.care
+www.everydayhealth.care
+*.everydayhealth.care
+staging.everydayhealth.care
+images.everydayhealth.care

@@ -1,0 +1,10 @@
+staging.whocoronavirus.org
+mail.whocoronavirus.org
+staging-ipv4.whocoronavirus.org
+hackerone.whocoronavirus.org
+sites.whocoronavirus.org
+staging-bruno.whocoronavirus.org
+staging-temp.whocoronavirus.org
+prod-in-dev.whocoronavirus.org
+hack.whocoronavirus.org
+groups.whocoronavirus.org

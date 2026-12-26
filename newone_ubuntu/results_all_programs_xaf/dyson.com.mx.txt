@@ -1,0 +1,12 @@
+gtm.dyson.com.mx
+image.e.dyson.com.mx
+admin.dyson.com.mx
+view.e.dyson.com.mx
+english.dyson.com.mx
+click.e.dyson.com.mx
+shop.dyson.com.mx
+cloud.e.dyson.com.mx
+mail.dyson.com.mx
+www.dyson.com.mx
+e.dyson.com.mx
+mta-sts.mail.dyson.com.mx
