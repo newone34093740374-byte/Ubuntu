@@ -1,0 +1,5 @@
+admin-originate.welcomecu.org
+mail.welcomecu.org
+blog.welcomecu.org
+start.welcomecu.org
+www.welcomecu.org

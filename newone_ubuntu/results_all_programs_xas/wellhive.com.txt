@@ -1,0 +1,10 @@
+login.wellhive.com
+www.wellhive.com
+demo1-app.dev.wellhive.com
+dev-login.dev.wellhive.com
+wall-e.dev.wellhive.com
+app.wellhive.com
+ci-login.dev.wellhive.com
+corporate-okta.wellhive.com
+login.pre-prod.wellhive.com
+bender.ops.wellhive.com
