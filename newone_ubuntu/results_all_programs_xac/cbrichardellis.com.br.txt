@@ -8,3 +8,13 @@ webmail.cbrichardellis.com.br
 pop3.cbrichardellis.com.br
 painel.cbrichardellis.com.br
 ftp.cbrichardellis.com.br
+pop.cbrichardellis.com.br
+wap.cbrichardellis.com.br
+painel.cbrichardellis.com.br
+pop3.cbrichardellis.com.br
+www.cbrichardellis.com.br
+smtp.cbrichardellis.com.br
+imap.cbrichardellis.com.br
+ftp.cbrichardellis.com.br
+webmail.cbrichardellis.com.br
+mobile.cbrichardellis.com.br
