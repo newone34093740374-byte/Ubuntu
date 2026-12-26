@@ -1,0 +1,6 @@
+apigyek-xmas.pepsi.pl
+adminase-xmas.pepsi.pl
+odkrecemocje.pepsi.pl
+autodiscover.pepsi.pl
+www.odkrecemocje.pepsi.pl
+www.pepsi.pl
