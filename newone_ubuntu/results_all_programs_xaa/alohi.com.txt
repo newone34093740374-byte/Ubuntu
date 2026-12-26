@@ -6,3 +6,11 @@ help.alohi.com
 www.alohi.com
 eu.alohi.com
 id.alohi.com
+eu.alohi.com
+help.alohi.com
+storage.eu.alohi.com
+www.alohi.com
+apm.alohi.com
+id.alohi.com
+mail1.alohi.com
+cc.eu.alohi.com

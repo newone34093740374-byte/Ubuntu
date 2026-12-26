@@ -5,3 +5,10 @@ sacuconference.stannes.com
 www.stannes.com
 m.stannes.com
 newaccount-admin.stannes.com
+sacuconference.stannes.com
+newaccount-admin.stannes.com
+www.stannes.com
+newaccount.stannes.com
+mail2po.stannes.com
+m.stannes.com
+webmail.stannes.com
