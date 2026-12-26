@@ -1,0 +1,6 @@
+secure.l3apportal.com
+apsql01.l3apportal.com
+apsftp.l3apportal.com
+vpn.l3apportal.com
+apjump01.l3apportal.com
+apsmtp.l3apportal.com
