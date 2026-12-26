@@ -8,3 +8,10 @@ mail.clarkls.com
 test.clarkls.com
 *.clarkls.com
 www.clarkls.com
+www.newsite.clarkls.com
+o1.ptr7358.clarkls.com
+newsite.clarkls.com
+test.clarkls.com
+mail.clarkls.com
+www.clarkls.com
+www.test.clarkls.com

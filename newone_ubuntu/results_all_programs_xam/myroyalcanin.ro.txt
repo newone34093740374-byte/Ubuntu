@@ -1,2 +1,4 @@
 www.myroyalcanin.ro
 stage.myroyalcanin.ro
+www.myroyalcanin.ro
+stage.myroyalcanin.ro
