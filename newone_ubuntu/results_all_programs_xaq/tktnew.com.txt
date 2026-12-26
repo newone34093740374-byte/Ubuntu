@@ -1,0 +1,11 @@
+test.tktnew.com
+queue.tktnew.com
+chat.tktnew.com
+sd.tktnew.com
+cdn141.tktnew.com
+cdn2.tktnew.com
+telebook.tktnew.com
+cdn1.tktnew.com
+www.tktnew.com
+m.tktnew.com
+tcm.tktnew.com
