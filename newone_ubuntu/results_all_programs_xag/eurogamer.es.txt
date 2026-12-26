@@ -1,0 +1,4 @@
+beta.eurogamer.es
+static.eurogamer.es
+www.eurogamer.es
+eurogamer-es.eurogamer.es
