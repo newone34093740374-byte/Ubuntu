@@ -6,3 +6,11 @@ demo.xupservicing.com
 easypay.xupservicing.com
 keyuat.xupservicing.com
 dev.xupservicing.com
+dev.xupservicing.com
+key.xupservicing.com
+key-stage.xupservicing.com
+demo.xupservicing.com
+keyprod.xupservicing.com
+keyuat.xupservicing.com
+qa.xupservicing.com
+easypay.xupservicing.com

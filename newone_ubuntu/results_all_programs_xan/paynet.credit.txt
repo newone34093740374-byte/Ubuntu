@@ -9,3 +9,13 @@ de.paynet.credit
 sites.paynet.credit
 0-s3--sa--east--1-amazonaws-com-0.cdn.paynet.credit
 business.paynet.credit
+onea-ebay-images.s3.paynet.credit
+ntp1.paynet.credit
+oldwww.paynet.credit
+root.paynet.credit
+de.paynet.credit
+business.paynet.credit
+netmail.paynet.credit
+0-s3--sa--east--1-amazonaws-com-0.cdn.paynet.credit
+broadcast-ip.paynet.credit
+sites.paynet.credit
