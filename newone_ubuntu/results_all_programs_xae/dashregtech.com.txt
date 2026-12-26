@@ -1,0 +1,17 @@
+*.services.dashregtech.com
+cpcontacts.portal.dashregtech.com
+webmail.portal.dashregtech.com
+cpcalendars.portal.dashregtech.com
+*.internal-dr.dashregtech.com
+www.dashregtech.com
+360r.dashregtech.com
+cpanel.portal.dashregtech.com
+*.dashregtech.com
+portal.dashregtech.com
+documentation-360r.dashregtech.com
+webdisk.portal.dashregtech.com
+www.portal.dashregtech.com
+*.services-dr.dashregtech.com
+staging.dashregtech.com
+mail.portal.dashregtech.com
+*.internal.dashregtech.com

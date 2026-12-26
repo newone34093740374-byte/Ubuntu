@@ -1,0 +1,14 @@
+jira-staging.servian.com
+jira.servian.com
+artifactory.servian.com
+helpdesk.servian.com
+psvnvpc0linarti001.servian.com
+source.servian.com
+www.servian.com
+dshibboleth.servian.com
+unavailable.servian.com
+psvnlinssoauth002.servian.com
+dsvnlinjirastaging001.servian.com
+staging.servian.com
+psvnlingitlab003.servian.com
+dshibboleth-idp.servian.com
