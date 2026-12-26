@@ -1,0 +1,3 @@
+mail.cnbbankdirect.com
+originate.cnbbankdirect.com
+originate-admin.cnbbankdirect.com

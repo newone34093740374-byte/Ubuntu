@@ -1,0 +1,6 @@
+onlinebanking.seawest.coop
+www.seawest.coop
+cloudvpsserver.seawest.coop
+test-onlinebanking.seawest.coop
+swaemail.seawest.coop
+autodiscover.seawest.coop

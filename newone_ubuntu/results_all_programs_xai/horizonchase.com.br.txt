@@ -1,2 +1,3 @@
 www.horizonchase.com.br
 *.horizonchase.com.br
+www.horizonchase.com.br

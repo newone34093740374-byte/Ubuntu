@@ -1,0 +1,3 @@
+autodiscover.cpspower.com
+www.cpspower.com
+mail.cpspower.com
