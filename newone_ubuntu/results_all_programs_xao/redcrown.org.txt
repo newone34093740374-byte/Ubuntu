@@ -1,0 +1,12 @@
+mobile.redcrown.org
+ww.redcrown.org
+www.redcrown.org
+mail.redcrown.org
+fonline.redcrown.org
+barracuda.redcrown.org
+cert.redcrown.org
+w.redcrown.org
+www.barracuda.redcrown.org
+autodiscover.redcrown.org
+online.redcrown.org
+www.w.redcrown.org
