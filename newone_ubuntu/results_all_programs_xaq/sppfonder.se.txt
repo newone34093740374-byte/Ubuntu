@@ -1,0 +1,7 @@
+enterpriseregistration.sppfonder.se
+lyncdiscover.sppfonder.se
+hallbarhetsrapport.sppfonder.se
+www.sppfonder.se
+securemail.sppfonder.se
+sip.sppfonder.se
+autodiscover.sppfonder.se

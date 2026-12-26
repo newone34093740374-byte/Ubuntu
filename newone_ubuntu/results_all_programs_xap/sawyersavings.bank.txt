@@ -1,0 +1,7 @@
+dev.sawyersavings.bank
+www.sawyersavings.bank
+online.sawyersavings.bank
+desktop.sawyersavings.bank
+onlinetest.sawyersavings.bank
+enc4.sawyersavings.bank
+enc3.sawyersavings.bank
