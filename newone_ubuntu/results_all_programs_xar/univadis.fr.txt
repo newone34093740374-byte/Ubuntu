@@ -1,0 +1,13 @@
+content-funding.univadis.fr
+o.univadis.fr
+staging.univadis.fr
+preprod.univadis.fr
+mobile.univadis.fr
+help.univadis.fr
+www.univadis.fr
+ssl.o.univadis.fr
+checkup.univadis.fr
+qa.univadis.fr
+devint.univadis.fr
+ckassets.univadis.fr
+preview.univadis.fr

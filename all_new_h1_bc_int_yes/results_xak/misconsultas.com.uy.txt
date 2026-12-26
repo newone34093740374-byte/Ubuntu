@@ -1,0 +1,9 @@
+dr.misconsultas.com.uy
+new.misconsultas.com.uy
+cat.misconsultas.com.uy
+Arbue01.misconsultas.com.uy
+*.misconsultas.com.uy
+dev.misconsultas.com.uy
+sit.misconsultas.com.uy
+prod.misconsultas.com.uy
+www.misconsultas.com.uy
