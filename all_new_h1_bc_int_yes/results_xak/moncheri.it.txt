@@ -1,0 +1,10 @@
+dev-identity-it.moncheri.it
+qa-identity-it.moncheri.it
+gustalattimolancio.moncheri.it
+prod-identity-it.moncheri.it
+www.moncheri.it
+orangefusion-b.moncheri.it
+orangefusion.moncheri.it
+gustalattimo.moncheri.it
+mbox.moncheri.it
+gustalattimo2023.moncheri.it
