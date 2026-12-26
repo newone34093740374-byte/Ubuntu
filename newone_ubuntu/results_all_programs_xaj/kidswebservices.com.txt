@@ -22,3 +22,15 @@ sso.niantic.kidswebservices.com
 branding.kidswebservices.com
 verification.kidswebservices.com
 parents.innersloth.kidswebservices.com
+analytics.kidswebservices.com
+parents.v1staging.kidswebservices.com
+parents.innersloth.kidswebservices.com
+consent.kidswebservices.com
+epic-devportal.kidswebservices.com
+branding.kidswebservices.com
+api.kidswebservices.com
+sso.niantic.kidswebservices.com
+dev.kidswebservices.com
+verification.kidswebservices.com
+verification.staging.kidswebservices.com
+www.kidswebservices.com

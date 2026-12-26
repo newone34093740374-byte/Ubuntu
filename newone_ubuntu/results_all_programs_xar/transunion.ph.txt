@@ -4,3 +4,9 @@ cmsstage.transunion.ph
 uatapps.transunion.ph
 apps.transunion.ph
 www.transunion.ph
+apps.transunion.ph
+www.transunion.ph
+cmsstage.transunion.ph
+portal.transunion.ph
+newsroom.transunion.ph
+uatapps.transunion.ph
