@@ -1,0 +1,3 @@
+www.jira.pm
+www.old.jira.pm
+old.jira.pm
