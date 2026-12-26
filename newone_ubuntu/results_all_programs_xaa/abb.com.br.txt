@@ -1,0 +1,14 @@
+csg.abb.com.br
+brsmtpout.abb.com.br
+dns.abb.com.br
+esx.abb.com.br
+psh.abb.com.br
+loja.abb.com.br
+dns1.abb.com.br
+www.abb.com.br
+origin-qjfhcz2cha-psa.abb.com.br
+ftp.abb.com.br
+brsmtp.abb.com.br
+sql1.abb.com.br
+sql.abb.com.br
+psa.abb.com.br
