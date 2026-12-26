@@ -1,0 +1,13 @@
+preview.sirencatalog.starbucksreserve.com
+cert.sirencatalog.starbucksreserve.com
+qa1.starbucksreserve.com
+sirencatalog.starbucksreserve.com
+ar-reserve.starbucksreserve.com
+ar-milan.starbucksreserve.com
+www.starbucksreserve.com
+preview.starbucksreserve.com
+order.starbucksreserve.com
+cert.starbucksreserve.com
+qa1.sirencatalog.starbucksreserve.com
+dev1.starbucksreserve.com
+dev1.sirencatalog.starbucksreserve.com
