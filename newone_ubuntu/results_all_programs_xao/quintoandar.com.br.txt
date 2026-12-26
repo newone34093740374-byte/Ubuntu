@@ -1,0 +1,6 @@
+conteudos.quintoandar.com.br
+tracking.quintoandar.com.br
+www.quintoandar.com.br
+cozy-assets.quintoandar.com.br
+telemetry-web.shared.quintoandar.com.br
+xp-spec.quintoandar.com.br

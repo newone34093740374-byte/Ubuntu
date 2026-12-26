@@ -1,0 +1,8 @@
+auth.blablacar.pt
+www.blablacar.pt
+booking.blablacar.pt
+edge.blablacar.pt
+m.blablacar.pt
+booking-demo.blablacar.pt
+blog.blablacar.pt
+cmkt.blablacar.pt
