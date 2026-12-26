@@ -1,0 +1,2 @@
+mail.euroconverts.com
+mta-sts.mail.euroconverts.com
