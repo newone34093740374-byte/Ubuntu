@@ -1,0 +1,8 @@
+enterpriseenrollment.benninghoven.com
+sip.benninghoven.com
+news.benninghoven.com
+lyncdiscover.benninghoven.com
+vpn-asa.benninghoven.com
+www.benninghoven.com
+mail.benninghoven.com
+enterpriseregistration.benninghoven.com
