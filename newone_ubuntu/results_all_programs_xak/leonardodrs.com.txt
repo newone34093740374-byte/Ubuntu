@@ -1,0 +1,8 @@
+sbc-east.leonardodrs.com
+dev.leonardodrs.com
+sbc-west.leonardodrs.com
+cdn.leonardodrs.com
+www.leonardodrs.com
+careers.leonardodrs.com
+investors.leonardodrs.com
+news.leonardodrs.com

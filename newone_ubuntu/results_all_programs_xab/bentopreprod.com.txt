@@ -1,0 +1,10 @@
+pos-diner-app-nonprod-radware.bentopreprod.com
+www.checkoutv2-nonprod-nextgen-radware.bentopreprod.com
+website-engine-nonprod-nextgen-radware.bentopreprod.com
+www.reservations-app-nonprod-nextgen-radware.bentopreprod.com
+bentobox-frontend-nonprod-radware.bentopreprod.com
+www.feedback-app-nonprod-nextgen-radware.bentopreprod.com
+reservations-app-nonprod-nextgen-radware.bentopreprod.com
+www.bentobox-frontend-nonprod-radware.bentopreprod.com
+checkoutv2-nonprod-nextgen-radware.bentopreprod.com
+feedback-app-nonprod-nextgen-radware.bentopreprod.com
