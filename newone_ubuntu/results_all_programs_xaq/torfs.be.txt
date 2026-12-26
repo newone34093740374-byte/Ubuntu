@@ -1,0 +1,17 @@
+autodiscover.torfs.be
+ftp.torfs.be
+b2b.torfs.be
+vpn.torfs.be
+www.blog.torfs.be
+mail.torfs.be
+jobstudenten.torfs.be
+feeds.torfs.be
+api.torfs.be
+www.torfs.be
+prm.torfs.be
+winkels.torfs.be
+www.samenfit.torfs.be
+sip.torfs.be
+webmail.torfs.be
+blog.torfs.be
+wedstrijd.torfs.be
