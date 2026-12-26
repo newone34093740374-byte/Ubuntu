@@ -1,0 +1,11 @@
+sharefile.bordgais.ie
+uat-payment.bordgais.ie
+uat-my.bordgais.ie
+uat-service.bordgais.ie
+www2.bordgais.ie
+www.bordgais.ie
+uat-mobile.bordgais.ie
+digital.bordgais.ie
+autodiscover.bordgais.ie
+payment.bordgais.ie
+sip.bordgais.ie
