@@ -1,0 +1,10 @@
+teamcity.barracudafx.com
+sonarqube.barracudafx.com
+devops.barracudafx.com
+kb-staging.barracudafx.com
+support.barracudafx.com
+cs.barracudafx.com
+www.barracudafx.com
+support-staging.barracudafx.com
+kb.barracudafx.com
+gitlab.barracudafx.com
