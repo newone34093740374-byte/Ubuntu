@@ -4,3 +4,6 @@ plugin.doccleservices.eu
 matomo.doccleservices.eu
 plugin.doccleservices.eu
 vpn.doccleservices.eu
+plugin.doccleservices.eu
+vpn.doccleservices.eu
+matomo.doccleservices.eu
