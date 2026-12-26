@@ -1,0 +1,12 @@
+autodiscover.dese.com
+sp.dese.com
+exchange.dese.com
+svpn.dese.com
+www.aag.dese.com
+careers.dese.com
+aag.dese.com
+mail.dese.com
+apps.aag.dese.com
+sp.aag.dese.com
+www.dese.com
+proxy.dese.com
