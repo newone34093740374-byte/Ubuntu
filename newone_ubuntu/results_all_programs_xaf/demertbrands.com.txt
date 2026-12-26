@@ -1,0 +1,8 @@
+server.demertbrands.com
+www.test.demertbrands.com
+www.demertbrands.com
+ns2.demertbrands.com
+220-server.demertbrands.com
+www.nymbrands.demertbrands.com
+nymbrands.demertbrands.com
+test.demertbrands.com
