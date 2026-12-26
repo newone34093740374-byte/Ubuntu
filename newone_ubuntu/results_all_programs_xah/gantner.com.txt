@@ -1,0 +1,13 @@
+confluence.gantner.com
+doc.gantner.com
+ts.gantner.com
+bitbucket.gantner.com
+support.gantner.com
+autodiscover.gantner.com
+helpdesk.gantner.com
+mail.gantner.com
+host.gantner.com
+www.gantner.com
+ex99.gantner.com
+help.gantner.com
+status.gantner.com

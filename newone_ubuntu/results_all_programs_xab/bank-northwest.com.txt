@@ -1,0 +1,11 @@
+fb.bank-northwest.com
+openabankaccount.bank-northwest.com
+online.bank-northwest.com
+gallery.bank-northwest.com
+*.bank-northwest.com
+adfs.bank-northwest.com
+autodiscover.bank-northwest.com
+token.bank-northwest.com
+www.bank-northwest.com
+openabankaccount-admin.bank-northwest.com
+myloan.bank-northwest.com
