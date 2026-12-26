@@ -1,0 +1,4 @@
+account.researcherid.com
+dl.researcherid.com
+www.researcherid.com
+labs.researcherid.com

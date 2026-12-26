@@ -1,0 +1,7 @@
+ci.checkout-lane.com
+uat.checkout-lane.com
+www.ci.checkout-lane.com
+www.uat.checkout-lane.com
+www.checkout-lane.com
+apigee.www.checkout-lane.com
+sit.checkout-lane.com

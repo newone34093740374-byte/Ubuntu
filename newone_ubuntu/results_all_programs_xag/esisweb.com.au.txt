@@ -1,0 +1,7 @@
+api.uat.esisweb.com.au
+web.esisweb.com.au
+app.esisweb.com.au
+b2b.uat.esisweb.com.au
+api.esisweb.com.au
+b2b.esisweb.com.au
+app.uat.esisweb.com.au
