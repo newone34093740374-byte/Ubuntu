@@ -1,0 +1,16 @@
+cert.friendsandfamilycu.com
+fonline.friendsandfamilycu.com
+online.friendsandfamilycu.com
+cpcalendars.friendsandfamilycu.com
+start.friendsandfamilycu.com
+mta-sts.remote.friendsandfamilycu.com
+webdisk.friendsandfamilycu.com
+www.friendsandfamilycu.com
+remote.friendsandfamilycu.com
+atwww.friendsandfamilycu.com
+mail.friendsandfamilycu.com
+cpcontacts.friendsandfamilycu.com
+cpanel.friendsandfamilycu.com
+visitwww.friendsandfamilycu.com
+developmentwww.friendsandfamilycu.com
+webmail.friendsandfamilycu.com
