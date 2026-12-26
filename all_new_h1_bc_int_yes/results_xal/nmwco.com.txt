@@ -1,0 +1,10 @@
+autodiscover.nmwco.com
+dropbox.nmwco.com
+mercury.nmwco.com
+mail.nmwco.com
+prtg.nmwco.com
+email.nmwco.com
+ftp.nmwco.com
+helpdesk.nmwco.com
+www.nmwco.com
+forms.nmwco.com
