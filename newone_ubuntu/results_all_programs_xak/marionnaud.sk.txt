@@ -1,0 +1,8 @@
+mta-sts.marionnaud.sk
+www.marionnaud.sk
+app.marionnaud.sk
+enterpriseenrollment.marionnaud.sk
+prod-cc.marionnaud.sk
+paygtw.marionnaud.sk
+ecom-data.marionnaud.sk
+campaign.marionnaud.sk

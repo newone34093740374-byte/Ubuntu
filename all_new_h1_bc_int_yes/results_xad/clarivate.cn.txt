@@ -1,0 +1,11 @@
+*.proquest.clarivate.cn
+proquest.clarivate.cn
+hc.webofscience.clarivate.cn
+exports.webofscience.clarivate.cn
+*.webofscience.clarivate.cn
+i-hc.webofscience.clarivate.cn
+webofscience.clarivate.cn
+www.clarivate.cn
+access.dev-stable.clarivate.cn
+a-hc.webofscience.clarivate.cn
+r-hc.webofscience.clarivate.cn
