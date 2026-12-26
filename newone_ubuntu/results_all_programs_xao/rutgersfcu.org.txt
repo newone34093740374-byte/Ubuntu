@@ -1,0 +1,10 @@
+virttest.rutgersfcu.org
+www.virttest.rutgersfcu.org
+www.virtuoso.rutgersfcu.org
+virtuoso.rutgersfcu.org
+www.rutgersfcu.org
+www.cert.rutgersfcu.org
+mortgages.rutgersfcu.org
+www.online.rutgersfcu.org
+online.rutgersfcu.org
+cert.rutgersfcu.org
