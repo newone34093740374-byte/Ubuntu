@@ -1,0 +1,6 @@
+auth.intellimize.com
+www.intellimize.com
+sales.intellimize.com
+app.intellimize.com
+help.intellimize.com
+go.intellimize.com
