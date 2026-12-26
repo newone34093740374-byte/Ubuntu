@@ -1,0 +1,15 @@
+storefront.raqnhub.cn
+api.raqnhub.cn
+dev-ciam.raqnhub.cn
+test-ciam.raqnhub.cn
+uat-backoffice.raqnhub.cn
+dev-api.raqnhub.cn
+www.dev-ciam.raqnhub.cn
+apigw.raqnhub.cn
+dev-backoffice.raqnhub.cn
+dev-storefront.raqnhub.cn
+uat-storefront.raqnhub.cn
+test-apigw.raqnhub.cn
+uat-api.raqnhub.cn
+www.raqnhub.cn
+backoffice.raqnhub.cn
