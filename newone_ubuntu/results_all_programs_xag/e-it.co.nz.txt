@@ -1,0 +1,7 @@
+wiki.aws.e-it.co.nz
+wiki-3-pub.aws.e-it.co.nz
+merlin-ilo.e-it.co.nz
+smtp.sms-dev.e-it.co.nz
+sms.e-it.co.nz
+smtp.sms.e-it.co.nz
+sms-dev.e-it.co.nz

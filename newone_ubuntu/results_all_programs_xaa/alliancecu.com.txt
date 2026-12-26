@@ -1,0 +1,10 @@
+www2.alliancecu.com
+refi.alliancecu.com
+vpn.alliancecu.com
+onlineaccounts.alliancecu.com
+owa.alliancecu.com
+onlineaccounts-admin.alliancecu.com
+www.alliancecu.com
+vpn2.alliancecu.com
+autodiscover.alliancecu.com
+mail.alliancecu.com
