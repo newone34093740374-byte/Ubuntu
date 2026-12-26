@@ -6,3 +6,7 @@ newdepositapplications.nbcoxsackie.com
 www.nbcoxsackie.com
 mailsafe.nbcoxsackie.com
 customerapplications-admin.nbcoxsackie.com
+newdepositapplications.nbcoxsackie.com
+mailsafe.nbcoxsackie.com
+www.nbcoxsackie.com
+customerapplications-admin.nbcoxsackie.com

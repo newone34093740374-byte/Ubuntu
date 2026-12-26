@@ -24,3 +24,16 @@ cdn.tradepmr.com
 synergy.tradepmr.com
 build.tradepmr.com
 fusion-demo.tradepmr.com
+forms.tradepmr.com
+getthere.tradepmr.com
+uatcdn.tradepmr.com
+fusion.tradepmr.com
+insight.tradepmr.com
+build.tradepmr.com
+synergy.tradepmr.com
+www.tradepmr.com
+cdn.tradepmr.com
+careers.tradepmr.com
+fusion-demo.tradepmr.com
+switch.tradepmr.com
+api.tradepmr.com
