@@ -1,0 +1,6 @@
+sbc01.safran-dsi.com
+*.safran-dsi.com
+sma.safran-dsi.com
+www.safran-dsi.com
+sbc02.safran-dsi.com
+careers.safran-dsi.com

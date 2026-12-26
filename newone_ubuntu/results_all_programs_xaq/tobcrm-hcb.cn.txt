@@ -1,0 +1,13 @@
+m.tobcrm-hcb.cn
+api.tobcrm-hcb.cn
+static.tobcrm-hcb.cn
+backoffice.tobcrm-hcb.cn
+crmapi.tobcrm-hcb.cn
+www.static.tobcrm-hcb.cn
+crmapi-uat.tobcrm-hcb.cn
+www.tobcrm-hcb.cn
+api-back-test.tobcrm-hcb.cn
+api-back.tobcrm-hcb.cn
+wechat-static.tobcrm-hcb.cn
+wechat-static-uat.tobcrm-hcb.cn
+api-test.tobcrm-hcb.cn
