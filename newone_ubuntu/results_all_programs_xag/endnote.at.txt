@@ -2,3 +2,5 @@ www.endnote.at
 hostmaster.endnote.at
 hostmaster.endnote.at
 www.endnote.at
+www.endnote.at
+hostmaster.endnote.at

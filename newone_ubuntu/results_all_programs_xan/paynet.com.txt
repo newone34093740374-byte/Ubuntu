@@ -10,3 +10,9 @@ lp.paynet.com
 go.paynet.com
 visit.paynet.com
 uat.paynet.com
+visit.paynet.com
+uat.paynet.com
+lp.paynet.com
+www.paynet.com
+blog.paynet.com
+go.paynet.com

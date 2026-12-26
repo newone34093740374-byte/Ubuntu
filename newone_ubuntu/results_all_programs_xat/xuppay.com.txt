@@ -2,3 +2,7 @@ developer.xuppay.com
 vpn.xuppay.com
 staging3.developer.xuppay.com
 www.xuppay.com
+vpn.xuppay.com
+developer.xuppay.com
+www.xuppay.com
+staging3.developer.xuppay.com
