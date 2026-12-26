@@ -1,0 +1,4 @@
+static.sensorfact.nl
+dev.sensorfact.nl
+app.sensorfact.nl
+sdn.sensorfact.nl

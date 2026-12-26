@@ -12,3 +12,10 @@ www.kellanova.com
 dealer.kellanova.com
 stage65.kellanova.com
 stage.atom.kellanova.com
+mejoresdias.kellanova.com
+jobs.kellanova.com
+stage.atom.kellanova.com
+atom.kellanova.com
+stage65.kellanova.com
+dealer.kellanova.com
+www.kellanova.com
