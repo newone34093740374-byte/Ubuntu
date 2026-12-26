@@ -1,0 +1,9 @@
+view.info.smartchargerewards.com
+image.info.smartchargerewards.com
+cloud.info.smartchargerewards.com
+click.info.smartchargerewards.com
+dogfoodrewards.smartchargerewards.com
+login.smartchargerewards.com
+login.staging.smartchargerewards.com
+mta.info.smartchargerewards.com
+login.scr-qa.smartchargerewards.com

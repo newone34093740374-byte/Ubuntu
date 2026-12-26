@@ -1,0 +1,16 @@
+petstest.royalcanin.com.cn
+live.royalcanin.com.cn
+sptproduct.royalcanin.com.cn
+sr-test.royalcanin.com.cn
+vetportal.royalcanin.com.cn
+www.royalcanin.com.cn
+zsgj.royalcanin.com.cn
+takedogtovet.royalcanin.com.cn
+tpm.royalcanin.com.cn
+shop.royalcanin.com.cn
+visitor.royalcanin.com.cn
+gateway-prd.royalcanin.com.cn
+evet-api.royalcanin.com.cn
+order.royalcanin.com.cn
+portal-sr.royalcanin.com.cn
+crmsa.royalcanin.com.cn

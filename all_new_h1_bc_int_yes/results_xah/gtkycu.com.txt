@@ -1,0 +1,4 @@
+cert.gtkycu.com
+online.gtkycu.com
+www.gtkycu.com
+go.gtkycu.com

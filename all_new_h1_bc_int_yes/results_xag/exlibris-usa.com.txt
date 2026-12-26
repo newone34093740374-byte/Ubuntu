@@ -1,0 +1,15 @@
+mailgate.exlibris-usa.com
+dns1.exlibris-usa.com
+tech-admin.exlibris-usa.com
+training02.exlibris-usa.com
+ftp3.exlibris-usa.com
+webmail.exlibris-usa.com
+webtop.exlibris-usa.com
+support.exlibris-usa.com
+mailserv2.exlibris-usa.com
+ftp.exlibris-usa.com
+www.exlibris-usa.com
+mailserv.exlibris-usa.com
+cust01-naw.exlibris-usa.com
+helpdesk.exlibris-usa.com
+listserv.exlibris-usa.com
