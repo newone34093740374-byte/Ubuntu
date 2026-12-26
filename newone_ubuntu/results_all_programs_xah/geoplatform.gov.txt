@@ -1,0 +1,17 @@
+sp.geoplatform.gov
+imageryuploader.geoplatform.gov
+idp.geoplatform.gov
+stg-wiki.geoplatform.gov
+accounts.geoplatform.gov
+www.geoplatform.gov
+stg-viewer.geoplatform.gov
+hazards.geoplatform.gov
+stg-maps.geoplatform.gov
+stg.geoplatform.gov
+disasters.geoplatform.gov
+wiki.geoplatform.gov
+resources.geoplatform.gov
+stg-idp.geoplatform.gov
+atlas-stg.geoplatform.gov
+beta.geoplatform.gov
+aim.geoplatform.gov
