@@ -1,0 +1,10 @@
+app.parr-global.com
+admin.parr-global.com
+events.parr-global.com
+info.parr-global.com
+staging.parr-global.com
+try.parr-global.com
+aslive-www.parr-global.com
+notifications.parr-global.com
+aslive-info.parr-global.com
+www.parr-global.com

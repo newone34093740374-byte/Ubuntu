@@ -1,0 +1,8 @@
+www.mymtnlite.com.gh
+*.mymtnlite.com.gh
+*.dev.mymtnlite.com.gh
+dev.mymtnlite.com.gh
+*.beta.mymtnlite.com.gh
+assets.mymtnlite.com.gh
+staging.mymtnlite.com.gh
+*.staging.mymtnlite.com.gh

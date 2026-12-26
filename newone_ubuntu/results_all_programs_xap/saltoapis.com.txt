@@ -1,0 +1,3 @@
+dev.wallethub.saltoapis.com
+dev.subscription.saltoapis.com
+dev.eval.flag.saltoapis.com

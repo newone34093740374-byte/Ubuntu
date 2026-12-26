@@ -1,0 +1,15 @@
+admins.splittypay.com
+coll.splittypay.com
+sellers.dev.splittypay.com
+sellers.coll.splittypay.com
+store-plugin-api-auth.splittypay.com
+sellers.splittypay.com
+www.splittypay.com
+admins.dev.splittypay.com
+buyers.dev.splittypay.com
+buyers.splittypay.com
+buyers.coll.splittypay.com
+store-plugin-api-auth.coll.splittypay.com
+admins-api.coll.splittypay.com
+dev.splittypay.com
+kyc.splittypay.com

@@ -1,0 +1,3 @@
+www.bemycu.org
+originate-admin.bemycu.org
+originate.bemycu.org

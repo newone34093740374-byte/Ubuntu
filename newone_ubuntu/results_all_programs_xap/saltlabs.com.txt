@@ -1,0 +1,5 @@
+app.staging.saltlabs.com
+app.saltlabs.com
+www.saltlabs.com
+help.saltlabs.com
+status.saltlabs.com

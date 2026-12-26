@@ -1,0 +1,12 @@
+mail.getprovide.com
+angler.production.production.aws.getprovide.com
+platform.production.production.aws.getprovide.com
+1password.scim.corp.aws.getprovide.com
+angler.getprovide.com
+dispatch.production.production.aws.getprovide.com
+platform.production.cdn.production.aws.getprovide.com
+mustard.getprovide.com
+www.getprovide.com
+1password-scim.getprovide.com
+maintenance.getprovide.com
+landing.getprovide.com

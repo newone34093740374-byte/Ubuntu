@@ -1,0 +1,8 @@
+giveasmile.belvitasnacks.com
+*.belvitasnacks.com
+clicks.belvitasnacks.com
+tagging-preview.belvitasnacks.com
+www.belvitasnacks.com
+*.giveasmile.belvitasnacks.com
+geo.belvitasnacks.com
+tagging.belvitasnacks.com

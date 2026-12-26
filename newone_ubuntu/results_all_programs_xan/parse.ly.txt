@@ -1,0 +1,6 @@
+gs.parse.ly
+docs.parse.ly
+blog.parse.ly
+static.parse.ly
+www.parse.ly
+alpha.parse.ly

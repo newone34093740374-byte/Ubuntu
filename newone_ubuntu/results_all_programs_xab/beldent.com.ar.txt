@@ -1,0 +1,3 @@
+www.beldent.com.ar
+qr.beldent.com.ar
+*.qr.beldent.com.ar

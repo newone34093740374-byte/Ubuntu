@@ -1,0 +1,10 @@
+socket.getsling.com
+blog.getsling.com
+go.getsling.com
+test-socket.getsling.com
+app.getsling.com
+support.getsling.com
+api.getsling.com
+analytics.getsling.com
+login.getsling.com
+www.getsling.com

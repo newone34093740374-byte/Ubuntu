@@ -1,0 +1,2 @@
+www.beigene.fr
+staging.beigene.fr

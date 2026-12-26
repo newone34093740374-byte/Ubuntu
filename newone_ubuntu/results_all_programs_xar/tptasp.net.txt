@@ -1,0 +1,15 @@
+gun5004prod.tptasp.net
+nae5012prod.tptasp.net
+webmail.tptasp.net
+www.tptasp.net
+stunnel.tptasp.net
+mail.tptasp.net
+pet5005master.tptasp.net
+pet5005test.tptasp.net
+gun5004test.tptasp.net
+nae5012test.tptasp.net
+dfa5016test.tptasp.net
+ftp.tptasp.net
+hosting.tptasp.net
+dfa5016prod.tptasp.net
+pet5005prod.tptasp.net
