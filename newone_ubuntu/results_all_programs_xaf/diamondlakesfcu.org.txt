@@ -1,0 +1,14 @@
+host35.diamondlakesfcu.org
+host39.diamondlakesfcu.org
+host36.diamondlakesfcu.org
+remote.diamondlakesfcu.org
+www.mail.diamondlakesfcu.org
+autodiscover.diamondlakesfcu.org
+diamondlink.diamondlakesfcu.org
+cert.diamondlakesfcu.org
+mail.diamondlakesfcu.org
+www.diamondlakesfcu.org
+www.cert.diamondlakesfcu.org
+homebank.diamondlakesfcu.org
+online.diamondlakesfcu.org
+www.online.diamondlakesfcu.org
