@@ -1,0 +1,3 @@
+mail.meritsoft.com
+help.meritsoft.com
+webmail.meritsoft.com

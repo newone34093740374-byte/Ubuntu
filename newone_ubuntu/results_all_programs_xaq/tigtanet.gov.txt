@@ -1,0 +1,10 @@
+svm113.tigtanet.gov
+svm112.tigtanet.gov
+atsc-asa5525x.tigtanet.gov
+svm114.tigtanet.gov
+svm111.tigtanet.gov
+svm113.tigtanet.gov
+svm112.tigtanet.gov
+atsc-asa5525x.tigtanet.gov
+svm114.tigtanet.gov
+svm111.tigtanet.gov
