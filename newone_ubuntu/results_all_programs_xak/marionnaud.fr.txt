@@ -1,0 +1,14 @@
+paygtw.marionnaud.fr
+hipaygtw.marionnaud.fr
+forms.marionnaud.fr
+app.marionnaud.fr
+mobconnect.marionnaud.fr
+bcm.marionnaud.fr
+jeux-concours.marionnaud.fr
+webmail.marionnaud.fr
+newsletter.marionnaud.fr
+www.marionnaud.fr
+pro.marionnaud.fr
+service-newsletter.marionnaud.fr
+recrutement.marionnaud.fr
+info.marionnaud.fr
