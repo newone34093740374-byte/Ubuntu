@@ -10,3 +10,12 @@ autodiscover.cbre.gr
 www.cbre.gr
 lyncdiscover.cbre.gr
 mail.cbre.gr
+mail.cbre.gr
+www.srv01.cbre.gr
+autodiscover.cbre.gr
+srv01.cbre.gr
+lyncdiscover.cbre.gr
+ftp.cbre.gr
+www.cbre.gr
+sip.cbre.gr
+uat-www.cbre.gr
