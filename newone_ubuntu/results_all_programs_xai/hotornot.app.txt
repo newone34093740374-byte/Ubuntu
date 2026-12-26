@@ -1,2 +1,4 @@
 com.hotornot.app
 localhost.hotornot.app
+localhost.hotornot.app
+com.hotornot.app

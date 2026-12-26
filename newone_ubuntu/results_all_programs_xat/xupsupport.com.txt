@@ -1,0 +1,14 @@
+dev.xupsupport.com
+key-elavon-prod.xupsupport.com
+ssb-uat.xupsupport.com
+key-elavon.xupsupport.com
+southstatebank.xupsupport.com
+key.xupsupport.com
+elavon-dev.xupsupport.com
+eastwestbank-uat.xupsupport.com
+isv-sandbox.xupsupport.com
+key-stage.xupsupport.com
+tevora.xupsupport.com
+sand.xupsupport.com
+eastwestbank.xupsupport.com
+miramar.xupsupport.com

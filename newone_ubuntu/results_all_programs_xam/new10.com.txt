@@ -1,0 +1,8 @@
+loan-transaction-service.prd.new10.com
+api.new10.com
+new10.mambu-proxy.new10.com
+bc01.new10.com
+graphql.prd.new10.com
+www.new10.com
+payment-service.prd.new10.com
+api.prd.new10.com
