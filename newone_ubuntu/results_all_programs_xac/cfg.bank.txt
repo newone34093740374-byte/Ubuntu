@@ -1,0 +1,3 @@
+originate.cfg.bank
+originate-admin.cfg.bank
+www.cfg.bank

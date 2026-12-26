@@ -1,0 +1,8 @@
+exc2016.cfirstguam.com
+mercmail.cfirstguam.com
+cert.cfirstguam.com
+autodiscover.cfirstguam.com
+collectionsvr.cfirstguam.com
+snwl.cfirstguam.com
+online.cfirstguam.com
+www.cfirstguam.com
