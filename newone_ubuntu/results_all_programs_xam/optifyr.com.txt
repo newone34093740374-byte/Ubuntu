@@ -1,0 +1,12 @@
+dev.optifyr.com
+autopilot.optifyr.com
+autopilot-stage.optifyr.com
+admin.optifyr.com
+autopilot-dev.optifyr.com
+stage.optifyr.com
+picsart-dev-android.optifyr.com
+picsart-android.optifyr.com
+draw-dev.optifyr.com
+draw.optifyr.com
+durable-test.optifyr.com
+picsart-apple.optifyr.com

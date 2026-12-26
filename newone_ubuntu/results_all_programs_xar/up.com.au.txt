@@ -1,0 +1,7 @@
+link.up.com.au
+www.up.com.au
+earlyaccess.up.com.au
+api.up.com.au
+developer.up.com.au
+deakin.up.com.au
+app.up.com.au
