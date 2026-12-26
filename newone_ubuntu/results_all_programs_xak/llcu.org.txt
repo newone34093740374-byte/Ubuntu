@@ -14,3 +14,11 @@ webmail.llcu.org
 new.llcu.org
 los.llcu.org
 holidayloan.llcu.org
+www.llcu.org
+los.llcu.org
+online.llcu.org
+webmail.llcu.org
+new.llcu.org
+holidayloan.llcu.org
+cert.llcu.org
+mail.llcu.org

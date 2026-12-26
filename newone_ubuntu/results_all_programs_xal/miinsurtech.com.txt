@@ -20,3 +20,12 @@ api.miinsurtech.com
 dev-auto.miinsurtech.com
 auto.miinsurtech.com
 ins.admin.miinsurtech.com
+ins.admin.miinsurtech.com
+staging-auto.miinsurtech.com
+preview.api.miinsurtech.com
+api.staging.miinsurtech.com
+api.miinsurtech.com
+www.miinsurtech.com
+pay.miinsurtech.com
+dev-auto.miinsurtech.com
+auto.miinsurtech.com
