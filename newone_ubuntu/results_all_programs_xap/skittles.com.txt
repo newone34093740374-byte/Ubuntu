@@ -1,0 +1,16 @@
+remix.skittles.com
+secure.skittles.com
+migrate.skittles.com
+mixtherainbow.skittles.com
+stage.sorry.skittles.com
+qa.skittles.com
+origin.stage.sorry.skittles.com
+movie.skittles.com
+stage.pride.skittles.com
+summer.skittles.com
+dev.skittles.com
+rockpaperskittles.skittles.com
+test.skittles.com
+live.skittles.com
+origin.sorry.skittles.com
+sorry.skittles.com

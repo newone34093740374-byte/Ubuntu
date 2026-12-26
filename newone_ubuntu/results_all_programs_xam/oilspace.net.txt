@@ -1,0 +1,17 @@
+uk1asa-standby.oilspace.net
+us1my.oilspace.net
+chemoil-ist.oilspace.net
+uk1.oilspace.net
+uk1nms2.oilspace.net
+us1-level3-gw.oilspace.net
+us1nms1.oilspace.net
+plattscn.oilspace.net
+uk1gw2.oilspace.net
+us1pdu2.oilspace.net
+ns2.oilspace.net
+us1gw0.oilspace.net
+uk1gw1.oilspace.net
+us1fw0.oilspace.net
+uk1asa.oilspace.net
+us1pdu1.oilspace.net
+uk1srx.oilspace.net

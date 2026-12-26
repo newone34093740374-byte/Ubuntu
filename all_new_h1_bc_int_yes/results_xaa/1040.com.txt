@@ -1,0 +1,13 @@
+eom.1040.com
+broadcast.1040.com
+test.1040.com
+rcp.1040.com
+fileonline.1040.com
+smtp.1040.com
+ws.1040.com
+www.1040.com
+help.1040.com
+rde.1040.com
+extension.1040.com
+email.1040.com
+file.1040.com
