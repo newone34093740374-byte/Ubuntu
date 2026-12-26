@@ -6,3 +6,11 @@ news.cbre.pt
 www.cbre.pt
 uat-www.cbre.pt
 noticias.cbre.pt
+news.cbre.pt
+escritorios.cbre.pt
+www.cbre.pt
+noticias.cbre.pt
+uat.escritorios.cbre.pt
+www.imoveis.cbre.pt
+uat.imoveis.cbre.pt
+uat-www.cbre.pt

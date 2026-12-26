@@ -3,3 +3,6 @@ static.cbrepropiedades.com.ar
 sg.cbrepropiedades.com.ar
 www.sg.cbrepropiedades.com.ar
 www.cbrepropiedades.com.ar
+www.cbrepropiedades.com.ar
+sg.cbrepropiedades.com.ar
+mail.cbrepropiedades.com.ar

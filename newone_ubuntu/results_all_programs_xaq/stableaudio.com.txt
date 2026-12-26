@@ -1,2 +1,4 @@
 api.stableaudio.com
 www.stableaudio.com
+www.stableaudio.com
+api.stableaudio.com
