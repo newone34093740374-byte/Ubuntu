@@ -1,0 +1,8 @@
+qa-train.ipac.gov
+www.ipac.gov
+qa-future.ipac.gov
+qa.ipac.gov
+qa-train.ipac.gov
+www.ipac.gov
+qa-future.ipac.gov
+qa.ipac.gov
