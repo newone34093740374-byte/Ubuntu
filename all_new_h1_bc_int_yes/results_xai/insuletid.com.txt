@@ -1,0 +1,5 @@
+dev.insuletid.com
+okta.insuletid.com
+datainsdv.insuletid.com
+oktastage.insuletid.com
+stage.insuletid.com

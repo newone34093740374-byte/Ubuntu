@@ -1,0 +1,13 @@
+campaign.marionnaud.cz
+casopis.marionnaud.cz
+enterpriseenrollment.marionnaud.cz
+www.eshop.marionnaud.cz
+eshop.marionnaud.cz
+app.marionnaud.cz
+mta-sts.marionnaud.cz
+paygtw.marionnaud.cz
+ecom-data.marionnaud.cz
+prod-cc.marionnaud.cz
+job.marionnaud.cz
+admin.marionnaud.cz
+www.marionnaud.cz

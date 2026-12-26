@@ -1,0 +1,14 @@
+loadauth.gslbextcert.mtb.com
+cert2m.gslb.mtb.com
+onlinebanking.mtb.com
+bank.mtb.com
+certonlinebanking.gslb.mtb.com
+resources.mtb.com
+www3.mtb.com
+applynow.mtb.com
+onlinebanking.gslbext.mtb.com
+campaigns.mtb.com
+ns1.mtb.com
+certonlinebanking.mtb.com
+newsroom.mtb.com
+asset.mtb.com

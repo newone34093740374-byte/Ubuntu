@@ -1,0 +1,12 @@
+*.skagenfunds.co.uk
+portal.skagenfunds.co.uk
+enterpriseregistration.skagenfunds.co.uk
+observe-t.skagenfunds.co.uk
+lyncdiscover.skagenfunds.co.uk
+im.skagenfunds.co.uk
+t-www.skagenfunds.co.uk
+www.skagenfunds.co.uk
+email.skagenfunds.co.uk
+securemail.skagenfunds.co.uk
+sip.skagenfunds.co.uk
+observe.skagenfunds.co.uk

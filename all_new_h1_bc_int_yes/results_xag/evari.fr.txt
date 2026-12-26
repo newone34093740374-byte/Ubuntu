@@ -1,0 +1,9 @@
+danieapp.evari.fr
+11221114.evari.fr
+grafana.evari.fr
+www.c2s-appliance.evari.fr
+fb-eu1.evari.fr
+grafana.grafana.evari.fr
+www.evari.fr
+c2s-appliance.evari.fr
+jenkins.evari.fr
