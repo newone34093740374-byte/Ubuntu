@@ -1,0 +1,4 @@
+autodiscover.resmed.es
+mail.resmed.es
+www.resmed.es
+eudev-www.resmed.es

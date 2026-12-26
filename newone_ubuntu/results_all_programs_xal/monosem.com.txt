@@ -1,0 +1,12 @@
+lyncdiscover.monosem.com
+www.monosem.com
+admin.monosem.com
+meet.monosem.com
+mail.monosem.com
+ua.monosem.com
+ru.monosem.com
+service.monosem.com
+sip.monosem.com
+valoterra.monosem.com
+preprod-service.monosem.com
+easyadjust.monosem.com
