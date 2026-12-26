@@ -1,0 +1,15 @@
+bulk-downloads.regulations.gov
+mail.regulations.gov
+origin-beta-staging.regulations.gov
+test-api.regulations.gov
+beta-staging.regulations.gov
+outage.regulations.gov
+downloads.regulations.gov
+api-staging.regulations.gov
+test.regulations.gov
+outage-dr.regulations.gov
+api.regulations.gov
+resources.regulations.gov
+beta.regulations.gov
+www.regulations.gov
+staging.regulations.gov
