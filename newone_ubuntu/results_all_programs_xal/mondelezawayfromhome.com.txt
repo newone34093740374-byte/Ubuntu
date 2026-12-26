@@ -1,0 +1,2 @@
+tagging.mondelezawayfromhome.com
+*.mondelezawayfromhome.com
