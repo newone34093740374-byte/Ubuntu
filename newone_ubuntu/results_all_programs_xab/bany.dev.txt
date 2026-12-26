@@ -1,0 +1,14 @@
+develop-api.bany.dev
+develop-beeline.bany.dev
+chatterbot.bany.dev
+develop-app.bany.dev
+y-rename-client-to-device-d72.bany.dev
+wellness.bany.dev
+payee-cleanse-dev.bany.dev
+support.bany.dev
+staging-app.bany.dev
+payee-cleanse-dev-1.bany.dev
+staging-api.bany.dev
+staging-beeline.bany.dev
+ip.bany.dev
+staging-mobile-help.bany.dev
