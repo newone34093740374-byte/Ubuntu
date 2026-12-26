@@ -1,2 +1,3 @@
 www.elasticon.com
 app.elasticon.com
+www.elasticon.com

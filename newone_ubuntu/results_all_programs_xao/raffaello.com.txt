@@ -1,0 +1,16 @@
+prod-identity-fr.raffaello.com
+qa-identity-it.raffaello.com
+quality.staging.raffaello.com
+dev-identity-fr.raffaello.com
+qr.raffaello.com
+cms.prod.raffaello.com
+dev-identity-it.raffaello.com
+playground.staging.raffaello.com
+live.prod.raffaello.com
+qa-identity-fr.raffaello.com
+www.raffaello.com
+cms.staging.raffaello.com
+prod-identity-it.raffaello.com
+quality.prod.raffaello.com
+live.staging.raffaello.com
+playground.prod.raffaello.com

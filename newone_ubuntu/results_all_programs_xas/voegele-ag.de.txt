@@ -1,0 +1,6 @@
+gateway.voegele-ag.de
+smtp.voegele-ag.de
+firewall.voegele-ag.de
+ftp.voegele-ag.de
+www.voegele-ag.de
+smtp2.voegele-ag.de

@@ -12,3 +12,10 @@ ucpro.karl-koellner.de
 autodiscover.karl-koellner.de
 www.karl-koellner.de
 firewall.karl-koellner.de
+mail2.karl-koellner.de
+www.karl-koellner.de
+ucpro.karl-koellner.de
+kundenportal.karl-koellner.de
+firewall.karl-koellner.de
+mail.karl-koellner.de
+autodiscover.karl-koellner.de
