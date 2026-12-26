@@ -7,3 +7,11 @@ www.docswallet.com
 omanpostsql-uat.docswallet.com
 render.docswallet.com
 omanpost-stage.docswallet.com
+omanpostapi.docswallet.com
+omanpost.docswallet.com
+omanpostsql-uat.docswallet.com
+www.docswallet.com
+omanpostsql.docswallet.com
+omanpost-stage.docswallet.com
+render.docswallet.com
+ocsp.docswallet.com
