@@ -1,0 +1,8 @@
+uat.efficy.cbre.ch
+uat.lettings.cbre.ch
+news.cbre.ch
+www.cbre.ch
+uat-www.cbre.ch
+lettings.cbre.ch
+www.lettings.cbre.ch
+efficy.cbre.ch

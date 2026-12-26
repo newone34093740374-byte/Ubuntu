@@ -1,0 +1,7 @@
+autodiscover.cbrecapitalwatch.com
+ftp.cbrecapitalwatch.com
+www.cbrecapitalwatch.com
+autoconfig.cbrecapitalwatch.com
+localhost.cbrecapitalwatch.com
+mail.cbrecapitalwatch.com
+webdisk.cbrecapitalwatch.com
