@@ -1,0 +1,9 @@
+teams.tatesbakeshop.com
+mcprod.tatesbakeshop.com
+peg.tatesbakeshop.com
+mcstaging.tatesbakeshop.com
+www.tatesbakeshop.com
+dev.tatesbakeshop.com
+uat.tatesbakeshop.com
+enews.tatesbakeshop.com
+tates-m24-dit.tatesbakeshop.com
