@@ -1,2 +1,4 @@
 demo.spotify-library.com
 www.spotify-library.com
+www.spotify-library.com
+demo.spotify-library.com

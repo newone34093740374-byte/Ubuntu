@@ -1,3 +1,6 @@
 docs.eipcard.com
 develop.eipcard.com
 www.eipcard.com
+docs.eipcard.com
+www.eipcard.com
+develop.eipcard.com
