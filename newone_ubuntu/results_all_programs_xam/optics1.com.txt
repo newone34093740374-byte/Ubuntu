@@ -1,0 +1,7 @@
+autodiscover.optics1.com
+careers.optics1.com
+uptime.optics1.com
+ftp2.optics1.com
+www.optics1.com
+mail2.optics1.com
+mail1.optics1.com
