@@ -1,0 +1,3 @@
+www.dhatec.nl
+postmaster.dhatec.nl
+*.dhatec.nl

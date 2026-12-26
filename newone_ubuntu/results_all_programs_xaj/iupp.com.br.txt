@@ -1,0 +1,7 @@
+www.viagens.iupp.com.br
+auth.iupp.com.br
+auth-statics.iupp.com.br
+email-content.iupp.com.br
+viagens.iupp.com.br
+www.iupp.com.br
+qa.viagens.iupp.com.br

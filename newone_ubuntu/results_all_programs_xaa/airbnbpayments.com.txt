@@ -1,0 +1,2 @@
+iframes.airbnbpayments.com
+iframes-dev.airbnbpayments.com

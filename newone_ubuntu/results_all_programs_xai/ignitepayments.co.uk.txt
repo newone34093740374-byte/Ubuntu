@@ -1,0 +1,8 @@
+*.boarding.ignitepayments.co.uk
+ams-qa-www.ignitepayments.co.uk
+boarding.ignitepayments.co.uk
+cld-stage.ignitepayments.co.uk
+ams-stage-www.ignitepayments.co.uk
+*.ignitepayments.co.uk
+ams-dev-www.ignitepayments.co.uk
+www.ignitepayments.co.uk
