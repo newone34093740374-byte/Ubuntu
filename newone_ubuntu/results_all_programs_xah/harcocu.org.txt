@@ -1,0 +1,5 @@
+cert.harcocu.org
+mailsafe.harcocu.org
+online.harcocu.org
+homebanking.harcocu.org
+www.harcocu.org

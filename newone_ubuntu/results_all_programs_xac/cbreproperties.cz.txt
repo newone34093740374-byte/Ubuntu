@@ -26,3 +26,17 @@ devimages.cbreproperties.cz
 www.alpha.test.cbreproperties.cz
 www.cbreproperties.cz
 preliveapi.cbreproperties.cz
+devapi.cbreproperties.cz
+beta.test.cbreproperties.cz
+devimages.cbreproperties.cz
+images.cbreproperties.cz
+webmail.cbreproperties.cz
+preliveimages.cbreproperties.cz
+api.cbreproperties.cz
+dev.cbreproperties.cz
+prelive.cbreproperties.cz
+preliveapi.cbreproperties.cz
+www.cbreproperties.cz
+www.alpha.test.cbreproperties.cz
+sk-alpha.test.cbreproperties.cz
+alpha.test.cbreproperties.cz
