@@ -7,3 +7,12 @@ dns2.list.it
 mail.list.it
 www.list.it
 siasupport.list.it
+hdatsw.list.it
+dns2.list.it
+mail.list.it
+bogsupport.list.it
+siasupport.list.it
+bugzilla.list.it
+mail2.list.it
+www.list.it
+dns.list.it

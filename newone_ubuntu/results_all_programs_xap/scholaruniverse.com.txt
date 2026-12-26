@@ -4,3 +4,8 @@ webtest.scholaruniverse.com
 *.scholaruniverse.com
 cams.scholaruniverse.com
 cams2.scholaruniverse.com
+www.scholaruniverse.com
+webtest.scholaruniverse.com
+cams.scholaruniverse.com
+api.scholaruniverse.com
+cams2.scholaruniverse.com
