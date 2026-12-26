@@ -1,0 +1,8 @@
+estatetool.cbre.dk
+news.cbre.dk
+localhost.cbre.dk
+nyheder.cbre.dk
+ejendomme.cbre.dk
+uat-www.cbre.dk
+www.cbre.dk
+aflaesning.cbre.dk
