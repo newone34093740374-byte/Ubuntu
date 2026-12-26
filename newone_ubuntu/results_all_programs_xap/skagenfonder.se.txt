@@ -1,0 +1,10 @@
+investor.skagenfonder.se
+observe.skagenfonder.se
+observe-t.skagenfonder.se
+sip.skagenfonder.se
+securemail.skagenfonder.se
+email.skagenfonder.se
+m.skagenfonder.se
+w.skagenfonder.se
+www.skagenfonder.se
+login.skagenfonder.se

@@ -1,0 +1,8 @@
+resources.thestatebank.com
+vpn1.thestatebank.com
+hybrid.thestatebank.com
+newaccounts-admin.thestatebank.com
+newaccounts.thestatebank.com
+vpn2.thestatebank.com
+www.thestatebank.com
+autodiscover.thestatebank.com
