@@ -1,0 +1,14 @@
+store.steamstatic.com
+clan.steamstatic.com
+community.akamai.steamstatic.com
+shared.steamstatic.com
+cdn.origin.steamstatic.com
+store.cloudflare.steamstatic.com
+video.steamstatic.com
+cdn.steamstatic.com
+cdn.akamai.steamstatic.com
+community.fastly.steamstatic.com
+clientconfig.akamai.steamstatic.com
+community.cloudflare.steamstatic.com
+cdn.cloudflare.steamstatic.com
+store.akamai.steamstatic.com

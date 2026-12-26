@@ -1,0 +1,9 @@
+originate-admin.cbronline.net
+originate.cbronline.net
+www.selfservice.cbronline.net
+selfservice.cbronline.net
+vpn.cbronline.net
+online.cbronline.net
+cbrcw.cbronline.net
+mail.cbronline.net
+www.cbronline.net
