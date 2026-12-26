@@ -12,3 +12,17 @@ queue.partners.district.in
 link.district.in
 url6140.district.in
 partners.district.in
+queue.district.in
+publish.district.in
+queue.partners.district.in
+stats.district.in
+cashless.district.in
+link.district.in
+api-cashless.district.in
+o2000.ptr9256.district.in
+cdn.district.in
+admin.district.in
+partners.district.in
+url6140.district.in
+www.district.in
+o1999.ptr7847.mailers.district.in
