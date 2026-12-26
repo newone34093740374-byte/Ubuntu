@@ -1,0 +1,17 @@
+logon.onlinebanking.natwest.com
+help.bankline.natwest.com
+mortgages.natwest.com
+webapp.onlinebanking.natwest.com
+homeinsurance.natwest.com
+webapptest.onlinebanking.natwest.com
+api.sandbox.natwest.com
+broker.natwest.com
+coreui.pca.securebusiness.natwest.com
+log.onlinebanking.natwest.com
+asset.onlinebanking.natwest.com
+invest.natwest.com
+www.intermediary.natwest.com
+openaccount.natwest.com
+business.natwest.com
+autopay.natwest.com
+personal.natwest.com
