@@ -1,0 +1,13 @@
+*.miracelwhip.de
+gewinnspiel.miracelwhip.de
+www.miracelwhip.de
+sommer-gewinnspiel.miracelwhip.de
+www.cewe-gewinnspiel.miracelwhip.de
+www.sommer-gewinnspiel.miracelwhip.de
+tagging.miracelwhip.de
+*.gewinnspiel.miracelwhip.de
+mx.miracelwhip.de
+www.weihnachts-gewinnspiel.miracelwhip.de
+cewe-gewinnspiel.miracelwhip.de
+www.gewinnspiel.miracelwhip.de
+weihnachts-gewinnspiel.miracelwhip.de

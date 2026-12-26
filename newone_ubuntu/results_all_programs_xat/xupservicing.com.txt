@@ -1,0 +1,8 @@
+key-stage.xupservicing.com
+qa.xupservicing.com
+key.xupservicing.com
+keyprod.xupservicing.com
+demo.xupservicing.com
+easypay.xupservicing.com
+keyuat.xupservicing.com
+dev.xupservicing.com
