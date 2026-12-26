@@ -1,0 +1,6 @@
+auth.bpm-int.io
+vpn.bpm-int.io
+sports-authority.bpm-int.io
+byfrost.bpm-int.io
+pop.bpm-int.io
+order.bpm-int.io
