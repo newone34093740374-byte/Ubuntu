@@ -1,0 +1,15 @@
+letni-soutez.opavia.info
+v.sk.opavia.info
+c.cz.opavia.info
+www.soutez.opavia.info
+c.sk.opavia.info
+v.cz.opavia.info
+soutez.opavia.info
+*.opavia.info
+sutaz.opavia.info
+t.sk.opavia.info
+www.sutaz.opavia.info
+t.cz.opavia.info
+www.letni-soutez.opavia.info
+www.opavia.info
+tagging.opavia.info

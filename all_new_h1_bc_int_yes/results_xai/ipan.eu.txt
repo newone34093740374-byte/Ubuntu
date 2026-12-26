@@ -1,0 +1,3 @@
+autodiscover.ipan.eu
+ctx.ipan.eu
+www.ipan.eu

@@ -1,0 +1,9 @@
+staging-auto.miinsurtech.com
+www.miinsurtech.com
+api.miinsurtech.com
+dev-auto.miinsurtech.com
+api.staging.miinsurtech.com
+preview.api.miinsurtech.com
+pay.miinsurtech.com
+auto.miinsurtech.com
+ins.admin.miinsurtech.com
