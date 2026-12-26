@@ -4,3 +4,8 @@ aistudio.xiaomimimo.com
 aistudio-cdn.xiaomimimo.com
 aistudio.xiaomimimo.com
 mimo.xiaomimimo.com
+mimo.xiaomimimo.com
+aistudio.xiaomimimo.com
+aistudio-cdn.xiaomimimo.com
+token-plan-cn.xiaomimimo.com
+api.xiaomimimo.com

@@ -14,3 +14,12 @@ cpcalendars.patentresourcesgroup.com
 mail.patentresourcesgroup.com
 autodiscover.patentresourcesgroup.com
 webmail.patentresourcesgroup.com
+webmail.patentresourcesgroup.com
+cpcontacts.patentresourcesgroup.com
+autodiscover.patentresourcesgroup.com
+www.patentresourcesgroup.com
+fwww.patentresourcesgroup.com
+webdisk.patentresourcesgroup.com
+cpcalendars.patentresourcesgroup.com
+mail.patentresourcesgroup.com
+cpanel.patentresourcesgroup.com

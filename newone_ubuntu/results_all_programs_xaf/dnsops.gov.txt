@@ -10,3 +10,9 @@ main.dnsops.gov
 leres.lbl.dnsops.gov
 www.dnsops.gov
 monitor.dnsops.gov
+email-test.had.dnsops.gov
+monitor.dnsops.gov
+snip1v6.dnsops.gov
+leres.lbl.dnsops.gov
+www.dnsops.gov
+main.dnsops.gov
