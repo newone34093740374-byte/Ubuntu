@@ -1,0 +1,7 @@
+www.rocis.gov
+uat.rocis.gov
+oem.rocis.gov
+sat.rocis.gov
+train2.rocis.gov
+uat2.rocis.gov
+training.rocis.gov

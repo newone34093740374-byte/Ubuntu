@@ -1,0 +1,7 @@
+simulador.portalfd.com.br
+credenciamento.portalfd.com.br
+simulador-uat.portalfd.com.br
+credenciamento-uat.portalfd.com.br
+credenciamento-admin-uat.portalfd.com.br
+credenciamento-admin.portalfd.com.br
+marketplace-sicredi.portalfd.com.br

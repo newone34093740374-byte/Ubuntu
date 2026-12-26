@@ -1,0 +1,10 @@
+api.marionnaud.hu
+enterpriseenrollment.marionnaud.hu
+media.marionnaud.hu
+mta-sts.marionnaud.hu
+prod-cc.marionnaud.hu
+app.marionnaud.hu
+www.marionnaud.hu
+ecom-data.marionnaud.hu
+paygtw.marionnaud.hu
+campaign.marionnaud.hu
