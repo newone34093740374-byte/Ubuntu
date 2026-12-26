@@ -1,0 +1,10 @@
+compliance.projects.nebula.qinetiq.cloud
+devops.dev.nebula.qinetiq.cloud
+docs.nebula.qinetiq.cloud
+registry.hackathon.nebula.qinetiq.cloud
+preprod.atlas.nebula.qinetiq.cloud
+jira.orion.qinetiq.cloud
+atlas.nebula.qinetiq.cloud
+crowd.orion.qinetiq.cloud
+registry.preprod.hackathon.nebula.qinetiq.cloud
+wiki.orion.qinetiq.cloud

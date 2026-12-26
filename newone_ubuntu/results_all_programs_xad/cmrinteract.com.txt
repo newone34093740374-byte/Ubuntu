@@ -1,0 +1,6 @@
+apps.cmrinteract.com
+analysis-1.cmrinteract.com
+*.cmrinteract.com
+analysis.cmrinteract.com
+beta.cmrinteract.com
+www.cmrinteract.com
