@@ -5,3 +5,10 @@ mejoresdias.kellanova.com
 stage.atom.kellanova.com
 atom.kellanova.com
 stage65.kellanova.com
+atom.kellanova.com
+jobs.kellanova.com
+mejoresdias.kellanova.com
+www.kellanova.com
+dealer.kellanova.com
+stage65.kellanova.com
+stage.atom.kellanova.com

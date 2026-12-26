@@ -6,3 +6,11 @@ ns5.patradomain.com
 ns4.patradomain.com
 webf-2.patradomain.com
 ns2.patradomain.com
+mail.patradomain.com
+ns5.patradomain.com
+ns4.patradomain.com
+ns2.patradomain.com
+ns1.patradomain.com
+ns3.patradomain.com
+webf-2.patradomain.com
+mail-b.patradomain.com
