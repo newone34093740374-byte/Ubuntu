@@ -1,0 +1,14 @@
+staging.sign.plus
+affiliate.sign.plus
+next.sign.plus
+status.sign.plus
+app.sign.plus
+zrh.mongo1.sign.plus
+fra.mongo1.sign.plus
+ff.sign.plus
+api.sign.plus
+in.mail.sign.plus
+storage.sign.plus
+mail.sign.plus
+gva.mongo1.sign.plus
+www.sign.plus
