@@ -12,3 +12,10 @@ s.mi.cn
 sh.cloud.mi.cn
 ip.mi.cn
 huoshan.mi.cn
+y.mi.cn
+sh.cloud.mi.cn
+huoshan.mi.cn
+www.mi.cn
+staging.mi.cn
+s.mi.cn
+ip.mi.cn

@@ -1,0 +1,12 @@
+www.boavistascpc.com.br
+cpcert.boavistascpc.com.br
+adfs.boavistascpc.com.br
+bvs365.boavistascpc.com.br
+pam.boavistascpc.com.br
+ir.boavistascpc.com.br
+emkt.boavistascpc.com.br
+ri.boavistascpc.com.br
+srvrelay01p.boavistascpc.com.br
+api-cliente.boavistascpc.com.br
+mailmarketing.boavistascpc.com.br
+spaces.boavistascpc.com.br

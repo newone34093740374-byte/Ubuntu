@@ -1,0 +1,7 @@
+api.nightly.sensorfact.com
+auth.api.staging.sensorfact.com
+cards.sensorfact.com
+status.sensorfact.com
+facilitysource.sensorfact.com
+api.staging.sensorfact.com
+www.sensorfact.com

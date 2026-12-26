@@ -5,3 +5,10 @@ psac.infopost.ca
 canada150.infopost.ca
 cupw-rsmc.infopost.ca
 uat.infopost.ca
+psac.infopost.ca
+uat.infopost.ca
+www.infopost.ca
+canada150.infopost.ca
+cupw-urban.infopost.ca
+foob.infopost.ca
+cupw-rsmc.infopost.ca

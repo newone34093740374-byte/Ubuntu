@@ -1,0 +1,2 @@
+*.hbostore.fr
+www.hbostore.fr
