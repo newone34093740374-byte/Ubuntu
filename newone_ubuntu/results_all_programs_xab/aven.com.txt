@@ -1,0 +1,10 @@
+go.aven.com
+advisor.aven.com
+support.aven.com
+uat.aven.com
+www.aven.com
+staging.aven.com
+my.aven.com
+openreplay.aven.com
+test.aven.com
+partners.aven.com
