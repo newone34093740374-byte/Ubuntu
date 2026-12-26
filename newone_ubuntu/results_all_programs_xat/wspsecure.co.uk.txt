@@ -1,0 +1,6 @@
+*.wspsecure.co.uk
+mail1.wspsecure.co.uk
+mta-sts.wspsecure.co.uk
+mail.wspsecure.co.uk
+www.mail.wspsecure.co.uk
+mail2.wspsecure.co.uk

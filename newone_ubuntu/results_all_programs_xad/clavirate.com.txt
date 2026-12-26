@@ -2,3 +2,8 @@ www.clavirate.com
 elsevier-scopus.clavirate.com
 www.elsevier-scopus.clavirate.com
 cla.clavirate.com
+satn.converis.clavirate.com
+elsevier-scopus.clavirate.com
+cla.clavirate.com
+www.clavirate.com
+www.elsevier-scopus.clavirate.com

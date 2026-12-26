@@ -1,2 +1,12 @@
 www.sppkonsult.se
 observe.sppkonsult.se
+www-st.onprem.sppkonsult.se
+www-ft.sppkonsult.se
+observe.sppkonsult.se
+www-az-ft.sppkonsult.se
+www-at.onprem.sppkonsult.se
+*.sppkonsult.se
+www.onprem.sppkonsult.se
+www.sppkonsult.se
+www-az-at.sppkonsult.se
+www-at.sppkonsult.se
