@@ -1,0 +1,3 @@
+sip.jandjgcs.com
+lyncdiscover.jandjgcs.com
+autodiscover.jandjgcs.com

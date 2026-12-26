@@ -1,0 +1,4 @@
+uat.commerciallistings.cbre.bh
+uat-www.cbre.bh
+www.cbre.bh
+www.commerciallistings.cbre.bh

@@ -1,0 +1,4 @@
+api.iii-net.eu
+staging-api.iii-net.eu
+qa1-api.iii-net.eu
+*.iii-net.eu
