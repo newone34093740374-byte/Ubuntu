@@ -1,0 +1,8 @@
+auth.blablacar.pl
+booking.blablacar.pl
+blog.blablacar.pl
+m.blablacar.pl
+edge.blablacar.pl
+www.blablacar.pl
+cmkt.blablacar.pl
+cloudflare-www.blablacar.pl
