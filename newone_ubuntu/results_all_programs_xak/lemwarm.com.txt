@@ -6,3 +6,13 @@ www.lemwarm.com
 admin.lemwarm.com
 app.lemwarm.com
 staging.lemwarm.com
+status.lemwarm.com
+help.lemwarm.com
+blog.lemwarm.com
+videos.lemwarm.com
+ww3.lemwarm.com
+www.lemwarm.com
+staging.lemwarm.com
+admin.lemwarm.com
+staging1.lemwarm.com
+app.lemwarm.com

@@ -1,0 +1,4 @@
+www.gsmarkets.at
+flatex.gsmarkets.at
+qa.flatex.gsmarkets.at
+qa.gsmarkets.at
