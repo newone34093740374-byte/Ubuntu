@@ -1,0 +1,6 @@
+http.apl-test.fpki-lab.gov
+dns2.fpki-lab.gov
+dns1.fpki-lab.gov
+http.cite.fpki-lab.gov
+http.apl-test.cite.fpki-lab.gov
+sft.fpki-lab.gov
