@@ -1,0 +1,5 @@
+mail.royalcanin.de
+www.shop.royalcanin.de
+www.royalcanin.de
+staging.royalcanin.de
+shop.royalcanin.de

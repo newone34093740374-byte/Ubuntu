@@ -1,0 +1,4 @@
+link.smartposti.lt
+www.smartposti.lt
+my-tst.smartposti.lt
+my.smartposti.lt
