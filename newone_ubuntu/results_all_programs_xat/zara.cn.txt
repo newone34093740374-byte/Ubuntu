@@ -1,0 +1,8 @@
+logx-optimizely.zara.cn
+m.zara.cn
+sip.zara.cn
+static.zara.cn
+enterpriseenrollment.zara.cn
+sttc-stage.zara.cn
+www.zara.cn
+extranetecommerce.zara.cn
