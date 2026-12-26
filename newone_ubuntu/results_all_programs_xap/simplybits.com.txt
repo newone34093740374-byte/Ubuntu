@@ -1,0 +1,7 @@
+mail2.simplybits.com
+phoneapp.simplybits.com
+payment.simplybits.com
+myaccount.simplybits.com
+mail.simplybits.com
+www.simplybits.com
+vpn.simplybits.com
