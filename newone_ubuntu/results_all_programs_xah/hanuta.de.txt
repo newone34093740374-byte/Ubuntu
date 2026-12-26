@@ -1,0 +1,5 @@
+www.hanuta.de
+dev-identity-de.hanuta.de
+prod-identity-de.hanuta.de
+quality.hanuta.de
+qa-identity-de.hanuta.de
