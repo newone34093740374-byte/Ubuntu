@@ -1,0 +1,6 @@
+cmkt.blablacar.mx
+auth.blablacar.mx
+www.blablacar.mx
+m.blablacar.mx
+blog.blablacar.mx
+edge.blablacar.mx

@@ -18,3 +18,13 @@ www.checkin.disneyauditions.com
 greenroom.disneyauditions.com
 prod.disneyauditions.com
 www.profile.disneyauditions.com
+checkin.disneyauditions.com
+profile.disneyauditions.com
+cdn.media.disneyauditions.com
+prod.disneyauditions.com
+www.kiosk.disneyauditions.com
+greenroom.disneyauditions.com
+www.disneyauditions.com
+www.profile.disneyauditions.com
+www.checkin.disneyauditions.com
+kiosk.disneyauditions.com
