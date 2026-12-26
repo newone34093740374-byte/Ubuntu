@@ -1,2 +1,4 @@
 mail.stopaq.com
 www.stopaq.com
+www.stopaq.com
+mail.stopaq.com
