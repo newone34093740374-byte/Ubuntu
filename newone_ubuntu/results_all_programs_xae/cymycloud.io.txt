@@ -1,0 +1,2 @@
+admin-sdpcon01.orl01.cymycloud.io
+admin-edge01.orl01.cymycloud.io

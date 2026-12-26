@@ -1,3 +1,4 @@
 www.kibana.wtf
 *.kibana.wtf
 www.kibana.wtf
+www.kibana.wtf

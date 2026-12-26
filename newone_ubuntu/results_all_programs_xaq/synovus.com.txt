@@ -1,0 +1,13 @@
+survey.synovus.com
+apply.synovus.com
+aka151-red.synovus.com
+horizonsg1.synovus.com
+my.synovus.com
+fraudalert.synovus.com
+prod-gis.synovus.com
+docs.synovus.com
+assetsales.synovus.com
+e.synovus.com
+mortgage.synovus.com
+access.synovus.com
+tmnos.xmlgateway-qa.synovus.com

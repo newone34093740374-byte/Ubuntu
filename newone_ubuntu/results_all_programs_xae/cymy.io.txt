@@ -1,0 +1,2 @@
+dev-sdp01.cymy.io
+mx.dev.cymy.io

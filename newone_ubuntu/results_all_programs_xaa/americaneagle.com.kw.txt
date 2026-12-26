@@ -4,3 +4,5 @@ locations.americaneagle.com.kw
 *.americaneagle.com.kw
 www.americaneagle.com.kw
 data.americaneagle.com.kw
+data.americaneagle.com.kw
+www.americaneagle.com.kw
