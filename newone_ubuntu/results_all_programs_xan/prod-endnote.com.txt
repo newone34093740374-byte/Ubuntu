@@ -1,0 +1,3 @@
+web-uw2.prod1.prod-endnote.com
+router-uw2.prod1.prod-endnote.com
+rsweb.prod-endnote.com

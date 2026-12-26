@@ -1,0 +1,9 @@
+outlook.fastcu.com
+autodiscover.fastcu.com
+mail2.fastcu.com
+mail1.fastcu.com
+www.fastcu.com
+fast-han-exch01.fastcu.com
+mail.fastcu.com
+cert.fastcu.com
+online.fastcu.com
