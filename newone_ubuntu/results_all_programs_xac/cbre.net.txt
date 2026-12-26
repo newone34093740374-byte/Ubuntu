@@ -1,0 +1,5 @@
+evault8.us.cbre.net
+uscdcctm19.us.cbre.net
+gbrdcappp052.emea.cbre.net
+gbrdcappp050.emea.cbre.net
+uscdcuco01.us.cbre.net
