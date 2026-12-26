@@ -1,0 +1,9 @@
+smtp.100williamstreetny.com
+ftp.100williamstreetny.com
+mail.100williamstreetny.com
+email.100williamstreetny.com
+www.100williamstreetny.com
+e.100williamstreetny.com
+pop.100williamstreetny.com
+imap.100williamstreetny.com
+webmail.100williamstreetny.com
