@@ -1,0 +1,6 @@
+staging.visa.com.my
+localhost.visa.com.my
+www.visa.com.my
+2876104-origin.staging.visa.com.my
+7277416-origin.www.visa.com.my
+dev.visa.com.my

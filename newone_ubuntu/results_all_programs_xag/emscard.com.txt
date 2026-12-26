@@ -1,0 +1,6 @@
+www.emscard.com
+sparkle.emscard.com
+zone2.sftp.emscard.com
+zone1.sftp.emscard.com
+sftp.emscard.com
+myems.emscard.com

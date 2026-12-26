@@ -1,0 +1,4 @@
+mx.clubsocial.com.br
+tagging.clubsocial.com.br
+www.clubsocial.com.br
+*.clubsocial.com.br

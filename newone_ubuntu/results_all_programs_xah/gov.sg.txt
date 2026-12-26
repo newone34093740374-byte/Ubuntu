@@ -1,0 +1,4 @@
+mx2.sgict.gov.sg
+mx3.sgict.gov.sg
+mx4.sgict.gov.sg
+mx1.sgict.gov.sg
