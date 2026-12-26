@@ -1,0 +1,16 @@
+frontend.jenkins.dgicloud.com
+unco.i8.dgicloud.com
+prod.ul.dgicloud.com
+dcir-prod.auc.dgicloud.com
+cdln.i8.dgicloud.com
+glbt.i8.dgicloud.com
+maynooth.saas.dgicloud.com
+dhs.i8.dgicloud.com
+llf.i8.dgicloud.com
+unr-prod.i8.dgicloud.com
+dev.ul.dgicloud.com
+ui-prod.i8.dgicloud.com
+nmu-prod.i8.dgicloud.com
+ace-prod.i8.dgicloud.com
+qu.i8.dgicloud.com
+aip-prod.i8.dgicloud.com

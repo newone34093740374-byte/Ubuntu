@@ -1,0 +1,8 @@
+newaccount.bankofclarke.bank
+www.bankofclarke.bank
+newaccount-admin.bankofclarke.bank
+investors.bankofclarke.bank
+ns2.bankofclarke.bank
+homeloan.bankofclarke.bank
+ns3.bankofclarke.bank
+ns1.bankofclarke.bank

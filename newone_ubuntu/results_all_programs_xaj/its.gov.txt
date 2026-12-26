@@ -6,3 +6,11 @@ qa.pkilogin1.its.gov
 w.its.gov
 eroc.pkilogin1.its.gov
 it.its.gov
+qa.its.gov
+qa.future.its.gov
+doc.pkilogin1.its.gov
+www.its.gov
+qa.pkilogin1.its.gov
+w.its.gov
+eroc.pkilogin1.its.gov
+it.its.gov
