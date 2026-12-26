@@ -7,3 +7,12 @@ ghs4.googlehosted.com
 ghs46.googlehosted.com
 ghs.googlehosted.com
 pagespeed.googlehosted.com
+ghs6.googlehosted.com
+o-o.preferred.sf.ghs.googlehosted.com
+ghs-svc-https-sni.ghs-ssl.googlehosted.com
+ghs-b-rus.googlehosted.com
+pagespeed.googlehosted.com
+ghs4.googlehosted.com
+ghs46.googlehosted.com
+ghs-bx.googlehosted.com
+ghs.googlehosted.com
