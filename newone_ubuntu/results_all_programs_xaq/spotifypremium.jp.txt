@@ -2,3 +2,7 @@ mail.spotifypremium.jp
 admin.spotifypremium.jp
 www.spotifypremium.jp
 *.spotifypremium.jp
+www.spotifypremium.jp
+admin.spotifypremium.jp
+s3cached.spotifypremium.jp
+mail.spotifypremium.jp

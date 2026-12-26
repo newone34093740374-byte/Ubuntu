@@ -7,3 +7,12 @@ emarketing.globalbookingsolutions.com
 res.beta.marivalresidences.globalbookingsolutions.com
 res.marivalresidences.globalbookingsolutions.com
 res.treasureisland.globalbookingsolutions.com
+emarketing.globalbookingsolutions.com
+res.beta.marivalresidences.globalbookingsolutions.com
+res.blueskytours.globalbookingsolutions.com
+res.marival.globalbookingsolutions.com
+mail2741.emarketing.globalbookingsolutions.com
+res.treasureisland.globalbookingsolutions.com
+res.marivalresidences.globalbookingsolutions.com
+analytics.globalbookingsolutions.com
+reply.emarketing.globalbookingsolutions.com

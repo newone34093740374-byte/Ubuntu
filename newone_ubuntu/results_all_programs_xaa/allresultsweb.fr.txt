@@ -1,1 +1,3 @@
 www.allresultsweb.fr
+www.allresultsweb.fr
+*.allresultsweb.fr
