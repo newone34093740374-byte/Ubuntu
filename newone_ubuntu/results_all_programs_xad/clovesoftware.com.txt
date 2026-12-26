@@ -196,3 +196,7 @@ use1-prod2-admin.use1-prod2-snc.o-7503y.streamnative-a.kms.clovesoftware.com
 *.internaltools.dev-fern-use1-2.dev.devnet-useast1.clovesoftware.com
 *.dev-spoke-use1.spoketesta.devnet-useast1.clovesoftware.com
 *.sr-general-prod-eu.prod-eu.prodnet-eucentral1.clovesoftware.com
+ben-magento.clovesoftware.com
+woo2.clovesoftware.com
+neill-magento.clovesoftware.com
+magento.clovesoftware.com

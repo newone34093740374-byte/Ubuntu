@@ -11,3 +11,16 @@ securentrycorp-dr.providerpay.com
 lyncdiscover.providerpay.com
 securentrycorp.providerpay.com
 reports.providerpay.com
+reports.providerpay.com
+test340bdirect.providerpay.com
+securentrycorp-dr.providerpay.com
+www.providerpay.com
+dr.providerpay.com
+securentrycorp.providerpay.com
+dev.providerpay.com
+autodiscover.providerpay.com
+sip.providerpay.com
+lyncdiscover.providerpay.com
+mail8936.mail.providerpay.com
+w3.providerpay.com
+test.providerpay.com

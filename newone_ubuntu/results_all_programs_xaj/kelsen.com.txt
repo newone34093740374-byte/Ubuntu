@@ -2,3 +2,7 @@ www.kelsen.com
 sip.kelsen.com
 autodiscover.kelsen.com
 intranet.kelsen.com
+www.kelsen.com
+sip.kelsen.com
+autodiscover.kelsen.com
+intranet.kelsen.com
