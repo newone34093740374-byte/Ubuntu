@@ -8,3 +8,9 @@ dev-www.transsicura.ch
 lms.transsicura.ch
 enterpriseenrollment.transsicura.ch
 autodiscover.transsicura.ch
+jobs.transsicura.ch
+lms.transsicura.ch
+dev-www.transsicura.ch
+mta-sts.transsicura.ch
+test-www.transsicura.ch
+int-www.transsicura.ch

@@ -37,3 +37,14 @@ access.cbtc.com
 www.cbtc.com
 www.open.cbtc.com
 mail2.cbtc.com
+open.cbtc.com
+mail1.cbtc.com
+mail2.cbtc.com
+support.cbtc.com
+www.cbtc.com
+learning.cbtc.com
+mail3.cbtc.com
+open-admin.cbtc.com
+autodiscover.cbtc.com
+creditcard.cbtc.com
+bankonline.cbtc.com

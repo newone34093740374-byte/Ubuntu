@@ -1,0 +1,7 @@
+admin-newmember.swofcu.com
+newmember.swofcu.com
+legacy.swofcu.com
+mail.swofcu.com
+www.swofcu.com
+vpn.swofcu.com
+autodiscover.swofcu.com

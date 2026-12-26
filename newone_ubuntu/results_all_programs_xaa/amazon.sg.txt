@@ -91,3 +91,14 @@ aax-fe.amazon.sg
 account-status.amazon.sg
 origin-www.amazon.sg
 p-yo-www-amazon-sg-kalias.amazon.sg
+dcp.amazon.sg
+data.amazon.sg
+fls-fe.amazon.sg
+unagi.amazon.sg
+cf.04788557e-frontier.amazon.sg
+brandservices.amazon.sg
+advertising.amazon.sg
+aax-fe.amazon.sg
+sell.amazon.sg
+www.amazon.sg
+completion.amazon.sg
