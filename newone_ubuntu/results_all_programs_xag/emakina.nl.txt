@@ -1,0 +1,7 @@
+jira.emakina.nl
+blog.emakina.nl
+vpn.emakina.nl
+bamboo.emakina.nl
+rituals-demo.emakina.nl
+alt.emakina.nl
+www.emakina.nl

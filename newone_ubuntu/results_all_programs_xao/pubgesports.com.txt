@@ -1,0 +1,13 @@
+na.pubgesports.com
+latam.pubgesports.com
+pickem.pubgesports.com
+cn.pubgesports.com
+watch.pubgesports.com
+npl.pubgesports.com
+americas.pubgesports.com
+www.pubgesports.com
+npl-static-assets.pubgesports.com
+pec.pubgesports.com
+pas.pubgesports.com
+wpcdn.pubgesports.com
+wstatic-prod.pubgesports.com
