@@ -1,0 +1,11 @@
+enterpriseregistration.promo.visabg.com
+7282343-rackspaceorgin.visabg.com
+msoid.promo.visabg.com
+my-preprod-next.visabg.com
+email.promo.visabg.com
+my.visabg.com
+autodiscover.promo.visabg.com
+promo.visabg.com
+my-preprod.visabg.com
+www.visabg.com
+enterpriseenrollment.promo.visabg.com

@@ -1,0 +1,9 @@
+dns.list.it
+bogsupport.list.it
+mail2.list.it
+bugzilla.list.it
+hdatsw.list.it
+dns2.list.it
+mail.list.it
+www.list.it
+siasupport.list.it
