@@ -1,0 +1,9 @@
+x.dns.eu
+y.dns.eu
+nl.dns.eu
+uk.dns.eu
+be.dns.eu
+cz.dns.eu
+w.dns.eu
+si.dns.eu
+z.dns.eu
