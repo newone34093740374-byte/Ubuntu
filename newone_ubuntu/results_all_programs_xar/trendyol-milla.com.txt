@@ -1,0 +1,12 @@
+svenus.trendyol-milla.com
+smars.trendyol-milla.com
+dev.trendyol-milla.com
+stage.trendyol-milla.com
+venus.trendyol-milla.com
+earth.trendyol-milla.com
+moon.trendyol-milla.com
+searth.trendyol-milla.com
+mars.trendyol-milla.com
+preprod.trendyol-milla.com
+abc.trendyol-milla.com
+www.trendyol-milla.com
