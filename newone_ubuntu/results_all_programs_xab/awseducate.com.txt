@@ -1,0 +1,13 @@
+hour-of-code-alexa.awseducate.com
+autodiscover.awseducate.com
+dev.credentials.awseducate.com
+m.awseducate.com
+credentials.awseducate.com
+www.awseducate.com
+www.uat.awseducate.com
+www.sit.awseducate.com
+www.ftdev.sit.awseducate.com
+go.awseducate.com
+moodle1.awseducate.com
+pages.awseducate.com
+lab.awseducate.com

@@ -1,0 +1,3 @@
+php.caesarsgames.com
+new.caesarsgames.com
+www.caesarsgames.com

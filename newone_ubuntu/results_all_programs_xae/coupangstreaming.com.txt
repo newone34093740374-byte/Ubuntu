@@ -1,0 +1,9 @@
+api.coupangstreaming.com
+img.coupangstreaming.com
+img-akamai.coupangstreaming.com
+discover.coupangstreaming.com
+cast.coupangstreaming.com
+web.coupangstreaming.com
+live03.coupangstreaming.com
+weighted-img.coupangstreaming.com
+vod02-cosmos.coupangstreaming.com
