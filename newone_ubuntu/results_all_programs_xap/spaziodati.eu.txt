@@ -1,0 +1,12 @@
+comare.spaziodati.eu
+public-bin.spaziodati.eu
+senape.spaziodati.eu
+jenkins.spaziodati.eu
+es-atoka.spaziodati.eu
+www.spaziodati.eu
+grafana.spaziodati.eu
+status.spaziodati.eu
+youtrack.spaziodati.eu
+scanzia.spaziodati.eu
+blog.spaziodati.eu
+atoka-metrics-db.spaziodati.eu

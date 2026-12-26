@@ -1,0 +1,14 @@
+release.niem.gov
+reference.niem.gov
+staging.niem.gov
+publication.niem.gov
+edit-testint.niem.gov
+edit-preview.niem.gov
+tools.niem.gov
+www.niem.gov
+edit-staging.niem.gov
+beta.movement.niem.gov
+testint.niem.gov
+pilot.niem.gov
+preview.niem.gov
+edit.niem.gov
