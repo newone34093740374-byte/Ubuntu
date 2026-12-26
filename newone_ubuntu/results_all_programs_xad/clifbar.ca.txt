@@ -1,3 +1,6 @@
 www.clifbar.ca
 tagging.clifbar.ca
 fr.clifbar.ca
+www.clifbar.ca
+fr.clifbar.ca
+tagging.clifbar.ca

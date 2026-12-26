@@ -3,3 +3,8 @@ www.cbreresidencial.com
 webapidmi.cbreresidencial.com
 apidmi.cbreresidencial.com
 docdmi.cbreresidencial.com
+docdmi.cbreresidencial.com
+apidmi.cbreresidencial.com
+www.cbreresidencial.com
+dmi.cbreresidencial.com
+webapidmi.cbreresidencial.com

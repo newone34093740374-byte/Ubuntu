@@ -4,3 +4,10 @@ loadbalancer.staging-enviso.io
 booking.staging-enviso.io
 trade.staging-enviso.io
 sales.staging-enviso.io
+trade.staging-enviso.io
+widget.staging-enviso.io
+api.staging-enviso.io
+*.staging-enviso.io
+loadbalancer.staging-enviso.io
+sales.staging-enviso.io
+booking.staging-enviso.io

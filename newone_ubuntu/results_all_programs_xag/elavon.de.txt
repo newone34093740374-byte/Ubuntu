@@ -16,3 +16,13 @@ assisted.boarding.elavon.de
 it3.elavon.de
 it02.elavon.de
 it2.elavon.de
+uat1.elavon.de
+config.boarding.elavon.de
+assisted.boarding.elavon.de
+merchant.boarding.elavon.de
+api.boarding.elavon.de
+it2.elavon.de
+www.elavon.de
+it3.elavon.de
+uat.elavon.de
+it1.elavon.de
