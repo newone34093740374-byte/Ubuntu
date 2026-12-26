@@ -1,0 +1,10 @@
+sdpcon01.cymycloud.com
+ns1.ext.cymycloud.com
+sdpgw01.cymycloud.com
+tenantgw01.orl01.cymycloud.com
+gw01.cymycloud.com
+tenant-svc-fw-02.orl01.cymycloud.com
+tenant-svc-fw-01.orl01.cymycloud.com
+ns2.ext.cymycloud.com
+tenant-mail01.orl01.cymycloud.com
+gw02.cymycloud.com
