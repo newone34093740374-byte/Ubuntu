@@ -1,0 +1,13 @@
+lyncdiscover.itau.com.pa
+mail2.itau.com.pa
+test.itau.com.pa
+mx.itau.com.pa
+autodiscover.itau.com.pa
+mail.itau.com.pa
+sip.itau.com.pa
+www.itau.com.pa
+msoid.itau.com.pa
+mx1.itau.com.pa
+testing.itau.com.pa
+enterpriseregistration.itau.com.pa
+enterpriseenrollment.itau.com.pa
