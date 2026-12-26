@@ -1,0 +1,11 @@
+old.elasticsearch.com
+marvel-stats.elasticsearch.com
+zdsupport.elasticsearch.com
+support.elasticsearch.com
+www.elasticsearch.com
+elasticsearchadtest.ad.test.elasticsearch.com
+training.elasticsearch.com
+info.elasticsearch.com
+go.elasticsearch.com
+devrel.elasticsearch.com
+purchases.elasticsearch.com

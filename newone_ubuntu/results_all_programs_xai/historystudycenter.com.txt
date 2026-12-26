@@ -1,2 +1,3 @@
 *.historystudycenter.com
 www.historystudycenter.com
+www.historystudycenter.com

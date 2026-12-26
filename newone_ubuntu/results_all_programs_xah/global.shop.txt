@@ -1,0 +1,5 @@
+stock.global.shop
+mi.global.shop
+files.global.shop
+com.mi.global.shop
+www.global.shop
