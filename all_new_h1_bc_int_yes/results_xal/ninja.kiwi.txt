@@ -1,0 +1,7 @@
+mail.ninja.kiwi
+data.ninja.kiwi
+ipa-auckland.ninja.kiwi
+pop.mail.ninja.kiwi
+relay-legacy.ninja.kiwi
+mx.mail.ninja.kiwi
+noti.ninja.kiwi

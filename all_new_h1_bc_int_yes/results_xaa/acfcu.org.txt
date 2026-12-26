@@ -1,0 +1,11 @@
+cobrowsing.acfcu.org
+exchange.acfcu.org
+securetext.acfcu.org
+www.acfcu.org
+cocert.acfcu.org
+www.exchange.acfcu.org
+m.acfcu.org
+mail.acfcu.org
+app.cobrowsing.acfcu.org
+coprod.acfcu.org
+ftp.acfcu.org

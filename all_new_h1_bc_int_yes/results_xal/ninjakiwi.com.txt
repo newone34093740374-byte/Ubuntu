@@ -1,0 +1,6 @@
+assets.ninjakiwi.com
+cdn.ninjakiwi.com
+www.ninjakiwi.com
+api.ninjakiwi.com
+press.ninjakiwi.com
+support.ninjakiwi.com
