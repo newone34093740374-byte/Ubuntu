@@ -1,0 +1,2 @@
+cp.hxfivelaunch.com
+data.hxfivelaunch.com

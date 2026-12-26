@@ -1,0 +1,9 @@
+data.pendo.derwentinnovation.com
+spring.derwentinnovation.com
+patentweb.derwentinnovation.com
+www.derwentinnovation.com
+access.derwentinnovation.com
+docdelivery.derwentinnovation.com
+clips.derwentinnovation.com
+content.pendo.derwentinnovation.com
+pendo.derwentinnovation.com
