@@ -1,2 +1,5 @@
 www.aloyoga.ae
 www.aloyoga.ae
+www.aloyoga.ae
+*.aloyoga.ae
+data.aloyoga.ae

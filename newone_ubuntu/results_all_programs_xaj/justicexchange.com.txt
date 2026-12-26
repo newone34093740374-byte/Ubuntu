@@ -8,3 +8,8 @@ beta.justicexchange.com
 www.justicexchange.com
 prod.justicexchange.com
 secure.justicexchange.com
+beta.justicexchange.com
+secure.justicexchange.com
+prod.justicexchange.com
+www.justicexchange.com
+photo.justicexchange.com

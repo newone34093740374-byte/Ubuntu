@@ -1,0 +1,4 @@
+sip.cubera.no
+lyncdiscover.cubera.no
+securemail.cubera.no
+www.cubera.no
