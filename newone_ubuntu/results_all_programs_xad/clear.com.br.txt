@@ -12,3 +12,17 @@ trader-dsv.clear.com.br
 www.clear.com.br
 pro-hml.clear.com.br
 analises.clear.com.br
+trader-dsv.clear.com.br
+images.clear.com.br
+pro-hml.clear.com.br
+cadastro.clear.com.br
+lp.clear.com.br
+wildsan.clear.com.br
+blog.clear.com.br
+educacional.clear.com.br
+analises.clear.com.br
+srvmail2.clear.com.br
+o2.clear.clear.com.br
+pro-dev.clear.com.br
+corretora.clear.com.br
+www.clear.com.br

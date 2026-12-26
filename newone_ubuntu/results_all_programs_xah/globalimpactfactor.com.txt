@@ -3,3 +3,8 @@ www.globalimpactfactor.com
 webdisk.globalimpactfactor.com
 autodiscover.globalimpactfactor.com
 webmail.globalimpactfactor.com
+webmail.globalimpactfactor.com
+mail.globalimpactfactor.com
+webdisk.globalimpactfactor.com
+autodiscover.globalimpactfactor.com
+www.globalimpactfactor.com
