@@ -1,0 +1,8 @@
+mx3.trainpal.com
+mx2.trainpal.com
+mx1.trainpal.com
+tcpgateway-fra.trainpal.com
+www.trainpal.com
+apigateway.trainpal.com
+t.trainpal.com
+pages.trainpal.com
