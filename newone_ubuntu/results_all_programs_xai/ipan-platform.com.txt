@@ -1,0 +1,4 @@
+redirect.ipan-platform.com
+www.ipan-platform.com
+portal.ipan-platform.com
+mail.ipan-platform.com
