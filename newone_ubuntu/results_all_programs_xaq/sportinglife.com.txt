@@ -1,0 +1,12 @@
+www.example.sportinglife.com
+*.sportinglife.com
+www.sportinglife.com
+example.sportinglife.com
+pick7.sportinglife.com
+staging.sportinglife.com
+m.sportinglife.com
+stagings.sportinglife.com
+www.staging.sportinglife.com
+m.staging.sportinglife.com
+offers.sportinglife.com
+www.pick7.sportinglife.com

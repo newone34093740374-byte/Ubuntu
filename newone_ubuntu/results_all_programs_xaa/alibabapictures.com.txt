@@ -1,0 +1,7 @@
+imap.alibabapictures.com
+mail.alibabapictures.com
+smtp.alibabapictures.com
+www.alibabapictures.com
+pop3.alibabapictures.com
+service.alibabapictures.com
+ir.alibabapictures.com

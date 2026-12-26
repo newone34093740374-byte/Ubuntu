@@ -4,3 +4,10 @@ mail.hflawreport.com
 notifications.hflawreport.com
 www2.hflawreport.com
 old.hflawreport.com
+mail.hflawreport.com
+aslive-www.hflawreport.com
+notifications.hflawreport.com
+*.hflawreport.com
+www2.hflawreport.com
+www.hflawreport.com
+old.hflawreport.com

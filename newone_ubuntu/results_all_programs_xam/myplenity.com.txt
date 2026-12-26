@@ -1,0 +1,16 @@
+ssc.myplenity.com
+dev.myplenity.com
+image.hcp.myplenity.com
+mta.hcp.myplenity.com
+get.myplenity.com
+view.hcp.myplenity.com
+api-origin-uat.myplenity.com
+api-origin.myplenity.com
+local.myplenity.com
+www.myplenity.com
+cloud.hcp.myplenity.com
+hcp.myplenity.com
+origin.myplenity.com
+beta.myplenity.com
+click.hcp.myplenity.com
+preprod.myplenity.com
