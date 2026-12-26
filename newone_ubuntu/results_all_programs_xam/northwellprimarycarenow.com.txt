@@ -1,0 +1,3 @@
+auth.northwellprimarycarenow.com
+app.northwellprimarycarenow.com
+app.k-test.northwellprimarycarenow.com
