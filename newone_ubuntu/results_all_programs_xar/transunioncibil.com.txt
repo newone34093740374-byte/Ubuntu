@@ -1,0 +1,17 @@
+newsroom.transunioncibil.com
+tums-uat.transunioncibil.com
+devapimarketplace.transunioncibil.com
+cmsdev.transunioncibil.com
+stageapimarketplace.transunioncibil.com
+pvwapimarketplace.transunioncibil.com
+tums-qa.transunioncibil.com
+cmspvw.transunioncibil.com
+www.transunioncibil.com
+my.transunioncibil.com
+portal.transunioncibil.com
+tums.transunioncibil.com
+tums-qa.gcp-np.transunioncibil.com
+cmsstage.transunioncibil.com
+apimarketplace.transunioncibil.com
+ciamfed-ext.transunioncibil.com
+api.transunioncibil.com
