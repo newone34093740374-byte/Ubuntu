@@ -1,0 +1,12 @@
+dev-www.fastermoneyloc.com
+qa-www.fslb.fastermoneyloc.com
+dev-www.gslb.fastermoneyloc.com
+www.fastermoneyloc.com
+west-www.fastermoneyloc.com
+qa-www.fastermoneyloc.com
+stage-www.fastermoneyloc.com
+qa-west-www.fastermoneyloc.com
+stage-east-www.fastermoneyloc.com
+dev-west-www.fastermoneyloc.com
+stage-west-www.fastermoneyloc.com
+east-www.fastermoneyloc.com

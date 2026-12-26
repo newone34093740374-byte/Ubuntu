@@ -1,0 +1,7 @@
+jiraversions.aws1.ezshield.ws
+prod-cgw-grn.aws3.ezshield.ws
+guac.aws3.ezshield.ws
+prod-cgw-blu.aws3.ezshield.ws
+stage-cgw.aws3.ezshield.ws
+partners.beta.cc.ezshield.ws
+prod-cgw.aws3.ezshield.ws

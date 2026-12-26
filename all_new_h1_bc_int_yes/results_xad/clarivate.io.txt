@@ -1,0 +1,3 @@
+wiki.clarivate.io
+sftp.clarivate.io
+cdn.digital-experience.clarivate.io

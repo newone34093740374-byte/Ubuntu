@@ -1,0 +1,16 @@
+authviews.wisdomtreeprimeapp.com
+apireleastus.wisdomtreeprimeapp.com
+portaldev.wisdomtreeprimeapp.com
+authviewsdev.wisdomtreeprimeapp.com
+apidev.wisdomtreeprimeapp.com
+api.wisdomtreeprimeapp.com
+authviewsrel.wisdomtreeprimeapp.com
+auth.wisdomtreeprimeapp.com
+authdev.wisdomtreeprimeapp.com
+identity.wisdomtreeprimeapp.com
+apirel.wisdomtreeprimeapp.com
+portal.wisdomtreeprimeapp.com
+apieastus.wisdomtreeprimeapp.com
+portalrel.wisdomtreeprimeapp.com
+apideveastus.wisdomtreeprimeapp.com
+authrel.wisdomtreeprimeapp.com
