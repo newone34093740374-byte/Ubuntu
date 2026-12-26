@@ -1,0 +1,11 @@
+confluence.agsoc-dev.agscollab.com
+reviewboard-sandbox.agscollab.com
+wiki.agscollab.com
+jira.agscollab.com
+ly-testrail.agscollab.com
+crowd.agscollab.com
+jenkins.agscollab.com
+testrail.agsoc-dev.agscollab.com
+testrail.agscollab.com
+jira-sandbox.agscollab.com
+jira.agsoc-dev.agscollab.com
