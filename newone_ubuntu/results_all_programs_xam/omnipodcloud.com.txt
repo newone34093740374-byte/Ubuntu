@@ -1,0 +1,12 @@
+eu-horizon-systemstest-device.omnipodcloud.com
+eu-clinical-prod-device.omnipodcloud.com
+eu-horizoncloud-qa-device.omnipodcloud.com
+clinical-prod-device.omnipodcloud.com
+eu-horizoncloud-dev-device.omnipodcloud.com
+eu-staging.omnipodcloud.com
+eu-horizoncloud-int-device.omnipodcloud.com
+eu-prod-device.omnipodcloud.com
+prod-device.omnipodcloud.com
+eu-prod.omnipodcloud.com
+eu-staging-device.omnipodcloud.com
+prod.omnipodcloud.com

@@ -1,0 +1,14 @@
+prod-internal.omnipodapps.com
+aprms-clinical-prod.omnipodapps.com
+autodiscover.omnipodapps.com
+eu-aprms-perf.omnipodapps.com
+eu-aprms-prod.omnipodapps.com
+eu-horizoncloud-qa-internal.omnipodapps.com
+eu-aprms-staging.omnipodapps.com
+eu-horizoncloud-qa.omnipodapps.com
+eu-prod-internal.omnipodapps.com
+prod.omnipodapps.com
+eu-aprms-clinical-prod.omnipodapps.com
+eu-prod.omnipodapps.com
+aprms.omnipodapps.com
+eu-horizoncloud-int.omnipodapps.com
