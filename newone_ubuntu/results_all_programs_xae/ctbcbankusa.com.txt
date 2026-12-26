@@ -1,0 +1,6 @@
+ctb.ctbcbankusa.com
+vpn.ctbcbankusa.com
+www.ctbcbankusa.com
+originate-admin.ctbcbankusa.com
+originate.ctbcbankusa.com
+stage.ctbcbankusa.com
