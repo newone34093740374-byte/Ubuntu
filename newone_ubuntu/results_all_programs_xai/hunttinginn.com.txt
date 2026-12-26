@@ -1,0 +1,3 @@
+www.hunttinginn.com
+*.hunttinginn.com
+specials.hunttinginn.com
