@@ -1,0 +1,14 @@
+portal.simfy.co.za
+staging.simfy.co.za
+www.simfy.co.za
+live.simfy.co.za
+kibana.simfy.co.za
+kibana-monkey.simfy.co.za
+starmonkey.simfy.co.za
+mail.simfy.co.za
+monitor.simfy.co.za
+stage.zar.simfy.co.za
+contentdept.simfy.co.za
+static.simfy.co.za
+hello.simfy.co.za
+www.staging.simfy.co.za

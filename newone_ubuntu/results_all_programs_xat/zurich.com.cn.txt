@@ -1,0 +1,5 @@
+pa.zurich.com.cn
+www.zurich.com.cn
+test.zurich.com.cn
+dr.zurich.com.cn
+travel.zurich.com.cn
