@@ -1,0 +1,5 @@
+shakewin.cms.apex-football.com
+www.apex-football.com
+shakewin-test.cms.apex-football.com
+test.apex-football.com
+ssltest.apex-football.com
