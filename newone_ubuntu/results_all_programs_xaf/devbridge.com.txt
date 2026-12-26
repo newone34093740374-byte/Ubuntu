@@ -1,0 +1,16 @@
+letstalk.devbridge.com
+livingstyleguide.devbridge.com
+email.devbridge.com
+nuget.devbridge.com
+support.devbridge.com
+lunch.devbridge.com
+performance-tool.devbridge.com
+powerup.devbridge.com
+cms.devbridge.com
+www.devbridge.com
+macosmdm01.devbridge.com
+register4frontend.devbridge.com
+register4testers.devbridge.com
+www2.devbridge.com
+devbridge-lunchapp-api.devbridge.com
+register4kids.devbridge.com
