@@ -6,3 +6,11 @@ linh-ss.judgeme.dev
 duda.staging.judgeme.dev
 cdn.stagingc.judgeme.dev
 tracking.staging.judgeme.dev
+linh-ss.judgeme.dev
+duda.staging.judgeme.dev
+staging.judgeme.dev
+shopify-test-store.judgeme.dev
+tracking.staging.judgeme.dev
+www.judgeme.dev
+www.linh-ss.judgeme.dev
+cdn.stagingc.judgeme.dev
