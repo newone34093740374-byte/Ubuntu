@@ -19,3 +19,4 @@ uat1.elavon.co.uk
 assisted.boarding.elavon.co.uk
 merchant.opayo.elavon.co.uk
 it3.elavon.co.uk
+www.elavon.co.uk
