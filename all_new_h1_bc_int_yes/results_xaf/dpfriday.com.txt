@@ -1,0 +1,2 @@
+api.dpfriday.com
+cdn.dpfriday.com

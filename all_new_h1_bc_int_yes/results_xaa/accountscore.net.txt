@@ -1,0 +1,9 @@
+*.accountscore.net
+www.accountscore.net
+hostmaster.accountscore.net
+api.accountscore.net
+dagbank.accountscore.net
+www.api.accountscore.net
+dashboard.accountscore.net
+dagbankapi.accountscore.net
+pdf.accountscore.net
