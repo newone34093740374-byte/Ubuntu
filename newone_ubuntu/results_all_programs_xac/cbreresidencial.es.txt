@@ -1,0 +1,6 @@
+cpanelmail.cbreresidencial.es
+test.cbreresidencial.es
+uat.cbreresidencial.es
+webmail.cbreresidencial.es
+www.cbreresidencial.es
+mail.cbreresidencial.es

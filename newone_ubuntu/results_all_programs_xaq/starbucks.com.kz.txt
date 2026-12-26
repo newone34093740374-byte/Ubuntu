@@ -1,0 +1,6 @@
+tst.starbucks.com.kz
+mobile.starbucks.com.kz
+cards.starbucks.com.kz
+card.starbucks.com.kz
+dev.starbucks.com.kz
+www.starbucks.com.kz

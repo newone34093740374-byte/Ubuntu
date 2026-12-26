@@ -1,0 +1,14 @@
+merchant.bnpparibas.elavon.pl
+it2.elavon.pl
+api.bnpparibas.elavon.pl
+boarding.creditagricole.elavon.pl
+boarding.bnpparibas.elavon.pl
+config.creditagricole.elavon.pl
+it3.elavon.pl
+uat.elavon.pl
+it1.elavon.pl
+config.bnpparibas.elavon.pl
+merchant.creditagricole.elavon.pl
+uat1.elavon.pl
+api.creditagricole.elavon.pl
+www.elavon.pl

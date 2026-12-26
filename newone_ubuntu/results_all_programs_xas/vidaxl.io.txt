@@ -1,0 +1,9 @@
+staging-db.vidaxl.io
+app.vidaxl.io
+qa1-apigateway.vidaxl.io
+staging-apigateway.vidaxl.io
+staging.vidaxl.io
+qa-db.vidaxl.io
+qa.vidaxl.io
+apigateway.vidaxl.io
+drone.vidaxl.io
