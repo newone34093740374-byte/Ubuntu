@@ -1,0 +1,2 @@
+mail.ts-productinfo.com
+mail1.ts-productinfo.com

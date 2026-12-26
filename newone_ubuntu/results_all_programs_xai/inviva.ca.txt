@@ -1,0 +1,4 @@
+sip.inviva.ca
+lyncdiscover.inviva.ca
+www.inviva.ca
+mail.inviva.ca

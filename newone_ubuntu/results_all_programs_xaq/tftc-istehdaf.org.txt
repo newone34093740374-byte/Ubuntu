@@ -1,0 +1,10 @@
+stg.tftc-istehdaf.org
+ci.tftc-istehdaf.org
+dev.tftc-istehdaf.org
+edit.tftc-istehdaf.org
+uat.tftc-istehdaf.org
+stg.tftc-istehdaf.org
+ci.tftc-istehdaf.org
+dev.tftc-istehdaf.org
+edit.tftc-istehdaf.org
+uat.tftc-istehdaf.org

@@ -1,0 +1,17 @@
+trm.pinepaymentsolutions.com
+mobileserveruat.pinepaymentsolutions.com
+pcui.pinepaymentsolutions.com
+contentserver.pinepaymentsolutions.com
+mobileservertest.pinepaymentsolutions.com
+contentservertest.pinepaymentsolutions.com
+emicatalogue.pinepaymentsolutions.com
+ghliso.pinepaymentsolutions.com
+myplutuscontent.pinepaymentsolutions.com
+qrcallback.pinepaymentsolutions.com
+merchantstoreterminaluat.pinepaymentsolutions.com
+mobileserver.pinepaymentsolutions.com
+pinetms.pinepaymentsolutions.com
+tms.pinepaymentsolutions.com
+promozone.pinepaymentsolutions.com
+contentserveruat.pinepaymentsolutions.com
+emicatalogueuat.pinepaymentsolutions.com
