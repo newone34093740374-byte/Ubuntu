@@ -1,0 +1,6 @@
+mailserver.minsterbank.com
+newaccounts-admin.minsterbank.com
+newaccounts.minsterbank.com
+www.minsterbank.com
+www.newaccounts-admin.minsterbank.com
+blog.minsterbank.com
