@@ -1,0 +1,5 @@
+sentry.bancoplata.mx
+design.bancoplata.mx
+oauth-beta.bancoplata.mx
+or.bancoplata.mx
+oauth.bancoplata.mx

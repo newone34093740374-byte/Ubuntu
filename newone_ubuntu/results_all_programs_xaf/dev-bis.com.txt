@@ -1,0 +1,2 @@
+test.jenkins.dev-bis.com
+esjenkins.dev-bis.com

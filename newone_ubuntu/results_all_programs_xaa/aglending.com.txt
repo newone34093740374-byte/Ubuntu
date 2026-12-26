@@ -1,0 +1,9 @@
+autodiscover.aglending.com
+olb.aglending.com
+securemail.aglending.com
+news.aglending.com
+mail2.aglending.com
+www.aglending.com
+portal.aglending.com
+mail1.aglending.com
+dev.aglending.com
