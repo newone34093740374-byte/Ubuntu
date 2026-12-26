@@ -1,0 +1,15 @@
+smetrics.lifree.com
+id.lifree.com
+www.lifree.com
+publish-www.lifree.com
+publish-id.lifree.com
+publish-br.lifree.com
+jp.lifree.com
+test-member-jp.lifree.com
+publish-my.lifree.com
+s.lifree.com
+publish-sg.lifree.com
+sg.lifree.com
+my.lifree.com
+preview-th.lifree.com
+member-jp.lifree.com

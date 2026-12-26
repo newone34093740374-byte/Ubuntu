@@ -1,0 +1,5 @@
+maven.elasticsearch.org
+packages.elasticsearch.org
+download.elasticsearch.org
+www.elasticsearch.org
+build.elasticsearch.org
