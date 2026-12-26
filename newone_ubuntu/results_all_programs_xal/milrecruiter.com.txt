@@ -8,3 +8,12 @@ app.milrecruiter.com
 www.app.milrecruiter.com
 api.milrecruiter.com
 app.milrecruiter.com
+dev.milrecruiter.com
+api.milrecruiter.com
+www.app.milrecruiter.com
+app.milrecruiter.com
+dev823.milrecruiter.com
+www.milrecruiter.com
+backend-prod.milrecruiter.com
+billing.milrecruiter.com
+backend-dev.milrecruiter.com

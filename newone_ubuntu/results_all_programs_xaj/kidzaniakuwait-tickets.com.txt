@@ -1,2 +1,3 @@
 www.kidzaniakuwait-tickets.com
 *.kidzaniakuwait-tickets.com
+www.kidzaniakuwait-tickets.com
