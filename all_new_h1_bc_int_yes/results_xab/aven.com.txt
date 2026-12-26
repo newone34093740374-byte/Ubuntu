@@ -1,0 +1,7 @@
+support.aven.com
+uat.aven.com
+test.aven.com
+www.aven.com
+my.aven.com
+staging.aven.com
+go.aven.com

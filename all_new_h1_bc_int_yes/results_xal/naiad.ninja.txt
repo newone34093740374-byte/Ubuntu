@@ -1,0 +1,13 @@
+devices.naiad.ninja
+pulse.naiad.ninja
+ignite.naiad.ninja
+aqora.naiad.ninja
+blaze.naiad.ninja
+particle-device-adapter.naiad.ninja
+aqora-api.naiad.ninja
+waffle.naiad.ninja
+aqora-run.naiad.ninja
+buzz.naiad.ninja
+hive.naiad.ninja
+beacon.naiad.ninja
+aqora-static.naiad.ninja
