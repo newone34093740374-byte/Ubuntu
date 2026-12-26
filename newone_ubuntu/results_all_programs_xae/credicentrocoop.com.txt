@@ -1,0 +1,12 @@
+cert.credicentrocoop.com
+ftp.credicentrocoop.com
+webmail.credicentrocoop.com
+webdisk.credicentrocoop.com
+mail.credicentrocoop.com
+estados.credicentrocoop.com
+online.credicentrocoop.com
+cpcalendars.credicentrocoop.com
+www.credicentrocoop.com
+vpn.credicentrocoop.com
+cpanel.credicentrocoop.com
+cpcontacts.credicentrocoop.com

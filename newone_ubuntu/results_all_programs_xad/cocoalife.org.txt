@@ -1,0 +1,12 @@
+authoring.cocoalife.org
+dev.cocoalife.org
+training-indonesia.cocoalife.org
+br.cocoalife.org
+de.cocoalife.org
+pt.cocoalife.org
+stg.cocoalife.org
+tagging.cocoalife.org
+www.cocoalife.org
+www.training-indonesia.cocoalife.org
+fr.cocoalife.org
+es.cocoalife.org
