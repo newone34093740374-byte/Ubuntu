@@ -1,0 +1,9 @@
+dev.resmed.fr
+mail.resmed.fr
+gpvpnfr1.resmed.fr
+eudev-www.resmed.fr
+autodiscover.resmed.fr
+partners.resmed.fr
+origin.resmed.fr
+www.partners.resmed.fr
+www.resmed.fr

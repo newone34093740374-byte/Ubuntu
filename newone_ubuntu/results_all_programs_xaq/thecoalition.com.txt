@@ -1,0 +1,13 @@
+files.thecoalition.com
+ap.thecoalition.com
+www.thecoalition.com
+platform.thecoalition.com
+api.thecoalition.com
+admin-tools.thecoalition.com
+*.thecoalition.com
+blog.thecoalition.com
+email.thecoalition.com
+bb.thecoalition.com
+swissre-api.thecoalition.com
+help.thecoalition.com
+docgen.thecoalition.com
