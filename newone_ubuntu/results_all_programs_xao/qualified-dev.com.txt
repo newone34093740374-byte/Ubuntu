@@ -1,0 +1,3 @@
+ws.qualified-dev.com
+app.qualified-dev.com
+api.qualified-dev.com
