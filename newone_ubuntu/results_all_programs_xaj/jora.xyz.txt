@@ -8,3 +8,8 @@ employer-admin.jora.xyz
 jenkins.jora.xyz
 dev-employer-admin.jora.xyz
 deploy.jora.xyz
+deploy.internal.jora.xyz
+dev-employer-admin.jora.xyz
+jenkins.jora.xyz
+deploy.jora.xyz
+employer-admin.jora.xyz

@@ -1,0 +1,14 @@
+gateway.gscu.org
+connect.gscu.org
+cag.gscu.org
+blog.gscu.org
+evm-svr.gscu.org
+connect4.gscu.org
+digital.gscu.org
+olb.gscu.org
+connect3.gscu.org
+connect1.gscu.org
+connect2.gscu.org
+vendor.gscu.org
+cert.gscu.org
+www.gscu.org
