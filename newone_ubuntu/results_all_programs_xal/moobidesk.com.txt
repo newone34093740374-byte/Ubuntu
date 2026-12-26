@@ -1,0 +1,13 @@
+dev-ee.moobidesk.com
+linzms2.moobidesk.com
+e18.moobidesk.com
+linzoct.moobidesk.com
+test.moobidesk.com
+linzms1.moobidesk.com
+app-ee.moobidesk.com
+linzjuly.moobidesk.com
+www.moobidesk.com
+app-gke.moobidesk.com
+linzdata.moobidesk.com
+blog.moobidesk.com
+app.moobidesk.com
