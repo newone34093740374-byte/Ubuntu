@@ -1,0 +1,14 @@
+faxserver.c-global.it
+www1.c-global.it
+portal2.c-global.it
+www2.c-global.it
+sso.c-global.it
+webmail.c-global.it
+kkk.c-global.it
+fepa.c-global.it
+www.c-global.it
+autodiscover.c-global.it
+traveler.c-global.it
+staging.c-global.it
+portal.c-global.it
+testaws.c-global.it
