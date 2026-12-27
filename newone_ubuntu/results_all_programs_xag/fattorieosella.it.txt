@@ -1,3 +1,15 @@
 mail.fattorieosella.it
 bontasenzasegreti.fattorieosella.it
 smtp.fattorieosella.it
+nientaltrochebonta.fattorieosella.it
+www.fattorieosella.it
+missionebonta.fattorieosella.it
+mail.fattorieosella.it
+www.nientaltrochebonta.fattorieosella.it
+www.bontaalcubo.fattorieosella.it
+bontasenzasegreti.fattorieosella.it
+bontaalcubo.fattorieosella.it
+www.missionebonta.fattorieosella.it
+www.bontasenzasegreti.fattorieosella.it
+smtp.fattorieosella.it
+*.missionebonta.fattorieosella.it
