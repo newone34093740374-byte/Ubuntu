@@ -1,0 +1,8 @@
+go.edpnet.com
+bc-backup.edpnet.com
+career.edpnet.com
+backup.edpnet.com
+wr-backup.edpnet.com
+smtp.edpnet.com
+www.edpnet.com
+www.career.edpnet.com
