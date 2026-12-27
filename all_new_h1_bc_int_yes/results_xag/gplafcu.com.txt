@@ -1,0 +1,8 @@
+www.gplafcu.com
+online.gplafcu.com
+securetext.gplafcu.com
+cert.gplafcu.com
+*.gplafcu.com
+www.cert.gplafcu.com
+mx.gplafcu.com
+www.online.gplafcu.com

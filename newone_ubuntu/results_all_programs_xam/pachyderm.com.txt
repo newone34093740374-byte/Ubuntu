@@ -1,0 +1,14 @@
+support.pachyderm.com
+echo.pachyderm.com
+metabase.pachyderm.com
+www.pachyderm.com
+docs-archive.pachyderm.com
+helm.pachyderm.com
+hub.pachyderm.com
+docs.pachyderm.com
+lp.pachyderm.com
+slack.pachyderm.com
+out.pachyderm.com
+grafana.hub.pachyderm.com
+hub-staging.pachyderm.com
+auth.hub.pachyderm.com

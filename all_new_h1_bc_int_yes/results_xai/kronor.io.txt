@@ -1,0 +1,14 @@
+payment-gateway.staging.kronor.io
+staging.kronor.io
+nix-ci.kronor.io
+status.kronor.io
+www.kronor.io
+docs.kronor.io
+schemaspy.kronor.io
+sca.staging.kronor.io
+invoice.kronor.io
+portal-atlantis.kronor.io
+invoice.staging.kronor.io
+nix-ci-api.kronor.io
+payment-gateway.kronor.io
+gh-atlantis.kronor.io
