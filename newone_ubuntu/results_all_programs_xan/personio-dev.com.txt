@@ -5,3 +5,6 @@ anthony-synthetics-redirect.app.personio-dev.com
 personio.toolsapi.personio-dev.com
 support.personio-dev.com
 omnichannel.personio-dev.com
+personio.toolsapi.personio-dev.com
+api.personio-dev.com
+sse.app.personio-dev.com

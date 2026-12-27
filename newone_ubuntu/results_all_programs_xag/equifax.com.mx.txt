@@ -5,3 +5,10 @@ vpn.equifax.com.mx
 interconnect.equifax.com.mx
 wwww.equifax.com.mx
 cyberfinancial-saas2.equifax.com.mx
+safe.equifax.com.mx
+interconnect.equifax.com.mx
+cyberfinancial-saas2.equifax.com.mx
+www.equifax.com.mx
+vpn.equifax.com.mx
+cyberfinancial-saas1.equifax.com.mx
+wwww.equifax.com.mx

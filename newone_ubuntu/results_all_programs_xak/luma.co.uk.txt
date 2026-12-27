@@ -1,3 +1,6 @@
 quickcheck.luma.co.uk
 www.luma.co.uk
 conversion.luma.co.uk
+www.luma.co.uk
+quickcheck.luma.co.uk
+conversion.luma.co.uk

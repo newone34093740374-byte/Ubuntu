@@ -1,0 +1,10 @@
+login.cm.com
+api.cm.com
+two.cm.com
+auth.cm.com
+mmc.cdn.cm.com
+cdn.cm.com
+developers.cm.com
+knowledgecenter.cm.com
+www.cm.com
+enterpriseregistration.mx.cm.com

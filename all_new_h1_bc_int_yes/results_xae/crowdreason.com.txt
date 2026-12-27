@@ -1,0 +1,5 @@
+blog.crowdreason.com
+ml.crowdreason.com
+status.crowdreason.com
+support.crowdreason.com
+www.crowdreason.com
