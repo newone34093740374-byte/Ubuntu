@@ -2,3 +2,7 @@ m.miui.cn
 bbs.miui.cn
 d.miui.cn
 www.miui.cn
+bbs.miui.cn
+www.miui.cn
+m.miui.cn
+d.miui.cn
