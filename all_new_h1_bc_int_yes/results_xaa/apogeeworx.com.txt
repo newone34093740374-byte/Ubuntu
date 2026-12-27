@@ -1,0 +1,4 @@
+autodiscover.apogeeworx.com
+mail.apogeeworx.com
+www.apogeeworx.com
+oscar.apogeeworx.com
