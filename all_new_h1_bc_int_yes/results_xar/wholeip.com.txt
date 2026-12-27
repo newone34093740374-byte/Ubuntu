@@ -1,0 +1,6 @@
+file.wholeip.com
+www2.wholeip.com
+www.wholeip.com
+testadmin.wholeip.com
+test.wholeip.com
+backup.wholeip.com
