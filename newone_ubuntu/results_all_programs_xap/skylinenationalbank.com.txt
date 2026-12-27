@@ -28,3 +28,8 @@ www.ind-vpn.skylinenationalbank.com
 www.onboardadvisorcert.skylinenationalbank.com
 www.securelogin.skylinenationalbank.com
 link.skylinenationalbank.com
+mailsafe.skylinenationalbank.com
+www.skylinenationalbank.com
+edge.skylinenationalbank.com
+mynewaccount-admin.skylinenationalbank.com
+mynewaccount.skylinenationalbank.com

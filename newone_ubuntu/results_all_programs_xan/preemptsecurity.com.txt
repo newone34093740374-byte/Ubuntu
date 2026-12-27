@@ -3,3 +3,8 @@ email.preemptsecurity.com
 enterpriseenrollment.preemptsecurity.com
 mta-sts.preemptsecurity.com
 autodiscover.preemptsecurity.com
+mta-sts.preemptsecurity.com
+enterpriseenrollment.preemptsecurity.com
+email.preemptsecurity.com
+autodiscover.preemptsecurity.com
+www.preemptsecurity.com
