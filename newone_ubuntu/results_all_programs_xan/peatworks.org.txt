@@ -8,3 +8,12 @@ cpcalendars.peatworks.org
 webmail.peatworks.org
 www.teachaccess.peatworks.org
 webdisk.peatworks.org
+webdisk.peatworks.org
+cpcalendars.peatworks.org
+teachaccess.peatworks.org
+www.peatworks.org
+autodiscover.peatworks.org
+webmail.peatworks.org
+mail.peatworks.org
+cpanel.peatworks.org
+cpcontacts.peatworks.org

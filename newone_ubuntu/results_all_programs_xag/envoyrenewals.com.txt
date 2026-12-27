@@ -4,3 +4,9 @@ staging.envoyrenewals.com
 db.envoyrenewals.com
 preview.envoyrenewals.com
 exchange.envoyrenewals.com
+www.envoyrenewals.com
+staging.envoyrenewals.com
+exchange.envoyrenewals.com
+preview.envoyrenewals.com
+db.envoyrenewals.com
+finance.envoyrenewals.com

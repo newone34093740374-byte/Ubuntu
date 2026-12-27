@@ -5,3 +5,10 @@ status.sensorfact.com
 facilitysource.sensorfact.com
 api.staging.sensorfact.com
 www.sensorfact.com
+api.staging.sensorfact.com
+auth.api.staging.sensorfact.com
+status.sensorfact.com
+www.sensorfact.com
+cards.sensorfact.com
+facilitysource.sensorfact.com
+api.nightly.sensorfact.com
