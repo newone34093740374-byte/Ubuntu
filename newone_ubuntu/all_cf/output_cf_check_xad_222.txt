@@ -239,3 +239,26 @@ blog.githubusercontent.com	185.199.108.133
 ftp.githubusercontent.com	185.199.108.133	
 wiki.githubusercontent.com	185.199.108.133	
 pipelinesproxweu1.actions.githubusercontent.com	20.4.161.108	
+mmsghadoeus1.actions.githubusercontent.com	13.107.42.16	
+gw.githubusercontent.com	185.199.108.133	
+preview.githubusercontent.com	185.199.108.133	
+30net.vpn.4.githubusercontent.com	185.199.110.133	
+garrisongunter.comraw.githubusercontent.com	185.199.108.133	
+results-receiver.actions.githubusercontent.com	140.82.112.22	
+dyn.githubusercontent.com	185.199.108.133	
+info.githubusercontent.com	185.199.108.133	
+plesmi.comraw.githubusercontent.com	185.199.108.133	
+staircasedesign.comraw.githubusercontent.com	185.199.108.133	
+2favatars.githubusercontent.com	185.199.111.133	
+marketplace-images.githubusercontent.com	185.199.108.133	
+autoconfig.githubusercontent.com	185.199.108.133	
+staging.githubusercontent.com	185.199.108.133	
+mmsghubeus4.actions.githubusercontent.com	13.107.42.16	
+pipelinesghubeus24.actions.githubusercontent.com	20.96.133.71	
+ww1.githubusercontent.com	185.199.108.133	
+support.githubusercontent.com	185.199.108.133	
+gist.githubusercontent.com	185.199.108.133	
+mmsghubweu1.actions.githubusercontent.com	13.107.42.16	
+observe.staging.gitlab.com	NXDOMAIN	Cloudflare
+chef.gitlab.com	NXDOMAIN	Cloudflare
+cinc.gitlab.com	NXDOMAIN	Cloudflare

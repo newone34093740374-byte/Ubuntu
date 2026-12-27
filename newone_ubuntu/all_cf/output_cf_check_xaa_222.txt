@@ -762,3 +762,27 @@ jwlbswy.blog.53.com	216.82.178.21
 62-5300www.53.com	216.82.178.21	
 nfuse2.53.com	204.90.7.112	
 cds.53.com	216.82.178.21	
+edgep-b2e.sso.53.com	216.82.178.241	
+edu.53.com	216.82.178.21	
+transaction-db-e2.internal.transaction-svcs-tribe-dev.nube.53.com	100.97.129.37	
+privatebankadvisors.53.com	184.24.26.123	
+dr.b2b.sso.53.com	216.131.50.199	
+emft-stg.53.com	216.131.49.23	
+transaction-db-e1.internal.transaction-svcs-sit.nube.53.com	100.111.245.234	
+fl.b2e.sso.53.com	216.82.178.241	
+franz.53.com	216.82.178.21	
+tdv2.53.com	216.131.50.44	
+httpswww.53.com	216.82.178.21	
+enroll.53.com	64.57.150.61	
+access2.53.com	204.90.1.80	
+fa.53.com	216.82.178.21	
+ionadlabor.53.com	216.82.178.21	
+public-dr.53.com	216.131.50.73	
+vpn.53.com	216.82.180.63	
+jobs.37signals.com	NXDOMAIN	Cloudflare
+billing.37signals.com	NXDOMAIN	Cloudflare
+epaper.53.com	216.82.178.21	
+eo.53.com	216.82.178.21	
+cbachina.53.com	216.82.178.21	
+bar.53.com	216.82.178.21	
+ors.52.committeeoneducationadlabor.53.com	216.82.178.21	
