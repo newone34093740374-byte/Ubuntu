@@ -1,0 +1,2 @@
+*.thenewsaegis.com
+www.thenewsaegis.com
