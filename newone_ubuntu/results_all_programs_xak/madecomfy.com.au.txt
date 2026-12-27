@@ -25,3 +25,15 @@ blog.madecomfy.com.au
 careers.madecomfy.com.au
 learn.madecomfy.com.au
 api.madecomfy.com.au
+mystg.madecomfy.com.au
+www.madecomfy.com.au
+api.madecomfy.com.au
+hosting.madecomfy.com.au
+bookings.madecomfy.com.au
+trust.madecomfy.com.au
+affiliate.madecomfy.com.au
+help.madecomfy.com.au
+staging-api.madecomfy.com.au
+my.madecomfy.com.au
+docs.madecomfy.com.au
+blog.madecomfy.com.au

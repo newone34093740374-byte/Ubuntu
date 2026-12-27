@@ -11,3 +11,16 @@ prep.refworks.com
 ezproxy.refworks.com
 dev.refworks.com
 qac.refworks.com
+staging.refworks.com
+temp-as.refworks.com
+www.refworks.com
+download.refworks.com
+prep.refworks.com
+dev.refworks.com
+as.refworks.com
+ezproxy.refworks.com
+ex.refworks.com
+staging-as.refworks.com
+temp.refworks.com
+ls.refworks.com
+qac.refworks.com

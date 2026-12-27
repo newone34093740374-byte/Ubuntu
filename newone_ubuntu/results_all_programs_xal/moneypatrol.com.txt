@@ -5,3 +5,10 @@ app.moneypatrol.com
 cdn.moneypatrol.com
 www.moneypatrol.com
 fidataprod.moneypatrol.com
+cdn.moneypatrol.com
+moneytalk.moneypatrol.com
+app.moneypatrol.com
+www.moneypatrol.com
+fidatanonprod.moneypatrol.com
+fidataprod.moneypatrol.com
+download.moneypatrol.com

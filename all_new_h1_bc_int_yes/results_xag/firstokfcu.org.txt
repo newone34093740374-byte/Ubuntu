@@ -1,0 +1,6 @@
+newapplications.firstokfcu.org
+online.firstokfcu.org
+www.firstokfcu.org
+cert.firstokfcu.org
+vpn.firstokfcu.org
+memberapplications-admin.firstokfcu.org
