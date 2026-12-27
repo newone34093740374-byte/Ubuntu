@@ -8,3 +8,10 @@ shoppingadvice.opera.news
 za.opera.news
 gh.opera.news
 ng.opera.news
+ke.opera.news
+ci.opera.news
+eg.opera.news
+ng.opera.news
+za.opera.news
+gh.opera.news
+shoppingadvice.opera.news

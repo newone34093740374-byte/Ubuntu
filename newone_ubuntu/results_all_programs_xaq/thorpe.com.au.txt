@@ -1,3 +1,10 @@
 autodiscover.thorpe.com.au
 mail.thorpe.com.au
 www.thorpe.com.au
+*.thorpe.com.au
+autodiscover.thorpe.com.au
+www.mail.thorpe.com.au
+mail.thorpe.com.au
+vpn.thorpe.com.au
+thorpe08.thorpe.com.au
+www.thorpe.com.au

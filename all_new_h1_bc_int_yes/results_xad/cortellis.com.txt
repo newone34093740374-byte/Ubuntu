@@ -1,0 +1,9 @@
+vpn.metabase.cortellis.com
+test-sso-access.cortellis.com
+api.cortellis.com
+resourcecenter.cortellis.com
+access.cortellis.com
+sso-staging-access.cortellis.com
+sso-staging.cortellis.com
+test-sso.cortellis.com
+www.cortellis.com
