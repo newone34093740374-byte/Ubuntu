@@ -10,3 +10,15 @@ support-bot.walletbot.me
 vaultwarden.walletbot.me
 sentry.walletbot.me
 sentry-relay.walletbot.me
+p2p.walletbot.me
+sentry-relay.walletbot.me
+daos.walletbot.me
+support-bot-wp.walletbot.me
+events-gateway.walletbot.me
+sentry.walletbot.me
+toncenter.walletbot.me
+learn.walletbot.me
+support-bot.walletbot.me
+wapi.walletbot.me
+vaultwarden.walletbot.me
+wbapi.walletbot.me

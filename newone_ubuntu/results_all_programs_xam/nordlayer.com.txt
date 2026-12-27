@@ -5,3 +5,10 @@ cp.nordlayer.com
 help.nordlayer.com
 mixmaxtracking.nordlayer.com
 partner.nordlayer.com
+partner.nordlayer.com
+mixmaxtracking.nordlayer.com
+status.nordlayer.com
+help.nordlayer.com
+www.nordlayer.com
+cp.nordlayer.com
+content.nordlayer.com

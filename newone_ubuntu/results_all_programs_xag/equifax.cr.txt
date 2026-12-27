@@ -9,3 +9,14 @@ experto.equifax.cr
 idvalidator.equifax.cr
 www.equifax.cr
 smtp.equifax.cr
+buzon.equifax.cr
+webservices.equifax.cr
+smtp.equifax.cr
+www.equifax.cr
+valida-web-apps.equifax.cr
+pruebas.equifax.cr
+ns2.equifax.cr
+experto.equifax.cr
+ns1.equifax.cr
+idvalidator.equifax.cr
+miportal.equifax.cr

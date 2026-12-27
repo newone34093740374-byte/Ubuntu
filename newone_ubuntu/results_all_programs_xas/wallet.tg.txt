@@ -3,3 +3,8 @@ pay.wallet.tg
 help.wallet.tg
 www.wallet.tg
 docs.wallet.tg
+help.wallet.tg
+help.ru.wallet.tg
+docs.wallet.tg
+www.wallet.tg
+pay.wallet.tg

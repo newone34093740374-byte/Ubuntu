@@ -5,3 +5,8 @@ downloads.nordlocker.com
 cm.nordlocker.com
 api.cloudstorage.global.nordlocker.com
 www.nordlocker.com
+cm.nordlocker.com
+downloads.nordlocker.com
+cloud.nordlocker.com
+api.nordlocker.com
+api.cloudstorage.global.nordlocker.com
