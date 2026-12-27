@@ -1,0 +1,4 @@
+demo.basconnect.net
+sophos03.basconnect.net
+support.basconnect.net
+help.basconnect.net

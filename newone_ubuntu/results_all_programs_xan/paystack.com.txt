@@ -11,3 +11,16 @@ beta.paystack.com
 docs-v2.paystack.com
 checkout.paystack.com
 developers.paystack.com
+blog.paystack.com
+developers.paystack.com
+beta.paystack.com
+docs-v2.paystack.com
+go.paystack.com
+slack.paystack.com
+support.paystack.com
+assets.paystack.com
+checkout.paystack.com
+dashboardnext.paystack.com
+dashboard.paystack.com
+status.paystack.com
+www.paystack.com

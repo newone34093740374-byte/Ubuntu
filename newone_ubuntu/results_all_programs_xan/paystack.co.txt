@@ -20,3 +20,12 @@ website.production.paystack.co
 developers.paystack.co
 js-studio.paystack.co
 standard.paystack.co
+developers.paystack.co
+dashboard.paystack.co
+js.paystack.co
+js-studio.paystack.co
+www.paystack.co
+callcenter.paystack.co
+uba-onus.internal.paystack.co
+gips.internal.paystack.co
+api.paystack.co
