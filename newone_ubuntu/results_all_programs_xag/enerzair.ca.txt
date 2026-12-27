@@ -2,3 +2,7 @@ cpanel.enerzair.ca
 webdisk.enerzair.ca
 www.enerzair.ca
 mail.enerzair.ca
+webdisk.enerzair.ca
+cpanel.enerzair.ca
+mail.enerzair.ca
+www.enerzair.ca

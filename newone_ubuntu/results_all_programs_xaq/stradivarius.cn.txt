@@ -6,3 +6,7 @@ extranetecommerce.stradivarius.cn
 www.stradivarius.cn
 static.stradivarius.cn
 sttc-stage.stradivarius.cn
+www.stradivarius.cn
+sttc-stage.stradivarius.cn
+static.stradivarius.cn
+extranetecommerce.stradivarius.cn

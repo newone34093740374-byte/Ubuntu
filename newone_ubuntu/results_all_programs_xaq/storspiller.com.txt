@@ -22,3 +22,15 @@ welcome.storspiller.com
 www-si1.storspiller.com
 brand.storspiller.com
 autodiscover.storspiller.com
+xns.storspiller.com
+autodiscover.storspiller.com
+welcome.storspiller.com
+www-si1.storspiller.com
+payment-quick.storspiller.com
+eum.storspiller.com
+evolivecasino.storspiller.com
+api.storspiller.com
+www.storspiller.com
+payment.storspiller.com
+livechat.storspiller.com
+brand.storspiller.com
