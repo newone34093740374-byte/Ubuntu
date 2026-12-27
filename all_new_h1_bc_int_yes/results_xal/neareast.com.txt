@@ -1,1 +1,3 @@
 www.neareast.com
+www.neareast.com
+staging.neareast.com

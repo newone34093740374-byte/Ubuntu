@@ -1,0 +1,8 @@
+webmail.unimil.com.br
+cpanel.unimil.com.br
+*******.unimil.com.br
+mkt.unimil.com.br
+www.unimil.com.br
+autodiscover.unimil.com.br
+mail.unimil.com.br
+pop.unimil.com.br
