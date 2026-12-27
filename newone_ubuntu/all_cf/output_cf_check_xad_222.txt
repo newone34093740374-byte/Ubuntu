@@ -413,3 +413,27 @@ gitlab.19-0-stable-security-get.env.release.gitlab.net	NXDOMAIN
 log.pre.gitlab.net	34.98.99.198	
 h1-attachments.primary.secauto-live.sec.gitlab.net	34.102.249.193	
 dast-24973824-dast-default.workops.gitlab.net	35.223.212.132	
+srs.primary.secauto-dev.sec.gitlab.net	34.123.229.196	
+alerts.gitlab.net	34.120.36.114	
+frontend.video-scanner-dev.sec.gitlab.net	34.8.6.44	
+le-24973824.workops.gitlab.net	35.223.212.132	
+new-test.test.primary.secauto-dev.sec.gitlab.net	34.123.229.196	
+zoekt.gprd.gke.gitlab.net	10.216.8.36	
+hello2.example.primary.secauto-dev.sec.gitlab.net	34.123.229.196	
+monitoring-log.gitlab.net	34.98.99.198	
+duo-workflow-svc.runway.gitlab.net	34.54.241.148	
+ai-gateway.staging.runway.gitlab.net	35.190.113.158	
+secret-detection.staging.runway.gitlab.net	34.128.156.6	
+opencti.armor.cti.sec.gitlab.net	34.49.10.178	
+test.test.primary.secauto-dev.sec.gitlab.net	34.123.229.196	
+woodhouse-slack.staging.runway.gitlab.net	34.117.117.29	
+h1-import.primary.secauto-live.sec.gitlab.net	34.70.71.242	
+openbas.cti.sec.gitlab.net	34.49.10.178	
+woodhouse.ops.gitlab.net	NXDOMAIN	Cloudflare
+opencti.cti.sec.gitlab.net	34.49.10.178	
+hello2.example.primary.secauto-live.sec.gitlab.net	34.70.71.242	
+h1.sec.gitlab.net	34.102.249.193	
+hello.default.primary.secauto-dev.sec.gitlab.net	34.123.229.196	
+hello.example2.primary.secauto-dev.sec.gitlab.net	34.123.229.196	
+h1bot.primary.secauto-dev.sec.gitlab.net	34.123.229.196	
+nonprod-log.gitlab.net	34.98.99.198	
