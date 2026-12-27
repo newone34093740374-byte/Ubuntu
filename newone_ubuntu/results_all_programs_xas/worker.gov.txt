@@ -1,2 +1,4 @@
 qa.worker.gov
 www.worker.gov
+qa.worker.gov
+www.worker.gov
