@@ -6,3 +6,11 @@ www.operanewsapp.com
 sea.operanewsapp.com
 sea-test.operanewsapp.com
 covid-singa.operanewsapp.com
+us.operanewsapp.com
+sea.operanewsapp.com
+covid-ams.operanewsapp.com
+www-test.operanewsapp.com
+covid-singa.operanewsapp.com
+mail.operanewsapp.com
+sea-test.operanewsapp.com
+www.operanewsapp.com

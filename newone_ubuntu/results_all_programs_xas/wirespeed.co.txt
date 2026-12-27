@@ -1,2 +1,4 @@
 app.wirespeed.co
 www.wirespeed.co
+app.wirespeed.co
+www.wirespeed.co
