@@ -8,3 +8,13 @@ email.vorexlogin.com
 msoid.vorexlogin.com
 www.vorexlogin.com
 api.vorexlogin.com
+autodiscover.vorexlogin.com
+sip.vorexlogin.com
+ftp.vorexlogin.com
+staging.vorexlogin.com
+lyncdiscover.vorexlogin.com
+www.vorexlogin.com
+email.vorexlogin.com
+apistaging.vorexlogin.com
+msoid.vorexlogin.com
+api.vorexlogin.com

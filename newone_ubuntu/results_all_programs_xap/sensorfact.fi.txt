@@ -1,1 +1,2 @@
 app.sensorfact.fi
+app.sensorfact.fi

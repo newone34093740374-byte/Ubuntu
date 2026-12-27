@@ -2,3 +2,5 @@ info.sensorfact.eu
 www.sensorfact.eu
 quote.sensorfact.eu
 support.sensorfact.eu
+info.sensorfact.eu
+www.sensorfact.eu
