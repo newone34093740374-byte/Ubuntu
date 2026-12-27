@@ -24,3 +24,8 @@ community.steamgames.com
 store-real.steamgames.com
 store.steamgames.com
 www.steamgames.com
+partner-linux.steamgames.com
+partner.staging.steamgames.com
+forums.steamgames.com
+partner.steamgames.com
+www.steamgames.com

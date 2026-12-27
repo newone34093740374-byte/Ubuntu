@@ -7,3 +7,6 @@ www.miot-spec.org
 www.miot-spec.org
 pv.miot-spec.org
 poc.miot-spec.org
+www.miot-spec.org
+pv.miot-spec.org
+poc.miot-spec.org
