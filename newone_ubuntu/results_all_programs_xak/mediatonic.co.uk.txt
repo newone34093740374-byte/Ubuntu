@@ -1,0 +1,12 @@
+calendar.mediatonic.co.uk
+access.mediatonic.co.uk
+enterpriseregistration.mediatonic.co.uk
+jira.mediatonic.co.uk
+groups.mediatonic.co.uk
+wiki.mediatonic.co.uk
+www.mediatonic.co.uk
+email.mediatonic.co.uk
+projects.mediatonic.co.uk
+enterpriseenrollment.mediatonic.co.uk
+svn.mediatonic.co.uk
+staging.mediatonic.co.uk

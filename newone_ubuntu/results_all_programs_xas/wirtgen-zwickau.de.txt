@@ -1,3 +1,6 @@
 www.wirtgen-zwickau.de
 mail.wirtgen-zwickau.de
 autodiscover.wirtgen-zwickau.de
+www.wirtgen-zwickau.de
+mail.wirtgen-zwickau.de
+autodiscover.wirtgen-zwickau.de
