@@ -1,0 +1,7 @@
+cert.uspsfcupcu.org
+w.uspsfcupcu.org
+mail2.uspsfcupcu.org
+mail1.uspsfcupcu.org
+fonline.uspsfcupcu.org
+www.uspsfcupcu.org
+online.uspsfcupcu.org

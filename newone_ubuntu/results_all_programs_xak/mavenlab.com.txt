@@ -6,3 +6,11 @@ independance.mavenlab.com
 www.mavenlab.com
 v2.mavenlab.com
 mamre.mavenlab.com
+jericho.mavenlab.com
+smtp.mavenlab.com
+support.mavenlab.com
+www.aggregate.mavenlab.com
+www.mavenlab.com
+v2.mavenlab.com
+mamre.mavenlab.com
+independance.mavenlab.com

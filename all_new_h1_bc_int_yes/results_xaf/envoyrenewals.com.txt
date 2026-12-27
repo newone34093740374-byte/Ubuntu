@@ -1,0 +1,6 @@
+db.envoyrenewals.com
+www.envoyrenewals.com
+preview.envoyrenewals.com
+exchange.envoyrenewals.com
+staging.envoyrenewals.com
+finance.envoyrenewals.com
