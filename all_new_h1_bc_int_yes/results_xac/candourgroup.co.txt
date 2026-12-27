@@ -5,3 +5,10 @@ autodiscover.candourgroup.co
 www.candourgroup.co
 lyncdiscover.candourgroup.co
 email.candourgroup.co
+lyncdiscover.candourgroup.co
+home.candourgroup.co
+sip.candourgroup.co
+autodiscover.candourgroup.co
+email.candourgroup.co
+www.candourgroup.co
+news.candourgroup.co

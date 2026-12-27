@@ -11,3 +11,7 @@ stage.myskillsmyfuture.org
 webservices.myskillsmyfuture.org
 community.myskillsmyfuture.org
 stagepreview.myskillsmyfuture.org
+stagepreview.myskillsmyfuture.org
+stage.myskillsmyfuture.org
+www.myskillsmyfuture.org
+community.myskillsmyfuture.org

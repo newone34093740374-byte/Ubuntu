@@ -41,3 +41,7 @@ help.scholarone.com
 web.scholarone.com
 www.help.scholarone.com
 www.scholarone.com
+www.help.scholarone.com
+help.scholarone.com
+web.scholarone.com
+www.scholarone.com
