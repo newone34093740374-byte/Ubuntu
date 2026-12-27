@@ -1,3 +1,6 @@
 m.ebilling.mtn.mobi
 mymtnza.mtn.mobi
 www.mtn.mobi
+mymtnza.mtn.mobi
+m.ebilling.mtn.mobi
+www.mtn.mobi

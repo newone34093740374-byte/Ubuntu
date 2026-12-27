@@ -1,0 +1,16 @@
+www.elvetino.ch
+dev-www.elvetino.ch
+sip.elvetino.ch
+lyncdiscover.elvetino.ch
+im.mailing.elvetino.ch
+mta-sts.elvetino.ch
+ucc1sip.elvetino.ch
+co.mailing.elvetino.ch
+int-www.elvetino.ch
+test-www.elvetino.ch
+team.elvetino.ch
+services.elvetino.ch
+ucupdates-r2.elvetino.ch
+new.elvetino.ch
+owa.elvetino.ch
+autodiscover.elvetino.ch
