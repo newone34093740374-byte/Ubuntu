@@ -1,0 +1,14 @@
+opensched-dev.mycslink.org
+opensched-stage.mycslink.org
+opensched-test.mycslink.org
+opensched.mycslink.org
+oauth.mycslink.org
+app.mycslink.org
+affiliates.mycslink.org
+patients-dev.mycslink.org
+patients-test.mycslink.org
+www.mycslink.org
+patients.mycslink.org
+patients-stage.mycslink.org
+google.mycslink.org
+oauth-test.mycslink.org
