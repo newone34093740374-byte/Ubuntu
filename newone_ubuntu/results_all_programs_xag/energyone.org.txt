@@ -12,3 +12,10 @@ online.energyone.org
 newapp-admin.energyone.org
 mail.energyone.org
 www.energyone.org
+newapp-admin.energyone.org
+newapp.energyone.org
+online.energyone.org
+mail.energyone.org
+cert.energyone.org
+www.energyone.org
+autodiscover.energyone.org

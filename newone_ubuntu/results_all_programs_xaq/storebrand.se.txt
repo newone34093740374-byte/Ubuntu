@@ -14,3 +14,11 @@ enterpriseregistration.storebrand.se
 lyncdiscover.storebrand.se
 www.storebrand.se
 securemail.storebrand.se
+mis.storebrand.se
+autodiscover.storebrand.se
+sip.storebrand.se
+observe.storebrand.se
+www.storebrand.se
+securemail.storebrand.se
+enterpriseregistration.storebrand.se
+lyncdiscover.storebrand.se
