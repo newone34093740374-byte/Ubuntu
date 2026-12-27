@@ -26,3 +26,9 @@ www.swaemail.seawest.coop
 cpcontacts.seawest.coop
 onlinebanking.seawest.coop
 www.seawest.coop
+test-onlinebanking.seawest.coop
+www.seawest.coop
+swaemail.seawest.coop
+onlinebanking.seawest.coop
+autodiscover.seawest.coop
+cloudvpsserver.seawest.coop
