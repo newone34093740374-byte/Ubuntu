@@ -9,3 +9,10 @@ migration.whiskas.com
 mta.email.whiskas.com
 test.whiskas.com
 dmta1.email.whiskas.com
+mta.email.whiskas.com
+origin.whiskas.com
+origin.stage.whiskas.com
+stage.whiskas.com
+migration.whiskas.com
+dmta1.email.whiskas.com
+www.whiskas.com

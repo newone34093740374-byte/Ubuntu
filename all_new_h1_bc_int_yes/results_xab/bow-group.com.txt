@@ -1,0 +1,7 @@
+vpn.bow-group.com
+www.bow-group.com
+smtp.bow-group.com
+webmail.bow-group.com
+autodiscover.bow-group.com
+bowex.bow-group.com
+portal.bow-group.com

@@ -10,3 +10,12 @@ fast-han-exch01.fastcu.com
 online.fastcu.com
 www.fastcu.com
 outlook.fastcu.com
+mail2.fastcu.com
+mail.fastcu.com
+cert.fastcu.com
+outlook.fastcu.com
+www.fastcu.com
+mail1.fastcu.com
+online.fastcu.com
+fast-han-exch01.fastcu.com
+autodiscover.fastcu.com
