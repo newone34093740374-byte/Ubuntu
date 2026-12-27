@@ -1,2 +1,4 @@
 sell.wayfair.fr
 www.wayfair.fr
+www.wayfair.fr
+sell.wayfair.fr

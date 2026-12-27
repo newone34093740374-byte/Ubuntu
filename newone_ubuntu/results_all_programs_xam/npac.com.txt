@@ -7,3 +7,12 @@ sow.npac.com
 tut.npac.com
 neuvpn2.npac.com
 www.npac.com
+neuvpn.npac.com
+neuvpn2.npac.com
+sow.npac.com
+vpn.npac.com
+ca.npac.com
+www.ca.npac.com
+vpn2.npac.com
+www.npac.com
+tut.npac.com
