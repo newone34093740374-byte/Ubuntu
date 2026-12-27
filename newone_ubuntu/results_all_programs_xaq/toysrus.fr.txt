@@ -1,1 +1,4 @@
 www.toysrus.fr
+www.toysrus.fr
+***.toysrus.fr
+*.toysrus.fr

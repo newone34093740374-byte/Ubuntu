@@ -12,3 +12,8 @@ stage-tmex.aemcs.toyota.mx
 stage-tmex-preview.aemcs.toyota.mx
 manager.toyota.mx
 pressroom.toyota.mx
+pressroom.toyota.mx
+manager.toyota.mx
+www.toyota.mx
+***.toyota.mx
+*********.toyota.mx
