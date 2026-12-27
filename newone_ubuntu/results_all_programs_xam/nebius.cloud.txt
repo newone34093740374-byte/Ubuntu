@@ -398,3 +398,5 @@ api.eu.nebius.cloud
 11.crypto-e2e.us-central1.nebius.cloud
 api.nemax.nebius.cloud
 *.monitoring.api.eu-north1.nebius.cloud
+cloudapps-static.storage.eu-north1.nebius.cloud
+pictures-storage.storage.eu-north1.nebius.cloud
