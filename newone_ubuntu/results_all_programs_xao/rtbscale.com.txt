@@ -2,3 +2,6 @@ b-us.rtbscale.com
 t.rtbscale.com
 res.rtbscale.com
 px.rtbscale.com
+res.rtbscale.com
+px.rtbscale.com
+t.rtbscale.com

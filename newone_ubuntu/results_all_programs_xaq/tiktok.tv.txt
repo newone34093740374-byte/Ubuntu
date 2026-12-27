@@ -1,3 +1,15 @@
 tiktoknewwebview.tiktok.tv
 hostmaster.tiktok.tv
 com.tiktok.tv
+www.android.tiktok.tv
+tiktoknewwebview.tiktok.tv
+xnxx.tiktok.tv
+hostmaster.tiktok.tv
+clips.tiktok.tv
+*.tiktok.tv
+www.tiktok.tv
+androidtv.tiktok.tv
+www.xnxx.tiktok.tv
+com.tiktok.tv
+android.tiktok.tv
+www.androidtv.tiktok.tv

@@ -1,3 +1,6 @@
 enterpriseenrollment.wirtgen-devices.com
 enterpriseregistration.wirtgen-devices.com
 www.wirtgen-devices.com
+enterpriseenrollment.wirtgen-devices.com
+enterpriseregistration.wirtgen-devices.com
+www.wirtgen-devices.com
