@@ -262,3 +262,35 @@ mmsghubweu1.actions.githubusercontent.com	13.107.42.16
 observe.staging.gitlab.com	NXDOMAIN	Cloudflare
 chef.gitlab.com	NXDOMAIN	Cloudflare
 cinc.gitlab.com	NXDOMAIN	Cloudflare
+packages.gitlab.com	NXDOMAIN	Cloudflare
+observe.gitlab.com	NXDOMAIN	Cloudflare
+staging.gitlab.com	NXDOMAIN	Cloudflare
+jobs.gitlab.com	NXDOMAIN	Cloudflare
+customers.staging-ref.gitlab.com	NXDOMAIN	Cloudflare
+webmail.githubusercontent.com	185.199.108.133	
+pre.gitlab.com	NXDOMAIN	Cloudflare
+buncombenc.comraw.githubusercontent.com	185.199.108.133	
+www.gitlab.com	NXDOMAIN	Cloudflare
+server.githubusercontent.com	185.199.108.133	
+archives.docs.gitlab.com	35.185.44.232	
+usuario-images.githubusercontent.com	185.199.110.133	
+manager-staging.community.gitlab.com	35.202.109.25	
+staging-ref.gitlab.com	34.75.81.247	
+registry.staging-ref.gitlab.com	34.75.81.247	
+justarchinet.github.io	185.199.108.153	
+api-staging.community.gitlab.com	35.202.109.25	
+page.gitlab.com	NXDOMAIN	Cloudflare
+docs.gitlab.com	NXDOMAIN	Cloudflare
+customers.gitlab.com	NXDOMAIN	Cloudflare
+www.about.gitlab.com	NXDOMAIN	Cloudflare
+cloud.gitlab.com	NXDOMAIN	Cloudflare
+new.docs.gitlab.com	NXDOMAIN	Cloudflare
+federal-support.gitlab.com	216.198.53.11	
+learn.gitlab.com	NXDOMAIN	Cloudflare
+ir.gitlab.com	NXDOMAIN	Cloudflare
+contributors.gitlab.com	NXDOMAIN	Cloudflare
+ee.gitlab.com	NXDOMAIN	Cloudflare
+glchat.prototype.gitlab.com	34.133.124.92	
+enable.gitlab.com	34.213.117.63	
+blog.gitlab.com	NXDOMAIN	Cloudflare
+email.gitlab.com	NXDOMAIN	Cloudflare
