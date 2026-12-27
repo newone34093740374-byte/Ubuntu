@@ -1,0 +1,5 @@
+*.preview.playartifact.com
+preview.playartifact.com
+beta.playartifact.com
+www.playartifact.com
+*.beta.playartifact.com
