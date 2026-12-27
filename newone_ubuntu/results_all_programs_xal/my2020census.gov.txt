@@ -1,2 +1,4 @@
 primus.my2020census.gov
 www.my2020census.gov
+primus.my2020census.gov
+www.my2020census.gov

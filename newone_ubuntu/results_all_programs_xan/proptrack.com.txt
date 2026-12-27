@@ -1,2 +1,4 @@
 dsc-ui-sit.uat.proptrack.com
 www.proptrack.com
+dsc-ui-sit.uat.proptrack.com
+www.proptrack.com

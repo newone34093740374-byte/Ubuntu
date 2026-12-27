@@ -1,2 +1,4 @@
 www.mwtr.com
 mx.mwtr.com
+www.mwtr.com
+mx.mwtr.com
