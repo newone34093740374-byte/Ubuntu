@@ -1,0 +1,14 @@
+officesuite.windstreamenterprise.com
+api.windstreamenterprise.com
+fuelforthought.windstreamenterprise.com
+www-dev.windstreamenterprise.com
+chat.windstreamenterprise.com
+status.ucaas.windstreamenterprise.com
+www.windstreamenterprise.com
+ok.windstreamenterprise.com
+communities.windstreamenterprise.com
+officesuite-uat.windstreamenterprise.com
+ftp.windstreamenterprise.com
+email.windstreamenterprise.com
+dev.windstreamenterprise.com
+officesuite-dev.windstreamenterprise.com

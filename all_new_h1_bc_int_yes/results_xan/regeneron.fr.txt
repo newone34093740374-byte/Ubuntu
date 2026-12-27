@@ -1,0 +1,4 @@
+www.regeneron.fr
+*.regeneron.fr
+www.globalqa.regeneron.fr
+globalqa.regeneron.fr
