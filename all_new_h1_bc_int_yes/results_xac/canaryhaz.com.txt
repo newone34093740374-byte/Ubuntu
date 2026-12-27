@@ -1,2 +1,4 @@
 staging.canaryhaz.com
 www.canaryhaz.com
+staging.canaryhaz.com
+www.canaryhaz.com

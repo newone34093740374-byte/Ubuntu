@@ -5,3 +5,10 @@ wta-api.excalls.mobi
 api.excalls.mobi
 static.excalls.mobi
 rtapi-hk.excalls.mobi
+api.excalls.mobi
+md.excalls.mobi
+rtapi-hk.excalls.mobi
+rtapi-sg.excalls.mobi
+static.excalls.mobi
+wta-api.excalls.mobi
+share.excalls.mobi

@@ -1,2 +1,4 @@
 stagingtests.canaryhaz.org
 fargatetests.canaryhaz.org
+stagingtests.canaryhaz.org
+fargatetests.canaryhaz.org
