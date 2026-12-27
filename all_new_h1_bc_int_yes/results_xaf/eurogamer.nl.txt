@@ -1,0 +1,4 @@
+static.eurogamer.nl
+***.eurogamer.nl
+community.eurogamer.nl
+www.eurogamer.nl
