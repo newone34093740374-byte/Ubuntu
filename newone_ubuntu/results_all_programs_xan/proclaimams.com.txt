@@ -9,3 +9,14 @@ wfldspam01.proclaimams.com
 corp2.proclaimams.com
 mail.proclaimams.com
 apps.proclaimams.com
+corp.proclaimams.com
+mercury.proclaimams.com
+www.proclaimams.com
+www.corp2.proclaimams.com
+wfldspam01.proclaimams.com
+www.corp.proclaimams.com
+mail.proclaimams.com
+apps.proclaimams.com
+www2.proclaimams.com
+corp2.proclaimams.com
+mobile.proclaimams.com

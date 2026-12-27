@@ -2,3 +2,7 @@ hq.smapo.jp
 support.smapo.jp
 rchk.smapo.jp
 web.smapo.jp
+rchk.smapo.jp
+hq.smapo.jp
+support.smapo.jp
+web.smapo.jp

@@ -1,2 +1,6 @@
 www.fea.com
 api.fea.com
+api.fea.com
+www.fea.com
+uat.fea.com
+support.fea.com

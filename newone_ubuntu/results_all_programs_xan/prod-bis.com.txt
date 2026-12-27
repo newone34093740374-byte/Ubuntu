@@ -1,1 +1,2 @@
 mylearning-redirect.prod-bis.com
+mylearning-redirect.prod-bis.com
