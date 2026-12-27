@@ -1,0 +1,10 @@
+book.beachbound.com
+booking.beachbound.com
+epi.www.beachbound.com
+beta.beachbound.com
+omp.e.beachbound.com
+alpha.beachbound.com
+analytics.beachbound.com
+e.beachbound.com
+dev.beachbound.com
+www.beachbound.com

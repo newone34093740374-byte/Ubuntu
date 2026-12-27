@@ -1,2 +1,3 @@
 api.dpfriday.com
 cdn.dpfriday.com
+api.dpfriday.com

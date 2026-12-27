@@ -4,3 +4,6 @@ mortgages.advancefcu.org
 online.advancefcu.org
 fonline.advancefcu.org
 w.advancefcu.org
+cert.advancefcu.org
+www.advancefcu.org
+online.advancefcu.org
