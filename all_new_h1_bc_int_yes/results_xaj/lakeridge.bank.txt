@@ -18,3 +18,7 @@ newacct-admin.lakeridge.bank
 happyfox.lakeridge.bank
 secure.lakeridge.bank
 owa.lakeridge.bank
+newacct.lakeridge.bank
+www.lakeridge.bank
+newacct-admin.lakeridge.bank
+primetimeplus.lakeridge.bank

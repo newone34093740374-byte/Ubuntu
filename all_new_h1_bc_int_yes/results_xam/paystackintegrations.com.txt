@@ -13,3 +13,17 @@ www.paystackintegrations.com
 plugin-tracker.paystackintegrations.com
 shopify.paystackintegrations.com
 wix.paystackintegrations.com
+wix.paystackintegrations.com
+bigcommerce.paystackintegrations.com
+plugin-tracker.paystackintegrations.com
+www.paystackintegrations.com
+pstk-shop.paystackintegrations.com
+xero.paystackintegrations.com
+fundfcmbaccount.paystackintegrations.com
+terminal-forms.paystackintegrations.com
+zoho.paystackintegrations.com
+faan.paystackintegrations.com
+feedback-router.paystackintegrations.com
+api-middleware.paystackintegrations.com
+shopify.paystackintegrations.com
+demobank.paystackintegrations.com
