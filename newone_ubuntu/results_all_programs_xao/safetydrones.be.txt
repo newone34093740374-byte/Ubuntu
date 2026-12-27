@@ -1,2 +1,4 @@
 core-api.staging.safetydrones.be
 www.safetydrones.be
+www.safetydrones.be
+core-api.staging.safetydrones.be
