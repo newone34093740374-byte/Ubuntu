@@ -1,2 +1,4 @@
 www.fanduel.casino
 com.fanduel.casino
+com.fanduel.casino
+www.fanduel.casino

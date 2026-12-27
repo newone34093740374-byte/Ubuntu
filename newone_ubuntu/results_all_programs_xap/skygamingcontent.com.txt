@@ -1,3 +1,10 @@
 apps.skygamingcontent.com
 cdn1.skygamingcontent.com
 apps-staging.skygamingcontent.com
+apps-staging.skygamingcontent.com
+apps2.skygamingcontent.com
+*.skygamingcontent.com
+cdn1.skygamingcontent.com
+www.apps.skygamingcontent.com
+apps.skygamingcontent.com
+www.skygamingcontent.com

@@ -1,0 +1,3 @@
+admin.iddb.com
+www.iddb.com
+ftp.iddb.com

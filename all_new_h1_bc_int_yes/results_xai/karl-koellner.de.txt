@@ -1,0 +1,8 @@
+ucpro.karl-koellner.de
+kundenportal.karl-koellner.de
+*.karl-koellner.de
+www.karl-koellner.de
+autodiscover.karl-koellner.de
+mail2.karl-koellner.de
+mail.karl-koellner.de
+firewall.karl-koellner.de
