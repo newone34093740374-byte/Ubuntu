@@ -1,0 +1,11 @@
+autodiscover.firstnet.gov
+bvpn001g.firstnet.gov
+5x5.firstnet.gov
+dcexp002g.ds.firstnet.gov
+rvpn001g.firstnet.gov
+www.firstnet.gov
+2014-2018.firstnet.gov
+dvpn001g.firstnet.gov
+enterpriseregistration.firstnet.gov
+certauth.fs.firstnet.gov
+dcexp002g.firstnet.gov

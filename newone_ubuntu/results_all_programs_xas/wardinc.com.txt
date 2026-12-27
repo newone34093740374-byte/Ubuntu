@@ -3,3 +3,8 @@ www.wardinc.com
 benchmarking-temp.wardinc.com
 agency.wardinc.com
 dev.wardinc.com
+benchmarking-temp.wardinc.com
+benchmarking.wardinc.com
+agency.wardinc.com
+dev.wardinc.com
+www.wardinc.com

@@ -14,3 +14,5 @@ smtp.moneyfactorystore.gov
 *.moneyfactorystore.gov
 smtp.moneyfactorystore.gov
 www.moneyfactorystore.gov
+smtp.moneyfactorystore.gov
+www.moneyfactorystore.gov
