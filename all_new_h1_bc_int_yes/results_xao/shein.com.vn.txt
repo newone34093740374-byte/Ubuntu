@@ -1,0 +1,4 @@
+www.shein.com.vn
+*.shein.com.vn
+m.shein.com.vn
+***.shein.com.vn
