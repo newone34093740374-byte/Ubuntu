@@ -15,3 +15,7 @@ newdepositapplications.nbcoxsackie.com
 customerapplications-admin.nbcoxsackie.com
 onboardadvisor.nbcoxsackie.com
 ftp.nbcoxsackie.com
+mailsafe.nbcoxsackie.com
+www.nbcoxsackie.com
+newdepositapplications.nbcoxsackie.com
+customerapplications-admin.nbcoxsackie.com
