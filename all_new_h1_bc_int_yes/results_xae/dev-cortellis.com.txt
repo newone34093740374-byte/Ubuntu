@@ -1,0 +1,2 @@
+cde-common-int-singularity.dev-cortellis.com
+*.dev-cortellis.com

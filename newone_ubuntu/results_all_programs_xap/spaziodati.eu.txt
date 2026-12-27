@@ -10,3 +10,15 @@ youtrack.spaziodati.eu
 scanzia.spaziodati.eu
 blog.spaziodati.eu
 atoka-metrics-db.spaziodati.eu
+senape.spaziodati.eu
+scanzia.spaziodati.eu
+public-bin.spaziodati.eu
+atoka-metrics-db.spaziodati.eu
+comare.spaziodati.eu
+jenkins.spaziodati.eu
+blog.spaziodati.eu
+es-atoka.spaziodati.eu
+grafana.spaziodati.eu
+status.spaziodati.eu
+www.spaziodati.eu
+youtrack.spaziodati.eu

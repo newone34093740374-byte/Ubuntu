@@ -1,0 +1,4 @@
+www.vedaetrace.com.au
+uat.vedaetrace.com.au
+api.vedaetrace.com.au
+uat.api.vedaetrace.com.au
