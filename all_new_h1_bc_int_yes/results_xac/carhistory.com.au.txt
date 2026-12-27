@@ -1,0 +1,9 @@
+www.carhistory.com.au
+campaign.carhistory.com.au
+*.carhistory.com.au
+tmx.carhistory.com.au
+secure.carhistory.com.au
+uat.carhistory.com.au
+vedaauto.carhistory.com.au
+evip.carhistory.com.au
+cfjump.carhistory.com.au

@@ -13,3 +13,10 @@ mta-sts.managed.hackerone.com
 links.hackerone.com
 events.hackerone.com
 a.ns.hackerone.com
+gslink.hackerone.com
+mta-sts.forwarding.hackerone.com
+api.hackerone.com
+mta-sts.hackerone.com
+www.hackerone.com
+mta-sts.managed.hackerone.com
+docs.hackerone.com

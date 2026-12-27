@@ -22,3 +22,11 @@ aqora.naiad.cloud
 aqora-run.naiad.cloud
 blaze.naiad.cloud
 aqora-static.naiad.cloud
+blaze.naiad.cloud
+aqora-run.naiad.cloud
+buzz.naiad.cloud
+aqora.naiad.cloud
+ignite.naiad.cloud
+aqora-static.naiad.cloud
+pulse.naiad.cloud
+aqora-api.naiad.cloud

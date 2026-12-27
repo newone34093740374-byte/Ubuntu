@@ -5,3 +5,10 @@ resource.ipan-delegate.com
 www.ipan-delegate.com
 blog.ipan-delegate.com
 webinar.ipan-delegate.com
+email.ipan-delegate.com
+product.ipan-delegate.com
+content.ipan-delegate.com
+webinar.ipan-delegate.com
+blog.ipan-delegate.com
+www.ipan-delegate.com
+resource.ipan-delegate.com
