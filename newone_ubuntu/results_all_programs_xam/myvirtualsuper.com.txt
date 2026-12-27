@@ -13,3 +13,8 @@ csl.myvirtualsuper.com
 www.myvirtualsuper.com
 node.myvirtualsuper.com
 dev.myvirtualsuper.com
+node.myvirtualsuper.com
+www.myvirtualsuper.com
+dev.myvirtualsuper.com
+staging.myvirtualsuper.com
+csl.myvirtualsuper.com

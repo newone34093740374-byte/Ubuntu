@@ -25,3 +25,12 @@ si.dns.eu
 nl.dns.eu
 w.dns.eu
 uk.dns.eu
+si.dns.eu
+cz.dns.eu
+w.dns.eu
+y.dns.eu
+be.dns.eu
+nl.dns.eu
+z.dns.eu
+uk.dns.eu
+x.dns.eu
