@@ -1,0 +1,11 @@
+bankonline.cbtc.com
+support.cbtc.com
+mail1.cbtc.com
+creditcard.cbtc.com
+learning.cbtc.com
+mail2.cbtc.com
+open-admin.cbtc.com
+open.cbtc.com
+www.cbtc.com
+mail3.cbtc.com
+autodiscover.cbtc.com
