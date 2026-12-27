@@ -1,0 +1,8 @@
+*.jit.si
+*.meet.jit.si
+beta.meet.jit.si
+www.jit.si
+www.beta.meet.jit.si
+meet.jit.si
+www.meet.jit.si
+signal-api-beta.meet.jit.si
