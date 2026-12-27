@@ -5,3 +5,10 @@ mobile.swlacu.com
 newapplications.swlacu.com
 blog.swlacu.com
 cert.swlacu.com
+mobile.swlacu.com
+online.swlacu.com
+cert.swlacu.com
+blog.swlacu.com
+customerapplications-admin.swlacu.com
+www.swlacu.com
+newapplications.swlacu.com

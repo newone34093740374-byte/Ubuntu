@@ -1,3 +1,6 @@
 www.equifax.ec
 uat.microservices.equifax.ec
 microservices.equifax.ec
+www.equifax.ec
+uat.microservices.equifax.ec
+microservices.equifax.ec

@@ -11,3 +11,16 @@ smtp.refa.fr
 www.refa.fr
 www.technip.refa.fr
 w.refa.fr
+jira.refa.fr
+libaud-p.refa.fr
+grafana.autoconfig.refa.fr
+grafana.refa.fr
+www.refa.fr
+jenkins.refa.fr
+autodiscover.refa.fr
+mail.refa.fr
+smtp.refa.fr
+w.refa.fr
+autoconfig.refa.fr
+technip.refa.fr
+www.technip.refa.fr
