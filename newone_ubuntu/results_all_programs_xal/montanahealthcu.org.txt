@@ -1,2 +1,9 @@
 newapps.montanahealthcu.org
 memberapps-admin.montanahealthcu.org
+newapps.montanahealthcu.org
+www.montanahealthcu.org
+www.newapps.montanahealthcu.org
+pay.montanahealthcu.org
+memberapps-admin.montanahealthcu.org
+www.memberapps-admin.montanahealthcu.org
+www.pay.montanahealthcu.org

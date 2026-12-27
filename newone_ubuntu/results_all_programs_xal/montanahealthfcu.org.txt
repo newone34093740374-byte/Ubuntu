@@ -1,3 +1,6 @@
 www.montanahealthfcu.org
 newapps.montanahealthfcu.org
 memberapps-admin.montanahealthfcu.org
+www.montanahealthfcu.org
+memberapps-admin.montanahealthfcu.org
+newapps.montanahealthfcu.org

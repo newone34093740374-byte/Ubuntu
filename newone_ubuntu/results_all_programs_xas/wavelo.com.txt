@@ -1,2 +1,4 @@
 www.wavelo.com
 status.wavelo.com
+www.wavelo.com
+status.wavelo.com
