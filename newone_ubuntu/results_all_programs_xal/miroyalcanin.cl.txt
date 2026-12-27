@@ -17,3 +17,10 @@ mail.miroyalcanin.cl
 canalespecializado-test.miroyalcanin.cl
 canalespecializado.miroyalcanin.cl
 www.miroyalcanin.cl
+mail.miroyalcanin.cl
+canalespecializado.miroyalcanin.cl
+canalprofesional-test.miroyalcanin.cl
+canalprofesional.miroyalcanin.cl
+test.miroyalcanin.cl
+www.miroyalcanin.cl
+canalespecializado-test.miroyalcanin.cl

@@ -34,3 +34,16 @@ qai.treaslockbox.gov
 qaif.treaslockbox.gov
 www2.treaslockbox.gov
 _dmarc.treaslockbox.gov
+qaf.treaslockbox.gov
+ftf.treaslockbox.gov
+qae.treaslockbox.gov
+ft.treaslockbox.gov
+w.treaslockbox.gov
+www.treaslockbox.gov
+ftc.treaslockbox.gov
+qac.treaslockbox.gov
+qa.treaslockbox.gov
+qai.treaslockbox.gov
+qaif.treaslockbox.gov
+www2.treaslockbox.gov
+_dmarc.treaslockbox.gov

@@ -331,3 +331,16 @@ il.nebius.com
 admin.academy.nebius.com
 testing.docs.nebius.com
 notify.eu.nebius.com
+ideas.nebius.com
+docs.nebius.com
+tokenfactory.nebius.com
+dev.nebius.com
+api.studio.nebius.com
+www.nebius.com
+docs.academy.nebius.com
+email.nebius.com
+console.nebius.com
+auth.nebius.com
+group.nebius.com
+assets.nebius.com
+static.nebius.com

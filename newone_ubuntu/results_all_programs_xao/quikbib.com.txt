@@ -4,3 +4,9 @@ ms.quikbib.com
 www.quikbib.com
 temp.quikbib.com
 temp-as.quikbib.com
+temp-as.quikbib.com
+www.quikbib.com
+staging.quikbib.com
+temp.quikbib.com
+prep.quikbib.com
+ms.quikbib.com
