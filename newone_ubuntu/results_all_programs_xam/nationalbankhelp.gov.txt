@@ -9,3 +9,5 @@ www.nationalbankhelp.gov
 ns2.nationalbankhelp.gov
 *.nationalbankhelp.gov
 ns1.nationalbankhelp.gov
+www.nationalbankhelp.gov
+www.nationalbankhelp.gov

@@ -1,0 +1,6 @@
+boards.babycenter.ca
+stag.babycenter.ca
+smetrics.babycenter.ca
+integ.babycenter.ca
+qa-branch.babycenter.ca
+www.babycenter.ca

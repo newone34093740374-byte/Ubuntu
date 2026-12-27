@@ -20,3 +20,10 @@ demo.pathfinderrx.com
 merck.pathfinderrx.com
 www.demo.pathfinderrx.com
 ucb.pathfinderrx.com
+merck.pathfinderrx.com
+accesspoint.pathfinderrx.com
+www.demo.pathfinderrx.com
+apqc.pathfinderrx.com
+www.pathfinderrx.com
+ucb.pathfinderrx.com
+demo.pathfinderrx.com

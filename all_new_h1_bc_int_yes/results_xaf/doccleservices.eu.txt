@@ -12,3 +12,6 @@ www.plugin.doccleservices.eu
 plugin.doccleservices.eu
 *.doccleservices.eu
 logs.proxy.doccleservices.eu
+matomo.doccleservices.eu
+vpn.doccleservices.eu
+plugin.doccleservices.eu
