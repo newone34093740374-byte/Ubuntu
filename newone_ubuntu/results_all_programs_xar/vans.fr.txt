@@ -1,0 +1,10 @@
+custom-culture.vans.fr
+prod.vans.fr
+c.prodfr.vans.fr
+stores.vans.fr
+www.vans.fr
+dev.vans.fr
+qa.vans.fr
+shop.vans.fr
+m.vans.fr
+prodfr.vans.fr
