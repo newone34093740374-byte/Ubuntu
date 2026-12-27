@@ -1,3 +1,6 @@
 smtp1.habileoh.com
 smtp2.habileoh.com
 www.habileoh.com
+smtp2.habileoh.com
+smtp1.habileoh.com
+www.habileoh.com
