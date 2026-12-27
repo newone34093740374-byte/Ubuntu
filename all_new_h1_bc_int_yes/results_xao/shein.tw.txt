@@ -1,0 +1,4 @@
+*.shein.tw
+m.shein.tw
+www.shein.tw
+***.shein.tw
