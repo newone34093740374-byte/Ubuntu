@@ -1,0 +1,12 @@
+dev1.airvantage.io
+lw.qa.airvantage.io
+amqp-renault-qa.airvantage.io
+monitor.airvantage.io
+metabase.airvantage.io
+makeit.airvantage.io
+crat-results.airvantage.io
+api.airvantage.io
+qa.airvantage.io
+dok.airvantage.io
+survey-qa.airvantage.io
+static.airvantage.io

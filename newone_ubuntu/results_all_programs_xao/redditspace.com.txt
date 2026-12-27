@@ -1,2 +1,4 @@
 matrix.redditspace.com
 gsn-rinkeby.redditspace.com
+matrix.redditspace.com
+gsn-rinkeby.redditspace.com
