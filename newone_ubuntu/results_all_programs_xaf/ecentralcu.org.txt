@@ -10,3 +10,15 @@ vpn.ecentralcu.org
 mobile.ecentralcu.org
 vcom.ecentralcu.org
 surveys.ecentralcu.org
+vpn.ecentralcu.org
+surveys.ecentralcu.org
+online.ecentralcu.org
+vcom.ecentralcu.org
+securevpn.ecentralcu.org
+eccuhb.ecentralcu.org
+mobile.ecentralcu.org
+cert.ecentralcu.org
+www.ecentralcu.org
+www.vcom.ecentralcu.org
+mfa.ecentralcu.org
+vpas.ecentralcu.org

@@ -5,3 +5,11 @@ edit-staging.everify.gov
 www.everify.gov
 testint.everify.gov
 edit-testint.everify.gov
+testint.everify.gov
+preview.everify.gov
+www.everify.gov
+edit.everify.gov
+edit-staging.everify.gov
+staging.everify.gov
+*.everify.gov
+edit-testint.everify.gov

@@ -10,3 +10,15 @@ monitor.reposify.com
 salesloft.reposify.com
 hey.reposify.com
 go.reposify.com
+app.reposify.com
+support.reposify.com
+static.reposify.com
+salesloft.reposify.com
+docs.reposify.com
+monitor.reposify.com
+go.reposify.com
+hey.reposify.com
+housekeeper.reposify.com
+get.reposify.com
+blog.reposify.com
+mta-sts.reposify.com
