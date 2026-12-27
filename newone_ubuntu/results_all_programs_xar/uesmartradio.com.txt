@@ -2,3 +2,7 @@ dns.us-e1.uesmartradio.com
 dns.eu-w1.uesmartradio.com
 www.uesmartradio.com
 dns.us-w2.uesmartradio.com
+dns.us-w2.uesmartradio.com
+dns.us-e1.uesmartradio.com
+dns.eu-w1.uesmartradio.com
+www.uesmartradio.com

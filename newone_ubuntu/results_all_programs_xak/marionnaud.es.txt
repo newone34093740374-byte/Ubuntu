@@ -7,3 +7,8 @@ srvmaudasdc3013.marionnaud.es
 www.mail.marionnaud.es
 www.marionnaud.es
 mta-sts.marionnaud.es
+www.marionnaud.es
+paygtw.marionnaud.es
+srvmaudasdc3013.marionnaud.es
+srvmaudasdc3014.marionnaud.es
+marionnaudbenefits.marionnaud.es
