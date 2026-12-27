@@ -9,3 +9,13 @@ callcenter.paystack.co
 *********.paystack.co
 api.paystack.co
 uba-onus.internal.paystack.co
+dashboard.paystack.co
+gips.internal.paystack.co
+js-studio.paystack.co
+js.paystack.co
+www.paystack.co
+uba-onus.internal.paystack.co
+callcenter.paystack.co
+developers.paystack.co
+watchtower.paystack.co
+api.paystack.co

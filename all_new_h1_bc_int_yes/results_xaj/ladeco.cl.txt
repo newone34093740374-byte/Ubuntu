@@ -3,3 +3,5 @@ www.ladeco.cl
 www.ladeco.cl
 *.ladeco.cl
 smtptest.ladeco.cl
+www.ladeco.cl
+smtptest.ladeco.cl
