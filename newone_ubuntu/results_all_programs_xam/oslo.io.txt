@@ -4,3 +4,9 @@ email.oslo.io
 cdn.oslo.io
 mail.oslo.io
 www.oslo.io
+blog.oslo.io
+www.oslo.io
+email.oslo.io
+mail.oslo.io
+stage.oslo.io
+cdn.oslo.io

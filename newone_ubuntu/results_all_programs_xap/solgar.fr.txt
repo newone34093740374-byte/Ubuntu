@@ -21,3 +21,15 @@ refapp.solgar.fr
 audio.solgar.fr
 boservices.preprod.refapp.solgar.fr
 preprod2.solgar.fr
+preprod2.solgar.fr
+boservices.refapp.solgar.fr
+preprod.solgar.fr
+boservices.preprod.solgar.fr
+boservices.qa.solgar.fr
+qa.refapp.solgar.fr
+boservices.preprod.refapp.solgar.fr
+boservices.solgar.fr
+refapp.solgar.fr
+prod.solgar.fr
+preprod.refapp.solgar.fr
+qa.solgar.fr

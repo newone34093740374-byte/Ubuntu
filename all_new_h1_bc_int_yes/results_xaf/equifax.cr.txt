@@ -1,0 +1,11 @@
+miportal.equifax.cr
+pruebas.equifax.cr
+www.equifax.cr
+valida-web-apps.equifax.cr
+buzon.equifax.cr
+smtp.equifax.cr
+webservices.equifax.cr
+ns2.equifax.cr
+idvalidator.equifax.cr
+experto.equifax.cr
+ns1.equifax.cr

@@ -1,0 +1,11 @@
+mcapp.ext.mcpl.edu.au
+www.mcpl.edu.au
+extranet.mcpl.edu.au
+vpn.mcpl.edu.au
+wrs-ep.mcpl.edu.au
+service.mcpl.edu.au
+mcpro01.mcpl.edu.au
+mcapp.es.mcpl.edu.au
+mcapp.ed.mcpl.edu.au
+wrs.mcpl.edu.au
+webmail.mcpl.edu.au
