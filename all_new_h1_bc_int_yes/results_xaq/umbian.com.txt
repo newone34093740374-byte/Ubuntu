@@ -34,3 +34,14 @@ hydra.umbian.com
 iswidget.umbian.com
 *.umbian.com
 fpimport.umbian.com
+usleeptraining.umbian.com
+socketlabs.umbian.com
+tickets.umbian.com
+u-schedule.umbian.com
+wm.umbian.com
+a0www.umbian.com
+www.umbian.com
+sp.umbian.com
+demo.umbian.com
+u-sleep.umbian.com
+mail.umbian.com

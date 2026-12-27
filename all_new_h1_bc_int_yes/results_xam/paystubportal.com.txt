@@ -11,3 +11,11 @@ www.paystubportal.com
 cert.paystubportal.com
 www-chd-waf.paystubportal.com
 www-oma-waf.paystubportal.com
+qa-oma.paystubportal.com
+www-chd-waf.paystubportal.com
+***.paystubportal.com
+qa.paystubportal.com
+www-oma-waf.paystubportal.com
+qa-chd.paystubportal.com
+www.paystubportal.com
+cert.paystubportal.com
