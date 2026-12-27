@@ -4,3 +4,6 @@ mail.wirtgen.ro
 www.remote.wirtgen.ro
 remote.wirtgen.ro
 vpn-gp.wirtgen.ro
+vpn-gp.wirtgen.ro
+www.wirtgen.ro
+remote.wirtgen.ro

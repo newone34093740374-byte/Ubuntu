@@ -1,0 +1,8 @@
+autocomplete.kleinanzeigen.de
+static.kleinanzeigen.de
+dd.kleinanzeigen.de
+dfme.kleinanzeigen.de
+server.sgtm-legacy.kleinanzeigen.de
+img.kleinanzeigen.de
+www.kleinanzeigen.de
+gateway.kleinanzeigen.de

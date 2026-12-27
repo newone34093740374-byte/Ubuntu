@@ -1,2 +1,5 @@
 www.wirtgen.pl
 vpn-gp.wirtgen.pl
+www.wirtgen.pl
+www.maszyny.wirtgen.pl
+vpn-gp.wirtgen.pl
