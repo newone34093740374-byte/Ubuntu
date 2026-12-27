@@ -3,3 +3,8 @@ wildcard.usconsulate.gov
 bm.usconsulate.gov
 jru.usconsulate.gov
 hk.usconsulate.gov
+cw.usconsulate.gov
+wildcard.usconsulate.gov
+jru.usconsulate.gov
+bm.usconsulate.gov
+hk.usconsulate.gov

@@ -2,3 +2,7 @@ newapplication.ticreditunion.org
 memberapplicationadmin.ticreditunion.org
 www.ticreditunion.org
 blog.ticreditunion.org
+www.ticreditunion.org
+memberapplicationadmin.ticreditunion.org
+blog.ticreditunion.org
+newapplication.ticreditunion.org

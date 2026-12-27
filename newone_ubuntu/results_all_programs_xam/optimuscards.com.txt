@@ -2,3 +2,7 @@ uatcms.optimuscards.com
 cms.optimuscards.com
 www.optimuscards.com
 docs.optimuscards.com
+uatcms.optimuscards.com
+docs.optimuscards.com
+www.optimuscards.com
+cms.optimuscards.com

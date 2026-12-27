@@ -3,3 +3,6 @@ private-dining.muer.com
 *.muer.com
 specials.muer.com
 www.muer.com
+www.muer.com
+specials.muer.com
+private-dining.muer.com

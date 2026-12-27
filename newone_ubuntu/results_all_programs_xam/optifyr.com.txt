@@ -10,3 +10,4 @@ draw-dev.optifyr.com
 draw.optifyr.com
 durable-test.optifyr.com
 picsart-apple.optifyr.com
+stage.optifyr.com
