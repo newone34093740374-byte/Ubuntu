@@ -4,3 +4,7 @@ poc.ezshield.biz
 www.ezshield.biz
 partners.ezshield.biz
 offline.ezshield.biz
+partners.ezshield.biz
+www.ezshield.biz
+beta.ezshield.biz
+offline.ezshield.biz

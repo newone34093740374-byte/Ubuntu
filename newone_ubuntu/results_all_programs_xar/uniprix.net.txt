@@ -10,3 +10,17 @@ laboratoire.uniprix.net
 extranet.uniprix.net
 servicesweb.uniprix.net
 support.uniprix.net
+api.uniprix.net
+support.uniprix.net
+testssl.uniprix.net
+validation.uniprix.net
+www.uniprix.net
+intranet.uniprix.net
+www.support.uniprix.net
+formations.uniprix.net
+extranet.uniprix.net
+www.intranet.uniprix.net
+laboratoire.uniprix.net
+ftp.uniprix.net
+servicesweb.uniprix.net
+pos.uniprix.net
