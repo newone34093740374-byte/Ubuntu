@@ -1,2 +1,4 @@
 www.recapip.com
 reg.recapip.com
+www.recapip.com
+reg.recapip.com

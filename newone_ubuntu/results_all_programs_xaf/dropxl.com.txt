@@ -8,3 +8,9 @@ staging.dropxl.com
 help.dropxl.com
 development.dropxl.com
 b2b.dropxl.com
+sandbox.b2b.dropxl.com
+development.dropxl.com
+staging.dropxl.com
+www.dropxl.com
+b2b.dropxl.com
+e.dropxl.com
