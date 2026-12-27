@@ -33,3 +33,12 @@ email.plannthat.com
 cms-api.plannthat.com
 webhooks.plannthat.com
 api-prod.plannthat.com
+mp-proxy.plannthat.com
+graylog.plannthat.com
+app-api.plannthat.com
+www.plannthat.com
+api-prod.plannthat.com
+help.plannthat.com
+cms-api.plannthat.com
+dashboard.plannthat.com
+app.plannthat.com

@@ -1,0 +1,3 @@
+preview.isonaspureaccesscloud.com
+*.isonaspureaccesscloud.com
+www.isonaspureaccesscloud.com

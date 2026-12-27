@@ -15,3 +15,13 @@ sftp.extra.tdautofinance.com
 sip.tdautofinance.com
 dev-mobile.tdautofinance.com
 autodiscover.tdautofinance.com
+s1ns1.tdautofinance.com
+s4ns4.tdautofinance.com
+s3ns3.tdautofinance.com
+s2ns2.tdautofinance.com
+sftp.extra.tdautofinance.com
+www.tdautofinance.com
+autodiscover.tdautofinance.com
+keys.tdautofinance.com
+test-sftp.extra.tdautofinance.com
+dev.tdautofinance.com
