@@ -1,0 +1,7 @@
+cert.gccu.org
+mobile.gccu.org
+join.gccu.org
+autodiscover.gccu.org
+www.gccu.org
+online.gccu.org
+banking.gccu.org
