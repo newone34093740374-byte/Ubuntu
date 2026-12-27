@@ -1,3 +1,7 @@
 www.bankcustomerassistance.gov
 ns1.bankcustomerassistance.gov
 ns2.bankcustomerassistance.gov
+*.bankcustomerassistance.gov
+www.bankcustomerassistance.gov
+ns1.bankcustomerassistance.gov
+ns2.bankcustomerassistance.gov

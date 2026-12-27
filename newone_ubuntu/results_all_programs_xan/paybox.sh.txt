@@ -1,0 +1,2 @@
+app.paybox.sh
+api.paybox.sh

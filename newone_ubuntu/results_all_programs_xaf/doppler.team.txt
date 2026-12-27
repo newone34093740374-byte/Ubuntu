@@ -31,3 +31,14 @@ staging.doppler.team
 houston.doppler.team
 houston.staging.doppler.team
 failover.doppler.team
+houston.staging.doppler.team
+render.doppler.team
+metrics.doppler.team
+luke.186firewall-pcs-passcdcdnkpismarcustomcat-failover.preview.doppler.team
+failover.doppler.team
+houston.doppler.team
+preview.doppler.team
+staging-failover.doppler.team
+api.preview.doppler.team
+staging.doppler.team
+kpis.doppler.team
