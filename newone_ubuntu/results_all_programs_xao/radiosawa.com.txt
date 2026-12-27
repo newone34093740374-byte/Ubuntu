@@ -8,3 +8,14 @@ smtp2.radiosawa.com
 mobile.radiosawa.com
 pangea.radiosawa.com
 ssc.radiosawa.com
+m.radiosawa.com
+smtp2.radiosawa.com
+ssc.radiosawa.com
+www.webmail.radiosawa.com
+tags.radiosawa.com
+webmail.radiosawa.com
+smtp1.radiosawa.com
+mobile.radiosawa.com
+pangea.radiosawa.com
+www.radiosawa.com
+media.radiosawa.com
