@@ -1,0 +1,6 @@
+www.alphagary.com
+mail2.alphagary.com
+admin.alphagary.com
+webmail.alphagary.com
+mail1.alphagary.com
+api.alphagary.com

@@ -9,3 +9,14 @@ www.researchprofessional.com
 test.researchprofessional.com
 preview.researchprofessional.com
 www-shib.researchprofessional.com
+preview.researchprofessional.com
+www.researchprofessional.com
+test1.researchprofessional.com
+staging-shib.researchprofessional.com
+demo.researchprofessional.com
+embed.researchprofessional.com
+www-shib.researchprofessional.com
+staging.researchprofessional.com
+imports.researchprofessional.com
+test.researchprofessional.com
+sTAGing.researchprofessional.com

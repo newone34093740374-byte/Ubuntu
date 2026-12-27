@@ -1,0 +1,8 @@
+sip.cypressmed.com
+lyncdiscover.cypressmed.com
+antivirus.cypressmed.com
+host182.cypressmed.com
+skypeae.cypressmed.com
+lyncdiscoverinternal.cypressmed.com
+meet.cypressmed.com
+www.cypressmed.com
