@@ -1,2 +1,4 @@
 esp.tekionsupport.xyz
 esp-api.tekionsupport.xyz
+esp.tekionsupport.xyz
+esp-api.tekionsupport.xyz
