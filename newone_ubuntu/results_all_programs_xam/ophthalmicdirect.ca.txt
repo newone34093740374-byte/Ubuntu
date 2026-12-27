@@ -1,2 +1,4 @@
 mail.ophthalmicdirect.ca
 www.ophthalmicdirect.ca
+mail.ophthalmicdirect.ca
+www.ophthalmicdirect.ca

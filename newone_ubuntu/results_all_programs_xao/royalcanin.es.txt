@@ -10,3 +10,10 @@ id.royalcanin.es
 vetacademy.royalcanin.es
 www.portal.royalcanin.es
 distribuidores.royalcanin.es
+multifunction.royalcanin.es
+perros.royalcanin.es
+distribuidores.royalcanin.es
+serviciosveterinarios.royalcanin.es
+portal.royalcanin.es
+www.royalcanin.es
+id.royalcanin.es

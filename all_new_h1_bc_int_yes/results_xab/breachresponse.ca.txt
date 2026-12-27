@@ -1,0 +1,10 @@
+www.intactassurance.breachresponse.ca
+www.intactinsurance.breachresponse.ca
+4testing.breachresponse.ca
+www.nbins.breachresponse.ca
+drs.breachresponse.ca
+*.breachresponse.ca
+www.sovereigngeneral.breachresponse.ca
+intactinsurance.breachresponse.ca
+www.breachresponse.ca
+cyberctrlca.breachresponse.ca

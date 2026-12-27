@@ -1,2 +1,9 @@
 www.smartposti.lv
 my.smartposti.lv
+info.smartposti.lv
+my-preproduction.smartposti.lv
+my.smartposti.lv
+www.smartposti.lv
+my-tst.smartposti.lv
+*.smartposti.lv
+link.smartposti.lv
