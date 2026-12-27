@@ -3,3 +3,8 @@ eng.royalcanin.bg
 royalcanin-bg.mail.protection.outlook.com.royalcanin.bg
 www.royalcanin.bg
 com.royalcanin.bg
+mta-sts.royalcanin-bg.mail.protection.outlook.com.royalcanin.bg
+royalcanin-bg.mail.protection.outlook.com.royalcanin.bg
+www.royalcanin.bg
+com.royalcanin.bg
+eng.royalcanin.bg
