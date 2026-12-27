@@ -1,1 +1,2 @@
 *.lamchile.cl
+*.lamchile.cl

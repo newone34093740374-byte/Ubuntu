@@ -1,3 +1,5 @@
 banking.paystackmfb.com
 *******.paystackmfb.com
 banking-api.paystackmfb.com
+banking-api.paystackmfb.com
+banking.paystackmfb.com
