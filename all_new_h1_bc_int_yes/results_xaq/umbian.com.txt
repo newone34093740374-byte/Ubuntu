@@ -1,0 +1,12 @@
+u-sleep.umbian.com
+mail.umbian.com
+*******.umbian.com
+tickets.umbian.com
+demo.umbian.com
+u-schedule.umbian.com
+a0www.umbian.com
+sp.umbian.com
+www.umbian.com
+socketlabs.umbian.com
+usleeptraining.umbian.com
+wm.umbian.com
