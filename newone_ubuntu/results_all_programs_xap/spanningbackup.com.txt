@@ -7,3 +7,12 @@ api-eu.spanningbackup.com
 bs-a-p-blb.spanningbackup.com
 us.spanningbackup.com
 o365.spanningbackup.com
+api-us.spanningbackup.com
+o365.spanningbackup.com
+bs-a-p-blb.spanningbackup.com
+o365-us.spanningbackup.com
+blog.spanningbackup.com
+o365-docs.spanningbackup.com
+us.spanningbackup.com
+api-eu.spanningbackup.com
+api.spanningbackup.com

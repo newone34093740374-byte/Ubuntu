@@ -1,0 +1,6 @@
+status.apprissinsights.com
+ds.apprissinsights.com
+blog.apprissinsights.com
+www.apprissinsights.com
+info.apprissinsights.com
+idm.apprissinsights.com
