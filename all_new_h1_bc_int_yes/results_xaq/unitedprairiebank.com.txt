@@ -1,0 +1,12 @@
+mdm.unitedprairiebank.com
+www.mortgage.unitedprairiebank.com
+adfs.unitedprairiebank.com
+***.unitedprairiebank.com
+duo.unitedprairiebank.com
+mail.unitedprairiebank.com
+www.unitedprairiebank.com
+zixgateway01.unitedprairiebank.com
+openaccount-admin.unitedprairiebank.com
+autodiscover.unitedprairiebank.com
+openaccount.unitedprairiebank.com
+vpn.unitedprairiebank.com
