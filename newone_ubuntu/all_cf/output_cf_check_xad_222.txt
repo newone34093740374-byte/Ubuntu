@@ -342,3 +342,27 @@ scim.gitlab.com	35.193.81.142
 registry.gitlab.com	35.227.35.254	
 runway.gitlab.com	NXDOMAIN	Cloudflare
 kas.pre.gitlab.com	NXDOMAIN	Cloudflare
+kas.gitlab.com	NXDOMAIN	Cloudflare
+triage-ops.gitlab.com	34.136.106.117	
+go-staging.community.gitlab.com	35.202.109.25	
+analytics.gitlab.com	34.54.57.52	
+internal.gitlab.com	35.185.44.232	
+vault.gitlab.net	NXDOMAIN	Cloudflare
+snowplowstg.trx.gitlab.net	NXDOMAIN	Cloudflare
+test.imander-test.primary.secauto-dev.sec.gitlab.net	34.123.229.196	
+gke-test2.witest.primary.secauto-dev.sec.gitlab.net	34.123.229.196	
+registry.1k.testbed.gitlab.net	35.196.18.43	
+events-stg.gitlab.net	NXDOMAIN	Cloudflare
+kas.ops.gitlab.net	35.238.98.95	
+glgo.staging.runway.gitlab.net	34.128.153.180	
+avatars8.githubusercontent.com	185.199.108.133	
+docker.githubusercontent.com	185.199.108.133	
+atlantis-ops-cells-tissue.ops.gke.gitlab.net	34.160.239.33	
+about.gitlab.com	NXDOMAIN	Cloudflare
+mmsghadowus21.actions.githubusercontent.com	13.107.42.16	
+vault.ops.gke.gitlab.net	10.250.26.38	
+conservatory.gitlab.net	34.138.170.206	
+topology-rest.staging.runway.gitlab.net	34.128.171.201	
+sentry.gitlab.net	NXDOMAIN	Cloudflare
+slackproxy.primary.secauto-live.sec.gitlab.net	34.70.71.242	
+secret-detect-resp.runway.gitlab.net	34.8.215.72	
