@@ -1,0 +1,12 @@
+kace.anduril.dev
+sphf.anduril.dev
+internal.sentry.anduril.dev
+scs.anduril.dev
+spds.anduril.dev
+docs.anduril.dev
+teamcity.anduril.dev
+netsuite.anduril.dev
+cci.anduril.dev
+extern.anduril.dev
+jira.anduril.dev
+coverity.anduril.dev

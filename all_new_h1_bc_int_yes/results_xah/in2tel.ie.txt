@@ -1,0 +1,6 @@
+wordpress.in2tel.ie
+www.in2tel.ie
+web1.in2tel.ie
+mail.in2tel.ie
+grandstream.in2tel.ie
+portal.in2tel.ie

@@ -3,3 +3,6 @@ www.shop.royalcanin.de
 www.royalcanin.de
 staging.royalcanin.de
 shop.royalcanin.de
+shop.royalcanin.de
+mail.royalcanin.de
+www.royalcanin.de
