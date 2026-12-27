@@ -9,3 +9,14 @@ los.abb.pl
 yeti.abb.pl
 zoe.abb.pl
 zoepia.abb.pl
+dns.abb.pl
+e-service.abb.pl
+los.abb.pl
+www.you.abb.pl
+yeti.abb.pl
+you.abb.pl
+eservice.abb.pl
+zoepia.abb.pl
+eib.abb.pl
+zoe.abb.pl
+www.abb.pl

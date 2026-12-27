@@ -2,3 +2,7 @@ prod.famousamos.com
 qa.famousamos.com
 www.famousamos.com
 dev-identity-us.famousamos.com
+www.famousamos.com
+dev-identity-us.famousamos.com
+prod.famousamos.com
+qa.famousamos.com
