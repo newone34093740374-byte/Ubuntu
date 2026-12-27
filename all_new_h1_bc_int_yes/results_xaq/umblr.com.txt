@@ -48,3 +48,5 @@ bleedingcinderellat.umblr.com
 api.umblr.com
 t.umblr.com
 *.umblr.com
+t.umblr.com
+api.umblr.com

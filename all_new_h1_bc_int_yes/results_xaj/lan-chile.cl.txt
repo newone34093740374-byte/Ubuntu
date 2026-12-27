@@ -1,1 +1,2 @@
 *.lan-chile.cl
+www.lan-chile.cl
