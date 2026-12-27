@@ -1,3 +1,6 @@
 www.aurinkomatkat.fi
 blog.aurinkomatkat.fi
 fpre.aurinkomatkat.fi
+fpre.aurinkomatkat.fi
+blog.aurinkomatkat.fi
+www.aurinkomatkat.fi

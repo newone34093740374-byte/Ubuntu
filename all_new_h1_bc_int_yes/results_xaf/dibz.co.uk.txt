@@ -3,3 +3,8 @@ www.dibz.co.uk
 admin.dibz.co.uk
 mycards.dibz.co.uk
 drk.dibz.co.uk
+mycards.dibz.co.uk
+www.dibz.co.uk
+maintenance.dibz.co.uk
+drk.dibz.co.uk
+admin.dibz.co.uk

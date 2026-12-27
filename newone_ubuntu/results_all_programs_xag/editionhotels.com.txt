@@ -16,3 +16,4 @@ images.explore.editionhotels.com
 explore.editionhotels.com
 www.editionhotels.com
 assets.editionhotels.com
+www.editionhotels.com

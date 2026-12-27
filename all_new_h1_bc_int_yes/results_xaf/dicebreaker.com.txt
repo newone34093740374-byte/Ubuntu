@@ -1,3 +1,6 @@
 www.dicebreaker.com
 assets.dicebreaker.com
 cmpsp.dicebreaker.com
+www.dicebreaker.com
+cmpsp.dicebreaker.com
+assets.dicebreaker.com
