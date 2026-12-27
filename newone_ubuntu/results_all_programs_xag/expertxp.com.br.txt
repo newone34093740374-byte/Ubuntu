@@ -1,3 +1,6 @@
 pay.expertxp.com.br
 credenciamento.expertxp.com.br
 www.expertxp.com.br
+credenciamento.expertxp.com.br
+pay.expertxp.com.br
+www.expertxp.com.br

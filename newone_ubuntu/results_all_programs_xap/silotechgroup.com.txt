@@ -1,1 +1,11 @@
 www.silotechgroup.com
+mail.silotechgroup.com
+portal.silotechgroup.com
+careers.silotechgroup.com
+backup.silotechgroup.com
+sales.silotechgroup.com
+www.silotechgroup.com
+*.silotechgroup.com
+link.silotechgroup.com
+integrate.silotechgroup.com
+cipp.silotechgroup.com
