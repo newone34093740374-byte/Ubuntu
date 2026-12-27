@@ -1,2 +1,4 @@
 liveresults.voteohio.gov
 www.voteohio.gov
+www.voteohio.gov
+liveresults.voteohio.gov

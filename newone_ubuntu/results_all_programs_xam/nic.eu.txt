@@ -23,3 +23,7 @@ a.mgmt.nic.eu
 whois.nic.eu
 ww.nic.eu
 uk.nic.eu
+cz-b.nic.eu
+cz-a.nic.eu
+x.nic.eu
+y.nic.eu

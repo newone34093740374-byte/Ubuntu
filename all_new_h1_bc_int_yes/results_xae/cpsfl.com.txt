@@ -1,3 +1,12 @@
 remote.cpsfl.com
 www.cpsfl.com
 vpn.cpsfl.com
+www.cpsfl.com
+www.services.cpsfl.com
+www.pay.cpsfl.com
+pay.cpsfl.com
+*.cpsfl.com
+services.cpsfl.com
+domain.cpsfl.com
+remote.cpsfl.com
+vpn.cpsfl.com
