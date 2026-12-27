@@ -8,3 +8,11 @@ investor.redditinc.com
 ireland.redditinc.com
 studio.redditinc.com
 mail.redditinc.com
+2fwww.redditinc.com
+connect.redditinc.com
+8www.redditinc.com
+studio.redditinc.com
+investor.redditinc.com
+mail.redditinc.com
+craft-staging.redditinc.com
+economy.redditinc.com

@@ -2,3 +2,9 @@ services-3.lukwerks.com
 mail.lukwerks.com
 services3.lukwerks.com
 rdnsstage.lukwerks.com
+mail.lukwerks.com
+services-3.lukwerks.com
+rdnsstage.lukwerks.com
+services3.lukwerks.com
+store.lukwerks.com
+www.lukwerks.com

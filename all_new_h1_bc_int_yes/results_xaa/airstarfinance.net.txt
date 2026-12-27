@@ -1,0 +1,12 @@
+afs.airstarfinance.net
+m.jr.airstarfinance.net
+api.jr.airstarfinance.net
+staging.m.jr.airstarfinance.net
+funds-afs.airstarfinance.net
+operation-afs.airstarfinance.net
+www.airstarfinance.net
+help.jr.airstarfinance.net
+staging.api.jr.airstarfinance.net
+sensor.jr.airstarfinance.net
+staging.help.jr.airstarfinance.net
+cdn.airstarfinance.net
