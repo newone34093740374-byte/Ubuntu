@@ -22,3 +22,10 @@ newacct.lakeridge.bank
 www.lakeridge.bank
 newacct-admin.lakeridge.bank
 primetimeplus.lakeridge.bank
+www.lakeridge.bank
+happyfox.lakeridge.bank
+primetimeplus.lakeridge.bank
+newacct.lakeridge.bank
+newacct-admin.lakeridge.bank
+info.lakeridge.bank
+link.lakeridge.bank

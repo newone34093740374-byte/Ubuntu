@@ -3,3 +3,4 @@ banking.paystackmfb.com
 banking-api.paystackmfb.com
 banking-api.paystackmfb.com
 banking.paystackmfb.com
+banking.paystackmfb.com
