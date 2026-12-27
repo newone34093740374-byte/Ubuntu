@@ -638,3 +638,37 @@ gateway.sc-chi.37signals.com	204.62.114.220
 getreal.37signals.com	64.202.125.166	
 cas-df-iad.37signals.com	50.31.220.34	
 survey.37signals.com	NXDOMAIN	Cloudflare
+capture.37signals.com	3.137.3.62	
+virt-gw.rw-ash.37signals.com	204.62.115.250	
+translations.37signals.com	NXDOMAIN	Cloudflare
+xpinvestimentos.suites.37signals.com	NXDOMAIN	Cloudflare
+help.37signals.com	NXDOMAIN	Cloudflare
+app-mx.37signals.com	204.62.114.210	
+woot.suites.37signals.com	NXDOMAIN	Cloudflare
+answers.37signals.com	NXDOMAIN	Cloudflare
+status.37signals.com	NXDOMAIN	Cloudflare
+dev.37signals.com	NXDOMAIN	Cloudflare
+www.updates.37signals.com	198.185.159.144	
+productblog.37signals.com	NXDOMAIN	Cloudflare
+www.orange2007.suites.37signals.com	NXDOMAIN	Cloudflare
+www.37signals.com	NXDOMAIN	Cloudflare
+videos.37signals.com	NXDOMAIN	Cloudflare
+launchpad-beta.37signals.com	NXDOMAIN	Cloudflare
+help-basecamp.37signals.com	NXDOMAIN	Cloudflare
+developer.37signals.com	NXDOMAIN	Cloudflare
+live.37signals.com	NXDOMAIN	Cloudflare
+blogcabin.37signals.com	NXDOMAIN	Cloudflare
+updates.37signals.com	198.185.159.144	
+1999.37signals.com	NXDOMAIN	Cloudflare
+tellafriend.37signals.com	NXDOMAIN	Cloudflare
+wildcard.suites.37signals.com	NXDOMAIN	Cloudflare
+supply.37signals.com	23.227.38.65	
+chat.37signals.com	NXDOMAIN	Cloudflare
+launchpad-staging.37signals.com	NXDOMAIN	Cloudflare
+help-basecamphq.37signals.com	NXDOMAIN	Cloudflare
+gigs.37signals.com	192.0.2.1	
+try.37signals.com	NXDOMAIN	Cloudflare
+fizzy-beta.37signals.com	NXDOMAIN	Cloudflare
+integrate.37signals.com	NXDOMAIN	Cloudflare
+launchpad.37signals.com	NXDOMAIN	Cloudflare
+sftp-labcorp-special.23andme.com	34.211.97.132	
