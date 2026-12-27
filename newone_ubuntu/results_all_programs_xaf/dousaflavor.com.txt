@@ -12,3 +12,10 @@ www.dousaflavor.com
 bigy.dousaflavor.com
 bgc.dousaflavor.com
 assets.dousaflavor.com
+bgc.dousaflavor.com
+assets.dousaflavor.com
+bigy.dousaflavor.com
+ahold.dousaflavor.com
+cdn.dousaflavor.com
+albertsons.dousaflavor.com
+www.dousaflavor.com

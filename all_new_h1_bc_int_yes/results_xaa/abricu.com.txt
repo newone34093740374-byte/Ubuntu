@@ -6,3 +6,11 @@ blog.abricu.com
 demo-online.abricu.com
 apex.abricu.com
 www.abricu.com
+online.abricu.com
+demo-online.abricu.com
+offers.abricu.com
+blog.abricu.com
+cert.abricu.com
+www.abricu.com
+messages.abricu.com
+apex.abricu.com
