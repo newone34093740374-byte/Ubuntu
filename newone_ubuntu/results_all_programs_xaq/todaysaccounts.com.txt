@@ -9,3 +9,14 @@ web2.todaysaccounts.com
 web1.todaysaccounts.com
 www.todaysaccounts.com
 sql1.todaysaccounts.com
+sql1.todaysaccounts.com
+biopath.todaysaccounts.com
+web2.todaysaccounts.com
+www.todaysaccounts.com
+otsuka.todaysaccounts.com
+web1.todaysaccounts.com
+bender.todaysaccounts.com
+navigator.todaysaccounts.com
+biogenidec.todaysaccounts.com
+pinsonault.todaysaccounts.com
+allergan.todaysaccounts.com
