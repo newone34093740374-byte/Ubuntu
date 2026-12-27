@@ -7,3 +7,9 @@ www.directoasucuenta.gov
 www.qa.directoasucuenta.gov
 www.directoasucuenta.gov
 qa.directoasucuenta.gov
+*.directoasucuenta.gov
+www.qa.directoasucuenta.gov
+www.stage.directoasucuenta.gov
+www.directoasucuenta.gov
+stage.directoasucuenta.gov
+qa.directoasucuenta.gov

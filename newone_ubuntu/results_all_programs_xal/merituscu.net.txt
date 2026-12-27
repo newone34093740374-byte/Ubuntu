@@ -13,3 +13,8 @@ welcome.merituscu.net
 cert.merituscu.net
 originate-admin.merituscu.net
 online.merituscu.net
+www.merituscu.net
+welcome.merituscu.net
+originate-admin.merituscu.net
+online.merituscu.net
+cert.merituscu.net
