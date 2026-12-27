@@ -1,0 +1,13 @@
+hq.validatek.com
+corporate.validatek.com
+proposals.validatek.com
+www.validatek.com
+careers.validatek.com
+employee.validatek.com
+vpn.validatek.com
+gp.validatek.com
+www.vpn.validatek.com
+www.hq.validatek.com
+*.validatek.com
+www.corporate.validatek.com
+partners.validatek.com
