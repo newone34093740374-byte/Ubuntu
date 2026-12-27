@@ -81,3 +81,9 @@ img01.mifile.cn
 img08.mifile.cn
 img.v.mifile.cn
 c1.mifile.cn
+i3.mifile.cn
+i6.mifile.cn
+v.mifile.cn
+cnbj1-cdn-kefu-2c.mifile.cn
+edu.i1.mifile.cn
+i2.mifile.cn

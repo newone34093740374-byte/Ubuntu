@@ -11,3 +11,10 @@ dtm.pureleaf.com
 smartlabel.pureleaf.com
 *.pureleaf.com
 www.pureleaf.com
+*.pureleaf.com
+offers.pureleaf.com
+smartlabel.pureleaf.com
+doc.pureleaf.com
+dtm.pureleaf.com
+www.pureleaf.com
+foodservice.pureleaf.com
