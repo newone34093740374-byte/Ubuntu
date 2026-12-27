@@ -5,3 +5,10 @@ cunexusext.mocse.org
 autodiscover.mocse.org
 cert.mocse.org
 www.mocse.org
+online.mocse.org
+autodiscover.mocse.org
+anyconnect.mocse.org
+dr.mocse.org
+cert.mocse.org
+www.mocse.org
+cunexusext.mocse.org
