@@ -1,0 +1,11 @@
+ldap.fai.gov
+login.staging.fai.gov
+www.fai.gov
+staging.fai.gov
+mta-sts.fai.gov
+prodfcs.fai.gov
+qafcs.fai.gov
+login.fai.gov
+content.fai.gov
+devfcs.fai.gov
+origin.fai.gov

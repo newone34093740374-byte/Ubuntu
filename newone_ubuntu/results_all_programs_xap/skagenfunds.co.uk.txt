@@ -10,3 +10,9 @@ email.skagenfunds.co.uk
 securemail.skagenfunds.co.uk
 sip.skagenfunds.co.uk
 observe.skagenfunds.co.uk
+email.skagenfunds.co.uk
+www.skagenfunds.co.uk
+securemail.skagenfunds.co.uk
+observe.skagenfunds.co.uk
+observe-t.skagenfunds.co.uk
+lyncdiscover.skagenfunds.co.uk
