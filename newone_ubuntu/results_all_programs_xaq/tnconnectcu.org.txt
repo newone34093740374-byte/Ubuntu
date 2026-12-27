@@ -1,3 +1,6 @@
 originate-admin.tnconnectcu.org
 originate.tnconnectcu.org
 www.tnconnectcu.org
+originate.tnconnectcu.org
+www.tnconnectcu.org
+originate-admin.tnconnectcu.org
