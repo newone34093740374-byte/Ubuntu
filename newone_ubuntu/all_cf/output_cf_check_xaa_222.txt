@@ -701,3 +701,23 @@ o1.smtp002.3cx.com	167.89.68.51
 webapi.3cx.com	NXDOMAIN	Cloudflare
 downloads-cn.3cx.com	NXDOMAIN	Cloudflare
 click.3cx.com	NXDOMAIN	Cloudflare
+downloads-af.3cx.com	NXDOMAIN	Cloudflare
+downloads-us.3cx.com	NXDOMAIN	Cloudflare
+repo.3cx.com	NXDOMAIN	Cloudflare
+install.3cx.com	NXDOMAIN	Cloudflare
+team.3cx.com	64.226.76.152	
+wstatic.3cx.com	NXDOMAIN	Cloudflare
+pbxservices.3cx.com	NXDOMAIN	Cloudflare
+portal.3cx.com	NXDOMAIN	Cloudflare
+services.3cx.com	NXDOMAIN	Cloudflare
+status.3cx.net	NXDOMAIN	Cloudflare
+downloads-sa.3cx.com	NXDOMAIN	Cloudflare
+www.3lateral.com	NXDOMAIN	Cloudflare
+static.3lateral.com	NXDOMAIN	Cloudflare
+install-api.3cx.com	NXDOMAIN	Cloudflare
+guard.3cx.com	69.6.29.90	
+wmr-cdn.3cx.net	NXDOMAIN	Cloudflare
+stun3.3cx.com	34.40.164.62	
+www.3cx.net	142.250.102.121	
+o3.smtp.3cx.net	168.245.58.221	
+smtp-proxy.3cx.net	35.197.175.156	

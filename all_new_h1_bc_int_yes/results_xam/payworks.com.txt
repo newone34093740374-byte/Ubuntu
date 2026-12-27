@@ -12,3 +12,17 @@ office-gw.payworks.com
 status.payworks.com
 mail.payworks.com
 staging.payworks.com
+mail.payworks.com
+sip.payworks.com
+status.payworks.com
+developer.payworks.com
+prd.payworks.com
+releasor.payworks.com
+us.shop.payworks.com
+www.payworks.com
+staging.payworks.com
+eu.shop.payworks.com
+office-gw.payworks.com
+docs.staging.payworks.com
+mail-test.payworks.com
+lyncdiscover.payworks.com
