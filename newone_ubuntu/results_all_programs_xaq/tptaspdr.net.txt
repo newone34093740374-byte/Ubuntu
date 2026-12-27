@@ -1,1 +1,3 @@
 www.tptaspdr.net
+www.tptaspdr.net
+*.tptaspdr.net
