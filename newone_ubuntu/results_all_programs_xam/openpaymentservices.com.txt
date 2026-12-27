@@ -1,3 +1,5 @@
 cat.openpaymentservices.com
 dr-www.openpaymentservices.com
 www.openpaymentservices.com
+dr-www.openpaymentservices.com
+www.openpaymentservices.com
