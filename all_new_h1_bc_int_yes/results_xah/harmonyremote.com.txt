@@ -8,3 +8,12 @@ images.harmonyremote.com
 help.harmonyremote.com
 maintenance.harmonyremote.com
 test.harmonyremote.com
+images.harmonyremote.com
+support.harmonyremote.com
+test.harmonyremote.com
+dealers.harmonyremote.com
+stg.harmonyremote.com
+members.harmonyremote.com
+help.harmonyremote.com
+dashboard.harmonyremote.com
+maintenance.harmonyremote.com

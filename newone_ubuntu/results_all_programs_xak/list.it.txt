@@ -25,3 +25,12 @@ siasupport.list.it
 www.list.it
 bugzilla.list.it
 hdatsw.list.it
+bugzilla.list.it
+bogsupport.list.it
+mail2.list.it
+hdatsw.list.it
+www.list.it
+dns.list.it
+dns2.list.it
+siasupport.list.it
+mail.list.it
