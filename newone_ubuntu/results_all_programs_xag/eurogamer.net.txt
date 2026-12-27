@@ -29,3 +29,14 @@ bigboy.eurogamer.net
 cfa.eurogamer.net
 gurgle.eurogamer.net
 littleboy-egpl.eurogamer.net
+www.eurogamer.net
+files.eurogamer.net
+skimlinks.eurogamer.net
+cdn.eurogamer.net
+cmpsp.eurogamer.net
+eurogamer-uk.eurogamer.net
+gurgle.eurogamer.net
+cfa.eurogamer.net
+community.eurogamer.net
+mail.eurogamer.net
+static.eurogamer.net

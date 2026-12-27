@@ -10,3 +10,9 @@ www.ebankhost.net
 maildr.ebankhost.net
 files001-web.ebankhost.net
 ns.ebankhost.net
+forms.ebankhost.net
+files001-web.ebankhost.net
+mail.ebankhost.net
+www.ebankhost.net
+files001.ebankhost.net
+wp.ebankhost.net

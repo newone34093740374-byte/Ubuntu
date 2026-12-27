@@ -1,3 +1,6 @@
 www.eurogamer.nl
 static.eurogamer.nl
 community.eurogamer.nl
+www.eurogamer.nl
+community.eurogamer.nl
+static.eurogamer.nl

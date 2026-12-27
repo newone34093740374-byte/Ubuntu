@@ -6,3 +6,9 @@ autodiscover.pkfc.com
 store.pkfc.com
 mail01.pkfc.com
 mail.pkfc.com
+autodiscover.pkfc.com
+www.pkfc.com
+storage.pkfc.com
+mail.pkfc.com
+store.pkfc.com
+mail01.pkfc.com

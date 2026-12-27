@@ -2,3 +2,7 @@ ns2.remitly.net
 ns3.remitly.net
 ns1.remitly.net
 ns4.remitly.net
+ns4.remitly.net
+ns2.remitly.net
+ns3.remitly.net
+ns1.remitly.net

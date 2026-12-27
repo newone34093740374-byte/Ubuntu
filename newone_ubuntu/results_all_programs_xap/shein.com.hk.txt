@@ -1,2 +1,5 @@
 www.shein.com.hk
 m.shein.com.hk
+m.shein.com.hk
+*.shein.com.hk
+www.shein.com.hk

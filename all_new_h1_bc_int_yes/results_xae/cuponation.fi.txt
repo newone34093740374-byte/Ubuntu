@@ -1,0 +1,12 @@
+staging.cuponation.fi
+acceptance.cuponation.fi
+blog.cuponation.fi
+www.cuponation.fi
+www.blog.cuponation.fi
+static.cuponation.fi
+mail.cuponation.fi
+backend.cuponation.fi
+backend-staging.cuponation.fi
+clickout.cuponation.fi
+www.staging.cuponation.fi
+w.cuponation.fi

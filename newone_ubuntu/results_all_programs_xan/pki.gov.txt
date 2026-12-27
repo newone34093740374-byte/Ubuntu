@@ -1,2 +1,4 @@
 dns1.pki.gov
 dns2.pki.gov
+dns2.pki.gov
+dns1.pki.gov
