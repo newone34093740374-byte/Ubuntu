@@ -2,3 +2,9 @@ market.thepostoakhotel.com
 www.thepostoakhotel.com
 rguestservice.thepostoakhotel.com
 menu.thepostoakhotel.com
+www.rguestservice.thepostoakhotel.com
+menu.thepostoakhotel.com
+*.thepostoakhotel.com
+rguestservice.thepostoakhotel.com
+www.thepostoakhotel.com
+market.thepostoakhotel.com

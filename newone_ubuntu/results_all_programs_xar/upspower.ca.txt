@@ -2,3 +2,7 @@ remote.upspower.ca
 www.upspower.ca
 autodiscover.upspower.ca
 mail.upspower.ca
+mail.upspower.ca
+remote.upspower.ca
+autodiscover.upspower.ca
+www.upspower.ca
