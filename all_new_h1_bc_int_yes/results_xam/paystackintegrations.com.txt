@@ -1,0 +1,15 @@
+fundfcmbaccount.paystackintegrations.com
+faan.paystackintegrations.com
+api-middleware.paystackintegrations.com
+xero.paystackintegrations.com
+pstk-shop.paystackintegrations.com
+terminal-forms.paystackintegrations.com
+demobank.paystackintegrations.com
+bigcommerce.paystackintegrations.com
+zoho.paystackintegrations.com
+feedback-router.paystackintegrations.com
+www.paystackintegrations.com
+****.paystackintegrations.com
+plugin-tracker.paystackintegrations.com
+shopify.paystackintegrations.com
+wix.paystackintegrations.com
