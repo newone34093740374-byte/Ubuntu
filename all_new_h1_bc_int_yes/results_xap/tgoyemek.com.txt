@@ -1,0 +1,7 @@
+*.tgoyemek.com
+***.*******.tgoyemek.com
+*.partner.tgoyemek.com
+www.tgoyemek.com
+restorantoplulugu.tgoyemek.com
+partner.tgoyemek.com
+*******.tgoyemek.com

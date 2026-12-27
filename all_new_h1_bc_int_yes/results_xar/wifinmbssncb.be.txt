@@ -1,0 +1,6 @@
+stagingstop.wifinmbssncb.be
+logout.wifinmbssncb.be
+ns2.wifinmbssncb.be
+go.wifinmbssncb.be
+staging.wifinmbssncb.be
+stop.wifinmbssncb.be
