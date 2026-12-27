@@ -1,1 +1,6 @@
 www.drought.gov
+beta.drought.gov
+test.drought.gov
+www.drought.gov
+e.drought.gov
+api.drought.gov

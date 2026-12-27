@@ -6,3 +6,10 @@ alt3.aspmx.l.google.com.sequentra.com
 alt1.aspmx.l.google.com.sequentra.com
 dev.sequentra.com
 mail.sequentra.com
+alt3.aspmx.l.google.com.sequentra.com
+alt4.aspmx.l.google.com.sequentra.com
+mail.sequentra.com
+alt2.aspmx.l.google.com.sequentra.com
+dev.sequentra.com
+alt1.aspmx.l.google.com.sequentra.com
+www.sequentra.com

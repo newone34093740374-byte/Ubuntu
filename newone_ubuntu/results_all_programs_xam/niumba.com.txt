@@ -69,3 +69,17 @@ dev.niumba.com
 k3.niumba.com
 mta2.email.niumba.com
 home.niumba.com
+mta.email.niumba.com
+ayuda.niumba.com
+resources.niumba.com
+click.email.niumba.com
+stc.niumba.com
+image.email.niumba.com
+pt.niumba.com
+blog.niumba.com
+pages.email.niumba.com
+www.niumba.com
+view.email.niumba.com
+images.niumba.com
+mta2.email.niumba.com
+mta.news.niumba.com

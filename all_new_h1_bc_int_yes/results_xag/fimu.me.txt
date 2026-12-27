@@ -1,0 +1,3 @@
+dev.fimu.me
+test.fimu.me
+qa.fimu.me

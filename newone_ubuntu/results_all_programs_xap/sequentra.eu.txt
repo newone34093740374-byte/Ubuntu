@@ -1,2 +1,4 @@
 www.sequentra.eu
 alt1.aspmx.l.google.com.sequentra.eu
+www.sequentra.eu
+alt1.aspmx.l.google.com.sequentra.eu
