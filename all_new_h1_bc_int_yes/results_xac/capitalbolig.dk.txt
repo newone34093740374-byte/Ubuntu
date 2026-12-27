@@ -3,3 +3,8 @@ autoconfig.capitalbolig.dk
 ftp.capitalbolig.dk
 autodiscover.capitalbolig.dk
 dev.capitalbolig.dk
+www.capitalbolig.dk
+ftp.capitalbolig.dk
+autoconfig.capitalbolig.dk
+dev.capitalbolig.dk
+autodiscover.capitalbolig.dk

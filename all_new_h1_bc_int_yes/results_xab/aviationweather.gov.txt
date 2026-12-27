@@ -5,3 +5,10 @@ shiftlog.aviationweather.gov
 nam.aviationweather.gov
 testbed-cp.aviationweather.gov
 testbed.aviationweather.gov
+cdm.aviationweather.gov
+nam.aviationweather.gov
+testbed-cp.aviationweather.gov
+testbed.aviationweather.gov
+bcaws.aviationweather.gov
+www.aviationweather.gov
+shiftlog.aviationweather.gov
