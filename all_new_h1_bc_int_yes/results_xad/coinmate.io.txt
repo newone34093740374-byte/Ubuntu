@@ -1,0 +1,6 @@
+auth-sand.coinmate.io
+blog.coinmate.io
+sand.coinmate.io
+auth-stage.coinmate.io
+www.coinmate.io
+img.brevo.coinmate.io

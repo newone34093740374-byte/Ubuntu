@@ -1,0 +1,5 @@
+services.floqast.app
+eu.floqast.app
+slack.floqast.app
+api.floqast.app
+www.floqast.app

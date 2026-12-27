@@ -5,3 +5,10 @@ vpn.earthmovercu.com
 cert.earthmovercu.com
 newapplications-admin.earthmovercu.com
 newapplications.earthmovercu.com
+newapplications.earthmovercu.com
+cert.earthmovercu.com
+newapplications-admin.earthmovercu.com
+online.earthmovercu.com
+www.earthmovercu.com
+vpn.earthmovercu.com
+mortgages.earthmovercu.com
