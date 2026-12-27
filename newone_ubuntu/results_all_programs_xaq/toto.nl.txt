@@ -35,3 +35,17 @@ auth.toto.nl
 partner.toto.nl
 blocked.toto.nl
 api.toto.nl
+m-winkel.toto.nl
+casino.toto.nl
+sport.toto.nl
+********.toto.nl
+extra.toto.nl
+***.toto.nl
+******.toto.nl
+www.toto.nl
+partner.toto.nl
+*****.toto.nl
+blocked.toto.nl
+winkel.toto.nl
+assets.toto.nl
+*.toto.nl
