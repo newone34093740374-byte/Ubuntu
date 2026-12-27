@@ -1,0 +1,4 @@
+www.support.entagen.com
+*.entagen.com
+support.entagen.com
+axis.entagen.com
