@@ -5,3 +5,9 @@ stg.bsp-stg.rcjapan.jp
 ***.rcjapan.jp
 web1.bsp.rcjapan.jp
 bsp-stg.rcjapan.jp
+web1.bsp.rcjapan.jp
+admin.rcjapan.jp
+web2.bsp.rcjapan.jp
+bsp.rcjapan.jp
+stg.bsp-stg.rcjapan.jp
+bsp-stg.rcjapan.jp
