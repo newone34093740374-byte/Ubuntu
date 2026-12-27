@@ -1,2 +1,4 @@
 mailserver.turnerandtownsendtaurus.com
 www.turnerandtownsendtaurus.com
+www.turnerandtownsendtaurus.com
+mailserver.turnerandtownsendtaurus.com
