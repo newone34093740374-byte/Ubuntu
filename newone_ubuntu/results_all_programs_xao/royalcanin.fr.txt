@@ -6,3 +6,11 @@ sponsoring.royalcanin.fr
 www.royalcanin.fr
 vetservices.royalcanin.fr
 operation.royalcanin.fr
+avent.royalcanin.fr
+recommandation.royalcanin.fr
+offres.royalcanin.fr
+operation.royalcanin.fr
+sponsoring.royalcanin.fr
+vetservices.royalcanin.fr
+www.royalcanin.fr
+stage-recommandation.royalcanin.fr

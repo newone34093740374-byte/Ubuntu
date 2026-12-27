@@ -1,0 +1,3 @@
+dev.royalcaninfoundation.org
+www.royalcaninfoundation.org
+test.royalcaninfoundation.org

@@ -42,3 +42,10 @@ pubapi.ticketmaster.com.mx
 ash1pxy.ticketmaster.com.mx
 analytics.ticketmaster.com.mx
 info.ticketmaster.com.mx
+analytics.ticketmaster.com.mx
+identity.ticketmaster.com.mx
+blog.ticketmaster.com.mx
+pubapi.ticketmaster.com.mx
+checkout.ticketmaster.com.mx
+www.ticketmaster.com.mx
+services.ticketmaster.com.mx
