@@ -40,3 +40,7 @@ r.okta-cc-6-eo-17usc0.mercadopago.com.co
 multidc.mercadopago.com.co
 blog.mercadopago.com.co
 zhaoyuan.mercadopago.com.co
+omp.e.mercadopago.com.co
+www.mercadopago.com.co
+blog.mercadopago.com.co
+multidc.mercadopago.com.co

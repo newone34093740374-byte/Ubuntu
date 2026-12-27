@@ -13,3 +13,15 @@ www.mail.digi.it
 supportocobo.digi.it
 support.digi.it
 supportots.digi.it
+supportots.digi.it
+www.digi.it
+ticket.digi.it
+mx.digi.it
+support.digi.it
+srvposta2.digi.it
+mail.digi.it
+vpn.digi.it
+vault.digi.it
+supportocobo.digi.it
+mpx.digi.it
+supportoaci.digi.it

@@ -1,2 +1,5 @@
 git.campusm.net
 npm.campusm.net
+*.campusm.net
+git.campusm.net
+npm.campusm.net
