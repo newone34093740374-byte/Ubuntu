@@ -1,0 +1,7 @@
+mta.email.kortingscode.nl
+email.kortingscode.nl
+*.email.kortingscode.nl
+*.kortingscode.nl
+img.kortingscode.nl
+www.kortingscode.nl
+*.www.kortingscode.nl

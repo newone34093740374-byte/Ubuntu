@@ -8,3 +8,13 @@ www2.spanning.com
 press.spanning.com
 status.spanning.com
 click.spanning.com
+go.spanning.com
+support.spanning.com
+sbinfo.spanning.com
+status.spanning.com
+it.spanning.com
+click.spanning.com
+techblog.spanning.com
+www.spanning.com
+press.spanning.com
+www2.spanning.com
