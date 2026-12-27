@@ -1,0 +1,4 @@
+webhook.usendbrazil.com
+api.usendbrazil.com
+local-payment.usendbrazil.com
+uat-local-payment.usendbrazil.com
