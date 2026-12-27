@@ -1,3 +1,6 @@
 mail.meritsoft.com
 help.meritsoft.com
 webmail.meritsoft.com
+mail.meritsoft.com
+help.meritsoft.com
+webmail.meritsoft.com
