@@ -1,2 +1,4 @@
 mail.shakeshack.co.uk
 www.shakeshack.co.uk
+www.shakeshack.co.uk
+mail.shakeshack.co.uk
