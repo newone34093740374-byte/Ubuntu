@@ -1,0 +1,6 @@
+test.gmelius.io
+zoom-deauth.gmelius.io
+www.gmelius.io
+metabase.gmelius.io
+zoom-deauth-staging.gmelius.io
+staging.gmelius.io

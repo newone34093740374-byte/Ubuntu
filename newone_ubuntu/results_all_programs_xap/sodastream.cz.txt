@@ -1,2 +1,4 @@
 www.sodastream.cz
 webadmin.sodastream.cz
+www.sodastream.cz
+webadmin.sodastream.cz

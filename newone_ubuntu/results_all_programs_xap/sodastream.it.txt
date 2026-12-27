@@ -8,3 +8,7 @@ smtp.sodastream.it
 italia.sodastream.it
 capig.sodastream.it
 sgtm.sodastream.it
+mail.sodastream.it
+italia.sodastream.it
+www.sodastream.it
+smtp.sodastream.it

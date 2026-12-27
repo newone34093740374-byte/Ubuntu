@@ -1,0 +1,11 @@
+beta.mbda.gov
+library.mbda.gov
+mbda-dcexmb1.mbda.gov
+medweek.mbda.gov
+mbda-int.mbda.gov
+www.mbda.gov
+crmstaging.mbda.gov
+webmail.mbda.gov
+mbda-wb2.mbda.gov
+archive.mbda.gov
+edit.mbda.gov
