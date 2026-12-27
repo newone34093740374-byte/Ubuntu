@@ -3,3 +3,8 @@ cert.upstatefcu.org
 newaccounts.upstatefcu.org
 newaccounts-admin.upstatefcu.org
 online.upstatefcu.org
+online.upstatefcu.org
+www.upstatefcu.org
+cert.upstatefcu.org
+newaccounts-admin.upstatefcu.org
+newaccounts.upstatefcu.org

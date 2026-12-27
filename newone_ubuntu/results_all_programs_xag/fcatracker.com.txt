@@ -12,3 +12,17 @@ reportstraining.fcatracker.com
 pre-fca.fcatracker.com
 jenkins-tunnel.fcatracker.com
 dev-backend.fcatracker.com
+reports.fcatracker.com
+pre-fca.fcatracker.com
+trainingapi.fcatracker.com
+api.fcatracker.com
+reportstraining.fcatracker.com
+www.fcatracker.com
+training.fcatracker.com
+cbre-reports.fcatracker.com
+jenkins-tunnel.fcatracker.com
+cbre.fcatracker.com
+apicbre.fcatracker.com
+dev-report.fcatracker.com
+dev-fca.fcatracker.com
+dev-backend.fcatracker.com

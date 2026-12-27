@@ -1,0 +1,16 @@
+eforms.amewas.com
+mobile.amewas.com
+barracuda.amewas.com
+internal1.amewas.com
+vpn.amewas.com
+owa.amewas.com
+barracuda1.amewas.com
+ems.amewas.com
+webdev.amewas.com
+captureexec.amewas.com
+exchange.corporate.amewas.com
+helpdesk.amewas.com
+exchange.amewas.com
+www.amewas.com
+dr.amewas.com
+fac1.amewas.com
