@@ -4,3 +4,15 @@ postmaster.enviso.shop
 production.enviso.shop
 qa-test.enviso.shop
 test.enviso.shop
+s3.enviso.shop
+staging-expant.enviso.shop
+postmaster.test.enviso.shop
+gvoetbalkortrijk.enviso.shop
+postmaster.enviso.shop
+production.enviso.shop
+staging.enviso.shop
+test.enviso.shop
+postmaster.qa-test.enviso.shop
+qa-test.enviso.shop
+objects.enviso.shop
+pierebad.enviso.shop

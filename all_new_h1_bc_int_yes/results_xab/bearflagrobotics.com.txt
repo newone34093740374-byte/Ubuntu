@@ -1,0 +1,3 @@
+sourcegraph.prod.bearflagrobotics.com
+registry.prod.bearflagrobotics.com
+gitlab.prod.bearflagrobotics.com

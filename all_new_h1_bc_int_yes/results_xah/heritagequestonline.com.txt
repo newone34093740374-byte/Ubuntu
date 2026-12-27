@@ -1,0 +1,6 @@
+qa.heritagequestonline.com
+www.heritagequestonline.com
+persi.qa.heritagequestonline.com
+persi.heritagequestonline.com
+persi-qa.heritagequestonline.com
+beta.acom.heritagequestonline.com
