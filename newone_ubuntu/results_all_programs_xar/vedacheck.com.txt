@@ -1,0 +1,10 @@
+unavailable.vedacheck.com
+commercial-cta.vedacheck.com
+individuals.vedacheck.com
+oat.vedacheck.com
+cdn.vedacheck.com
+visualspace.vedacheck.com
+www.vedacheck.com
+cte.vedacheck.com
+cta.vedacheck.com
+commercial.vedacheck.com
