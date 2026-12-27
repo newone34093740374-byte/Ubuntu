@@ -437,3 +437,27 @@ hello.default.primary.secauto-dev.sec.gitlab.net	34.123.229.196
 hello.example2.primary.secauto-dev.sec.gitlab.net	34.123.229.196	
 h1bot.primary.secauto-dev.sec.gitlab.net	34.123.229.196	
 nonprod-log.gitlab.net	34.98.99.198	
+mimir.pre.gke.gitlab.net	34.128.169.249	
+dashboards.pre.gitlab.net	NXDOMAIN	Cloudflare
+klaxon.primary.secauto-dev.sec.gitlab.net	34.123.229.196	
+registry.50k.testbed.gitlab.net	NXDOMAIN	
+3k-hybrid-aws-services.testbed.gitlab.net	52.0.223.85	
+gitlab.19-2-stable-security-get.env.release.gitlab.net	NXDOMAIN	
+feedbackbot.feedbackbot.primary.secauto-live.sec.gitlab.net	34.70.71.242	
+university.gitlab.com	NXDOMAIN	Cloudflare
+srs.primary.secauto-live.sec.gitlab.net	34.70.71.242	
+new-sentry.gitlab.net	NXDOMAIN	Cloudflare
+test.default.primary.secauto-dev.sec.gitlab.net	34.123.229.196	
+foo.adietrich-test.primary.secauto-dev.sec.gitlab.net	34.123.229.196	
+snowplow.trx.gitlab.net	3.15.132.90	
+current-test.test.primary.secauto-dev.sec.gitlab.net	34.123.229.196	
+test-local.default.primary.secauto-dev.sec.gitlab.net	34.123.229.196	
+alertmanager-2.ops.gke.gitlab.net	34.96.91.29	
+hello.example.primary.secauto-dev.sec.gitlab.net	34.123.229.196	
+dashboards.gitlab.net	NXDOMAIN	Cloudflare
+hello.test.primary.secauto-dev.sec.gitlab.net	34.123.229.196	
+kas.10k-hybrid-aws-services.testbed.gitlab.net	18.210.182.34	
+pd-event-logger-7760xa.staging.runway.gitlab.net	34.54.241.12	
+h1-attachments.primary.secauto-dev.sec.gitlab.net	34.111.25.198	
+airflow.gaprd.gke.gitlab.net	35.190.155.141	
+gitlab.19-5-stable-security-get.env.release.gitlab.net	34.89.245.165	
