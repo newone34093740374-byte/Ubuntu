@@ -1,0 +1,8 @@
+mail.fraudscout.com
+mail2.mail.fraudscout.com
+click1.mail.fraudscout.com
+mail1.mail.fraudscout.com
+enroll.fraudscout.com
+www.fraudscout.com
+api.fraudscout.com
+mail3.mail.fraudscout.com

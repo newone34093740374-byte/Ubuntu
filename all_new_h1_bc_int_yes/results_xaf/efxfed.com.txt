@@ -1,0 +1,16 @@
+aps-corroboration-uat.efxfed.com
+cms-test.efxfed.com
+s2-ssa-epie-test-ha.efxfed.com
+ssa-epie-test.efxfed.com
+aps-corroboration.efxfed.com
+ssa-epie-test-ha.efxfed.com
+s1-ssa-epie-test-ha.efxfed.com
+cms-uat.efxfed.com
+cms.efxfed.com
+aps.efxfed.com
+aps-uat.efxfed.com
+ssa-epie.efxfed.com
+cms-prd.efxfed.com
+cms-ps-test.efxfed.com
+cms-ps.efxfed.com
+verifier.efxfed.com

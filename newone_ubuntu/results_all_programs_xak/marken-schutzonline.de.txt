@@ -2,3 +2,7 @@ mail.marken-schutzonline.de
 relay2.marken-schutzonline.de
 www.marken-schutzonline.de
 relay.marken-schutzonline.de
+www.marken-schutzonline.de
+relay2.marken-schutzonline.de
+relay.marken-schutzonline.de
+mail.marken-schutzonline.de

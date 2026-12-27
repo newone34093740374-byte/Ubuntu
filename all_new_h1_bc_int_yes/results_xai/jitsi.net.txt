@@ -1,0 +1,9 @@
+web-cdn.jitsi.net
+rtcstats-server-pilot.jitsi.net
+api-vo.cloudflare.jitsi.net
+moderated.jitsi.net
+download-lb.jitsi.net
+cdn.jitsi.net
+api.jitsi.net
+jitsi-api.jitsi.net
+meet-config.jitsi.net
