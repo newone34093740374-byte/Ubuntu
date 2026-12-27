@@ -1,0 +1,8 @@
+license.cognitec.com
+mail-backup.cognitec.com
+customer.cognitec.com
+cp-knowledge-base.cognitec.com
+service.cognitec.com
+aldebaran.cognitec.com
+www.cognitec.com
+mail.cognitec.com
