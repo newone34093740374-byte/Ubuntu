@@ -9,3 +9,14 @@ www.trustnota.com
 dev.trustnota.com
 demo.trustnota.com
 qa-api.trustnota.com
+demo-api.trustnota.com
+www.trustnota.com
+content.product.trustnota.com
+qa.trustnota.com
+mtbank.trustnota.com
+prod-api.trustnota.com
+dev-api.trustnota.com
+app.trustnota.com
+dev.trustnota.com
+demo.trustnota.com
+qa-api.trustnota.com

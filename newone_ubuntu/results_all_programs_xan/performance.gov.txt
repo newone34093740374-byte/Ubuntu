@@ -9,3 +9,14 @@ permits.performance.gov
 trumpadministration.archives.performance.gov
 obamaadministration.archives.performance.gov
 cms.permits.performance.gov
+assets.performance.gov
+staging.performance.gov
+www.permits.performance.gov
+www.performance.gov
+trumpadministration.archives.performance.gov
+cms.permits.performance.gov
+obamaadministration.archives.performance.gov
+data.permits.performance.gov
+www.trumpadministration.archives.performance.gov
+cms7.permits.performance.gov
+permits.performance.gov

@@ -9,3 +9,5 @@ api.monarchmoney.com
 o1.ptr8005.monarchmoney.com
 segment-api.monarchmoney.com
 help.monarchmoney.com
+segment-api.monarchmoney.com
+www.monarchmoney.com
