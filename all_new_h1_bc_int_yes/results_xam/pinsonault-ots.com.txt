@@ -1,0 +1,9 @@
+eisai.pinsonault-ots.com
+galderma.pinsonault-ots.com
+www.pinsonault-ots.com
+boehringer-ingelheim.pinsonault-ots.com
+amgen.pinsonault-ots.com
+*.pinsonault-ots.com
+sanofipasteur.pinsonault-ots.com
+lupin.pinsonault-ots.com
+dsi.pinsonault-ots.com
