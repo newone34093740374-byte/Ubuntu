@@ -2,3 +2,9 @@ de.pepperbonus.com
 **.pepperbonus.com
 click.pepperbonus.com
 www.pepperbonus.com
+pl.pepperbonus.com
+www.pepperbonus.com
+click.pepperbonus.com
+de.pepperbonus.com
+uk.pepperbonus.com
+**.pepperbonus.com
