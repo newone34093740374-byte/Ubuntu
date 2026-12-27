@@ -5,3 +5,10 @@ mail.swofcu.com
 www.swofcu.com
 vpn.swofcu.com
 autodiscover.swofcu.com
+admin-newmember.swofcu.com
+www.swofcu.com
+legacy.swofcu.com
+vpn.swofcu.com
+autodiscover.swofcu.com
+mail.swofcu.com
+newmember.swofcu.com

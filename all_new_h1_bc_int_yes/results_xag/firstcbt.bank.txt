@@ -1,0 +1,5 @@
+customerapplications-admin.firstcbt.bank
+enc3.firstcbt.bank
+newapplications.firstcbt.bank
+enc4.firstcbt.bank
+www.firstcbt.bank
