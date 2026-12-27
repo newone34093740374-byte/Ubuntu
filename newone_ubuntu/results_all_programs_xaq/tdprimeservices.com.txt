@@ -6,3 +6,11 @@ tdpspat.tdprimeservices.com
 s3ns3.tdprimeservices.com
 www.tdprimeservices.com
 s2ns2.tdprimeservices.com
+tdps.tdprimeservices.com
+s4ns4.tdprimeservices.com
+s2ns2.tdprimeservices.com
+pat.tdprimeservices.com
+www.tdprimeservices.com
+tdpspat.tdprimeservices.com
+s3ns3.tdprimeservices.com
+s1ns1.tdprimeservices.com

@@ -3,3 +3,7 @@ m.shein.in
 mail.shein.in
 wildcard.shein.in
 www.shein.in
+www.shein.in
+wildcard.shein.in
+m.shein.in
+mail.shein.in
