@@ -3,3 +3,5 @@ app.autotrack.com
 billing.autotrack.com
 wwwwecdl.autotrack.com
 www.autotrack.com
+www.autotrack.com
+app.autotrack.com
