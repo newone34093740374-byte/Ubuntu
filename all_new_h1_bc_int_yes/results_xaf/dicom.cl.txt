@@ -1,2 +1,4 @@
 dwww.dicom.cl
 www.dicom.cl
+www.dicom.cl
+dwww.dicom.cl

@@ -7,3 +7,12 @@ news.griffithsandarmour.com
 forticlient.griffithsandarmour.com
 newsletters.griffithsandarmour.com
 citrix.griffithsandarmour.com
+www.griffithsandarmour.com
+info.griffithsandarmour.com
+news.griffithsandarmour.com
+rmworks.griffithsandarmour.com
+owa.griffithsandarmour.com
+newsletters.griffithsandarmour.com
+forticlient.griffithsandarmour.com
+vpn.griffithsandarmour.com
+citrix.griffithsandarmour.com

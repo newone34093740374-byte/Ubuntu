@@ -32,3 +32,11 @@ smtp.edpnet.com
 backup.edpnet.com
 bc-backup.edpnet.com
 career.edpnet.com
+www.career.edpnet.com
+bc-backup.edpnet.com
+backup.edpnet.com
+wr-backup.edpnet.com
+www.edpnet.com
+smtp.edpnet.com
+go.edpnet.com
+career.edpnet.com

@@ -1,3 +1,15 @@
 dsar.everydayhealthgroup.com
 fm.everydayhealthgroup.com
 www.everydayhealthgroup.com
+www.fm.everydayhealthgroup.com
+dsar.everydayhealthgroup.com
+aiassist.everydayhealthgroup.com
+fm.everydayhealthgroup.com
+vpn.everydayhealthgroup.com
+www.vpn.everydayhealthgroup.com
+test.everydayhealthgroup.com
+remote.everydayhealthgroup.com
+stats.everydayhealthgroup.com
+vpnwest.everydayhealthgroup.com
+*.everydayhealthgroup.com
+www.everydayhealthgroup.com
