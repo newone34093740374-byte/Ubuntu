@@ -1,0 +1,3 @@
+docs.arc.network
+rpc.testnet.arc.network
+www.arc.network
