@@ -1,0 +1,5 @@
+alexa.pdxlab.net
+wab-pdxqa-tp.pdxlab.net
+bxsmobileprotected.pdxlab.net
+richchannel01-bxs.pdxlab.net
+bancorpsouthwebkit.pdxlab.net
