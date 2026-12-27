@@ -16,3 +16,9 @@ mortgageapply.raymondjamesbank.com
 *.raymondjamesbank.com
 cm.raymondjamesbank.com
 fonline.raymondjamesbank.com
+www.raymondjamesbank.com
+cm.raymondjamesbank.com
+demo-cert.raymondjamesbank.com
+online.raymondjamesbank.com
+cert.raymondjamesbank.com
+secure.raymondjamesbank.com
