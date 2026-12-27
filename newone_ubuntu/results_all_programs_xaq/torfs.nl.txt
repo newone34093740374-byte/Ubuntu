@@ -1,2 +1,6 @@
 mailings.torfs.nl
 www.torfs.nl
+*.torfs.nl
+www.torfs.nl
+***.torfs.nl
+mailings.torfs.nl
