@@ -1,0 +1,7 @@
+duploziere.duplo.de
+www.duplo.de
+www.duploziere.duplo.de
+dev-identity-de.duplo.de
+prod-identity-de.duplo.de
+cms.duplo.de
+qr.duplo.de

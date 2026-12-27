@@ -1,0 +1,9 @@
+www.dupontcentreirvine.com
+smtp.dupontcentreirvine.com
+imap.dupontcentreirvine.com
+webmail.dupontcentreirvine.com
+pop.dupontcentreirvine.com
+mail.dupontcentreirvine.com
+email.dupontcentreirvine.com
+e.dupontcentreirvine.com
+ftp.dupontcentreirvine.com
