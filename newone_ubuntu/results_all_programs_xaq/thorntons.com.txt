@@ -8,3 +8,13 @@ occ.thorntons.com
 occ-staging.thorntons.com
 staging.thorntons.com
 help.thorntons.com
+info.thorntons.com
+autodiscover.thorntons.com
+help.thorntons.com
+mailserver.thorntons.com
+staging.thorntons.com
+origin-nocache.thorntons.com
+occ-staging.thorntons.com
+www.thorntons.com
+info.development.thorntons.com
+occ.thorntons.com
