@@ -5,3 +5,10 @@ www.singlestore.com
 portal.singlestore.com
 forum.singlestore.com
 authsvc.singlestore.com
+docs.singlestore.com
+www.singlestore.com
+portal.singlestore.com
+bifrost.singlestore.com
+auth.singlestore.com
+forum.singlestore.com
+authsvc.singlestore.com

@@ -1,2 +1,4 @@
 hostmaster.extractresearch.com
 usmail.extractresearch.com
+hostmaster.extractresearch.com
+usmail.extractresearch.com

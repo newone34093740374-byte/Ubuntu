@@ -5,3 +5,17 @@ dev1.unigma.com
 signup.unigma.com
 fx.unigma.com
 www.unigma.com
+opscenter.unigma.com
+offshore.unigma.com
+calculator.unigma.com
+dev2.unigma.com
+fx.unigma.com
+support.unigma.com
+design.unigma.com
+autodiscover.unigma.com
+web.unigma.com
+signup.unigma.com
+www.fx.unigma.com
+marti.unigma.com
+www.unigma.com
+dev1.unigma.com
