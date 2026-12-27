@@ -1,2 +1,6 @@
 hhec.sgveconnect.org
 hmh.sgveconnect.org
+hhec.sgveconnect.org
+www.sgveconnect.org
+hmh.sgveconnect.org
+*.sgveconnect.org
