@@ -1,0 +1,6 @@
+pallet.palantirfoundry.com.au
+calluna.palantirfoundry.com.au
+bondi.palantirfoundry.com.au
+horizon.palantirfoundry.com.au
+calluna-compute.palantirfoundry.com.au
+centurion.palantirfoundry.com.au
