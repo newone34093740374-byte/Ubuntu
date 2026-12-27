@@ -12,3 +12,17 @@ ns1.mtb.com
 certonlinebanking.mtb.com
 newsroom.mtb.com
 asset.mtb.com
+onlinebanking.gslbext.mtb.com
+onlinebanking.mtb.com
+bank.mtb.com
+cert2m.gslb.mtb.com
+certonlinebanking.mtb.com
+certonlinebanking.gslb.mtb.com
+newsroom.mtb.com
+resources.mtb.com
+ns1.mtb.com
+www3.mtb.com
+campaigns.mtb.com
+asset.mtb.com
+applynow.mtb.com
+loadauth.gslbextcert.mtb.com
