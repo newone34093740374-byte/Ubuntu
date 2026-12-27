@@ -10,3 +10,7 @@ www.lexus.com.ar
 uif.lexus.com.ar
 dev.lexus.com.ar
 crm.lexus.com.ar
+dev.lexus.com.ar
+www.lexus.com.ar
+crm.lexus.com.ar
+uif.lexus.com.ar
