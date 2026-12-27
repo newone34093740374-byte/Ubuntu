@@ -10,3 +10,15 @@ signup.sobe.com
 origin-www.sobe.com
 21stbirthdaysweeps.sobe.com
 account.sobe.com
+account.sobe.com
+assets.sobe.com
+www.sobe.com
+policy.sobe.com
+21stbirthdaysweeps.sobe.com
+secure.sobe.com
+e.sobe.com
+shop.sobe.com
+social.sobe.com
+signup.sobe.com
+origin-www.sobe.com
+m.sobe.com

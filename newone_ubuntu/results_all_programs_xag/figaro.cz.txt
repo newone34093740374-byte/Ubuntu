@@ -1,3 +1,6 @@
 soutez.figaro.cz
 mta-sts.figaro.cz
 www.figaro.cz
+soutez.figaro.cz
+www.figaro.cz
+mta-sts.figaro.cz

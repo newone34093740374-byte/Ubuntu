@@ -3,3 +3,8 @@ dev.selenagomez.oreo.com.au
 www.pacman.oreo.com.au
 pacman.oreo.com.au
 www.oreo.com.au
+www.pacman.oreo.com.au
+selenagomez.oreo.com.au
+www.oreo.com.au
+pacman.oreo.com.au
+dev.selenagomez.oreo.com.au

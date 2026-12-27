@@ -1,3 +1,5 @@
 test.myaspect.net
 partners.myaspect.net
 anglo.myaspect.net
+anglo.myaspect.net
+test.myaspect.net
