@@ -3,3 +3,12 @@ server.mffcu.org
 online.mffcu.org
 www.mffcu.org
 autodiscover.mffcu.org
+server.mffcu.org
+***.mffcu.org
+www.mffcu.org
+online.mffcu.org
+newsletter.mffcu.org
+cert.mffcu.org
+text.mffcu.org
+******.mffcu.org
+autodiscover.mffcu.org
