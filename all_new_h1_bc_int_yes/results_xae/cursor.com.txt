@@ -1,0 +1,11 @@
+docs.cursor.com
+demo.stage.cursor.com
+mail.cursor.com
+stage.cursor.com
+status.cursor.com
+trust.cursor.com
+www.cursor.com
+api.cursor.com
+demo.cursor.com
+downloads.cursor.com
+forum.cursor.com

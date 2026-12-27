@@ -1,0 +1,11 @@
+Originate.cfg.bank
+my.cfg.bank
+Originate-admin.cfg.bank
+www.Originate-admin.cfg.bank
+open.cfg.bank
+www.cfg.bank
+www.admin.cfg.bank
+originate.cfg.bank
+admin.cfg.bank
+originate-admin.cfg.bank
+www.Originate.cfg.bank
