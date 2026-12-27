@@ -6,3 +6,13 @@ aqora-api.naiad.cloud
 buzz.naiad.cloud
 aqora-static.naiad.cloud
 aqora-run.naiad.cloud
+pulse.naiad.cloud
+blaze.naiad.cloud
+ignite.naiad.cloud
+cloudsight.naiad.cloud
+aqora-run.naiad.cloud
+aqora-static.naiad.cloud
+mock-device-v2.aqora-api.naiad.cloud
+aqora.naiad.cloud
+aqora-api.naiad.cloud
+buzz.naiad.cloud

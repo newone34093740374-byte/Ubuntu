@@ -1,0 +1,7 @@
+us.sequentra.net
+www.us.sequentra.net
+www.cloud.sequentra.net
+cloud.sequentra.net
+mail.sequentra.net
+***.sequentra.net
+www.sequentra.net
