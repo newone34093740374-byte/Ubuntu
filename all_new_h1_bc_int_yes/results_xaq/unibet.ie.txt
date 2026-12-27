@@ -13,3 +13,8 @@ evolivecasino.unibet.ie
 support-si1.unibet.ie
 welcome.unibet.ie
 *.unibet.ie
+payment.unibet.ie
+welcome.unibet.ie
+***.unibet.ie
+evolivecasino.unibet.ie
+www.unibet.ie
