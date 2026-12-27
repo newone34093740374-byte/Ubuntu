@@ -613,3 +613,28 @@ presence.4421b7c0.clp.app.game.2kcoretech.online	34.96.99.57
 qa.promotions-ew-assets.2kcoretech.online	2.21.23.95	
 test1.4421b7c0.clp.app.game.2kcoretech.online	34.96.99.57	
 artemisvehicles.3b567aad.clp.app.game.2kcoretech.online	34.96.99.57	
+dev.telemetryk.api.2kcoretech.online	32.201.225.239	
+dev.dcljs.2kcoretech.online	3.139.3.239	
+purchase.api.2kcoretech.online	3.149.95.108	
+dev-triton.clouddata.api.2kcoretech.online	34.96.85.59	
+stg.license.api.2kcoretech.online	13.185.136.239	
+stg.telemetryk.api.2kcoretech.online	34.232.110.252	
+telemetryk.api.2kcoretech.online	98.88.1.27	
+classics.37signals.com	NXDOMAIN	Cloudflare
+signup.37signals.com	NXDOMAIN	Cloudflare
+discovery.api.2kcoretech.online	3.13.241.11	
+stg.leaderboard.api.2kcoretech.online	18.226.54.80	
+test-jacky-11.e4d31c9b.clp.app.game.2kcoretech.online	34.96.99.57	
+gettingreal.37signals.com	NXDOMAIN	Cloudflare
+beta-billing.37signals.com	NXDOMAIN	Cloudflare
+www.2kvegas.com	18.185.24.46	
+books.37signals.com	NXDOMAIN	Cloudflare
+stg.clouddata.api.2kcoretech.online	34.102.209.28	
+stg.entitlements.api.2kcoretech.online	3.134.154.167	
+dash.37signals.com	64.202.125.33	
+gateway.sc-chi-border.37signals.com	204.62.114.1	
+gateway.sc-chi.37signals.com	204.62.114.220	
+37s.fizzy-beta.37signals.com	NXDOMAIN	Cloudflare
+getreal.37signals.com	64.202.125.166	
+cas-df-iad.37signals.com	50.31.220.34	
+survey.37signals.com	NXDOMAIN	Cloudflare

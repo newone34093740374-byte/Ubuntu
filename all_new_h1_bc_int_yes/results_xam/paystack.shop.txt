@@ -1,1 +1,3 @@
 www.paystack.shop
+www.paystack.shop
+*.paystack.shop
