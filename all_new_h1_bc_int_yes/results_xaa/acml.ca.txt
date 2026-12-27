@@ -18,3 +18,13 @@ dc-d4bb2142a7f1.acml.ca
 www.acml.ca
 sftp.acml.ca
 ftp.acml.ca
+smtp.acml.ca
+officevpn.acml.ca
+vendors.acml.ca
+email.acml.ca
+_dc-mx.eb90ee0ef52c.email.acml.ca
+www.acml.ca
+mail1.acml.ca
+dc-d4bb2142a7f1.acml.ca
+mail2.acml.ca
+autodiscover.acml.ca
