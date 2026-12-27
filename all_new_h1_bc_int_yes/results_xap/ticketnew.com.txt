@@ -1,0 +1,17 @@
+cdn.in.ticketnew.com
+cdn3.ticketnew.com
+gitlab.ticketnew.com
+cdn2.ticketnew.com
+m.ticketnew.com
+cdn1.ticketnew.com
+*.ticketnew.com
+beta.ticketnew.com
+www.ticketnew.com
+mail.ticketnew.com
+ns2.ticketnew.com
+cdn11.ticketnew.com
+ns1.ticketnew.com
+code.ticketnew.com
+o38.ptr8996.ticketnew.com
+img.ticketnew.com
+***.ticketnew.com
