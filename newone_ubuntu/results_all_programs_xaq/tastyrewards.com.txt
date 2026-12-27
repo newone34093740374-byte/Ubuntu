@@ -4,3 +4,9 @@ shop.tastyrewards.com
 www.tastyrewards.com
 autodiscover.shop.tastyrewards.com
 ct-prod.tastyrewards.com
+www.tastyrewards.com
+autodiscover.shop.tastyrewards.com
+www.shop.tastyrewards.com
+ct-sand.tastyrewards.com
+ct-prod.tastyrewards.com
+shop.tastyrewards.com

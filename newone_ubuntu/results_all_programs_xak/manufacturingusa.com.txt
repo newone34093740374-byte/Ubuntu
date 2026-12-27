@@ -4,3 +4,10 @@ ewdconnect.manufacturingusa.com
 edit.manufacturingusa.com
 stg.manufacturingusa.com
 dev.manufacturingusa.com
+ewdconnect-test.manufacturingusa.com
+ewdconnect.manufacturingusa.com
+*.manufacturingusa.com
+stg.manufacturingusa.com
+www.manufacturingusa.com
+edit.manufacturingusa.com
+dev.manufacturingusa.com

@@ -1,0 +1,3 @@
+mta.email.cuponation.co.id
+www.cuponation.co.id
+staging.cuponation.co.id
