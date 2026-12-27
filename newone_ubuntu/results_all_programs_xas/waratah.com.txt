@@ -10,3 +10,14 @@ partscatalog.waratah.com
 www.waratah.com
 ru.waratah.com
 parts.waratah.com
+de.waratah.com
+pt.waratah.com
+parts.waratah.com
+se.waratah.com
+fi.waratah.com
+jp.waratah.com
+ru.waratah.com
+www.waratah.com
+partscatalog.waratah.com
+es-la.waratah.com
+fr-na.waratah.com

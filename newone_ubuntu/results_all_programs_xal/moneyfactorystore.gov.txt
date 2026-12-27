@@ -12,3 +12,5 @@ www.moneyfactorystore.gov
 3ww.moneyfactorystore.gov
 smtp.moneyfactorystore.gov
 *.moneyfactorystore.gov
+smtp.moneyfactorystore.gov
+www.moneyfactorystore.gov
