@@ -2,3 +2,7 @@ was-nist.time.gov
 www.time.gov
 www.nist.time.gov
 nist.time.gov
+was-nist.time.gov
+www.nist.time.gov
+nist.time.gov
+www.time.gov

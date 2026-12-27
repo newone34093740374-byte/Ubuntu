@@ -12,3 +12,12 @@ www.newapplications.snbbankna.com
 www.mail.snbbankna.com
 webdisk.snbbankna.com
 mail.snbbankna.com
+customerapplications-admin.snbbankna.com
+webdisk.snbbankna.com
+zixgateway01.snbbankna.com
+cpanel.snbbankna.com
+mail.snbbankna.com
+newapplications.snbbankna.com
+autodiscover.snbbankna.com
+vpn.snbbankna.com
+www.snbbankna.com
