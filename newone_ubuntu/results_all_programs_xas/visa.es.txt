@@ -28,3 +28,17 @@ lyncdiscover.visa.es
 autodiscover.cashbackvisa.visa.es
 cashbackvisa.visa.es
 sip.visa.es
+my-preprod-next.visa.es
+enterpriseenrollment.visa.es
+autodiscover.cashbackvisa.visa.es
+sip.visa.es
+my.visa.es
+futbol.visa.es
+www.futbol.visa.es
+cashback.visa.es
+lyncdiscover.visa.es
+wap.visa.es
+www.visa.es
+cashbackvisa.visa.es
+enterpriseregistration.visa.es
+my-preprod.visa.es

@@ -27,3 +27,10 @@ confluence.emakina.nl
 vpn.emakina.nl
 www.emakina.nl
 blog.emakina.nl
+www.emakina.nl
+alt.emakina.nl
+rituals-demo.emakina.nl
+jira.emakina.nl
+blog.emakina.nl
+vpn.emakina.nl
+bamboo.emakina.nl

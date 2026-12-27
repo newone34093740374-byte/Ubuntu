@@ -6,3 +6,11 @@ news.cbre.ch
 lettings.cbre.ch
 uat.efficy.cbre.ch
 efficy.cbre.ch
+uat.efficy.cbre.ch
+news.cbre.ch
+www.cbre.ch
+efficy.cbre.ch
+www.lettings.cbre.ch
+uat.lettings.cbre.ch
+lettings.cbre.ch
+uat-www.cbre.ch

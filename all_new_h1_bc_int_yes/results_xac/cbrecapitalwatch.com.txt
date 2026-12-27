@@ -5,3 +5,10 @@ webdisk.cbrecapitalwatch.com
 www.cbrecapitalwatch.com
 autodiscover.cbrecapitalwatch.com
 mail.cbrecapitalwatch.com
+autodiscover.cbrecapitalwatch.com
+webdisk.cbrecapitalwatch.com
+autoconfig.cbrecapitalwatch.com
+ftp.cbrecapitalwatch.com
+www.cbrecapitalwatch.com
+mail.cbrecapitalwatch.com
+localhost.cbrecapitalwatch.com

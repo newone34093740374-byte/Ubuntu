@@ -7,3 +7,6 @@ alt.emakina.us
 blog.emakina.us
 alt.emakina.us
 www.emakina.us
+blog.emakina.us
+alt.emakina.us
+www.emakina.us
