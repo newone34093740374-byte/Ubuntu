@@ -3,3 +3,8 @@ mail.healthleaders.com
 www.healthleaders.com
 attgate.healthleaders.com
 mailfilter.healthleaders.com
+mail.healthleaders.com
+mailfilter.healthleaders.com
+www.healthleaders.com
+attgate.healthleaders.com
+pat.healthleaders.com

@@ -5,3 +5,10 @@ enc3.fblake.bank
 apply.fblake.bank
 www.fblake.bank
 lagos.fblake.bank
+apply.fblake.bank
+enc4.fblake.bank
+enc3.fblake.bank
+lagos.fblake.bank
+uat.lagos-api.fblake.bank
+www.fblake.bank
+depadmin.fblake.bank

@@ -4,3 +4,6 @@ mail.endnote.fr
 hostmaster.endnote.fr
 mail.endnote.fr
 www.endnote.fr
+mail.endnote.fr
+hostmaster.endnote.fr
+www.endnote.fr
