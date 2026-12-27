@@ -2,3 +2,7 @@ galagames-prod.us.webtask.run
 jp.webtask.run
 us.webtask.run
 colossyan.us.webtask.run
+jp.webtask.run
+us.webtask.run
+colossyan.us.webtask.run
+galagames-prod.us.webtask.run

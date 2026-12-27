@@ -1,2 +1,4 @@
 www.omnipaydemo.com
 mail.omnipaydemo.com
+mail.omnipaydemo.com
+www.omnipaydemo.com
