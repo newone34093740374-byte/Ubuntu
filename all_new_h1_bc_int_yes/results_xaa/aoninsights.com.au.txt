@@ -1,0 +1,8 @@
+autodiscover.aoninsights.com.au
+cpanel.aoninsights.com.au
+webdisk.aoninsights.com.au
+www.staging.aoninsights.com.au
+staging.aoninsights.com.au
+www.aoninsights.com.au
+webmail.aoninsights.com.au
+mail.aoninsights.com.au

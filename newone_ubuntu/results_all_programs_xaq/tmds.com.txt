@@ -3,3 +3,4 @@ www.tmds.com
 w.tmds.com
 tmdsdirect.tmds.com
 filesadmin.tmds.com
+www.tmds.com
