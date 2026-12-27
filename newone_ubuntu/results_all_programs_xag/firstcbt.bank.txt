@@ -1,0 +1,10 @@
+teslar-api.firstcbt.bank
+customerapplications-admin.firstcbt.bank
+mnmail.firstcbt.bank
+enc4.firstcbt.bank
+resourcecenter.firstcbt.bank
+teslar.firstcbt.bank
+newapplications.firstcbt.bank
+www.firstcbt.bank
+enc3.firstcbt.bank
+docs.firstcbt.bank

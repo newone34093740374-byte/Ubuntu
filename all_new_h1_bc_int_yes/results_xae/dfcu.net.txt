@@ -1,0 +1,10 @@
+cpanel.dfcu.net
+cpcontacts.dfcu.net
+exchange.dfcu.net
+online.dfcu.net
+www.dfcu.net
+zix01.dfcu.net
+newapplications.dfcu.net
+memberapplication-admin.dfcu.net
+cert.dfcu.net
+cpcalendars.dfcu.net
