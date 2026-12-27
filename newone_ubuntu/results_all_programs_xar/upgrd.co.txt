@@ -4,3 +4,9 @@ upgrd-gateway-prdb.upgrd.co
 p.upgrd.co
 s2.upgrd.co
 p2.upgrd.co
+s.upgrd.co
+upgrd-gateway-prdb.upgrd.co
+p2.upgrd.co
+s2.upgrd.co
+upgrd-gateway-prd.upgrd.co
+p.upgrd.co

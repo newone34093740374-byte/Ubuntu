@@ -4,3 +4,9 @@ www2.wholeip.com
 testadmin.wholeip.com
 www.wholeip.com
 file.wholeip.com
+backup.wholeip.com
+testadmin.wholeip.com
+file.wholeip.com
+test.wholeip.com
+www2.wholeip.com
+www.wholeip.com

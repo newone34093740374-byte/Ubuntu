@@ -1,0 +1,11 @@
+links.geneva-staging.com
+gateway.geneva-staging.com
+payments.geneva-staging.com
+router.geneva-staging.com
+www.geneva-staging.com
+deeplinks.geneva-staging.com
+go.geneva-staging.com
+sockets.geneva-staging.com
+presence.geneva-staging.com
+api.geneva-staging.com
+app.geneva-staging.com
