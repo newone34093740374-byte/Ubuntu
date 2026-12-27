@@ -6,3 +6,11 @@ forum.twinmotion.com
 launcher.twinmotion.com
 www.twinmotion.com
 support.twinmotion.com
+www2.twinmotion.com
+plugin.twinmotion.com
+forum.twinmotion.com
+launcher.twinmotion.com
+www.twinmotion.com
+tracking.twinmotion.com
+support.twinmotion.com
+map.twinmotion.com

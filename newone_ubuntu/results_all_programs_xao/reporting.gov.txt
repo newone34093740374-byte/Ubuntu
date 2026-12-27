@@ -11,3 +11,16 @@ beta.property.reporting.gov
 www.beta.property.reporting.gov
 www.beta.travel.reporting.gov
 www.fairs.reporting.gov
+www.beta.property.reporting.gov
+fairs.reporting.gov
+beta.travel.reporting.gov
+beta.property.reporting.gov
+www.reporting.gov
+www.beta.travel.reporting.gov
+property.reporting.gov
+www.property.reporting.gov
+www.fairs.reporting.gov
+www.travel.reporting.gov
+www.beta.fairs.reporting.gov
+travel.reporting.gov
+beta.fairs.reporting.gov
