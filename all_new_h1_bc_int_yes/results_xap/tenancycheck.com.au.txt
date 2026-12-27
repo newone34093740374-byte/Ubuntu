@@ -3,3 +3,5 @@ www.tenancycheck.com.au
 www.tenancycheck.com.au
 forms.tenancycheck.com.au
 *.tenancycheck.com.au
+www.tenancycheck.com.au
+forms.tenancycheck.com.au
