@@ -2,3 +2,17 @@ www.tekzone.me
 whm.tekzone.me
 cpanel.tekzone.me
 webmail.tekzone.me
+cpcontacts.tekzone.me
+webmail.tekzone.me
+cpanel.tekzone.me
+www.tekzone.me
+links.mail.tekzone.me
+staging.tekzone.me
+mail.tekzone.me
+cpcalendars.tekzone.me
+whm.tekzone.me
+beta.tekzone.me
+*.tekzone.me
+webdisk.tekzone.me
+tekzon5.tekzone.me
+www.tekzon5.tekzone.me
