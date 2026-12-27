@@ -5,3 +5,10 @@ pop.mail.ninja.kiwi
 noti.ninja.kiwi
 mx.mail.ninja.kiwi
 relay-legacy.ninja.kiwi
+data.ninja.kiwi
+relay-legacy.ninja.kiwi
+mx.mail.ninja.kiwi
+mail.ninja.kiwi
+noti.ninja.kiwi
+pop.mail.ninja.kiwi
+ipa-auckland.ninja.kiwi

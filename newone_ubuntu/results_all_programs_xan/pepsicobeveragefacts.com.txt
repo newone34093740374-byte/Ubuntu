@@ -2,3 +2,7 @@ services.pepsicobeveragefacts.com
 www.pepsicobeveragefacts.com
 staging.pepsicobeveragefacts.com
 www2.pepsicobeveragefacts.com
+www.pepsicobeveragefacts.com
+services.pepsicobeveragefacts.com
+www2.pepsicobeveragefacts.com
+staging.pepsicobeveragefacts.com
