@@ -2,3 +2,7 @@ t.westernstar.com
 pages.westernstar.com
 www.westernstar.com
 mail.westernstar.com
+mail.westernstar.com
+www.westernstar.com
+pages.westernstar.com
+t.westernstar.com
