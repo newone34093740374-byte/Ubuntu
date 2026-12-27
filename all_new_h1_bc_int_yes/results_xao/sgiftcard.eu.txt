@@ -1,0 +1,7 @@
+*.sgiftcard.eu
+hm_den_store.sgiftcard.eu
+www.sgiftcard.eu
+storefront.sgiftcard.eu
+merchant.sgiftcard.eu
+hm_aut_store.sgiftcard.eu
+hm_ita_store.sgiftcard.eu
