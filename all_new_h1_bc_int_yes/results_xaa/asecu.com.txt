@@ -1,0 +1,8 @@
+www.asecu.com
+online.asecu.com
+apex.asecu.com
+cert.asecu.com
+***.asecu.com
+mail.asecu.com
+******.asecu.com
+mail2.asecu.com
