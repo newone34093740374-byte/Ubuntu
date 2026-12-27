@@ -9,3 +9,11 @@ cdnmoveit.drs.ca
 servicecatalog.drs.ca
 sip.drs.ca
 meg.drs.ca
+border.drs.ca
+meet.drs.ca
+cdnmoveit.drs.ca
+lyncdiscover.drs.ca
+sip.drs.ca
+meg.drs.ca
+sts.drs.ca
+sipexternal.drs.ca

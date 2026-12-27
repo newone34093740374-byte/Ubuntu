@@ -1,3 +1,7 @@
 autodiscover.pepviz.com
 www.pepviz.com
 static.pepviz.com
+static.pepviz.com
+www.static.pepviz.com
+autodiscover.pepviz.com
+www.pepviz.com

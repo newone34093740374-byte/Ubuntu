@@ -15,3 +15,16 @@ nexus.vrtp.com.au
 mta.e.vrtp.com.au
 view.e.vrtp.com.au
 click.e.vrtp.com.au
+autodiscover.vrtp.com.au
+e.vrtp.com.au
+vrl11cd-elb.vrtp.com.au
+vrl7cd-elb.vrtp.com.au
+click.e.vrtp.com.au
+view.e.vrtp.com.au
+vrl11cd-elb.scuat.vrtp.com.au
+pages.e.vrtp.com.au
+mail.vrtp.com.au
+mta.e.vrtp.com.au
+sip.vrtp.com.au
+mail1.vrtp.com.au
+image.e.vrtp.com.au
