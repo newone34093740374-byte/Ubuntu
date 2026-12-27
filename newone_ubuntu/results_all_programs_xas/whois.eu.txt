@@ -1,2 +1,4 @@
 nl.whois.eu
 www.whois.eu
+nl.whois.eu
+www.whois.eu

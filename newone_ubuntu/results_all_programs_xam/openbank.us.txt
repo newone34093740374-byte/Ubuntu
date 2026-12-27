@@ -8,3 +8,13 @@ www.openbank.us
 assets.openbank.us
 preverifyexternalaccount.openbank.us
 sv.openbank.us
+sv.openbank.us
+tags.openbank.us
+assets.openbank.us
+m.email.openbank.us
+res.email.openbank.us
+www.openbank.us
+email.openbank.us
+t.email.openbank.us
+verifyexternalaccount.openbank.us
+preverifyexternalaccount.openbank.us

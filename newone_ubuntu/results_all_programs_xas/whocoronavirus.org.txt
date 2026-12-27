@@ -8,3 +8,13 @@ staging-temp.whocoronavirus.org
 prod-in-dev.whocoronavirus.org
 hack.whocoronavirus.org
 groups.whocoronavirus.org
+sites.whocoronavirus.org
+staging.whocoronavirus.org
+hack.whocoronavirus.org
+staging-bruno.whocoronavirus.org
+staging-temp.whocoronavirus.org
+staging-ipv4.whocoronavirus.org
+mail.whocoronavirus.org
+hackerone.whocoronavirus.org
+groups.whocoronavirus.org
+prod-in-dev.whocoronavirus.org

@@ -1,0 +1,8 @@
+www.claimlogic.com
+ftps.claimlogic.com
+beta.claimlogic.com
+sftp.claimlogic.com
+devel.claimlogic.com
+cserver1.claimlogic.com
+rac1.claimlogic.com
+api.claimlogic.com

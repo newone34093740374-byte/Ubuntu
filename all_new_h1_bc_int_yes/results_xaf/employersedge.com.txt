@@ -1,0 +1,14 @@
+ftp.employersedge.com
+www.employersedge.com
+reporting.employersedge.com
+staging.api.employersedge.com
+*.employersedge.com
+pentestportal.employersedge.com
+portal.employersedge.com
+adpstrayer.employersedge.com
+api.employersedge.com
+pentestapi.employersedge.com
+kerio.employersedge.com
+*.local.employersedge.com
+local.employersedge.com
+staging.portal.employersedge.com

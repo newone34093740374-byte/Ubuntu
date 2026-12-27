@@ -1,0 +1,5 @@
+net.bowkerbookdata.com
+cscdns.net.bowkerbookdata.com
+mta-sts.custmx.cscdns.net.bowkerbookdata.com
+www.bowkerbookdata.com
+custmx.cscdns.net.bowkerbookdata.com
