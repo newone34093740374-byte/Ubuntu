@@ -6,3 +6,9 @@ ws.siteready.com
 autodiscover.siteready.com
 www.siteready.com
 guides.siteready.com
+autodiscover.siteready.com
+guides.siteready.com
+www.siteready.com
+ftp.siteready.com
+legacy.siteready.com
+www.guides.siteready.com

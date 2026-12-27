@@ -1,1 +1,3 @@
 www.ombielservices.co.uk
+www.ombielservices.co.uk
+*.ombielservices.co.uk
