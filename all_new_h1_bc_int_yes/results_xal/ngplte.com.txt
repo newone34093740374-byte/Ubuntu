@@ -1,0 +1,16 @@
+mail.ngplte.com
+VAGEPLTEAccessEdge13.ngplte.com
+access19.ngplte.com
+VAGEPLTEWebEdge13.ngplte.com
+dialin.ngplte.com
+VAGEPLTEWebEdge19.ngplte.com
+sbc.ngplte.com
+Skype2019-poolEPLTE.ngplte.com
+autodiscover.ngplte.com
+VAGEPLTEAccessEdge19.ngplte.com
+sip.ngplte.com
+AutoDiscover.ngplte.com
+meet.ngplte.com
+skype2019-se-access.ngplte.com
+lyncdiscover.ngplte.com
+Meet.ngplte.com
