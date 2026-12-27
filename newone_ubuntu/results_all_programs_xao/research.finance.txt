@@ -4,3 +4,5 @@ university.research.finance
 s.research.finance
 cfd.research.finance
 www.research.finance
+europa.research.finance
+www.research.finance

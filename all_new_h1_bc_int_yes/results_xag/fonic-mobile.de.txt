@@ -1,0 +1,4 @@
+www.fonic-mobile.de
+shop.fonic-mobile.de
+kuendigung.fonic-mobile.de
+api.fonic-mobile.de
