@@ -1,0 +1,4 @@
+mta.email.cuponation.se
+staging.cuponation.se
+www.cuponation.se
+acceptance.cuponation.se

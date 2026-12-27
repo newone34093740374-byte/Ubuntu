@@ -1,3 +1,6 @@
 www.turntown.io
 ticket.turntown.io
 survey.turntown.io
+www.turntown.io
+ticket.turntown.io
+survey.turntown.io
