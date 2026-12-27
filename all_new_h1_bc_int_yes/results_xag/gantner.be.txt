@@ -1,0 +1,4 @@
+www.gantner.be
+portal.gantner.be
+qaenviso-ticketingwidget.gantner.be
+qa-webshop.gantner.be

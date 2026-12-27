@@ -1,0 +1,2 @@
+www.jwt.io
+*.jwt.io
