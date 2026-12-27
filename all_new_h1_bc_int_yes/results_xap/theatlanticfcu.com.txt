@@ -1,0 +1,11 @@
+payment.theatlanticfcu.com
+cert.theatlanticfcu.com
+sms-pay.theatlanticfcu.com
+www.cert.theatlanticfcu.com
+online.theatlanticfcu.com
+*.theatlanticfcu.com
+www.payment.theatlanticfcu.com
+securetext.theatlanticfcu.com
+www.sms-pay.theatlanticfcu.com
+open.theatlanticfcu.com
+www.online.theatlanticfcu.com
