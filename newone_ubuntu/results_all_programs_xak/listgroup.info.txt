@@ -1,2 +1,4 @@
 mail.listgroup.info
 www.listgroup.info
+www.listgroup.info
+mail.listgroup.info
