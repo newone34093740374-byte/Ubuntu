@@ -2,3 +2,15 @@ monogram.lexusfinancial.com
 stage2.lexusfinancial.com
 apigateway-test.lexusfinancial.com
 products.lexusfinancial.com
+monogram.lexusfinancial.com
+m.my.lexusfinancial.com
+**.lexusfinancial.com
+my.lexusfinancial.com
+www.lexusfinancial.com
+products.lexusfinancial.com
+*.lexusfinancial.com
+m.lexusfinancial.com
+***.lexusfinancial.com
+*.**.lexusfinancial.com
+stage2.lexusfinancial.com
+apigateway-test.lexusfinancial.com

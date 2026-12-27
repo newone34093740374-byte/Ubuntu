@@ -1,0 +1,8 @@
+cert.upstatefcu.org
+newaccounts.upstatefcu.org
+newaccounts-admin.upstatefcu.org
+web.mail.upstatefcu.org
+connect.upstatefcu.org
+online.upstatefcu.org
+www.upstatefcu.org
+my.upstatefcu.org
