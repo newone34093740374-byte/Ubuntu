@@ -1,2 +1,4 @@
 www.progressfinservices.com
 staging.progressfinservices.com
+www.progressfinservices.com
+staging.progressfinservices.com
