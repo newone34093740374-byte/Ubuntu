@@ -4,3 +4,9 @@ empire.campusm.org
 highedweb.campusm.org
 qcc.campusm.org
 m.campusm.org
+educause.campusm.org
+empire.campusm.org
+vip7.campusm.org
+qcc.campusm.org
+highedweb.campusm.org
+m.campusm.org

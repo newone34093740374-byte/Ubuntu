@@ -24,3 +24,16 @@ risktools.vfis.com
 50years.vfis.com
 insurance.vfis.com
 dns.gslb.vfis.com
+mutual-aid.vfis.com
+shop.vfis.com
+dns.gslb.vfis.com
+broker-kit.vfis.com
+insurance.vfis.com
+50years.vfis.com
+ssotest.vfis.com
+www.vfis.com
+enterpriseenrollment.vfis.com
+autodiscover.vfis.com
+risktools.vfis.com
+sso.vfis.com
+sso.gslb.vfis.com

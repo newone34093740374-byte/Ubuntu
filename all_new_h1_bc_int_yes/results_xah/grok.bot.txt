@@ -1,1 +1,4 @@
 lickndip.apps.grok.bot
+lickndip.apps.grok.bot
+waveking-trade-tools.apps.grok.bot
+free-ai-image.apps.grok.bot

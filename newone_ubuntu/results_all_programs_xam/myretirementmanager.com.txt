@@ -13,3 +13,8 @@ myplan.myretirementmanager.com
 view.waf.myretirementmanager.com
 view.myretirementmanager.com
 dmp.myretirementmanager.com
+view.myretirementmanager.com
+view.waf.myretirementmanager.com
+dmp.myretirementmanager.com
+www.myretirementmanager.com
+myplan.myretirementmanager.com
