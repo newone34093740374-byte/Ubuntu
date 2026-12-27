@@ -23,3 +23,9 @@ at1activesync.sonderhoff.com
 de1activesync.sonderhoff.com
 www.at1mdm.sonderhoff.com
 cagseng.sonderhoff.com
+redirect-www.sonderhoff.com
+at1m.sonderhoff.com
+crypt.sonderhoff.com
+at1cag.sonderhoff.com
+stage.sonderhoff.com
+www.sonderhoff.com

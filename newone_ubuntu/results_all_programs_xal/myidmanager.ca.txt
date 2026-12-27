@@ -1,0 +1,3 @@
+www.myidmanager.ca
+ui.myidmanager.ca
+api.myidmanager.ca

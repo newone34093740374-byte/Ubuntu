@@ -1,0 +1,11 @@
+api.myidmanager.com
+tuapi.myidmanager.com
+apistaging.myidmanager.com
+test.myidmanager.com
+ui.myidmanager.com
+staging.myidmanager.com
+apitest.myidmanager.com
+tu.myidmanager.com
+app.myidmanager.com
+www.myidmanager.com
+tuui.myidmanager.com

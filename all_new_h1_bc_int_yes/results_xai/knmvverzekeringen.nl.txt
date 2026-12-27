@@ -1,0 +1,16 @@
+betaallink.knmvverzekeringen.nl
+webapp.staging.knmvverzekeringen.nl
+api.knmvverzekeringen.nl
+isst.knmvverzekeringen.nl
+api.staging.knmvverzekeringen.nl
+webapp.knmvverzekeringen.nl
+auth.knmvverzekeringen.nl
+login-copy.knmvverzekeringen.nl
+staging.knmvverzekeringen.nl
+media.knmvverzekeringen.nl
+w.knmvverzekeringen.nl
+ced-schademelding-accp.knmvverzekeringen.nl
+mailings.knmvverzekeringen.nl
+www.knmvverzekeringen.nl
+ced-schademelding.knmvverzekeringen.nl
+media.staging.knmvverzekeringen.nl
