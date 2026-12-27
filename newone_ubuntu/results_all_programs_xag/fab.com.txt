@@ -3,3 +3,5 @@ media.fab.com
 email.fab.com
 tracking.fab.com
 www.fab.com
+www.fab.com
+email.fab.com

@@ -2,3 +2,7 @@ beta.facadatabase.gov
 mail.facadatabase.gov
 legacy.facadatabase.gov
 www.facadatabase.gov
+beta.facadatabase.gov
+www.facadatabase.gov
+legacy.facadatabase.gov
+mail.facadatabase.gov

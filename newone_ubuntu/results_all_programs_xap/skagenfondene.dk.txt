@@ -6,3 +6,12 @@ observe-t.skagenfondene.dk
 email.skagenfondene.dk
 observe.skagenfondene.dk
 www.skagenfondene.dk
+w.skagenfondene.dk
+email.skagenfondene.dk
+observe-t.skagenfondene.dk
+login.skagenfondene.dk
+investor.skagenfondene.dk
+lyncdiscover.skagenfondene.dk
+observe.skagenfondene.dk
+securemail.skagenfondene.dk
+www.skagenfondene.dk
