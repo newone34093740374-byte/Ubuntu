@@ -4,3 +4,6 @@ autodiscover.natturalabs.com
 www.natturalabs.com
 www.natturalabs.com
 autodiscover.natturalabs.com
+www.natturalabs.com
+autodiscover.natturalabs.com
+webmail.natturalabs.com
