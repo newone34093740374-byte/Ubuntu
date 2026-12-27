@@ -1,0 +1,4 @@
+green.derivws.com
+frontend.derivws.com
+blue.derivws.com
+ws.derivws.com
