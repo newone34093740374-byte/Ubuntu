@@ -7,3 +7,12 @@ share.snacks.com
 csr.snacks.com
 em.snacks.com
 cloud.em.snacks.com
+em.snacks.com
+cloud.em.snacks.com
+share.snacks.com
+csr.snacks.com
+mail.snacks.com
+view.em.snacks.com
+www.snacks.com
+image.em.snacks.com
+secure.snacks.com

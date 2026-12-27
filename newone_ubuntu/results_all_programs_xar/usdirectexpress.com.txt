@@ -5,3 +5,10 @@ www.usdirectexpress.com
 stg.usdirectexpress.com
 qa1-services.usdirectexpress.com
 services.usdirectexpress.com
+stg.usdirectexpress.com
+web.usdirectexpress.com
+services.usdirectexpress.com
+www.usdirectexpress.com
+smtp.usdirectexpress.com
+login.usdirectexpress.com
+qa1-services.usdirectexpress.com
