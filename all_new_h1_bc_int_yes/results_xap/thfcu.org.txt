@@ -1,0 +1,10 @@
+office.thfcu.org
+homebank.thfcu.org
+autodiscover.thfcu.org
+www.office.thfcu.org
+www.thfcu.org
+mobile.thfcu.org
+sdserver.thfcu.org
+homebanking.thfcu.org
+*.thfcu.org
+mail.thfcu.org
