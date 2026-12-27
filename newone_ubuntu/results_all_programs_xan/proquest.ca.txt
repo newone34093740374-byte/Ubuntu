@@ -1,2 +1,4 @@
 saturn.proquest.ca
 www.proquest.ca
+saturn.proquest.ca
+www.proquest.ca
