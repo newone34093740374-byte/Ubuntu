@@ -1,0 +1,4 @@
+static.pepviz.com
+autodiscover.pepviz.com
+www.pepviz.com
+www.static.pepviz.com
