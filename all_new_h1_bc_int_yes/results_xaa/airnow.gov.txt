@@ -1,0 +1,6 @@
+fire.airnow.gov
+document.airnow.gov
+www.airnow.gov
+widget.airnow.gov
+mobilefire.airnow.gov
+oldwww.airnow.gov

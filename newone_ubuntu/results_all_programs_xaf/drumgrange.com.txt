@@ -4,3 +4,9 @@ ftp.drumgrange.com
 vpnchertsey.drumgrange.com
 webmail.drumgrange.com
 support.drumgrange.com
+vpnchertsey.drumgrange.com
+vpnportland.drumgrange.com
+support.drumgrange.com
+ftp.drumgrange.com
+www.drumgrange.com
+webmail.drumgrange.com

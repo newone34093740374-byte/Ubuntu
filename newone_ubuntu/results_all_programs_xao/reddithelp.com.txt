@@ -8,3 +8,16 @@ modlearning.reddithelp.com
 modeducation.reddithelp.com
 www.reddithelp.com
 staging.reddithelp.com
+business.reddithelp.com
+vendor.reddithelp.com
+prod.reddithelp.com
+dev.reddithelp.com
+modeducation.reddithelp.com
+legalrequests.reddithelp.com
+support.reddithelp.com
+staging.reddithelp.com
+*.reddithelp.com
+mods.reddithelp.com
+advertising.reddithelp.com
+www.reddithelp.com
+modlearning.reddithelp.com
