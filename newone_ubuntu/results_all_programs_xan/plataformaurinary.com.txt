@@ -1,3 +1,6 @@
 localhost.plataformaurinary.com
 www.plataformaurinary.com
 mail.plataformaurinary.com
+localhost.plataformaurinary.com
+mail.plataformaurinary.com
+www.plataformaurinary.com
