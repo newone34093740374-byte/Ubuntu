@@ -11,3 +11,16 @@ www.ucr.com
 m.ucr.com
 news.ucr.com
 www.news.ucr.com
+nullmx.ucr.com
+fs.ucr.com
+owa.ucr.com
+autodiscover.ucr.com
+ww1.ucr.com
+www.ucr.com
+www.impact23.ucr.com
+www.ww1.ucr.com
+mail.ucr.com
+news.ucr.com
+m.ucr.com
+impact23.ucr.com
+www.news.ucr.com
