@@ -294,3 +294,27 @@ glchat.prototype.gitlab.com	34.133.124.92
 enable.gitlab.com	34.213.117.63	
 blog.gitlab.com	NXDOMAIN	Cloudflare
 email.gitlab.com	NXDOMAIN	Cloudflare
+glcodesuggestion.prototype.gitlab.com	34.133.124.92	
+slippers.gitlab.com	35.185.44.232	
+content.gitlab.com	54.192.138.106	
+go.gitlab.com	34.149.89.200	
+glchatvertex.prototype.gitlab.com	34.133.124.92	
+advisories.gitlab.com	35.185.44.232	
+auth.gcp.gitlab.com	NXDOMAIN	Cloudflare
+partners.gitlab.com	20.51.97.214	
+levelup.gitlab.com	NXDOMAIN	Cloudflare
+codesuggestions.gitlab.com	NXDOMAIN	Cloudflare
+version.gitlab.com	35.190.167.255	
+design.gitlab.com	35.185.44.232	
+kas.staging.gitlab.com	NXDOMAIN	Cloudflare
+customers.staging.gitlab.com	NXDOMAIN	Cloudflare
+registry.geo.staging-ref.gitlab.com	34.65.51.8	
+shop.gitlab.com	NXDOMAIN	Cloudflare
+email.customers.gitlab.com	NXDOMAIN	Cloudflare
+do158-143.mg.gitlab.com	192.237.158.143	
+next.gitlab.com	35.185.44.232	
+handbook.gitlab.com	35.185.44.232	
+app.community.gitlab.com	35.202.109.25	
+campaign-manager.gitlab.com	35.202.109.25	
+app-staging.community.gitlab.com	35.202.109.25	
+forum.gitlab.com	184.105.99.75	
