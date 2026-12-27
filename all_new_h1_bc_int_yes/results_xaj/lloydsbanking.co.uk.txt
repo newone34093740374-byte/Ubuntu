@@ -2,3 +2,17 @@ ns8.lloydsbanking.co.uk
 securepay.test.lloydsbanking.co.uk
 ns6.lloydsbanking.co.uk
 ns2.lloydsbanking.co.uk
+ns8.lloydsbanking.co.uk
+OVtest.lloydsbanking.co.uk
+OVTest1.lloydsbanking.co.uk
+ns2.lloydsbanking.co.uk
+digital.web.cpt.pre.lloydsbanking.co.uk
+digital.web.cpt.bld.lloydsbanking.co.uk
+Digicerttest1.lloydsbanking.co.uk
+nft-prebr-sca-fov-g-mock-nft-cbonline-cbo.test.lloydsbanking.co.uk
+TestDigicertEV.lloydsbanking.co.uk
+securepay.test.lloydsbanking.co.uk
+digital.web.cpt.int.lloydsbanking.co.uk
+mymortgage.lloydsbanking.co.uk
+test.lloydsbanking.co.uk
+ns6.lloydsbanking.co.uk
