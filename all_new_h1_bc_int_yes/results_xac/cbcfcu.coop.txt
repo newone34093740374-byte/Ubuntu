@@ -7,3 +7,12 @@ corillianlive.cbcfcu.coop
 fs.cbcfcu.coop
 lc.cbcfcu.coop
 www.cbcfcu.coop
+corillianlive.cbcfcu.coop
+micollab.cbcfcu.coop
+securemail.cbcfcu.coop
+corilliantest.cbcfcu.coop
+webconf.cbcfcu.coop
+www.cbcfcu.coop
+lc.cbcfcu.coop
+dmz.cbcfcu.coop
+fs.cbcfcu.coop
