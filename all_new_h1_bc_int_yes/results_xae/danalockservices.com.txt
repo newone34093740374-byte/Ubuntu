@@ -1,0 +1,2 @@
+alpha.deviceregistry.dmi.danalockservices.com
+deviceregistry.dmi.danalockservices.com

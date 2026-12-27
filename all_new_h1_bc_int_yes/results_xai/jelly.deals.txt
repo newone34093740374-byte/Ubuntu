@@ -1,0 +1,2 @@
+assets.jelly.deals
+www.jelly.deals

@@ -3,3 +3,8 @@ www.pontosmultiplus.com
 book.pontosmultiplus.com
 qa.pontosmultiplus.com
 qabook.pontosmultiplus.com
+book.pontosmultiplus.com
+qabook.pontosmultiplus.com
+tibook.pontosmultiplus.com
+qa.pontosmultiplus.com
+www.pontosmultiplus.com

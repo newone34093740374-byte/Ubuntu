@@ -3,3 +3,4 @@ selfiescreener.resmed.com.br
 www.resmed.com.br
 sst.resmed.com.br
 selfiescreener-api.resmed.com.br
+www.resmed.com.br

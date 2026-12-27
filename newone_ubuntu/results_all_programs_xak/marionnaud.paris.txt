@@ -2,3 +2,7 @@ m.news.marionnaud.paris
 res.news.marionnaud.paris
 t.news.marionnaud.paris
 news.marionnaud.paris
+t.news.marionnaud.paris
+m.news.marionnaud.paris
+news.marionnaud.paris
+res.news.marionnaud.paris
