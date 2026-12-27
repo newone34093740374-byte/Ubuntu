@@ -1,2 +1,4 @@
 cert.theatlanticfcu.com
 online.theatlanticfcu.com
+online.theatlanticfcu.com
+cert.theatlanticfcu.com
