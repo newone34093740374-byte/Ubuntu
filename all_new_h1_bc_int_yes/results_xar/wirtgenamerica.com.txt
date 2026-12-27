@@ -1,0 +1,11 @@
+exchange.wirtgenamerica.com
+exchange1-vsv.wirtgenamerica.com
+vpngw01.wirtgenamerica.com
+vpn.wirtgenamerica.com
+vpnp01.wirtgenamerica.com
+owa.wirtgenamerica.com
+mail.wirtgenamerica.com
+exchange-vsv.wirtgenamerica.com
+spam.wirtgenamerica.com
+www.wirtgenamerica.com
+vpngw02.wirtgenamerica.com
