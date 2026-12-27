@@ -4,3 +4,9 @@ cert.ngcu.org
 mail.ngcu.org
 www.ngcu.org
 www.cert.ngcu.org
+cert.ngcu.org
+www.cert.ngcu.org
+mail.ngcu.org
+sucuriip.ngcu.org
+online.ngcu.org
+www.ngcu.org
