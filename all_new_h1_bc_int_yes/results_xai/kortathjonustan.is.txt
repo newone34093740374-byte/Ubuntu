@@ -1,0 +1,5 @@
+test.kortathjonustan.is
+par.kortathjonustan.is
+www.kortathjonustan.is
+service.kortathjonustan.is
+hello.kortathjonustan.is

@@ -1,0 +1,4 @@
+static.oysho.cn
+sttc-stage.oysho.cn
+extranetecommerce.oysho.cn
+www.oysho.cn

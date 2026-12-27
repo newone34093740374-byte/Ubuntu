@@ -12,3 +12,17 @@ guce.wmconnect.com
 mail.wmconnect.com
 cancel.wmconnect.com
 www.wmconnect.com
+guce.wmconnect.com
+myaccount.wmconnect.com
+password.wmconnect.com
+bill.wmconnect.com
+mybenefits.wmconnect.com
+webmail.wmconnect.com
+mail.wmconnect.com
+notify.wmconnect.com
+stage.guce.wmconnect.com
+changeplan.wmconnect.com
+comms.wmconnect.com
+cancel.wmconnect.com
+www.wmconnect.com
+trunk.guce.wmconnect.com
