@@ -8,3 +8,11 @@ m.skagenfonder.se
 w.skagenfonder.se
 www.skagenfonder.se
 login.skagenfonder.se
+www.skagenfonder.se
+observe-t.skagenfonder.se
+login.skagenfonder.se
+email.skagenfonder.se
+securemail.skagenfonder.se
+observe.skagenfonder.se
+investor.skagenfonder.se
+sip.skagenfonder.se
