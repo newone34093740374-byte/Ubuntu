@@ -1,0 +1,6 @@
+m.pleasurepier.com
+tickets.pleasurepier.com
+www.pleasurepier.com
+specials.pleasurepier.com
+*.pleasurepier.com
+passport.pleasurepier.com

@@ -1,0 +1,7 @@
+bamboo.plexxi.com
+www.plexxi.com
+scheduler.lab.plexxi.com
+go.plexxi.com
+scheduler.plexxi.com
+artifactory.plexxi.com
+software.plexxi.com
