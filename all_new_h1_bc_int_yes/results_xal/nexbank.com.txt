@@ -30,3 +30,15 @@ imageflow.nexbank.com
 www.nexbank.com
 vportal.nexbank.com
 mail2.nexbank.com
+datamart.nexbank.com
+sellingguide.nexbank.com
+mail2.nexbank.com
+www.nexbank.com
+autodiscover.nexbank.com
+imageflow.nexbank.com
+wls.nexbank.com
+owa.nexbank.com
+vportal.nexbank.com
+lockbox.nexbank.com
+mortgage.nexbank.com
+mail.nexbank.com

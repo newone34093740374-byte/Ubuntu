@@ -6,3 +6,16 @@ forums.newworld.com
 gamma.newworld.com
 preview.gamma.newworld.com
 prod.newworld.com
+ads.newworld.com
+preview.newworld.com
+preview.gamma.newworld.com
+alphaforum.newworld.com
+www.newworld.com
+beta.newworld.com
+preview.beta.newworld.com
+prod.newworld.com
+help.newworld.com
+forums.newworld.com
+gamma.newworld.com
+map.newworld.com
+ad1.newworld.com
