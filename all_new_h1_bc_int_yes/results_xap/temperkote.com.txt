@@ -1,3 +1,11 @@
 autodiscover.temperkote.com
 mail.temperkote.com
 www.temperkote.com
+cpanel.temperkote.com
+mail.temperkote.com
+cpcontacts.temperkote.com
+webdisk.temperkote.com
+www.temperkote.com
+cpcalendars.temperkote.com
+autodiscover.temperkote.com
+webmail.temperkote.com
