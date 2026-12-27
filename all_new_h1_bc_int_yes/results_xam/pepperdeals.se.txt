@@ -1,0 +1,6 @@
+wl-gsg.pepperdeals.se
+realtime.pepperdeals.se
+static.pepperdeals.se
+static2.pepperdeals.se
+www.pepperdeals.se
+social.pepperdeals.se
