@@ -1,2 +1,5 @@
 www.tscbankonline.com
 cert.tscbankonline.com
+www.tscbankonline.com
+cert.tscbankonline.com
+w.tscbankonline.com

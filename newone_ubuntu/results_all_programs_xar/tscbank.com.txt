@@ -8,3 +8,13 @@ welcome.tscbank.com
 drvpn.tscbank.com
 myaccess.tscbank.com
 www2.tscbank.com
+ir.tscbank.com
+mail.tscbank.com
+www2.tscbank.com
+autodiscover.tscbank.com
+myaccess.tscbank.com
+www.tscbank.com
+drvpn.tscbank.com
+connect.tscbank.com
+welcome.tscbank.com
+ironport1.tscbank.com

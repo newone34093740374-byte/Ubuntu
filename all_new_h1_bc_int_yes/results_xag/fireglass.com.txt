@@ -1,0 +1,8 @@
+www.fireglass.com
+www.owa.fireglass.com
+tgps2.fireglass.com
+autodiscover.fireglass.com
+vmexch02.fireglass.com
+*.fireglass.com
+owa.fireglass.com
+crm.fireglass.com

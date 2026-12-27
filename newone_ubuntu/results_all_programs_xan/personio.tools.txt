@@ -9,3 +9,14 @@ test.personio.tools
 docs-dev.personio.tools
 skf.sec.personio.tools
 tpf-insights.personio.tools
+skf.sec.personio.tools
+skf-dev.sec.personio.tools
+docs.personio.tools
+docs-dev.personio.tools
+ptech-docs.personio.tools
+test.personio.tools
+nmbrs.personio.tools
+kpis.personio.tools
+dx-insights.personio.tools
+catalog.personio.tools
+tpf-insights.personio.tools
