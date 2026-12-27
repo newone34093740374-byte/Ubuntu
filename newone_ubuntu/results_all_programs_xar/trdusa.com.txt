@@ -4,3 +4,7 @@ origin.staging.trdusa.com
 www.trdusa.com
 origin.staging.trdusa.com
 origin.www.trdusa.com
+www.trdusa.com
+origin.www.trdusa.com
+origin.staging.trdusa.com
+staging.trdusa.com

@@ -9,3 +9,14 @@ docs.fanout.io
 prod-l7clb.sfo6.group.fanout.io
 lists.fanout.io
 www.fanout.io
+blog.fanout.io
+charts.fanout.io
+api.fanout.io
+stats.ops.fanout.io
+lists.fanout.io
+updates.fanout.io
+status.fanout.io
+www.fanout.io
+realtime.fanout.io
+prod-l7clb.sfo6.group.fanout.io
+docs.fanout.io

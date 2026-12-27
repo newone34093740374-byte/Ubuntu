@@ -1,2 +1,4 @@
 www.quero.com.br
 www.quero.com.br
+srv1.quero.com.br
+www.quero.com.br

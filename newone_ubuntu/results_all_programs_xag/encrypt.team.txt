@@ -2,3 +2,4 @@ app.encrypt.team
 *.encrypt.team
 app.encrypt.team
 app.encrypt.team
+app.encrypt.team
