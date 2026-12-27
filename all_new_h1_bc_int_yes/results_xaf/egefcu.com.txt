@@ -1,0 +1,5 @@
+cert.egefcu.com
+online.egefcu.com
+secure.egefcu.com
+www.egefcu.com
+remote.egefcu.com
