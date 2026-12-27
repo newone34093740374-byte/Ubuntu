@@ -1,0 +1,5 @@
+webdisk.globalimpactfactor.com
+autodiscover.globalimpactfactor.com
+webmail.globalimpactfactor.com
+mail.globalimpactfactor.com
+www.globalimpactfactor.com

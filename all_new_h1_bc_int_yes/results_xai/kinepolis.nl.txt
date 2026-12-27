@@ -1,0 +1,17 @@
+hr.kinepolis.nl
+xenapp.kinepolis.nl
+autodiscover.kinepolis.nl
+privetickets.kinepolis.nl
+sgtm.kinepolis.nl
+app.kinepolis.nl
+prive.kinepolis.nl
+megatix-tickets.kinepolis.nl
+wallet.kinepolis.nl
+content.kinepolis.nl
+www.kinepolis.nl
+stage-kinecard.kinepolis.nl
+wallet-acc.kinepolis.nl
+business.kinepolis.nl
+prod.kinepolis.nl
+tickets.kinepolis.nl
+msoid.kinepolis.nl
