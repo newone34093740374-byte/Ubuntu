@@ -1,3 +1,6 @@
 www.weareliberty.bank
 newacct.weareliberty.bank
 newacctadmin.weareliberty.bank
+newacctadmin.weareliberty.bank
+www.weareliberty.bank
+newacct.weareliberty.bank

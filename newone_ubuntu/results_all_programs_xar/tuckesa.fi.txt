@@ -1,2 +1,4 @@
 www.tuckesa.fi
 api.tuckesa.fi
+www.tuckesa.fi
+api.tuckesa.fi

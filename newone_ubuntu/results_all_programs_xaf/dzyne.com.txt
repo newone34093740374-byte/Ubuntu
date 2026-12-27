@@ -8,3 +8,9 @@ vcsa-01.dzyne.com
 vcsa.dzyne.com
 service.portal.dzyne.com
 www.dzyne.com
+service.portal.dzyne.com
+va-appgate-ctrl1.dzyne.com
+hostmaster.dzyne.com
+service.dzyne.com
+www.dzyne.com
+ww8.dzyne.com
