@@ -6,3 +6,11 @@ api.helloworks.com
 marketing.helloworks.com
 www.helloworks.com
 portal.helloworks.com
+app.helloworks.com
+admin.helloworks.com
+www.helloworks.com
+portal.helloworks.com
+cdn.helloworks.com
+api.helloworks.com
+marketing.helloworks.com
+docs.helloworks.com

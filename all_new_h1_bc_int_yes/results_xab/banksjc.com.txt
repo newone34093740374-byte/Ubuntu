@@ -1,0 +1,2 @@
+originate.banksjc.com
+originate-admin.banksjc.com

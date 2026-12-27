@@ -1,0 +1,6 @@
+ns3.rakutentrade.my
+mat.rakutentrade.my
+www.rakutentrade.my
+feed01.rakutentrade.my
+sit.rakutentrade.my
+ns4.rakutentrade.my

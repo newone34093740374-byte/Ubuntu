@@ -10,3 +10,7 @@ tradehistory.mixitusa.com
 ftp2.mixitusa.com
 marketing.mixitusa.com
 www.mixitusa.com
+ftp2.mixitusa.com
+marketing.mixitusa.com
+tradehistory.mixitusa.com
+www.mixitusa.com
