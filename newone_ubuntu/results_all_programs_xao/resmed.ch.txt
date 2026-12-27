@@ -3,3 +3,8 @@ eudev-www.resmed.ch
 mail.resmed.ch
 autodiscover.resmed.ch
 www.resmed.ch
+www.resmed.ch
+autodiscover.resmed.ch
+eudev-www.resmed.ch
+mail.resmed.ch
+airmini.resmed.ch

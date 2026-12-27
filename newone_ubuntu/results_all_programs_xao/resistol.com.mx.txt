@@ -1,2 +1,4 @@
 www.resistol.com.mx
 mail.resistol.com.mx
+www.resistol.com.mx
+mail.resistol.com.mx

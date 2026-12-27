@@ -1,3 +1,6 @@
 meetuat.officesuite.live
 meet.officesuite.live
 meetdev.officesuite.live
+meetuat.officesuite.live
+meetdev.officesuite.live
+meet.officesuite.live

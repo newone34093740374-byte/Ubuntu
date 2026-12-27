@@ -7,3 +7,12 @@ qab.ama.gov
 qc.ama.gov
 www.ama.gov
 qa-future.ama.gov
+dev.ama.gov
+test.ama.gov
+qaa.ama.gov
+qa.ama.gov
+dev-1.ama.gov
+qab.ama.gov
+qc.ama.gov
+www.ama.gov
+qa-future.ama.gov
