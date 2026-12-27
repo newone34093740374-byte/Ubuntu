@@ -9,3 +9,6 @@ www.temperkote.com
 cpcalendars.temperkote.com
 autodiscover.temperkote.com
 webmail.temperkote.com
+mail.temperkote.com
+www.temperkote.com
+autodiscover.temperkote.com

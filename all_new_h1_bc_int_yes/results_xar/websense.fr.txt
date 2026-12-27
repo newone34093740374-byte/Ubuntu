@@ -2,3 +2,5 @@ www.websense.fr
 wslmail.websense.fr
 wslmail.websense.fr
 www.websense.fr
+wslmail.websense.fr
+www.websense.fr
