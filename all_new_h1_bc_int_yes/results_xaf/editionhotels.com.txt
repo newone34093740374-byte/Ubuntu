@@ -1,0 +1,6 @@
+app.explore.editionhotels.com
+explore.editionhotels.com
+images.explore.editionhotels.com
+www.editionhotels.com
+assets.editionhotels.com
+mail01.explore.editionhotels.com
