@@ -1,0 +1,3 @@
+actionableagile.55degrees-apps.net
+actionableagile-for-azure.55degrees-apps.net
+actionableagile-for-azure-staging.55degrees-apps.net

@@ -1,0 +1,10 @@
+sip.azdiest.be
+lyncdiscover.azdiest.be
+sipexternal.azdiest.be
+dialin.azdiest.be
+autodiscover.azdiest.be
+cardsonlinetst.azdiest.be
+www.azdiest.be
+webconf.azdiest.be
+avconf.azdiest.be
+leerplatform.azdiest.be

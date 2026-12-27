@@ -12,3 +12,17 @@ vcsc1.dnfsb.gov
 h1006sjvce002.dnfsb.gov
 vcsc2.dnfsb.gov
 h1006vcecluster.dnfsb.gov
+www.dnfsb.gov
+vcsc.dnfsb.gov
+h1006vcecluster.dnfsb.gov
+vcse.dnfsb.gov
+vpnportal.dnfsb.gov
+vcse1.dnfsb.gov
+dnfsbstg.dnfsb.gov
+vcsc2.dnfsb.gov
+h1006tavce001.dnfsb.gov
+secgat.dnfsb.gov
+dnfsbdev.dnfsb.gov
+vcsc1.dnfsb.gov
+vcse2.dnfsb.gov
+h1006sjvce002.dnfsb.gov

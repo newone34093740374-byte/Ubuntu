@@ -19,3 +19,5 @@ aqua.micromedia.ca
 autologin.micromedia.ca
 saturn.micromedia.ca
 www.micromedia.ca
+www.micromedia.ca
+saturn.micromedia.ca

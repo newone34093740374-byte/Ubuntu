@@ -5,3 +5,10 @@ cpanel.hairshop.hr
 www.dev.hairshop.hr
 mail.hairshop.hr
 dev.hairshop.hr
+www.hairshop.hr
+www.dev.hairshop.hr
+mail.hairshop.hr
+cpcontacts.hairshop.hr
+cpcalendars.hairshop.hr
+dev.hairshop.hr
+cpanel.hairshop.hr
