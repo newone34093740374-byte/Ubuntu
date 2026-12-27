@@ -12,3 +12,10 @@ www.unibet.nl
 ***.unibet.nl
 www-si1.unibet.nl
 payment.unibet.nl
+sc-question-si1.unibet.nl
+www-si1.unibet.nl
+payment.unibet.nl
+welcome.unibet.nl
+*******.unibet.nl
+***.unibet.nl
+www.unibet.nl
