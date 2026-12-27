@@ -22,3 +22,11 @@ mx3.trainpal.com
 t.trainpal.com
 pages.trainpal.com
 www.trainpal.com
+mx3.trainpal.com
+tcpgateway-fra.trainpal.com
+t.trainpal.com
+www.trainpal.com
+apigateway.trainpal.com
+mx1.trainpal.com
+mx2.trainpal.com
+pages.trainpal.com

@@ -18,3 +18,9 @@ s-www.milady.com
 training.milady.com
 help.milady.com
 bonus.milady.com
+www.milady.com
+s-www.milady.com
+help.milady.com
+go.milady.com
+training.milady.com
+bonus.milady.com

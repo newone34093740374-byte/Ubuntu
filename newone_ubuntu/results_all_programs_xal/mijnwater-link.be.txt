@@ -7,3 +7,6 @@ eloket.mijnwater-link.be
 eloket.mijnwater-link.be
 www.mijnwater-link.be
 hostmaster.mijnwater-link.be
+www.mijnwater-link.be
+eloket.mijnwater-link.be
+hostmaster.mijnwater-link.be
