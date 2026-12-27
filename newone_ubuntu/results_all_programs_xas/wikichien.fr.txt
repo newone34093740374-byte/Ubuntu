@@ -3,3 +3,5 @@ www.wikichien.fr
 preprod.wikichien.fr
 csxd.wikichien.fr
 *.wikichien.fr
+www.wikichien.fr
+csxd.wikichien.fr
