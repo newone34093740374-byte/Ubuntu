@@ -4,3 +4,10 @@ offers-lp.piaservers.com
 ok.piaservers.com
 crashlab.piaservers.com
 crashlab-staging.piaservers.com
+cs-gitlab.piaservers.com
+crashlab.piaservers.com
+crashlab-staging.piaservers.com
+offers-lp.piaservers.com
+offers-lp-staging.piaservers.com
+ok.piaservers.com
+*.piaservers.com

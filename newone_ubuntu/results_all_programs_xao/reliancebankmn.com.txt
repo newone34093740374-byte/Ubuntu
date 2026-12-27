@@ -5,3 +5,10 @@ www.originate.reliancebankmn.com
 owa.reliancebankmn.com
 www.originate-admin.reliancebankmn.com
 autodiscover.reliancebankmn.com
+rdweb.reliancebankmn.com
+autodiscover.reliancebankmn.com
+www.reliancebankmn.com
+www.originate.reliancebankmn.com
+www.originate-admin.reliancebankmn.com
+vpn.reliancebankmn.com
+owa.reliancebankmn.com

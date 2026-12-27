@@ -1,0 +1,6 @@
+in1-fsapi-apac.fiservsoa.com
+cat-pl-fsapi-apac.fiservsoa.com
+qa-pl-fsapi-apac.fiservsoa.com
+qa-fsapi-apac.fiservsoa.com
+cat-fsapi-apac.fiservsoa.com
+in2-fsapi-apac.fiservsoa.com

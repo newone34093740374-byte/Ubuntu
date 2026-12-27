@@ -10,3 +10,15 @@ www.setra.de
 sip19.setra.de
 autodiscover.setra.de
 preview.setra.de
+sip13.setra.de
+www.tco-calculator.setra.de
+sip19.setra.de
+www.tco-kalkulator.setra.de
+preview.setra.de
+shop.setra.de
+sip23.setra.de
+sip29.setra.de
+tco-calculator.setra.de
+autodiscover.setra.de
+tco-kalkulator.setra.de
+www.setra.de
