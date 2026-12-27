@@ -4,3 +4,9 @@ www.fedidcard.gov
 forum.fedidcard.gov
 vpn.fedidcard.gov
 mail.fedidcard.gov
+mail.fedidcard.gov
+teammso.fedidcard.gov
+www.fedidcard.gov
+forum.fedidcard.gov
+vpn.fedidcard.gov
+portal.fedidcard.gov

@@ -12,3 +12,17 @@ charting.thomsoninnovation.com
 origin-spring.thomsoninnovation.com
 origin-docdelivery.thomsoninnovation.com
 origin-www.thomsoninnovation.com
+stcharting.thomsoninnovation.com
+origin-spring.thomsoninnovation.com
+vault.thomsoninnovation.com
+origin-docdelivery.thomsoninnovation.com
+charting.thomsoninnovation.com
+origin-charting.thomsoninnovation.com
+stdocdelivery.thomsoninnovation.com
+_dc-mx.400fcfecad53.thomsoninnovation.com
+services.thomsoninnovation.com
+docdelivery.thomsoninnovation.com
+spring.thomsoninnovation.com
+origin-www.thomsoninnovation.com
+www.thomsoninnovation.com
+clips.thomsoninnovation.com
