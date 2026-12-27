@@ -1,0 +1,6 @@
+originate-admin.fsbhegewisch.com
+www.fsbhegewisch.com
+*.fsbhegewisch.com
+mailsafe.fsbhegewisch.com
+www.mailsafe.fsbhegewisch.com
+originate.fsbhegewisch.com

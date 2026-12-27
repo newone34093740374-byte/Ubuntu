@@ -1,0 +1,6 @@
+azure-live.jobtrackstudio.com
+live.jobtrackstudio.com
+www.jobtrackstudio.com
+template.jobtrackstudio.com
+evo.jobtrackstudio.com
+api.jobtrackstudio.com
