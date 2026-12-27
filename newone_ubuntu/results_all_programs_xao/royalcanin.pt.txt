@@ -5,3 +5,10 @@ my.royalcanin.pt
 multifunction.royalcanin.pt
 id.royalcanin.pt
 profissionais.royalcanin.pt
+smtp.royalcanin.pt
+vetservices.royalcanin.pt
+www.royalcanin.pt
+profissionais.royalcanin.pt
+multifunction.royalcanin.pt
+id.royalcanin.pt
+my.royalcanin.pt
