@@ -1,0 +1,15 @@
+sigadm.cbre.com.br
+www.cbre.com.br
+ires.cbre.com.br
+mkt.cbre.com.br
+busca.cbre.com.br
+lgpd.cbre.com.br
+sts.cbre.com.br
+mail.cbre.com.br
+autodiscover.cbre.com.br
+fin.cbre.com.br
+gvpn.cbre.com.br
+dev.cbre.com.br
+lyncdiscover.cbre.com.br
+i-pms.cbre.com.br
+sip.cbre.com.br

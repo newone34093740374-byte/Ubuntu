@@ -16,3 +16,9 @@ newaccounts-admin.minsterbank.com
 www.minsterbank.com
 mailserver.minsterbank.com
 www.newaccounts-admin.minsterbank.com
+www.newaccounts-admin.minsterbank.com
+blog.minsterbank.com
+newaccounts-admin.minsterbank.com
+mailserver.minsterbank.com
+www.minsterbank.com
+newaccounts.minsterbank.com

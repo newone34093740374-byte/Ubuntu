@@ -19,3 +19,10 @@ community.localwp.com
 mail.localwp.com
 hub.localwp.com
 cdn.localwp.com
+build.localwp.com
+www.localwp.com
+hub.localwp.com
+mail.localwp.com
+community.localwp.com
+cdn.localwp.com
+hub-staging.localwp.com

@@ -10,3 +10,10 @@ cmsstage.transunion.ph
 portal.transunion.ph
 newsroom.transunion.ph
 uatapps.transunion.ph
+cmsstage.transunion.ph
+apps.transunion.ph
+www.transunion.ph
+portal.transunion.ph
+uatapps.transunion.ph
+newsroom.transunion.ph
+api.transunion.ph
