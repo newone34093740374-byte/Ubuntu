@@ -504,3 +504,22 @@ hb1.example.primary.secauto-dev.sec.gitlab.net	34.123.229.196
 new-test.imander-test.primary.secauto-dev.sec.gitlab.net	34.123.229.196	
 alertmanager-0.ops.gke.gitlab.net	34.102.202.123	
 pulp.pre.gitlab.net	NXDOMAIN	Cloudflare
+vault.pre.gitlab.net	NXDOMAIN	Cloudflare
+woodhouse-slack.runway.gitlab.net	34.111.41.161	
+delivery-metrics.ops.gitlab.net	34.149.244.4	
+test.test.primary.secauto-live.sec.gitlab.net	34.70.71.242	
+2k.testbed.gitlab.net	35.231.125.151	
+topology-rest.runway.gitlab.net	34.111.146.223	
+snowplowprd.trx.gitlab.net	3.15.132.90	
+atlantis-ops-config-mgmt.ops.gke.gitlab.net	34.160.239.33	
+test2.default.primary.secauto-dev.sec.gitlab.net	34.123.229.196	
+hello.adietrich-test.primary.secauto-dev.sec.gitlab.net	34.123.229.196	
+test.adietrich-test.primary.secauto-live.sec.gitlab.net	34.70.71.242	
+gketest1.default.primary.secauto-dev.sec.gitlab.net	34.123.229.196	
+woodhouse.gstg.gitlab.net	NXDOMAIN	Cloudflare
+log.gprd.gitlab.net	34.149.206.63	
+10k.testbed.gitlab.net	34.73.165.75	
+h1bot.primary.secauto-live.sec.gitlab.net	34.70.71.242	
+glgo.runway.gitlab.net	34.96.85.151	
+phonebook.primary.secauto-live.sec.gitlab.net	34.70.71.242	
+slackproxy.primary.secauto-dev.sec.gitlab.net	34.123.229.196	

@@ -1,0 +1,414 @@
+citrix-vt.1und1.net	10.224.42.45	
+vpn.1und1.net	94.134.121.73	
+isevm01stu.1und1.net	62.214.16.172	
+vtnb.1und1.net	82.140.32.155	
+dor1101cids666.1und1.net	212.93.5.2	
+mailouttest01hhb.1und1.net	212.7.147.161	
+testlab.1und1.net	85.215.175.45	
+stage.1und1.net	212.7.147.144	
+businessportal.1und1.net	212.7.147.119	
+vpn-portal.1und1.net	80.90.16.142	
+site-registration-stage.1und1.net	80.90.16.142	
+auftragserfassung-integration-stage.infonova.1und1.net	212.7.147.104	
+int-srn-finder.1und1.net	188.64.59.248	
+sbc003-1.1und1.sip.1und1.net	212.93.31.244	
+www.1und1.net	212.7.147.145	
+webapi.1und1.net	82.140.32.149	
+sbc004-1.1und1.sip.1und1.net	89.246.251.196	
+ts.whitelabel.1und1.net	185.48.118.158	
+conf.1und1.net	62.214.97.37	
+online-rechnung.1und1.net	212.7.147.12	
+VT-Transfer-62-220-26-237.1und1.net	62.220.26.237	
+citrix-dl.1und1.net	212.7.147.43	
+clm.1und1.net	13.227.192.109	
+auftragserfassung-stage.infonova.1und1.net	52.223.33.66	
+ws.1und1.net	212.7.147.51	
+bdr7con.1und1.net	212.7.147.4	
+service.1und1.net	212.7.147.19	
+vtmdm.1und1.net	212.7.147.94	
+sd-wan.1und1.net	78.138.124.137	
+mxtest01hhb.1und1.net	212.7.147.160	
+checkout.1und1.net	75.2.31.196	
+mdmdqdialog.1und1.net	212.7.147.25	
+feedback.kundenbefragung.1und1.net	34.111.99.212	
+email.glasfaser.1und1.net	34.111.99.212	
+dnsv6rev01hw.1und1.net	104.151.19.194	
+rechnung.1und1.net	212.7.147.12	
+partner-oc.1und1.net	212.7.147.121	
+confluence.1und1.net	52.58.68.168	
+api.1und1.net	212.7.147.114	
+web.whitelabel.1und1.net	185.48.118.158	
+vt-leitungsauskunft.1und1.net	212.7.147.139	
+dnsv6rev02hw.1und1.net	104.151.20.2	
+mailouttest02hhb.1und1.net	212.7.147.162	
+lg.1und1.net	62.214.126.69	
+spg-sat.1und1.net	212.7.147.141	
+sbc004-2.1und1.sip.1und1.net	62.214.72.172	
+vt-id.1und1.net	132.220.38.112	
+sso.1und1.net	212.7.147.151	
+api-stage.1und1.net	212.7.147.115	
+bpstage.1und1.net	212.7.147.110	
+checkout-stage.1und1.net	35.71.166.101	
+ws-interfaces.1und1.net	212.7.147.15	
+visavis.1und1.net	212.7.147.35	
+auftragserfassung-integration.infonova.1und1.net	212.7.147.102	
+web2.whitelabel.1und1.net	80.70.176.130	
+sbc008-2.1und1.sip.1und1.net	82.194.125.44	
+auftragserfassung.infonova.1und1.net	99.83.174.233	
+fs.1und1.net	82.140.32.134	
+databackup.1und1.net	212.7.157.20	
+citrix-tk.1und1.net	212.7.147.44	
+test.ext.23andme.com	NXDOMAIN	Cloudflare
+vt-transfer-62-220-26-237.1und1.net	62.220.26.237	
+loghost.1und1.net	212.7.147.65	
+site-registration.1und1.net	212.7.147.71	
+sftp01hw.1und1.net	212.7.147.55	
+szc.1und1.net	212.7.147.52	
+jira.1und1.net	52.58.68.168	
+pvp.1und1.net	212.7.147.117	
+mxin01hhb.1und1.net	212.7.147.170	
+business-cockpit.1und1.net	212.7.147.130	
+www.1w.cash	159.200.216.131	
+www.1win.io	159.200.216.2	
+www.1win.com	159.200.216.2	
+forum.1win.com	159.200.216.2	
+passwortreset.1und1.net	212.7.147.127	
+www.1win-partners.com	159.200.216.120	
+www.1w.run	159.200.216.120	
+forum.1win.io	159.200.216.2	
+mailer.23andme.com	68.232.201.28	
+click.mailer.23andme.com	66.231.91.47	
+admin.23andme.com	NXDOMAIN	Cloudflare
+www-new.23andme.com	NXDOMAIN	Cloudflare
+fulfillment.23andme.com	NXDOMAIN	Cloudflare
+you.23andme.com	NXDOMAIN	Cloudflare
+email.mg-account.23andme.com	NXDOMAIN	Cloudflare
+ca.customercare.23andme.com	NXDOMAIN	Cloudflare
+marketing.23andme.com	NXDOMAIN	Cloudflare
+spittoon.23andme.com	NXDOMAIN	Cloudflare
+market.23andme.com	NXDOMAIN	Cloudflare
+discover.23andme.com	NXDOMAIN	Cloudflare
+researchers.23andme.com	NXDOMAIN	Cloudflare
+lims.23andme.com	NXDOMAIN	Cloudflare
+email.mg.23andme.com	NXDOMAIN	Cloudflare
+merchandise.23andme.com	23.227.38.74	
+pages.mail.23andme.com	68.232.201.124	
+store.23andme.com	NXDOMAIN	Cloudflare
+medical.23andme.com	NXDOMAIN	Cloudflare
+api.23andme.com	NXDOMAIN	Cloudflare
+30.mailgun.23andme.com	69.72.43.30	
+image.mailer.23andme.com	2.19.195.43	
+eu.customercare.23andme.com	NXDOMAIN	Cloudflare
+mail.23andme.com	68.232.201.28	
+9.mailgun.23andme.com	198.244.49.9	
+connect.influencers.23andme.com	54.177.146.116	
+go.23andme.com	NXDOMAIN	Cloudflare
+auth.23andme.com	NXDOMAIN	Cloudflare
+cloud.mailer.23andme.com	66.231.91.36	
+email.mg-otp.23andme.com	34.102.239.211	
+permalinks.23andme.com	NXDOMAIN	Cloudflare
+mta2.mailer.23andme.com	136.147.142.241	
+www.1und1.net	212.7.147.145	
+stage.1und1.net	212.7.147.144	
+citrix-vt.1und1.net	10.224.42.45	
+dor1101cids666.1und1.net	212.93.5.2	
+online-rechnung.1und1.net	212.7.147.12	
+webapi.1und1.net	82.140.32.149	
+businessportal.1und1.net	212.7.147.119	
+vtnb.1und1.net	82.140.32.155	
+mailouttest01hhb.1und1.net	212.7.147.161	
+sbc003-1.1und1.sip.1und1.net	212.93.31.244	
+vpn-portal.1und1.net	80.90.16.142	
+vpn.1und1.net	94.134.121.73	
+site-registration-stage.1und1.net	80.90.16.142	
+ts.whitelabel.1und1.net	185.48.118.158	
+int-srn-finder.1und1.net	188.64.59.248	
+isevm01stu.1und1.net	62.214.16.172	
+testlab.1und1.net	85.215.175.45	
+conf.1und1.net	62.214.97.37	
+auftragserfassung-integration-stage.infonova.1und1.net	212.7.147.104	
+sbc004-1.1und1.sip.1und1.net	89.246.251.196	
+clm.1und1.net	18.239.18.123	
+vtmdm.1und1.net	212.7.147.94	
+service.1und1.net	212.7.147.19	
+email.glasfaser.1und1.net	34.111.99.212	
+partner-oc.1und1.net	212.7.147.121	
+mdmdqdialog.1und1.net	212.7.147.25	
+ws.1und1.net	212.7.147.51	
+rechnung.1und1.net	212.7.147.12	
+citrix-dl.1und1.net	212.7.147.43	
+checkout.1und1.net	99.83.174.233	
+VT-Transfer-62-220-26-237.1und1.net	62.220.26.237	
+dnsv6rev01hw.1und1.net	104.151.19.194	
+feedback.kundenbefragung.1und1.net	34.111.99.212	
+bdr7con.1und1.net	212.7.147.4	
+sd-wan.1und1.net	78.138.124.137	
+mxtest01hhb.1und1.net	212.7.147.160	
+api.1und1.net	212.7.147.114	
+auftragserfassung-stage.infonova.1und1.net	35.71.166.101	
+confluence.1und1.net	52.58.68.168	
+web.whitelabel.1und1.net	185.48.118.158	
+vt-leitungsauskunft.1und1.net	212.7.147.139	
+dnsv6rev02hw.1und1.net	104.151.20.2	
+sbc004-2.1und1.sip.1und1.net	62.214.72.172	
+vt-id.1und1.net	132.220.38.112	
+ws-interfaces.1und1.net	212.7.147.15	
+lg.1und1.net	62.214.126.69	
+auftragserfassung-integration.infonova.1und1.net	212.7.147.102	
+web2.whitelabel.1und1.net	80.70.176.130	
+auftragserfassung.infonova.1und1.net	99.83.174.233	
+checkout-stage.1und1.net	52.223.33.66	
+mailouttest02hhb.1und1.net	212.7.147.162	
+sso.1und1.net	212.7.147.151	
+spg-sat.1und1.net	212.7.147.141	
+api-stage.1und1.net	212.7.147.115	
+visavis.1und1.net	212.7.147.35	
+databackup.1und1.net	212.7.157.20	
+citrix-tk.1und1.net	212.7.147.44	
+sbc008-2.1und1.sip.1und1.net	82.194.125.44	
+bpstage.1und1.net	212.7.147.110	
+fs.1und1.net	82.140.32.134	
+test.ext.23andme.com	NXDOMAIN	Cloudflare
+vt-transfer-62-220-26-237.1und1.net	62.220.26.237	
+szc.1und1.net	212.7.147.52	
+business-cockpit.1und1.net	212.7.147.130	
+loghost.1und1.net	212.7.147.65	
+pvp.1und1.net	212.7.147.117	
+sftp01hw.1und1.net	212.7.147.55	
+jira.1und1.net	52.58.68.168	
+www.1w.cash	159.200.216.131	
+site-registration.1und1.net	212.7.147.71	
+forum.1win.io	159.200.216.2	
+passwortreset.1und1.net	212.7.147.127	
+www.1win.io	159.200.216.2	
+www.1win.com	159.200.216.2	
+mxin01hhb.1und1.net	212.7.147.170	
+www.1win-partners.com	159.200.216.120	
+www.1w.run	159.200.216.120	
+forum.1win.com	159.200.216.2	
+mailer.23andme.com	68.232.201.28	
+click.mailer.23andme.com	66.231.91.47	
+admin.23andme.com	NXDOMAIN	Cloudflare
+www-new.23andme.com	NXDOMAIN	Cloudflare
+you.23andme.com	NXDOMAIN	Cloudflare
+email.mg-account.23andme.com	NXDOMAIN	Cloudflare
+marketing.23andme.com	NXDOMAIN	Cloudflare
+fulfillment.23andme.com	NXDOMAIN	Cloudflare
+spittoon.23andme.com	NXDOMAIN	Cloudflare
+ca.customercare.23andme.com	NXDOMAIN	Cloudflare
+researchers.23andme.com	NXDOMAIN	Cloudflare
+market.23andme.com	NXDOMAIN	Cloudflare
+lims.23andme.com	NXDOMAIN	Cloudflare
+discover.23andme.com	NXDOMAIN	Cloudflare
+email.mg.23andme.com	NXDOMAIN	Cloudflare
+store.23andme.com	NXDOMAIN	Cloudflare
+pages.mail.23andme.com	68.232.201.124	
+9.mailgun.23andme.com	198.244.49.9	
+30.mailgun.23andme.com	69.72.43.30	
+merchandise.23andme.com	23.227.38.74	
+medical.23andme.com	NXDOMAIN	Cloudflare
+eu.customercare.23andme.com	NXDOMAIN	Cloudflare
+connect.influencers.23andme.com	54.177.146.116	
+api.23andme.com	NXDOMAIN	Cloudflare
+auth.23andme.com	NXDOMAIN	Cloudflare
+image.mailer.23andme.com	2.19.195.80	
+mail.23andme.com	68.232.201.28	
+go.23andme.com	NXDOMAIN	Cloudflare
+cloud.mailer.23andme.com	66.231.91.36	
+email.mg-otp.23andme.com	34.110.180.34	
+mta2.mailer.23andme.com	136.147.142.241	
+education.23andme.com	NXDOMAIN	Cloudflare
+permalinks.23andme.com	NXDOMAIN	Cloudflare
+zendesk1.23andme.com	216.198.53.2	
+merch.23andme.com	NXDOMAIN	Cloudflare
+usability.23andme.com	NXDOMAIN	Cloudflare
+email.mg-system.23andme.com	NXDOMAIN	Cloudflare
+therapeutics.23andme.com	NXDOMAIN	Cloudflare
+8.mailgun.23andme.com	198.244.49.8	
+okta.23andme.com	NXDOMAIN	Cloudflare
+view.mail.23andme.com	68.232.201.126	
+mta.mailer.23andme.com	136.147.142.236	
+mta4.mailer.23andme.com	136.147.142.243	
+mta3.mail.23andme.com	136.147.181.2	
+pvpstage.1und1.net	212.7.147.113	
+infopoint.1und1.net	212.7.147.5	
+sbctestlab.1und1.sip.1und1.net	62.214.96.186	
+sbc006-2.1und1.sip.1und1.net	82.119.174.230	
+int.customercare.23andme.com	NXDOMAIN	Cloudflare
+admin2.23andme.com	NXDOMAIN	Cloudflare
+style.23andme.com	NXDOMAIN	Cloudflare
+investors.23andme.com	NXDOMAIN	Cloudflare
+pub.23andme.com	NXDOMAIN	Cloudflare
+objects.23andme.com	NXDOMAIN	Cloudflare
+mta2.mail.23andme.com	136.147.181.1	
+gis.23andme.com	NXDOMAIN	Cloudflare
+www.23andme.com	NXDOMAIN	Cloudflare
+auth0.23andme.com	NXDOMAIN	Cloudflare
+spitoon.23andme.com	NXDOMAIN	Cloudflare
+refer.23andme.com	NXDOMAIN	Cloudflare
+zendesk2.23andme.com	216.198.53.2	
+customercare.23andme.com	NXDOMAIN	Cloudflare
+click.mail.23andme.com	68.232.201.125	
+notify-assets.23andme.com	NXDOMAIN	Cloudflare
+portal.23andme.com	NXDOMAIN	Cloudflare
+mta3.mailer.23andme.com	136.147.142.242	
+mta.mail.23andme.com	136.147.187.132	
+research.23andme.com	NXDOMAIN	Cloudflare
+mediacenter.23andme.com	NXDOMAIN	Cloudflare
+enroll.23andme.com	NXDOMAIN	Cloudflare
+researchers.23andme.org	NXDOMAIN	Cloudflare
+store.23andme.org	NXDOMAIN	Cloudflare
+blog.23andme.com	NXDOMAIN	Cloudflare
+trust.23andme.org	NXDOMAIN	Cloudflare
+pubmulti-org.23andme.org	NXDOMAIN	Cloudflare
+sftp-labcorp.23andme.com	34.211.97.132	
+metrics.23andme.org	NXDOMAIN	Cloudflare
+t.23andme.org	NXDOMAIN	Cloudflare
+billing.23andme.org	NXDOMAIN	Cloudflare
+casper.mv.corp.23andme.com	44.233.133.149	
+view.mailer.23andme.com	66.231.91.48	
+style.23andme.org	NXDOMAIN	Cloudflare
+admin.23andme.org	NXDOMAIN	Cloudflare
+blogcms.23andme.org	NXDOMAIN	Cloudflare
+www.23andme.org	NXDOMAIN	Cloudflare
+fulfillment-integration.23andme.org	NXDOMAIN	Cloudflare
+image.mail.23andme.com	88.221.25.179	
+medical.23andme.org	NXDOMAIN	Cloudflare
+education.23andme.org	NXDOMAIN	Cloudflare
+i.23andme.org	34.149.201.224	
+vpn-sv4.23andme.org	64.74.136.243	
+support.23andme.org	216.198.53.11	
+m.23andme.org	34.98.83.137	
+www.23andmeresearchinstitute.org	188.114.96.0	
+mta.newsletter.2k.com	13.111.27.73	
+sftp.2k.com	199.168.62.23	
+summary.nextmakers.2k.com	52.8.198.139	
+zendesk3.2k.com	216.198.54.2	
+blog.2k.com	3.71.139.153	
+promo.2k.com	3.126.5.188	
+gameshapers-api.2k.com	18.223.73.177	
+checkmk.2k.com	192.81.242.48	
+autodiscover.2k.com	52.98.205.88	
+192.81.242.244.2k.com	192.81.242.244	
+merch.2k.com	54.192.138.117	
+mta3.newsletter.2k.com	13.111.123.203	
+origin-dev.portal.2k.com	192.81.242.71	
+kr.2k.com	192.81.240.136	
+foundations.2k.com	18.185.24.46	
+newsroom-esmx.2k.com	150.171.109.34	
+feedstg.2k.com	192.81.240.182	
+borderlands.2k.com	3.71.139.153	
+preview.2k.com	192.81.240.136	
+newsroom-es.2k.com	150.171.109.34	
+fr.2k.com	192.81.240.136	
+affiliates.2k.com	185.30.21.84	
+stg.2k.com	192.81.240.188	
+reports.nextmakers.2k.com	184.72.13.138	
+newsroom-de.2k.com	150.171.109.34	
+nba.2k.com	3.173.161.123	
+store-integration.2k.com	18.239.36.90	
+employee.store.2k.com	143.204.194.84	
+192.81.242.246.2k.com	192.81.242.246	
+8475d7f25eb92ac2be66d2754e91f5f6.my.2k.com	18.117.16.236	
+dash.my.2k.com	192.81.242.48	
+portal.2k.com	104.97.14.24	
+newsroom.2k.com	150.171.109.35	
+dash.2k.com	192.81.242.48	
+feeds.2k.com	192.81.240.181	
+api.2k.com	18.239.50.96	
+thegolfclub.2k.com	52.71.163.34	
+newsroom-ko.2k.com	150.171.109.35	
+email.uresearch.2k.com	34.102.239.211	
+es.2k.com	192.81.240.136	
+media.cr2.2k.com	3.173.161.81	
+gql.2k.com	3.173.161.7	
+mi.2k.com	13.249.228.81	
+help.2k.com	3.126.5.188	
+onesheets.nextmakers.2k.com	184.72.13.138	
+tc.2k.com	192.81.240.136	
+api.nextmakers.2k.com	52.9.192.60	
+checkout.2k.com	185.30.21.21	
+int.employee.store.2k.com	18.239.18.90	
+image.newsletter.2k.com	18.238.243.22	
+newsroom-nl.2k.com	150.171.109.34	
+2kgnov-vpn.2k.com	199.168.62.17	
+newsroom-anz.2k.com	150.171.109.34	
+miranda.wwe.2k.com	192.81.240.170	
+origin-portal.2k.com	192.81.242.69	
+view.newsletter.2k.com	13.111.40.162	
+zendesk4.2k.com	216.198.53.2	
+hub.2k.com	209.204.241.11	
+pgatour.2k.com	3.71.139.153	
+zendesk2.2k.com	216.198.53.2	
+508223012e5a5ff19f30a391b2bdadc0.my.2k.com	3.23.3.8	
+192.81.242.245.2k.com	192.81.242.245	
+int-api.2k.com	10.156.13.79	
+nl.2k.com	192.81.240.136	
+2kmt-api.2k.com	3.22.31.207	
+staging.employee.store.2k.com	108.156.60.30	
+civilization.2k.com	3.126.5.188	
+store.2k.com	54.192.138.51	
+assets.2k.com	18.65.39.102	
+newsroom-zhtw.2k.com	150.171.109.34	
+qa.2k.com	192.81.240.187	
+prod.2k.com	192.81.240.136	
+click.newsletter.2k.com	13.111.39.161	
+console.nextmakers.2k.com	54.241.230.138	
+forums.2k.com	54.158.92.208	
+newsroom-ptbr.2k.com	150.171.109.34	
+midnightsuns.2k.com	3.71.139.153	
+origin-stg.portal.2k.com	192.81.242.68	
+store-preview.2k.com	18.238.243.54	
+it.2k.com	192.81.240.136	
+developer.2k.com	108.156.60.3	
+sportslab.2k.com	3.71.139.153	
+my.2k.com	192.81.242.129	
+vpn.2k.com	209.204.240.123	
+2kmt-api-careers.2k.com	3.147.0.86	
+topspin.2k.com	18.185.24.46	
+dev.portal.2k.com	77.113.109.76	
+cdn.2k.com	3.173.161.90	
+dev.2k.com	192.81.240.187	
+stg.portal.2k.com	23.72.252.160	
+newtalesborderlands.2k.com	34.197.99.11	
+nfl.2k.com	3.71.139.153	
+playwonderlands.2k.com	18.239.105.10	
+jp.2k.com	192.81.240.136	
+newsroom-fr.2k.com	150.171.109.34	
+52207adb48cd443a9e2d2e2edfee56e1.my.2k.com	3.128.163.231	
+careers.2k.com	3.126.5.188	
+store-develop.2k.com	3.173.161.116	
+valencia.2k.com	3.173.161.71	
+it-api.2k.com	192.81.240.136	
+gameshapers.2k.com	18.239.50.15	
+ssohandoff.2k.com	18.189.103.30	
+store-staging.2k.com	18.239.18.92	
+de.2k.com	192.81.240.136	
+quarrygame.2k.com	3.71.139.153	
+dev.employee.store.2k.com	18.238.243.8	
+portcullis.2k.com	192.81.242.197	
+mafia.2k.com	3.71.139.153	
+wwe.2k.com	3.71.139.153	
+newsroom-uk.2k.com	150.171.109.33	
+research.2k.com	52.202.152.255	
+nextmakers.2k.com	184.72.13.138	
+newsletters.2k.com	18.239.18.41	
+gameshapers-read-api.2k.com	3.17.218.96	
+newsletter.2k.com	198.245.82.46	
+192.81.242.243.2k.com	192.81.242.243	
+798ce2d1755b23f16c6b1100d73fa464.my.2k.com	192.81.242.130	
+newsroom-zhcn.2k.com	150.171.109.35	
+admin.2k.com	192.81.240.136	
+vpn-prod.2k.com	199.119.88.20	
+uk.2k.com	192.81.240.136	
+keys.2k.com	54.192.138.89	
+lego.2k.com	3.126.5.188	
+view.2k.com	209.204.241.62	
+mta2.newsletter.2k.com	13.111.64.159	
+stg.accounts.2k.com	2.16.106.26	
+zendesk1.2k.com	216.198.53.2	
+accounts.2k.com	23.72.252.122	
+dev.accounts.2k.com	3.149.109.37	
+newsroom-jp.2k.com	150.171.109.35	
+cloudprogsmanager.app.game.2kcoretech.online	34.96.94.153	
+newsroom-asia.2k.com	150.171.109.35	
