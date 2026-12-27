@@ -10,3 +10,8 @@ www.umbian.com
 socketlabs.umbian.com
 usleeptraining.umbian.com
 wm.umbian.com
+www.umbian.com
+socketlabs.umbian.com
+u-sleep.umbian.com
+*******.umbian.com
+mail.umbian.com

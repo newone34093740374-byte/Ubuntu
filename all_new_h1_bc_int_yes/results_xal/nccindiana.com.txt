@@ -2,3 +2,6 @@ es.nccindiana.com
 *.ctag.nccindiana.com
 ctag.nccindiana.com
 www.nccindiana.com
+www.nccindiana.com
+ctag.nccindiana.com
+es.nccindiana.com
