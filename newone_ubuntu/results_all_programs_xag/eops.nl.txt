@@ -7,3 +7,12 @@ ece.json.users.eops.nl
 ldap.json.users.eops.nl
 beta.eops.nl
 supportlab-test.eops.nl
+supportlab-test.eops.nl
+json.users.eops.nl
+supportlab.eops.nl
+ldap.json.users.eops.nl
+ece.json.users.eops.nl
+monitoring.eops.nl
+casesearch.eops.nl
+beta.eops.nl
+test-vpn.eops.nl

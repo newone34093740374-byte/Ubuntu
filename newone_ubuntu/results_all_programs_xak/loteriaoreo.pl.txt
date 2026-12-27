@@ -1,3 +1,6 @@
 www.loteriaoreo.pl
 www.pacman.loteriaoreo.pl
 pacman.loteriaoreo.pl
+www.pacman.loteriaoreo.pl
+www.loteriaoreo.pl
+pacman.loteriaoreo.pl

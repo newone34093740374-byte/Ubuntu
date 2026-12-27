@@ -10,3 +10,15 @@ ns5.nft.io
 app.nft.io
 ns1.nft.io
 mailerlite.news.nft.io
+beta.nft.io
+www.nft.io
+app.nft.io
+entropia.nft.io
+ns5.nft.io
+mailerlite.news.nft.io
+ns1.nft.io
+cdn.nft.io
+canary.nft.io
+ns2.nft.io
+ns4.nft.io
+support.nft.io

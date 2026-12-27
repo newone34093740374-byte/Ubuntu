@@ -4,3 +4,9 @@ autodiscover.pefcu.org
 accounts-admin.pefcu.org
 online.pefcu.org
 accounts.pefcu.org
+accounts.pefcu.org
+accounts-admin.pefcu.org
+mail.pefcu.org
+www.pefcu.org
+online.pefcu.org
+autodiscover.pefcu.org

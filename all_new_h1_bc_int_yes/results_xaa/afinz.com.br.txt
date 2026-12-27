@@ -1,0 +1,4 @@
+www.afinz.com.br
+conteudo.afinz.com.br
+portalmaquininha.afinz.com.br
+sonarqube-hlg.afinz.com.br

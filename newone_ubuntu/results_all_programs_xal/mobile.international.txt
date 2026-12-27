@@ -1,2 +1,4 @@
 creditkarma.mobile.international
 com.creditkarma.mobile.international
+com.creditkarma.mobile.international
+creditkarma.mobile.international
