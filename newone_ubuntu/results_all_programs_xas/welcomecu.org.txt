@@ -3,3 +3,8 @@ mail.welcomecu.org
 blog.welcomecu.org
 start.welcomecu.org
 www.welcomecu.org
+www.welcomecu.org
+start.welcomecu.org
+mail.welcomecu.org
+admin-originate.welcomecu.org
+blog.welcomecu.org

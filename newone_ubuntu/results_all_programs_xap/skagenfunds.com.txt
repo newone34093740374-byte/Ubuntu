@@ -7,3 +7,12 @@ securemail.skagenfunds.com
 sip.skagenfunds.com
 observe.skagenfunds.com
 observe-t.skagenfunds.com
+observe.skagenfunds.com
+email.skagenfunds.com
+securemail.skagenfunds.com
+observe-t.skagenfunds.com
+investor.skagenfunds.com
+sip.skagenfunds.com
+login.skagenfunds.com
+lyncdiscover.skagenfunds.com
+www.skagenfunds.com
