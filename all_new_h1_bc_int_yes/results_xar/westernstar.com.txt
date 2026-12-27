@@ -7,3 +7,7 @@ lightweightoptions.westernstar.com
 pages.westernstar.com
 t.westernstar.com
 service.westernstar.com
+mail.westernstar.com
+www.westernstar.com
+t.westernstar.com
+pages.westernstar.com
