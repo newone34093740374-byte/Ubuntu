@@ -8,3 +8,13 @@ eu1.api.segmentapis.com
 in.eu2.segmentapis.com
 events.eu1.segmentapis.com
 silver-fir.cd.segmentapis.com
+in.eu2.segmentapis.com
+in.ap1.segmentapis.com
+silver-fir.cd.segmentapis.com
+events.eu1.segmentapis.com
+fn.eu1.segmentapis.com
+lawsons-cypress.cd.segmentapis.com
+fn.segmentapis.com
+reference.segmentapis.com
+in.au1.segmentapis.com
+eu1.api.segmentapis.com

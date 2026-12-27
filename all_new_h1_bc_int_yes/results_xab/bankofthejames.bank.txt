@@ -1,0 +1,7 @@
+wifi.bankofthejames.bank
+newaccounts-admin.bankofthejames.bank
+enc3.bankofthejames.bank
+vpn2.bankofthejames.bank
+enc4.bankofthejames.bank
+www.bankofthejames.bank
+newaccounts.bankofthejames.bank

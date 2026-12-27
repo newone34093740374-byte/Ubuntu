@@ -6,3 +6,11 @@ mail.hellofax.com
 app.hellofax.com
 marketing.hellofax.com
 blog.hellofax.com
+app.hellofax.com
+api.hellofax.com
+www.hellofax.com
+marketing.hellofax.com
+blog.hellofax.com
+status.hellofax.com
+mail.hellofax.com
+mail-p1.mail.hellofax.com

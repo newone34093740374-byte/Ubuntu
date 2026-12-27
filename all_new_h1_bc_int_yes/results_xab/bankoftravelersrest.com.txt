@@ -1,0 +1,6 @@
+mail.bankoftravelersrest.com
+newaccount-admin.bankoftravelersrest.com
+offer.bankoftravelersrest.com
+sslvpn.bankoftravelersrest.com
+www.bankoftravelersrest.com
+newaccount.bankoftravelersrest.com
