@@ -38,3 +38,9 @@ storybook-design-system.metronome.com
 storybook-design-system.staging.metronome.com
 app.staging.metronome.com
 auth.staging.metronome.com
+graphql.metronome.com
+app.staging.metronome.com
+****.metronome.com
+www.metronome.com
+embedded-dashboards.metronome.com
+api.metronome.com
