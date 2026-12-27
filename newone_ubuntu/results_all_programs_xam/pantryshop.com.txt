@@ -1,0 +1,12 @@
+checkout.pantryshop.com
+www-ncus.pantryshop.com
+checkout-azure.pantryshop.com
+secure-azure.pantryshop.com
+api-azure.pantryshop.com
+www-azure.pantryshop.com
+status.pantryshop.com
+***.pantryshop.com
+www.pantryshop.com
+ingest.pantryshop.com
+api.pantryshop.com
+secure.pantryshop.com
