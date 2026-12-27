@@ -1,0 +1,5 @@
+portal.isonas.com
+preview-iot.isonas.com
+www.isonas.com
+cloud-iot.isonas.com
+quotes.isonas.com

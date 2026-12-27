@@ -1,0 +1,14 @@
+billpay.fnb-onlinebankingcenter.com
+ns1.fnb-onlinebankingcenter.com
+tn.dev.fnb-onlinebankingcenter.com
+rm-staging.fnb-onlinebankingcenter.com
+ns2.fnb-onlinebankingcenter.com
+dev01.fnb-onlinebankingcenter.com
+banking.fnb-onlinebankingcenter.com
+popmoney.dev.fnb-onlinebankingcenter.com
+rm-prod.fnb-onlinebankingcenter.com
+billpay.dev.fnb-onlinebankingcenter.com
+www.fnb-onlinebankingcenter.com
+zelle.dev.fnb-onlinebankingcenter.com
+popmoney.fnb-onlinebankingcenter.com
+rm-qa.fnb-onlinebankingcenter.com
