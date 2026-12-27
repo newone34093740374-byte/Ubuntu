@@ -6,3 +6,7 @@ c.stripe.partners
 qa-c.stripe.partners
 portal.stripe.partners
 www.stripe.partners
+portal.stripe.partners
+www.stripe.partners
+qa-c.stripe.partners
+c.stripe.partners

@@ -1,2 +1,4 @@
 www.adaptivesoftware.net
 mail.adaptivesoftware.net
+mail.adaptivesoftware.net
+www.adaptivesoftware.net
