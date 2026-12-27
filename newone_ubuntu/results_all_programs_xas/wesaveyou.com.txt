@@ -4,3 +4,9 @@ mail.wesaveyou.com
 www.wesaveyou.com
 online.wesaveyou.com
 cert.wesaveyou.com
+online.wesaveyou.com
+newaccount.wesaveyou.com
+cert.wesaveyou.com
+www.wesaveyou.com
+mail.wesaveyou.com
+newaccount-admin.wesaveyou.com

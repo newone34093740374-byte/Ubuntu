@@ -1,0 +1,13 @@
+api.gamma.nl
+static.gamma.nl
+kassa.gamma.nl
+sorry.gamma.nl
+kassa.acceptatie.gamma.nl
+api.acceptatie.gamma.nl
+sitemap.gamma.nl
+api.acc.gamma.nl
+shopfront.acceptatie.gamma.nl
+sitemap.acceptatie.gamma.nl
+mijn.gamma.nl
+shopfront.gamma.nl
+mijn.acceptatie.gamma.nl
