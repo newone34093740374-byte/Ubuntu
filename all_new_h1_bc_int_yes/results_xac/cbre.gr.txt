@@ -4,3 +4,9 @@ mail.cbre.gr
 www.cbre.gr
 lyncdiscover.cbre.gr
 sip.cbre.gr
+sip.cbre.gr
+ftp.cbre.gr
+www.cbre.gr
+autodiscover.cbre.gr
+lyncdiscover.cbre.gr
+mail.cbre.gr
