@@ -30,3 +30,9 @@ absolute-it-p1-nms01.on.netmotioncloud.com
 arlingtontxmiq.netmotioncloud.com
 deltamiq.netmotioncloud.com
 hs019317miq.netmotioncloud.com
+absolute.on.netmotioncloud.com
+dogfood.netmotioncloud.com
+aa2.netmotioncloud.com
+saint-cus-nms-01.on.netmotioncloud.com
+updates-nms.netmotioncloud.com
+absolute-it-p1-nms01.on.netmotioncloud.com

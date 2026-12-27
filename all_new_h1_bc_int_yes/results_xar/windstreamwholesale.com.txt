@@ -1,0 +1,16 @@
+internal.windstreamwholesale.com
+api-restricted.windstreamwholesale.com
+www-redirect.windstreamwholesale.com
+content.windstreamwholesale.com
+bold.windstreamwholesale.com
+customers.windstreamwholesale.com
+internal2.windstreamwholesale.com
+www.windstreamwholesale.com
+customers2.windstreamwholesale.com
+api.windstreamwholesale.com
+customers3.windstreamwholesale.com
+internal3.windstreamwholesale.com
+osiris.windstreamwholesale.com
+ticket.windstreamwholesale.com
+staff.windstreamwholesale.com
+wsap.windstreamwholesale.com
