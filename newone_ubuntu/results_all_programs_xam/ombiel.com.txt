@@ -1,3 +1,6 @@
 www.ombiel.com
 appmanager.ombiel.com
 issam.ombiel.com
+www.ombiel.com
+appmanager.ombiel.com
+issam.ombiel.com

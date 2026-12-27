@@ -1,2 +1,4 @@
 cert.ridgedalefcu.org
 online.ridgedalefcu.org
+online.ridgedalefcu.org
+cert.ridgedalefcu.org
