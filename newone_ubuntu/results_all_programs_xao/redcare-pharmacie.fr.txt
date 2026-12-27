@@ -12,3 +12,16 @@ info.redcare-pharmacie.fr
 r.smtp.redcare-pharmacie.fr
 as.redcare-pharmacie.fr
 img.smtp.redcare-pharmacie.fr
+parcel-api.delivery.redcare-pharmacie.fr
+parcel-cdn.delivery.redcare-pharmacie.fr
+r.smtp.redcare-pharmacie.fr
+smtp.redcare-pharmacie.fr
+is.redcare-pharmacie.fr
+img.smtp.redcare-pharmacie.fr
+dbt.redcare-pharmacie.fr
+cdn.redcare-pharmacie.fr
+vdsio.redcare-pharmacie.fr
+as.redcare-pharmacie.fr
+info.redcare-pharmacie.fr
+vt.redcare-pharmacie.fr
+www.redcare-pharmacie.fr

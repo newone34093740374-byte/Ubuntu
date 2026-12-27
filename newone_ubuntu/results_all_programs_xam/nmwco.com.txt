@@ -5,3 +5,10 @@ helpdesk.nmwco.com
 ftp.nmwco.com
 mail.nmwco.com
 autodiscover.nmwco.com
+autodiscover.nmwco.com
+ftp.nmwco.com
+prtg.nmwco.com
+helpdesk.nmwco.com
+dropbox.nmwco.com
+mail.nmwco.com
+mercury.nmwco.com

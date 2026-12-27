@@ -1,0 +1,4 @@
+marketing.findroyalcanin.com
+cloud.marketing.findroyalcanin.com
+test.findroyalcanin.com
+tracking.findroyalcanin.com

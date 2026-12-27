@@ -3,3 +3,8 @@ www.dev.surfdome.pt
 dev.surfdome.pt
 new.surfdome.pt
 staging.surfdome.pt
+staging.surfdome.pt
+dev.surfdome.pt
+new.surfdome.pt
+www.dev.surfdome.pt
+www.surfdome.pt
