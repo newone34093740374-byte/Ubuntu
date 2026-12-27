@@ -8,3 +8,12 @@ y.dns.eu
 si.dns.eu
 z.dns.eu
 nl.dns.eu
+uk.dns.eu
+x.dns.eu
+y.dns.eu
+w.dns.eu
+nl.dns.eu
+si.dns.eu
+be.dns.eu
+cz.dns.eu
+z.dns.eu

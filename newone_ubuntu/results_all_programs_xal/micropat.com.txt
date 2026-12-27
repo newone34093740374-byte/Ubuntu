@@ -24,3 +24,16 @@ alex.micropat.com
 aureka.micropat.com
 iron2.micropat.com
 edison6.micropat.com
+edison6.micropat.com
+egts-mpfh1.micropat.com
+aureka.micropat.com
+art.micropat.com
+pyro2.micropat.com
+ihistatic.micropat.com
+alex.micropat.com
+www.micropat.com
+wcstatic.micropat.com
+au2.micropat.com
+mpstatic.micropat.com
+mptickets.micropat.com
+iron2.micropat.com
