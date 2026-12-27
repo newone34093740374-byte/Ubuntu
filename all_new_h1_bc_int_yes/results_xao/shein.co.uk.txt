@@ -1,0 +1,6 @@
+link.shein.co.uk
+wildcard.shein.co.uk
+www.shein.co.uk
+m.shein.co.uk
+***.shein.co.uk
+*.shein.co.uk
