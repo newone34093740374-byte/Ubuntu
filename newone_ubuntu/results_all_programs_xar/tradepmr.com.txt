@@ -37,3 +37,16 @@ careers.tradepmr.com
 fusion-demo.tradepmr.com
 switch.tradepmr.com
 api.tradepmr.com
+www.tradepmr.com
+fusion-demo.tradepmr.com
+uatcdn.tradepmr.com
+build.tradepmr.com
+insight.tradepmr.com
+synergy.tradepmr.com
+forms.tradepmr.com
+api.tradepmr.com
+careers.tradepmr.com
+switch.tradepmr.com
+getthere.tradepmr.com
+fusion.tradepmr.com
+cdn.tradepmr.com

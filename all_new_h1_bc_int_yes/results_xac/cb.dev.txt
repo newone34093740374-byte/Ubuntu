@@ -1,0 +1,8 @@
+ns2.cb.dev
+devportal.cb.dev
+ns1.cb.dev
+blog.cb.dev
+directory-live.cb.dev
+articles.web-testbed.cb.dev
+api.articles.web-testbed.cb.dev
+testbed.cb.dev

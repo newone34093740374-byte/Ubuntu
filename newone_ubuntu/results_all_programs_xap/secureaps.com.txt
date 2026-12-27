@@ -16,3 +16,12 @@ chtvts02.secureaps.com
 pospaywebdr.secureaps.com
 oug2.secureaps.com
 ebank3.secureaps.com
+chtvts02.secureaps.com
+pospayweb.secureaps.com
+oug2.secureaps.com
+pospaywebdr.secureaps.com
+pacificwestern.secureaps.com
+vtsrm.secureaps.com
+fiserv-la-em3.secureaps.com
+chtvts04.secureaps.com
+ebank3.secureaps.com

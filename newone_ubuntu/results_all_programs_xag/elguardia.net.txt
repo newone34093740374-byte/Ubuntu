@@ -100,3 +100,16 @@ dos-dev-epms-dynamic.elguardia.net
 whatsapp.elguardia.net
 externalkbsandbox.cgfs.elguardia.net
 test.c1-service-cloud.elguardia.net
+sa34asa.elguardia.net
+mail.elguardia.net
+www.elguardia.net
+mytravel-test-perf.elguardia.net
+meb.elguardia.net
+www1w.elguardia.net
+netmodapp3.elguardia.net
+eecore.elguardia.net
+c1-service-cloud.elguardia.net
+github.elguardia.net
+hybrid.elguardia.net
+mx.elguardia.net
+eesentry.elguardia.net
