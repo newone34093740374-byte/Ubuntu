@@ -461,3 +461,25 @@ pd-event-logger-7760xa.staging.runway.gitlab.net	34.54.241.12
 h1-attachments.primary.secauto-dev.sec.gitlab.net	34.111.25.198	
 airflow.gaprd.gke.gitlab.net	35.190.155.141	
 gitlab.19-5-stable-security-get.env.release.gitlab.net	34.89.245.165	
+current-test.imander-test.primary.secauto-dev.sec.gitlab.net	34.123.229.196	
+test.adietrich-test.primary.secauto-dev.sec.gitlab.net	34.123.229.196	
+gketest2.default.primary.secauto-dev.sec.gitlab.net	34.123.229.196	
+static-objects.gitlab.net	NXDOMAIN	Cloudflare
+contributors-svc.runway.gitlab.net	34.110.181.12	
+test2.default.primary.secauto-live.sec.gitlab.net	34.70.71.242	
+gitlab.18-11-stable-security-get.env.release.gitlab.net	NXDOMAIN	
+ai-gateway.runway.gitlab.net	34.36.73.34	
+mimir.ops.gke.gitlab.net	34.117.70.31	
+promlens.gitlab.net	34.160.8.21	
+50k.testbed.gitlab.net	NXDOMAIN	
+hello.foo.primary.secauto-dev.sec.gitlab.net	34.123.229.196	
+test-knative.default.primary.secauto-dev.sec.gitlab.net	34.123.229.196	
+runway-docs-4jdf82.staging.runway.gitlab.net	34.107.211.74	
+julietandethan.default.primary.secauto-dev.sec.gitlab.net	34.123.229.196	
+hello.foo.primary.secauto-live.sec.gitlab.net	34.70.71.242	
+mimir.pre-gitlab-gke.us-east1.gitlab-pre.gke.gitlab.net	34.128.169.249	
+openbas.armor.cti.sec.gitlab.net	34.49.10.178	
+pd-event-logger-7760xa.runway.gitlab.net	34.54.242.30	
+events.gitlab.net	3.12.46.215	
+zoekt.gstg.gke.gitlab.net	10.224.34.112	
+hello.example.primary.secauto-live.sec.gitlab.net	34.70.71.242	

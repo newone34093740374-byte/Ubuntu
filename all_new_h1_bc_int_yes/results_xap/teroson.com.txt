@@ -3,3 +3,8 @@ press.teroson.com
 www.teroson.com
 www.info.teroson.com
 info.teroson.com
+press.teroson.com
+www.info.teroson.com
+www.teroson.com
+info.teroson.com
+www.press.teroson.com
