@@ -11,3 +11,13 @@ www.homebank.diamondlakesfcu.org
 host39.diamondlakesfcu.org
 host36.diamondlakesfcu.org
 host35.diamondlakesfcu.org
+host36.diamondlakesfcu.org
+host39.diamondlakesfcu.org
+diamondlink.diamondlakesfcu.org
+host35.diamondlakesfcu.org
+www.diamondlakesfcu.org
+online.diamondlakesfcu.org
+www.mail.diamondlakesfcu.org
+remote.diamondlakesfcu.org
+cert.diamondlakesfcu.org
+autodiscover.diamondlakesfcu.org
