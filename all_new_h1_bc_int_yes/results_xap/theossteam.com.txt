@@ -1,0 +1,8 @@
+vpn.theossteam.com
+www.theossteam.com
+webmail.theossteam.com
+www.old.theossteam.com
+newsite.theossteam.com
+host.theossteam.com
+newsite.old.theossteam.com
+old.theossteam.com
