@@ -1,0 +1,9 @@
+*.ticreditunion.org
+www.ticreditunion.org
+memberapplicationadmin.ticreditunion.org
+newapplication.ticreditunion.org
+www.newapplication.ticreditunion.org
+www.memberapplicationadmin.ticreditunion.org
+securetext.ticreditunion.org
+blog.ticreditunion.org
+local.ticreditunion.org

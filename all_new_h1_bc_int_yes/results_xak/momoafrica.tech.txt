@@ -1,0 +1,4 @@
+*.saas.ng.momoafrica.tech
+ng.momoafrica.tech
+*.ng.momoafrica.tech
+saas.ng.momoafrica.tech
