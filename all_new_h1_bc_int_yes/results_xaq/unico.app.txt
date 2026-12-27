@@ -1,0 +1,6 @@
+creditcard.transactional.uat.unico.app
+portal.id.unico.app
+transactions.transactional.unico.app
+api.id.unico.app
+fp.unico.app
+cadastro.unico.app
