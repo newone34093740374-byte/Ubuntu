@@ -3,3 +3,7 @@ demo.openmage.org
 mail.openmage.org
 docs.openmage.org
 www.openmage.org
+demo.openmage.org
+www.openmage.org
+mail.openmage.org
+migrate.openmage.org

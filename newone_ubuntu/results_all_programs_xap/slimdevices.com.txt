@@ -12,3 +12,17 @@ lists.slimdevices.com
 downloads.slimdevices.com
 update-origin.slimdevices.com
 svn.slimdevices.com
+secure.slimdevices.com
+downloads.slimdevices.com
+bugs.slimdevices.com
+cdn-origin.slimdevices.com
+update-origin.slimdevices.com
+update.slimdevices.com
+debian-origin.slimdevices.com
+wiki.slimdevices.com
+repos-origin.slimdevices.com
+svn.slimdevices.com
+lists.slimdevices.com
+www.slimdevices.com
+forums.slimdevices.com
+downloads-origin.slimdevices.com

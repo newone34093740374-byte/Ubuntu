@@ -11,3 +11,16 @@ ftp.mtnsecure.com
 myarchive.mtnsecure.com
 archive.mtnsecure.com
 branding.mtnsecure.com
+sslvpn.mtnsecure.com
+sslvpn.za1.mtnsecure.com
+myarchive.mtnsecure.com
+mxza1.mtnsecure.com
+mailadmin.mtnsecure.com
+branding.mtnsecure.com
+ext-delivery.za1.mtnsecure.com
+stagemailadmin.mtnsecure.com
+ftp.mtnsecure.com
+www.mtnsecure.com
+relayza1.mtnsecure.com
+archive.mtnsecure.com
+authza1.mtnsecure.com

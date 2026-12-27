@@ -1,0 +1,10 @@
+acotool.gethealthbase.com
+api.gethealthbase.com
+status.gethealthbase.com
+app-preprod.gethealthbase.com
+kb.gethealthbase.com
+app.gethealthbase.com
+hb2.gethealthbase.com
+schema.gethealthbase.com
+accounts.gethealthbase.com
+admin.gethealthbase.com
