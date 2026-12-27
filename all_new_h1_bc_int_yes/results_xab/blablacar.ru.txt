@@ -1,0 +1,13 @@
+booking.blablacar.ru
+proxy.blablacar.ru
+www.blablacar.ru
+nginx-ddos.blablacar.ru
+api.blablacar.ru
+m.blablacar.ru
+health.blablacar.ru
+edge.blablacar.ru
+test.blablacar.ru
+cmkt.blablacar.ru
+life.blablacar.ru
+blog.blablacar.ru
+auth.blablacar.ru

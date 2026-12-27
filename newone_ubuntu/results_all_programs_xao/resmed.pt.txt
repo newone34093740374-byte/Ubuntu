@@ -1,3 +1,6 @@
 www.resmed.pt
 mail.resmed.pt
 eudev-www.resmed.pt
+eudev-www.resmed.pt
+www.resmed.pt
+mail.resmed.pt
