@@ -12,3 +12,17 @@ idp-qa.supplylogix.com
 ultradrugs-test.supplylogix.com
 qa.supplylogix.com
 www.supplylogix.com
+automation.supplylogix.com
+ultradrugs-test.supplylogix.com
+documentation.supplylogix.com
+linking-ui.supplylogix.com
+monitor-qa.supplylogix.com
+qa.supplylogix.com
+www.supplylogix.com
+mission-control.supplylogix.com
+idp-qa.supplylogix.com
+track.supplylogix.com
+mission-control-qa.supplylogix.com
+secure.supplylogix.com
+monitor.supplylogix.com
+kaiser.supplylogix.com

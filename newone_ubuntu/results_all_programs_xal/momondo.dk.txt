@@ -7,3 +7,15 @@ www.charter.momondo.dk
 charter.momondo.dk
 hotels.momondo.dk
 blog.momondo.dk
+awd.momondo.dk
+m.momondo.dk
+www.momondo.dk
+www.tsg.momondo.dk
+hotels.momondo.dk
+tsg.momondo.dk
+*.momondo.dk
+travel.momondo.dk
+blog.momondo.dk
+www.charter.momondo.dk
+charter.momondo.dk
+bownty.momondo.dk

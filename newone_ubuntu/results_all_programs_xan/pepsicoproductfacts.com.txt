@@ -1,3 +1,6 @@
 www.pepsicoproductfacts.com
 dev.pepsicoproductfacts.com
 stage.pepsicoproductfacts.com
+dev.pepsicoproductfacts.com
+stage.pepsicoproductfacts.com
+www.pepsicoproductfacts.com
