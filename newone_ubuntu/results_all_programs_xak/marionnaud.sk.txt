@@ -6,3 +6,11 @@ prod-cc.marionnaud.sk
 paygtw.marionnaud.sk
 ecom-data.marionnaud.sk
 campaign.marionnaud.sk
+mta-sts.marionnaud.sk
+ecom-data.marionnaud.sk
+paygtw.marionnaud.sk
+campaign.marionnaud.sk
+app.marionnaud.sk
+prod-cc.marionnaud.sk
+www.marionnaud.sk
+enterpriseenrollment.marionnaud.sk
