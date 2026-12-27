@@ -6,3 +6,7 @@ promo.visaeurope.ch
 www.visaeurope.ch
 7282343-rackspaceorgin.visaeurope.ch
 email.promo.visaeurope.ch
+email.promo.visaeurope.ch
+www.visaeurope.ch
+7282343-rackspaceorgin.visaeurope.ch
+promo.visaeurope.ch

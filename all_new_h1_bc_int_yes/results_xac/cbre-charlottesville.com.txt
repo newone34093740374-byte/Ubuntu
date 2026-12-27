@@ -3,3 +3,8 @@ sip.cbre-charlottesville.com
 lyncdiscover.cbre-charlottesville.com
 www.cbre-charlottesville.com
 autodiscover.cbre-charlottesville.com
+mail.cbre-charlottesville.com
+autodiscover.cbre-charlottesville.com
+sip.cbre-charlottesville.com
+lyncdiscover.cbre-charlottesville.com
+www.cbre-charlottesville.com

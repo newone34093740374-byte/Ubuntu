@@ -8,3 +8,13 @@ login.uat.ipendonet.com
 sso-dev.ipendonet.com
 remote.ipendonet.com
 ts.ipendonet.com
+ipendosms.ipendonet.com
+api.ipendonet.com
+intranet.ipendonet.com
+sso-dev.ipendonet.com
+www.ipendonet.com
+uat.ipendonet.com
+remote.ipendonet.com
+sso.ipendonet.com
+ts.ipendonet.com
+login.uat.ipendonet.com
