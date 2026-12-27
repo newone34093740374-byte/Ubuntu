@@ -1,0 +1,6 @@
+homeloanapp.pcmcu.org
+www.pcmcu.org
+newapplications.pcmcu.org
+autodiscover.pcmcu.org
+originateadmin.pcmcu.org
+barracuda.pcmcu.org

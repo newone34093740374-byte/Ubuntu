@@ -1,0 +1,17 @@
+www.weddingz.in
+*.weddingz.in
+mywzvenue.weddingz.in
+stg-api.weddingz.in
+e.weddingz.in
+m.eb-prod.weddingz.in
+media.weddingz.in
+api.weddingz.in
+m-staging.weddingz.in
+eb-prod.weddingz.in
+emagazine.weddingz.in
+m.weddingz.in
+user-management.weddingz.in
+www.staging.weddingz.in
+info.weddingz.in
+blog-cms.weddingz.in
+staging.weddingz.in

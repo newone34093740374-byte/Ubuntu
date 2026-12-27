@@ -1,1 +1,4 @@
 wild.merchantportal.app
+clover.merchantportal.app
+wild.merchantportal.app
+one.merchantportal.app
