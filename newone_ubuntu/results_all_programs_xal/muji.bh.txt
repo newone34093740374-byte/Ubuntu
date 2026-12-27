@@ -1,2 +1,4 @@
 www.muji.bh
 data.muji.bh
+data.muji.bh
+www.muji.bh

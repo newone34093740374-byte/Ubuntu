@@ -4,3 +4,8 @@ authoring.snackworks.ca
 origin.snackworks.ca
 www.snackworks.ca
 tagging.snackworks.ca
+www.snackworks.ca
+e.snackworks.ca
+origin.snackworks.ca
+mta.e.snackworks.ca
+tagging.snackworks.ca

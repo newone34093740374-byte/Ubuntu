@@ -6,3 +6,11 @@ uat.royalcaninup.com
 preprod.royalcaninup.com
 oktadev.royalcaninup.com
 dev.royalcaninup.com
+www.royalcaninup.com
+uat.royalcaninup.com
+preprod.royalcaninup.com
+qrdemo.royalcaninup.com
+dev2.royalcaninup.com
+oktadev.royalcaninup.com
+demo.royalcaninup.com
+dev.royalcaninup.com
