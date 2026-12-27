@@ -7,3 +7,13 @@ auth.seekpass.co
 business.seekpass.co
 *.internal.seekpass.co
 candidate-docs.seekpass.co
+business.seekpass.co
+internal.seekpass.co
+candidate-docs.seekpass.co
+image.seekpass.co
+developer.seekpass.co
+notifications.seekpass.co
+www.seekpass.co
+auth.seekpass.co
+help.seekpass.co
+app.seekpass.co
