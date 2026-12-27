@@ -1,1 +1,12 @@
 www.recap.com
+explorer.recap.com
+su.recap.com
+iq-lab-2.recap.com
+iq.recap.com
+reg.recap.com
+api.recap.com
+dev.recap.com
+iqtest.recap.com
+basic.recap.com
+www.recap.com
+scout.recap.com

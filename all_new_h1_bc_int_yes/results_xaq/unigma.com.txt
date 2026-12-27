@@ -5,3 +5,10 @@ dev1.unigma.com
 www.unigma.com
 dev2.unigma.com
 fx.unigma.com
+dev2.unigma.com
+dev1.unigma.com
+fx.unigma.com
+calculator.unigma.com
+support.unigma.com
+www.unigma.com
+signup.unigma.com
