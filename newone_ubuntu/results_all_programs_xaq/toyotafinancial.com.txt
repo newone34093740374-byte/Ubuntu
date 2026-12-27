@@ -3,3 +3,12 @@ smartpath.toyotafinancial.com
 stage2.toyotafinancial.com
 products.toyotafinancial.com
 authconsumer-stage.toyotafinancial.com
+apigateway-test.toyotafinancial.com
+authconsumer-stage.toyotafinancial.com
+smartpath.toyotafinancial.com
+***.toyotafinancial.com
+*.toyotafinancial.com
+products.toyotafinancial.com
+*.**.toyotafinancial.com
+**.toyotafinancial.com
+stage2.toyotafinancial.com
