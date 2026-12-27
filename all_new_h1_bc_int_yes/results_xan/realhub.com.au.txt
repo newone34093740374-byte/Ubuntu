@@ -12,3 +12,17 @@ docs.realhub.com.au
 webdisk.realhub.com.au
 dev.realhub.com.au
 cpanel.realhub.com.au
+dev.realhub.com.au
+api-docs.realhub.com.au
+gw0101.realhub.com.au
+app.staging.realhub.com.au
+www.realhub.com.au
+blog.realhub.com.au
+webdisk.realhub.com.au
+web.realhub.com.au
+xml.realhub.com.au
+mail.realhub.com.au
+webmail.realhub.com.au
+xml-dev.realhub.com.au
+docs.realhub.com.au
+cpanel.realhub.com.au
