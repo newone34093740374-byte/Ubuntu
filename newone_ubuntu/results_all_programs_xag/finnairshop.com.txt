@@ -1,0 +1,3 @@
+preprod.finnairshop.com
+www.finnairshop.com
+autodiscover.finnairshop.com

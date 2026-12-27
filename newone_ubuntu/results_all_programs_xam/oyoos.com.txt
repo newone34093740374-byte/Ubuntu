@@ -1,0 +1,4 @@
+help.oyoos.com
+staging.oyoos.com
+www.oyoos.com
+api.oyoos.com

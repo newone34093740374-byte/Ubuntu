@@ -1,0 +1,4 @@
+feedback.kopernio.com
+styleguide.kopernio.com
+staging.kopernio.com
+www.kopernio.com
