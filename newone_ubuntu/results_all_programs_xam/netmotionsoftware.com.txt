@@ -26,3 +26,17 @@ api.netmotionsoftware.com
 sip.netmotionsoftware.com
 test-api.netmotionsoftware.com
 discover.netmotionsoftware.com
+discover.netmotionsoftware.com
+event.netmotionsoftware.com
+helpdesk.netmotionsoftware.com
+sbapi.netmotionsoftware.com
+lyncdiscover.netmotionsoftware.com
+autodiscover.netmotionsoftware.com
+test-api.netmotionsoftware.com
+api.netmotionsoftware.com
+help.netmotionsoftware.com
+portal.netmotionsoftware.com
+www.netmotionsoftware.com
+support.netmotionsoftware.com
+cdn.netmotionsoftware.com
+sip.netmotionsoftware.com
