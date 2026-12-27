@@ -1,0 +1,10 @@
+merchant.boarding.elavon.de
+uat1.elavon.de
+it1.elavon.de
+it2.elavon.de
+it3.elavon.de
+config.boarding.elavon.de
+uat.elavon.de
+www.elavon.de
+api.boarding.elavon.de
+assisted.boarding.elavon.de
