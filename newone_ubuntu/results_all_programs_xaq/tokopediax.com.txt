@@ -1,2 +1,5 @@
 pay.tokopediax.com
 oec22-normal-alisg.tokopediax.com
+oec22-normal-alisg.tokopediax.com
+*.tokopediax.com
+pay.tokopediax.com
