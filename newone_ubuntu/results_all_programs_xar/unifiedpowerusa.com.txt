@@ -3,3 +3,8 @@ api.unifiedpowerusa.com
 portal.unifiedpowerusa.com
 nsapi.unifiedpowerusa.com
 www.unifiedpowerusa.com
+portal.unifiedpowerusa.com
+api.unifiedpowerusa.com
+nsapi.unifiedpowerusa.com
+siteview.unifiedpowerusa.com
+www.unifiedpowerusa.com

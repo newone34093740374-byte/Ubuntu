@@ -1,0 +1,12 @@
+*.johndeeretechinfo.com
+barracuda1.johndeeretechinfo.com
+waratah.johndeeretechinfo.com
+turf.johndeeretechinfo.com
+hitachi.johndeeretechinfo.com
+publisher.johndeeretechinfo.com
+static.johndeeretechinfo.com
+status.johndeeretechinfo.com
+www.johndeeretechinfo.com
+maintenance.johndeeretechinfo.com
+cdn.johndeeretechinfo.com
+d01.johndeeretechinfo.com
