@@ -5,3 +5,12 @@ hub.localwp.com
 community.localwp.com
 www.localwp.com
 build.localwp.com
+***.localwp.com
+community.localwp.com
+www.localwp.com
+mail.localwp.com
+*********.localwp.com
+cdn.localwp.com
+hub-staging.localwp.com
+hub.localwp.com
+build.localwp.com
