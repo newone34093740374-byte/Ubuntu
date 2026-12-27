@@ -1,0 +1,13 @@
+static.pentestz.pclender.org
+ffbf.pclender.org
+static.nexbank.pclender.org
+nexbank.pclender.org
+static.urla.pclender.org
+urla.pclender.org
+customdevdomain.pclender.org
+lb.dev.pclender.org
+pentestz.pclender.org
+static.pentest.pclender.org
+www.pclender.org
+pentest.pclender.org
+zabbix.pclender.org
