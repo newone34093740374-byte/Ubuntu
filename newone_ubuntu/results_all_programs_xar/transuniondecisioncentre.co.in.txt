@@ -12,3 +12,10 @@ www.test.transuniondecisioncentre.co.in
 mail.transuniondecisioncentre.co.in
 www.transuniondecisioncentre.co.in
 www.uat.transuniondecisioncentre.co.in
+mail.transuniondecisioncentre.co.in
+www.test.transuniondecisioncentre.co.in
+www.uat.transuniondecisioncentre.co.in
+www.prod.transuniondecisioncentre.co.in
+www.dc.transuniondecisioncentre.co.in
+www.transuniondecisioncentre.co.in
+dev.transuniondecisioncentre.co.in
