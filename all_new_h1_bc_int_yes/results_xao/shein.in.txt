@@ -1,0 +1,6 @@
+m.shein.in
+***.shein.in
+mail.shein.in
+wildcard.shein.in
+www.shein.in
+*.shein.in

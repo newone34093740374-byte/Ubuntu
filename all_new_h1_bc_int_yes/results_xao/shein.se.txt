@@ -1,0 +1,5 @@
+app.shein.se
+*.shein.se
+m.shein.se
+www.shein.se
+***.shein.se
