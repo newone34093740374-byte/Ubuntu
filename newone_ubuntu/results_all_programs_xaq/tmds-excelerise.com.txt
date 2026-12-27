@@ -1,3 +1,6 @@
 www.tmds-excelerise.com
 sftp.tmds-excelerise.com
 services.tmds-excelerise.com
+sftp.tmds-excelerise.com
+www.tmds-excelerise.com
+services.tmds-excelerise.com
