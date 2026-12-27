@@ -3,3 +3,8 @@ platform.pen.preprod.aws.testprovide.com
 www.testprovide.com
 platform.demo.preprod.aws.testprovide.com
 angler-review1.testprovide.com
+platform.demo.preprod.aws.testprovide.com
+angler-review1.testprovide.com
+www.testprovide.com
+angler.review1.preprod.aws.testprovide.com
+platform.pen.preprod.aws.testprovide.com

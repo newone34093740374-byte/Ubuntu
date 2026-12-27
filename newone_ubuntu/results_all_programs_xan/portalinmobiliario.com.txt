@@ -5,3 +5,10 @@ matt.portalinmobiliario.com
 melidata.portalinmobiliario.com
 ar.portalinmobiliario.com
 auth.portalinmobiliario.com
+statistics.portalinmobiliario.com
+m.portalinmobiliario.com
+ar.portalinmobiliario.com
+matt.portalinmobiliario.com
+www.portalinmobiliario.com
+auth.portalinmobiliario.com
+melidata.portalinmobiliario.com
