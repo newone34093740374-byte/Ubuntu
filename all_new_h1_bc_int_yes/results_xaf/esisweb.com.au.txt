@@ -1,0 +1,11 @@
+b2b.uat.esisweb.com.au
+help.esisweb.com.au
+api.uat.esisweb.com.au
+app.esisweb.com.au
+web.esisweb.com.au
+b2b.esisweb.com.au
+app.uat.esisweb.com.au
+api.esisweb.com.au
+web.uat.esisweb.com.au
+autodiscover.esisweb.com.au
+app.dev.esisweb.com.au

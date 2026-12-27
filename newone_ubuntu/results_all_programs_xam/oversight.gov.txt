@@ -1,0 +1,13 @@
+dev-azure-pandemic.oversight.gov
+cpboig.oversight.gov
+diaoig.oversight.gov
+aocoig.oversight.gov
+usdaoig.oversight.gov
+dojoig-qa.oversight.gov
+AbilityOne.oversight.gov
+www.oversight.gov
+naraoig.oversight.gov
+pandemic.oversight.gov
+qa-www.oversight.gov
+abilityone.oversight.gov
+nrcoig.oversight.gov
