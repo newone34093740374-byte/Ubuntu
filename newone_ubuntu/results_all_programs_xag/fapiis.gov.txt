@@ -2,3 +2,6 @@ www.fapiis.gov
 alpha.fapiis.gov
 beta.fapiis.gov
 w.fapiis.gov
+beta.fapiis.gov
+www.fapiis.gov
+alpha.fapiis.gov

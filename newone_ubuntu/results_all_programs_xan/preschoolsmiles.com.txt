@@ -8,3 +8,13 @@ mta.e.preschoolsmiles.com
 www.preschoolsmiles.com
 identityapi.preschoolsmiles.com
 cloud.e.preschoolsmiles.com
+view.e.preschoolsmiles.com
+cloud.e.preschoolsmiles.com
+image.e.preschoolsmiles.com
+identityapi.preschoolsmiles.com
+accounts.preschoolsmiles.com
+www4.preschoolsmiles.com
+mta.e.preschoolsmiles.com
+www.preschoolsmiles.com
+click.e.preschoolsmiles.com
+e.preschoolsmiles.com

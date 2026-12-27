@@ -7,3 +7,16 @@ stage.rockstarnorth.com
 mail.rockstarnorth.com
 sip.rockstarnorth.com
 dev.rockstarnorth.com
+owa.rockstarnorth.com
+sip.rockstarnorth.com
+dev.rockstarnorth.com
+stage.rockstarnorth.com
+lyncdiscover.rockstarnorth.com
+discoverReceiver.rockstarnorth.com
+glengoyne.rockstarnorth.com
+www.rockstarnorth.com
+autodiscover.rockstarnorth.com
+mail.rockstarnorth.com
+www.dev.rockstarnorth.com
+Lyncdiscover.rockstarnorth.com
+discoverreceiver.rockstarnorth.com

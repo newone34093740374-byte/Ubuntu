@@ -3,3 +3,7 @@ newaccounts.wftfcu.com
 newaccounts-admin.wftfcu.com
 mail.wftfcu.com
 wwww.wftfcu.com
+newaccounts.wftfcu.com
+newaccounts-admin.wftfcu.com
+www.wftfcu.com
+mail.wftfcu.com
