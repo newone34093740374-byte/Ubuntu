@@ -20,3 +20,14 @@ www.visa.cn
 efed.cte.visa.cn
 visatokenservices-b2c-apis-cn.visa.cn
 sandbox.issuertools.visa.cn
+visatokenservices-sbx-b2c-apis-cn.visa.cn
+efed.cte.visa.cn
+vcmm.visa.cn
+efed.visa.cn
+issuertools.visa.cn
+sandbox.issuertools.visa.cn
+visatokenservices-b2c-apis-cn.visa.cn
+sandbox.vcmm.visa.cn
+www.visa.cn
+vdcs.visa.cn
+sandbox.vdcs.visa.cn
