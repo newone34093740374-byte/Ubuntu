@@ -1,0 +1,4 @@
+dev-proxy.commercecontrol.com
+www.commercecontrol.com
+staging-proxy.commercecontrol.com
+qa-proxy.commercecontrol.com
