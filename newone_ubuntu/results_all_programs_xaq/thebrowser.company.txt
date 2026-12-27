@@ -2,3 +2,7 @@ www.thebrowser.company
 eighten-bloc-party.thebrowser.company
 seriesa.thebrowser.company
 api.thebrowser.company
+seriesa.thebrowser.company
+api.thebrowser.company
+eighten-bloc-party.thebrowser.company
+www.thebrowser.company

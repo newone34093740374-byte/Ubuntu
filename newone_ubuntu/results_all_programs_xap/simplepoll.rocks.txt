@@ -7,3 +7,12 @@ static-s3.simplepoll.rocks
 blog.simplepoll.rocks
 biztools.simplepoll.rocks
 metabase.simplepoll.rocks
+pha.simplepoll.rocks
+metabase.simplepoll.rocks
+content.simplepoll.rocks
+biztools.simplepoll.rocks
+static-s3.simplepoll.rocks
+help.simplepoll.rocks
+retool.simplepoll.rocks
+blog.simplepoll.rocks
+www.simplepoll.rocks
