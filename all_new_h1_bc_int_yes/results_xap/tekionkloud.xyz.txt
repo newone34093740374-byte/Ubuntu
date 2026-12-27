@@ -24,3 +24,16 @@ integrations-bifrost-perf-api.tekionkloud.xyz
 perf-map.tekionkloud.xyz
 pfarc.tekionkloud.xyz
 perf-tpay-sdk.tekionkloud.xyz
+consumer-digitial-retail.tekionkloud.xyz
+app.tekionkloud.xyz
+perf1-jenkins.tekionkloud.xyz
+zipkin.tekionkloud.xyz
+integrations-bifrost-perf-api.tekionkloud.xyz
+nwpfarc.tekionkloud.xyz
+perf-tpay-sdk.tekionkloud.xyz
+perf-tpay-kibana.tekionkloud.xyz
+perf-logging-kibana.tekionkloud.xyz
+pfarc.tekionkloud.xyz
+perf-apm-kibana.tekionkloud.xyz
+global-scheduling.tekionkloud.xyz
+perf-map.tekionkloud.xyz
