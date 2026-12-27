@@ -1,0 +1,7 @@
+*.research.finance
+cfd.research.finance
+europa.research.finance
+cfd-s.research.finance
+university.research.finance
+www.research.finance
+s.research.finance
