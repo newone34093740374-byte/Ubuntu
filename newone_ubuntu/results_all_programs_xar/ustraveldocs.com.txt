@@ -1,0 +1,15 @@
+www.ufjnicos.ustraveldocs.com
+relay.ustraveldocs.com
+portalcf.ustraveldocs.com
+pminternal.ustraveldocs.com
+cdn.ustraveldocs.com
+www2.ustraveldocs.com
+staging2012.ustraveldocs.com
+*.ustraveldocs.com
+portal.ustraveldocs.com
+www.ustraveldocs.com
+webserver2002.ustraveldocs.com
+atlas-visa-assist.ustraveldocs.com
+pm.ustraveldocs.com
+pmexternal.ustraveldocs.com
+ufjnicos.ustraveldocs.com
