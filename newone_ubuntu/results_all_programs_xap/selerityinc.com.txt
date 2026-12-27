@@ -4,3 +4,8 @@ context-private.selerityinc.com
 ec2vconp-wrr-hc.selerityinc.com
 www.selerityinc.com
 ec2ctxp1-l-hc.selerityinc.com
+staging.selerityinc.com
+ec2vctxp11.selerityinc.com
+context-private.selerityinc.com
+www.selerityinc.com
+ec2ctxp1-l-hc.selerityinc.com
