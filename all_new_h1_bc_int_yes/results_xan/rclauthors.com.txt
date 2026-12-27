@@ -2,3 +2,7 @@ www.rclauthors.com
 qa.rclauthors.com
 preprod.rclauthors.com
 ***.rclauthors.com
+*.rclauthors.com
+preprod.rclauthors.com
+qa.rclauthors.com
+www.rclauthors.com

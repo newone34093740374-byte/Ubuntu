@@ -9,3 +9,7 @@ ns1.nationalbanknet.gov
 ns2.nationalbanknet.gov
 *.nationalbanknet.gov
 www.nationalbanknet.gov
+ns1.nationalbanknet.gov
+ns2.nationalbanknet.gov
+*.nationalbanknet.gov
+www.nationalbanknet.gov
