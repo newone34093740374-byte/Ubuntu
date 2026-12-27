@@ -6,3 +6,9 @@ flavors.visittheusa.fr
 m.visittheusa.fr
 www.visittheusa.fr
 traveltrade.visittheusa.fr
+www.visittheusa.fr
+m.visittheusa.fr
+traveltrade.visittheusa.fr
+*.visittheusa.fr
+outdoors.visittheusa.fr
+flavors.visittheusa.fr

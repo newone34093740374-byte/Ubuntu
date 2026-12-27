@@ -1,2 +1,3 @@
 adfs.healthefx.net
 *.healthefx.net
+adfs.healthefx.net
