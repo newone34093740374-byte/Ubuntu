@@ -2,3 +2,7 @@ online.marshallcommunitycu.com
 mail.marshallcommunitycu.com
 www.marshallcommunitycu.com
 cert.marshallcommunitycu.com
+www.marshallcommunitycu.com
+cert.marshallcommunitycu.com
+online.marshallcommunitycu.com
+mail.marshallcommunitycu.com

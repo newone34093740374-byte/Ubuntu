@@ -1,0 +1,9 @@
+dev.petcarebotapi.mars-dna.com
+dev.petcarellmapi.mars-dna.com
+max-doccompliance.mars-dna.com
+qms-dashboard.mars-dna.com
+qmsauditportal.mars-dna.com
+mars-cc-platform-dev.mars-dna.com
+dev.petcarechatbot.mars-dna.com
+staging.petcarechatbot.mars-dna.com
+qmsauditportaldev.mars-dna.com
