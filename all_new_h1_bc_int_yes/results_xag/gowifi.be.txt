@@ -1,0 +1,2 @@
+ns2.gowifi.be
+ns1.gowifi.be

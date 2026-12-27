@@ -5,3 +5,10 @@ mail.woodlandsmed.com
 pacs.woodlandsmed.com
 credentialing.woodlandsmed.com
 webdisk.woodlandsmed.com
+mail.woodlandsmed.com
+www.woodlandsmed.com
+pacs.woodlandsmed.com
+webdisk.woodlandsmed.com
+credentialing.woodlandsmed.com
+remote.woodlandsmed.com
+doctor.woodlandsmed.com

@@ -1,0 +1,8 @@
+online.membersourcecu.org
+homebanking.membersourcecu.org
+autodiscover.membersourcecu.org
+mail.membersourcecu.org
+cert.membersourcecu.org
+www.membersourcecu.org
+owa.membersourcecu.org
+comm.membersourcecu.org

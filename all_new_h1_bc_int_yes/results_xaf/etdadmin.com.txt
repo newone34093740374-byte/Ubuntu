@@ -1,0 +1,8 @@
+202.etdadmin.com
+secure.etdadmin.com
+upload.etdadmin.com
+201.etdadmin.com
+www.etdadmin.com
+upload-pprd.etdadmin.com
+secure-pprd.etdadmin.com
+pprd.etdadmin.com

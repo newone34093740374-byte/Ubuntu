@@ -1,0 +1,9 @@
+newmember.originate.membersonenj.org
+start.membersonenj.org
+*.membersonenj.org
+www.originate-admin.membersonenj.org
+vpn.membersonenj.org
+www.membersonenj.org
+www.newmember.originate.membersonenj.org
+originate-admin.membersonenj.org
+www.vpn.membersonenj.org
