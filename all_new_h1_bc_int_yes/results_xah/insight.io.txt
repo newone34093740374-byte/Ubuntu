@@ -1,0 +1,4 @@
+blog.insight.io
+docs.insight.io
+www.insight.io
+*.insight.io
