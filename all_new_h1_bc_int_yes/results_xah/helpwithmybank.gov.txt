@@ -19,3 +19,10 @@ appsec.etl.helpwithmybank.gov
 www.helpwithmybank.gov
 appsec3.helpwithmybank.gov
 www2.helpwithmybank.gov
+www.etl.helpwithmybank.gov
+weps.etl.helpwithmybank.gov
+appsec.helpwithmybank.gov
+appsec.etl.helpwithmybank.gov
+www.helpwithmybank.gov
+appsec3.helpwithmybank.gov
+www2.helpwithmybank.gov

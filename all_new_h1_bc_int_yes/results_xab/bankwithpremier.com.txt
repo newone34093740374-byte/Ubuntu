@@ -1,0 +1,12 @@
+mail.bankwithpremier.com
+owa.bankwithpremier.com
+meet.bankwithpremier.com
+dialin.bankwithpremier.com
+lync.bankwithpremier.com
+fileshare.bankwithpremier.com
+newaccount-admin.bankwithpremier.com
+newaccount.bankwithpremier.com
+smtp.bankwithpremier.com
+lyncdiscover.bankwithpremier.com
+mail2.bankwithpremier.com
+www.bankwithpremier.com
