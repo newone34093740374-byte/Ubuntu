@@ -2,3 +2,6 @@ www.westtexascu.com
 ******.westtexascu.com
 cert.westtexascu.com
 online.westtexascu.com
+online.westtexascu.com
+cert.westtexascu.com
+www.westtexascu.com

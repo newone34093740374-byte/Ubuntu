@@ -5,3 +5,13 @@ online.pefcu.org
 mail.pefcu.org
 autodiscover.pefcu.org
 www.pefcu.org
+cert.pefcu.org
+www.pefcu.org
+accounts-admin.pefcu.org
+autodiscover.pefcu.org
+w.pefcu.org
+mail.pefcu.org
+pay.pefcu.org
+accounts.pefcu.org
+fonline.pefcu.org
+online.pefcu.org
