@@ -1,0 +1,5 @@
+webapidmi.cbreresidencial.com
+www.cbreresidencial.com
+docdmi.cbreresidencial.com
+dmi.cbreresidencial.com
+apidmi.cbreresidencial.com

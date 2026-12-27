@@ -2,3 +2,7 @@ uat2.sequentraqa.com
 demo.sequentraqa.com
 mail.sequentraqa.com
 www.sequentraqa.com
+mail.sequentraqa.com
+uat2.sequentraqa.com
+www.sequentraqa.com
+demo.sequentraqa.com

@@ -12,3 +12,17 @@ marksman.surefireag.com
 www.surefireag.com
 quickdraw.surefireag.com
 store.surefireag.com
+marksman.surefireag.com
+www.surefireag.com
+site.marksman.surefireag.com
+site.staging.marksman.surefireag.com
+elink.surefireag.com
+core.surefireag.com
+support.surefireag.com
+supportstaging.surefireag.com
+quickdraw.surefireag.com
+store.surefireag.com
+staging.marksman.surefireag.com
+surefireag.surefireag.com
+toolbox.surefireag.com
+crm.surefireag.com
