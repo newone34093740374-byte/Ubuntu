@@ -1,0 +1,9 @@
+accounts.devin.ai
+api.devin.ai
+support.devin.ai
+status.devin.ai
+legacy.devin.ai
+auth.devin.ai
+app.devin.ai
+docs.devin.ai
+preview.devin.ai
