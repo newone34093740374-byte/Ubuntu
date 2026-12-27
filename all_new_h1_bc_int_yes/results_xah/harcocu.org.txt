@@ -3,3 +3,8 @@ cert.harcocu.org
 homebanking.harcocu.org
 online.harcocu.org
 www.harcocu.org
+homebanking.harcocu.org
+mailsafe.harcocu.org
+online.harcocu.org
+cert.harcocu.org
+www.harcocu.org

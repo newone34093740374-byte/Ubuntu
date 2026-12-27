@@ -3,3 +3,8 @@ uat-www.cbre.ae
 www.cbre.ae
 blog.cbre.ae
 uat.commercial-listings.cbre.ae
+uat.commercial-listings.cbre.ae
+www.commercial-listings.cbre.ae
+blog.cbre.ae
+www.cbre.ae
+uat-www.cbre.ae
