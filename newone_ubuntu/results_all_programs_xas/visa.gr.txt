@@ -6,3 +6,7 @@ email.promo.visa.gr
 7282343-rackspaceorgin.visa.gr
 www.visa.gr
 promo.visa.gr
+promo.visa.gr
+7282343-rackspaceorgin.visa.gr
+www.visa.gr
+email.promo.visa.gr
