@@ -1,2 +1,3 @@
 mx.exlibrisgroup.net
 *.exlibrisgroup.net
+mx.exlibrisgroup.net

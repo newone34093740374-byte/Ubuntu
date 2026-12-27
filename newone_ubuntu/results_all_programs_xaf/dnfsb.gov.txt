@@ -30,3 +30,17 @@ dnfsbstg.dnfsb.gov
 vcse1.dnfsb.gov
 dnfsbdev.dnfsb.gov
 www.dnfsb.gov
+vcse2.dnfsb.gov
+vpnportal.dnfsb.gov
+secgat.dnfsb.gov
+dnfsbstg.dnfsb.gov
+www.dnfsb.gov
+vcsc1.dnfsb.gov
+vcse.dnfsb.gov
+vcse1.dnfsb.gov
+h1006sjvce002.dnfsb.gov
+dnfsbdev.dnfsb.gov
+h1006tavce001.dnfsb.gov
+vcsc.dnfsb.gov
+vcsc2.dnfsb.gov
+h1006vcecluster.dnfsb.gov
