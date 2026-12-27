@@ -2,3 +2,7 @@ cdn.pdst.fm
 ping.pdst.fm
 api.pdst.fm
 sink.pdst.fm
+api.pdst.fm
+ping.pdst.fm
+cdn.pdst.fm
+sink.pdst.fm
