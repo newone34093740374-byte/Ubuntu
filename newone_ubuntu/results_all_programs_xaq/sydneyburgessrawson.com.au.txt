@@ -4,3 +4,14 @@ avaya.sydneyburgessrawson.com.au
 mobile.sydneyburgessrawson.com.au
 www.sydneyburgessrawson.com.au
 mail.sydneyburgessrawson.com.au
+mobile.sydneyburgessrawson.com.au
+webmail.sydneyburgessrawson.com.au
+autodiscover.sydneyburgessrawson.com.au
+portal.sydneyburgessrawson.com.au
+webdisk.sydneyburgessrawson.com.au
+avaya.sydneyburgessrawson.com.au
+cpcalendars.sydneyburgessrawson.com.au
+cpanel.sydneyburgessrawson.com.au
+cpcontacts.sydneyburgessrawson.com.au
+www.sydneyburgessrawson.com.au
+mail.sydneyburgessrawson.com.au

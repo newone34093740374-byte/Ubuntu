@@ -3,3 +3,8 @@ chef-master.lyst.co
 office.lyst.co
 git.lyst.co
 graphite.lyst.co
+office.lyst.co
+graphite-2019-internal.lyst.co
+chef-master.lyst.co
+git.lyst.co
+graphite.lyst.co
