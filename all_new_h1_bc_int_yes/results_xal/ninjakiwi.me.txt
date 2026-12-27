@@ -6,3 +6,6 @@ buildtracking.ninjakiwi.me
 api.ninjakiwi.me
 deploy.ninjakiwi.me
 chat-admin.ninjakiwi.me
+rancher.ninjakiwi.me
+mynk-dash.ninjakiwi.me
+chat-admin.ninjakiwi.me
