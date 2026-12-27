@@ -1,2 +1,4 @@
 cert.camuycooperativa.com
 online.camuycooperativa.com
+online.camuycooperativa.com
+cert.camuycooperativa.com

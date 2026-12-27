@@ -4,3 +4,8 @@ m.discoveramerica.fr
 www.discoveramerica.fr
 m.discoveramerica.fr
 www.discoveramerica.fr
+flavors.discoveramerica.fr
+outdoors.discoveramerica.fr
+www.discoveramerica.fr
+preview.discoveramerica.fr
+m.discoveramerica.fr

@@ -29,3 +29,9 @@ docs.parse.ly
 www.parse.ly
 fpa-events.blog.parse.ly
 preview.parse.ly
+static.parse.ly
+alpha.parse.ly
+blog.parse.ly
+docs.parse.ly
+www.parse.ly
+gs.parse.ly

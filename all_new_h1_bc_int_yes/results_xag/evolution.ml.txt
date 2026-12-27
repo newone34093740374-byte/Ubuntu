@@ -6,3 +6,11 @@ v3.esp.evolution.ml
 landuse.evolution.ml
 v2.esp.evolution.ml
 esp.evolution.ml
+demoapps.evolution.ml
+landuse.evolution.ml
+k8s.esp.evolution.ml
+esp.evolution.ml
+xprize.evolution.ml
+v2.esp.evolution.ml
+release.enn.evolution.ml
+v3.esp.evolution.ml
