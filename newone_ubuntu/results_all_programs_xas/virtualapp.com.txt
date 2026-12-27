@@ -4,3 +4,6 @@ dr.virtualapp.com
 www.virtualapp.com
 dr.virtualapp.com
 sftp-dr.virtualapp.com
+sftp-dr.virtualapp.com
+dr.virtualapp.com
+www.virtualapp.com

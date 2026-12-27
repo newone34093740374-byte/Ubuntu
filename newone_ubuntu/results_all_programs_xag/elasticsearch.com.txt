@@ -33,3 +33,16 @@ purchases.elasticsearch.com
 go.elasticsearch.com
 elasticsearchadtest.ad.test.elasticsearch.com
 old.elasticsearch.com
+training.elasticsearch.com
+www.elasticsearch.com
+demo.elasticsearch.com
+elasticsearchadtest.ad.test.elasticsearch.com
+info.elasticsearch.com
+purchases.elasticsearch.com
+marvel-stats.elasticsearch.com
+old.elasticsearch.com
+zdsupport.elasticsearch.com
+new.elasticsearch.com
+devrel.elasticsearch.com
+support.elasticsearch.com
+go.elasticsearch.com
