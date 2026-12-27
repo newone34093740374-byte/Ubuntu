@@ -1,0 +1,10 @@
+mail.arrow.cn
+cart.arrow.cn
+www.arrow.cn
+*.arrow.cn
+dev.arrow.cn
+expocr.arrow.cn
+***.arrow.cn
+report.arrow.cn
+images.arrow.cn
+api.arrow.cn
