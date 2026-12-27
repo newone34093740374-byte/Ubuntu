@@ -1,0 +1,17 @@
+devmon.bidtracker.com.au
+notifications.bidtracker.com.au
+contracts.test.bidtracker.com.au
+staging.bidtracker.com.au
+testing.bidtracker.com.au
+contracts.bidtracker.com.au
+contracts.stag.bidtracker.com.au
+web-staging.bidtracker.com.au
+portal.bidtracker.com.au
+www.bidtracker.com.au
+notifications.stag.bidtracker.com.au
+offsite-signing.bidtracker.com.au
+tag.test.bidtracker.com.au
+tag.stag.bidtracker.com.au
+tag.bidtracker.com.au
+notifications.test.bidtracker.com.au
+debugging.bidtracker.com.au

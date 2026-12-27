@@ -2,3 +2,7 @@ vet-ui-dev.petpaw.com
 www.petpaw.com
 dvet.petpaw.com
 vet.petpaw.com
+www.petpaw.com
+dvet.petpaw.com
+vet.petpaw.com
+vet-ui-dev.petpaw.com
