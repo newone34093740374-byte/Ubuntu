@@ -8,3 +8,13 @@ shop.dyson.com.ro
 staging.admin.dyson.com.ro
 1.dyson.com.ro
 gtm.dyson.com.ro
+www.dyson.com.ro
+support.dyson.com.ro
+saa.dyson.com.ro
+shop.dyson.com.ro
+vpce.dyson.com.ro
+staging.admin.dyson.com.ro
+staging.dyson.com.ro
+admin.dyson.com.ro
+gtm.dyson.com.ro
+1.dyson.com.ro
