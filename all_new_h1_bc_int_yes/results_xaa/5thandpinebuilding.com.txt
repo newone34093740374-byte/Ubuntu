@@ -7,3 +7,12 @@ webmail.5thandpinebuilding.com
 e.5thandpinebuilding.com
 ftp.5thandpinebuilding.com
 imap.5thandpinebuilding.com
+smtp.5thandpinebuilding.com
+www.5thandpinebuilding.com
+webmail.5thandpinebuilding.com
+email.5thandpinebuilding.com
+mail.5thandpinebuilding.com
+pop.5thandpinebuilding.com
+e.5thandpinebuilding.com
+ftp.5thandpinebuilding.com
+imap.5thandpinebuilding.com

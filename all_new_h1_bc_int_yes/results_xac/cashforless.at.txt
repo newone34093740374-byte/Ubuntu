@@ -2,3 +2,6 @@ hostmaster.cashforless.at
 portal.cashforless.at
 www.cashforless.at
 hello.cashforless.at
+www.cashforless.at
+hostmaster.cashforless.at
+portal.cashforless.at

@@ -23,3 +23,11 @@ webdisk.patentresourcesgroup.com
 cpcalendars.patentresourcesgroup.com
 mail.patentresourcesgroup.com
 cpanel.patentresourcesgroup.com
+mail.patentresourcesgroup.com
+www.patentresourcesgroup.com
+autodiscover.patentresourcesgroup.com
+webdisk.patentresourcesgroup.com
+cpcontacts.patentresourcesgroup.com
+webmail.patentresourcesgroup.com
+cpanel.patentresourcesgroup.com
+cpcalendars.patentresourcesgroup.com
