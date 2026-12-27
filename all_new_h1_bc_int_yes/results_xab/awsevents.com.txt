@@ -1,0 +1,6 @@
+registration.awsevents.com
+reinforce.awsevents.com
+catalog.awsevents.com
+awsomeday-apj.virtual.awsevents.com
+innovate-latam-es.virtual.awsevents.com
+reinvent.awsevents.com
