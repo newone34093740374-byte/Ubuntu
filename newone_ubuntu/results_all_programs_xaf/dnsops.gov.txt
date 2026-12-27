@@ -16,3 +16,9 @@ snip1v6.dnsops.gov
 leres.lbl.dnsops.gov
 www.dnsops.gov
 main.dnsops.gov
+snip1v6.dnsops.gov
+email-test.had.dnsops.gov
+main.dnsops.gov
+www.dnsops.gov
+leres.lbl.dnsops.gov
+monitor.dnsops.gov
