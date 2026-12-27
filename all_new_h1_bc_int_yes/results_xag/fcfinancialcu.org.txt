@@ -1,3 +1,6 @@
 www.fcfinancialcu.org
 cert.fcfinancialcu.org
 online.fcfinancialcu.org
+www.fcfinancialcu.org
+cert.fcfinancialcu.org
+online.fcfinancialcu.org

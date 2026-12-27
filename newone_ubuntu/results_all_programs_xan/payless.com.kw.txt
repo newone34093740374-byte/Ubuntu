@@ -2,3 +2,4 @@ www.payless.com.kw
 www.payless.com.kw
 www.payless.com.kw
 *.payless.com.kw
+www.payless.com.kw

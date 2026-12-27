@@ -1,2 +1,4 @@
 dev.academicvideostore.com
 www.academicvideostore.com
+dev.academicvideostore.com
+www.academicvideostore.com
