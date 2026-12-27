@@ -1,0 +1,4 @@
+ssf-bridge.sgnlapis.cloud
+config.azure-eastus.stg.sgnlapis.cloud
+authzen.sgnlapis.cloud
+access.azure-eastus.stg.sgnlapis.cloud

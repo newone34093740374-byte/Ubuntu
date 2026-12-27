@@ -7,3 +7,12 @@ account.lifewtr.com
 www.ar.lifewtr.com
 policy.lifewtr.com
 brandbook.lifewtr.com
+signup.lifewtr.com
+www.ar.lifewtr.com
+account.lifewtr.com
+policy.lifewtr.com
+www.lifeunseen.lifewtr.com
+www.lifewtr.com
+ar.lifewtr.com
+brandbook.lifewtr.com
+lifeunseen.lifewtr.com
