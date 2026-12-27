@@ -1,1 +1,2 @@
 diag2.localitycloud.com
+diag2.localitycloud.com
