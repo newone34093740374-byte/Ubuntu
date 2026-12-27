@@ -14,3 +14,11 @@ secure.securegatewayaccess.com
 ns1.securegatewayaccess.com
 customerservice.securegatewayaccess.com
 rps.securegatewayaccess.com
+secure.securegatewayaccess.com
+rps.securegatewayaccess.com
+ns2.securegatewayaccess.com
+cs.securegatewayaccess.com
+www.securegatewayaccess.com
+ns1.securegatewayaccess.com
+beta.securegatewayaccess.com
+customerservice.securegatewayaccess.com

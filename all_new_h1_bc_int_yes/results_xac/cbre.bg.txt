@@ -2,3 +2,6 @@ uat.ofisi.cbre.bg
 uat-www.cbre.bg
 www.cbre.bg
 www.ofisi.cbre.bg
+www.ofisi.cbre.bg
+uat-www.cbre.bg
+www.cbre.bg

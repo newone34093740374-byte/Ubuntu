@@ -4,3 +4,9 @@ www.cbre.be
 efficy.cbre.be
 uat.efficy.cbre.be
 cov-www.cbre.be
+efficy.cbre.be
+cov-www.cbre.be
+futureproofoffices.cbre.be
+uat-www.cbre.be
+www.cbre.be
+uat.efficy.cbre.be
