@@ -6,3 +6,11 @@ login.windsurf.com
 auth.windsurf.com
 status.windsurf.com
 help.windsurf.com
+trust.windsurf.com
+staging-real-2.windsurf.com
+status.windsurf.com
+auth.windsurf.com
+partners.windsurf.com
+login.windsurf.com
+help.windsurf.com
+server.self-serve.windsurf.com

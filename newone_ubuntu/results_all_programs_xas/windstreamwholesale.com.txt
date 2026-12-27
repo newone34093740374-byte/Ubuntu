@@ -20,3 +20,17 @@ revchain.windstreamwholesale.com
 customers.windstreamwholesale.com
 api.windstreamwholesale.com
 content.windstreamwholesale.com
+bold.windstreamwholesale.com
+api.windstreamwholesale.com
+internal.windstreamwholesale.com
+customers2.windstreamwholesale.com
+customers3.windstreamwholesale.com
+internal2.windstreamwholesale.com
+api-restricted.windstreamwholesale.com
+osiris.windstreamwholesale.com
+customers.windstreamwholesale.com
+staff.windstreamwholesale.com
+www.windstreamwholesale.com
+internal3.windstreamwholesale.com
+content.windstreamwholesale.com
+www-redirect.windstreamwholesale.com

@@ -7,3 +7,12 @@ login.smartchargerewards.com
 login.staging.smartchargerewards.com
 mta.info.smartchargerewards.com
 login.scr-qa.smartchargerewards.com
+cloud.info.smartchargerewards.com
+login.staging.smartchargerewards.com
+dogfoodrewards.smartchargerewards.com
+mta.info.smartchargerewards.com
+image.info.smartchargerewards.com
+login.scr-qa.smartchargerewards.com
+click.info.smartchargerewards.com
+view.info.smartchargerewards.com
+login.smartchargerewards.com
