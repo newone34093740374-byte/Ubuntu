@@ -1,0 +1,9 @@
+ical.epic-care.com
+mail.epic-care.com
+www.epic-care.com
+meetings.epic-care.com
+autodiscover.epic-care.com
+www.mail.epic-care.com
+citrix.epic-care.com
+vpn.epic-care.com
+rds.epic-care.com

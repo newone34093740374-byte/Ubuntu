@@ -1,0 +1,8 @@
+*.staging.aonexpatinsurance.com
+*.aonexpatinsurance.com
+*.www-azure.aonexpatinsurance.com
+staging-azure.aonexpatinsurance.com
+www-azure.aonexpatinsurance.com
+*.staging-azure.aonexpatinsurance.com
+staging.aonexpatinsurance.com
+www.aonexpatinsurance.com
