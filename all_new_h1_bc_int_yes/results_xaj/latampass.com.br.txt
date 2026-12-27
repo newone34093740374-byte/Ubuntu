@@ -1,2 +1,4 @@
 www.latampass.com.br
 qa.latampass.com.br
+qa.latampass.com.br
+www.latampass.com.br
