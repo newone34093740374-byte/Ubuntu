@@ -1,0 +1,14 @@
+client-logs-dashboard-va2.boardkingsgame.com
+ftp.boardkingsgame.com
+api.boardkingsgame.com
+messaging-dsa.boardkingsgame.com
+prod-bk-dp.boardkingsgame.com
+s3repo.boardkingsgame.com
+s3repo-qa.boardkingsgame.com
+client-logs-dashboard.dev.boardkingsgame.com
+www.boardkingsgame.com
+dev.boardkingsgame.com
+logs-ca1.boardkingsgame.com
+logs.boardkingsgame.com
+api-gw-va2.boardkingsgame.com
+logs-va2.boardkingsgame.com

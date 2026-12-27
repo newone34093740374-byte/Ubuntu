@@ -8,3 +8,13 @@ msoid.unitrendsmsp.com
 mysql.unitrendsmsp.com
 www.unitrendsmsp.com
 ww2.unitrendsmsp.com
+enterpriseenrollment.unitrendsmsp.com
+go.unitrendsmsp.com
+join.unitrendsmsp.com
+mysql.unitrendsmsp.com
+www.unitrendsmsp.com
+msoid.unitrendsmsp.com
+ww2.unitrendsmsp.com
+enterpriseregistration.unitrendsmsp.com
+autodiscover.unitrendsmsp.com
+info.unitrendsmsp.com

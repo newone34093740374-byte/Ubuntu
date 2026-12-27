@@ -2,3 +2,8 @@ www.ezvizru.com
 i.ezvizru.com
 rusproxy.ezvizru.com
 irus.ezvizru.com
+rusproxy.ezvizru.com
+www.ezvizru.com
+i.ezvizru.com
+apirus.ezvizru.com
+irus.ezvizru.com
