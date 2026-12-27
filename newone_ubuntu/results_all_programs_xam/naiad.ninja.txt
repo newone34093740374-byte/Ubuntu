@@ -37,3 +37,16 @@ waffle.naiad.ninja
 devices.naiad.ninja
 ignite.naiad.ninja
 beacon.naiad.ninja
+aqora-static.naiad.ninja
+hive.naiad.ninja
+buzz.naiad.ninja
+beacon.naiad.ninja
+aqora-run.naiad.ninja
+aqora-api.naiad.ninja
+ignite.naiad.ninja
+aqora.naiad.ninja
+pulse.naiad.ninja
+blaze.naiad.ninja
+particle-device-adapter.naiad.ninja
+waffle.naiad.ninja
+devices.naiad.ninja

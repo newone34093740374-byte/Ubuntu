@@ -42,3 +42,13 @@ it5.elavon.de
 config.boarding.elavon.de
 uat1.elavon.de
 it3.elavon.de
+it1.elavon.de
+merchant.boarding.elavon.de
+www.elavon.de
+config.boarding.elavon.de
+uat.elavon.de
+it2.elavon.de
+uat1.elavon.de
+api.boarding.elavon.de
+assisted.boarding.elavon.de
+it3.elavon.de
