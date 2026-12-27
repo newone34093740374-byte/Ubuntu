@@ -1,1 +1,2 @@
 com.oppo.market
+com.oppo.market

@@ -1,3 +1,6 @@
 www.wirtgen.be
 guest.wirtgen.be
 intranet.wirtgen.be
+guest.wirtgen.be
+www.wirtgen.be
+intranet.wirtgen.be

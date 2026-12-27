@@ -12,3 +12,17 @@ newaccounts-admin.progressiveozarkbank.com
 www.progressiveozarkbank.com
 mail.progressiveozarkbank.com
 vpn.progressiveozarkbank.com
+newaccounts-admin.progressiveozarkbank.com
+www.progressiveozarkbank.com
+webmail.progressiveozarkbank.com
+newaccounts.progressiveozarkbank.com
+cpcontacts.progressiveozarkbank.com
+mail.progressiveozarkbank.com
+www.mailsafe.progressiveozarkbank.com
+host.progressiveozarkbank.com
+pro.progressiveozarkbank.com
+vpn.progressiveozarkbank.com
+cpcalendars.progressiveozarkbank.com
+autodiscover.progressiveozarkbank.com
+cpanel.progressiveozarkbank.com
+webdisk.progressiveozarkbank.com

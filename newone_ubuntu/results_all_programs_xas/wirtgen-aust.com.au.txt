@@ -1,3 +1,6 @@
 mx.wirtgen-aust.com.au
 vpn.wirtgen-aust.com.au
 www.wirtgen-aust.com.au
+vpn.wirtgen-aust.com.au
+mx.wirtgen-aust.com.au
+www.wirtgen-aust.com.au
