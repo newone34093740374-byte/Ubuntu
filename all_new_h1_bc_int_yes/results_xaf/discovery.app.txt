@@ -1,1 +1,2 @@
 com.ubnt.discovery.app
+com.ubnt.discovery.app
