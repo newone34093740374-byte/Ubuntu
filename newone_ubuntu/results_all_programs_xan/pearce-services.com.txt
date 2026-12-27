@@ -1,3 +1,6 @@
 vpn.pearce-services.com
 www.pearce-services.com
 email.pearce-services.com
+www.pearce-services.com
+vpn.pearce-services.com
+email.pearce-services.com
