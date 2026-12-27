@@ -1,2 +1,8 @@
 link.tospotify.com
 links.tospotify.com
+*.links.tospotify.com
+www.tospotify.com
+link.tospotify.com
+*.tospotify.com
+links-ios.tospotify.com
+links.tospotify.com
