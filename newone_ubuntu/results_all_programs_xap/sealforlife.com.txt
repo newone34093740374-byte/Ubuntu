@@ -8,3 +8,5 @@ sirenita.sealforlife.com
 mail.sealforlife.com
 us-vpn.sealforlife.com
 europe-vpn.sealforlife.com
+www.sealforlife.com
+mail.sealforlife.com

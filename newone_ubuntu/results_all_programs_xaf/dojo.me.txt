@@ -2,3 +2,5 @@ www.dojo.me
 admin.dojo.me
 admin.dojo.me
 www.dojo.me
+admin.dojo.me
+www.dojo.me

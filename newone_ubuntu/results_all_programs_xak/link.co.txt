@@ -7,3 +7,6 @@ app.link.co
 app.link.co
 www.link.co
 support.link.co
+www.link.co
+app.link.co
+support.link.co

@@ -66,3 +66,5 @@ dev.api-web.lineup.com.mx
 *.loms.dev.lineup.com.mx
 crm-api-service-qa.lineup.com.mx
 3ds.prod.lineup.com.mx
+www.lineup.com.mx
+mail.lineup.com.mx
