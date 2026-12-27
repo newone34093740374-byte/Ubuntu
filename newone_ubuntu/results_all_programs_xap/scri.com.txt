@@ -22,3 +22,5 @@ prod.scri.com
 www.scri.com
 dishdev.scri.com
 intedev.scri.com
+www.scri.com
+trials.scri.com

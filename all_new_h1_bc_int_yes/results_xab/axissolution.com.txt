@@ -1,0 +1,9 @@
+e.axissolution.com
+ftp.axissolution.com
+email.axissolution.com
+webmail.axissolution.com
+smtp.axissolution.com
+pop.axissolution.com
+mail.axissolution.com
+imap.axissolution.com
+www.axissolution.com

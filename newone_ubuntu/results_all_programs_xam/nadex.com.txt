@@ -250,3 +250,4 @@ demo-autodiscover.nadex.com
 origin-demo.nadex.com
 trade.nadex.com
 api.nadex.com
+www.nadex.com
