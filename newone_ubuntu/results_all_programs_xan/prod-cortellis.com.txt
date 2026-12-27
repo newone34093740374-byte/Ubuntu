@@ -2,3 +2,7 @@ www.prod.prod-cortellis.com
 contextmatters.prod.prod-cortellis.com
 off-x-api.prod-cortellis.com
 www-cortellis.prod-cortellis.com
+off-x-api.prod-cortellis.com
+www-cortellis.prod-cortellis.com
+contextmatters.prod.prod-cortellis.com
+www.prod.prod-cortellis.com

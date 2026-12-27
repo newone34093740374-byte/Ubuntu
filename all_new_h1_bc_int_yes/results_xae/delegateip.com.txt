@@ -1,0 +1,5 @@
+staging.delegateip.com
+ren.delegateip.com
+www.delegateip.com
+git.delegateip.com
+build.delegateip.com
