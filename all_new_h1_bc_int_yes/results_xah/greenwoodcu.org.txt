@@ -10,3 +10,15 @@ www.mobile.greenwoodcu.org
 akcelextweb.greenwoodcu.org
 registrationtest.greenwoodcu.org
 enrolltest.greenwoodcu.org
+www.registrationtest.greenwoodcu.org
+enrolltest.greenwoodcu.org
+enroll.greenwoodcu.org
+www.mobile.greenwoodcu.org
+registration.greenwoodcu.org
+www.mobiletest.greenwoodcu.org
+mobilehelp.greenwoodcu.org
+www.registration.greenwoodcu.org
+registrationtest.greenwoodcu.org
+www.greenwoodcu.org
+akcelextweb.greenwoodcu.org
+www.enroll.greenwoodcu.org

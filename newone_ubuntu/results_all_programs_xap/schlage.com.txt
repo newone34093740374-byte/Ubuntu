@@ -62,3 +62,4 @@ account.schlage.com
 shop.schlage.com
 securekey.schlage.com
 marketing.schlage.com
+www.schlage.com
