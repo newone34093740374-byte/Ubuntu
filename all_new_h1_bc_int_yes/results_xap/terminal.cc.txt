@@ -6,3 +6,11 @@ yescash.terminal.cc
 db-telecash.terminal.cc
 cash4less.terminal.cc
 spk-telecash.terminal.cc
+cash4less.terminal.cc
+hostmaster.terminal.cc
+www.terminal.cc
+aycash.terminal.cc
+db-telecash.terminal.cc
+spk-telecash.terminal.cc
+yescash.terminal.cc
+www.hostmaster.terminal.cc
