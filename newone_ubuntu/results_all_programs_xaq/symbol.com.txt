@@ -1,3 +1,6 @@
 www.symbol.com
 software.symbol.com
 support.symbol.com
+software.symbol.com
+support.symbol.com
+www.symbol.com

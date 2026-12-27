@@ -1,0 +1,2 @@
+sor.alertinfo.link
+stage-sor.alertinfo.link
