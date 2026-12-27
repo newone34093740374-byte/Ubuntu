@@ -2,3 +2,12 @@ api.drgadaptive.com
 next.drgadaptive.com
 staging.api.drgadaptive.com
 www.drgadaptive.com
+api.drgadaptive.com
+staging.api.drgadaptive.com
+*.next.drgadaptive.com
+*.api.drgadaptive.com
+next.drgadaptive.com
+*.drgadaptive.com
+www.drgadaptive.com
+*.search.drgadaptive.com
+search.drgadaptive.com

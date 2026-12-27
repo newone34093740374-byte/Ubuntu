@@ -11,3 +11,12 @@ lilly.triplemap.com
 trbeta3.triplemap.com
 licensing.triplemap.com
 trbeta5.triplemap.com
+licensing.triplemap.com
+trbeta2.triplemap.com
+trbeta4.triplemap.com
+download.triplemap.com
+trbeta1.triplemap.com
+trbeta3.triplemap.com
+www.triplemap.com
+sanofi-beta.triplemap.com
+trbeta5.triplemap.com

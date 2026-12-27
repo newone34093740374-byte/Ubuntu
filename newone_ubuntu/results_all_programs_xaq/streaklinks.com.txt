@@ -3,3 +3,5 @@ www.streaklinks.com
 80a2a883.streaklinks.com
 *.streaklinks.com
 www.streaklinks.com
+www.streaklinks.com
+80a2a883.streaklinks.com

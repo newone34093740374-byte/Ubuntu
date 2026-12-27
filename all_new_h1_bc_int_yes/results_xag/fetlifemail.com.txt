@@ -7,3 +7,12 @@ outbound.fetlifemail.com
 www.fetlifemail.com
 mail18.fetlifemail.com
 hap1.fetlifemail.com
+mail11.fetlifemail.com
+outbound.fetlifemail.com
+hap1.fetlifemail.com
+mail16.fetlifemail.com
+www.fetlifemail.com
+mail17.fetlifemail.com
+mail13.fetlifemail.com
+abuse01.fetlifemail.com
+mail18.fetlifemail.com
