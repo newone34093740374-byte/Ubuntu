@@ -1,2 +1,4 @@
 www.wisdomusers.com
 uat.wisdomusers.com
+www.wisdomusers.com
+uat.wisdomusers.com
