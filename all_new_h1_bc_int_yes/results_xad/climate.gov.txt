@@ -2,3 +2,7 @@ resilience.climate.gov
 www.climate.gov
 preview.climate.gov
 toolkit.climate.gov
+www.climate.gov
+toolkit.climate.gov
+preview.climate.gov
+resilience.climate.gov

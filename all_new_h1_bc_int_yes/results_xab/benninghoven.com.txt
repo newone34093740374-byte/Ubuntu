@@ -1,0 +1,13 @@
+autodiscover.benninghoven.com
+www.benninghoven.com
+enterpriseregistration.benninghoven.com
+lyncdiscover.benninghoven.com
+ucws.benninghoven.com
+www.ucws.benninghoven.com
+mail.benninghoven.com
+sip.benninghoven.com
+vpn-asa.benninghoven.com
+www.mail.benninghoven.com
+www.vpn-asa.benninghoven.com
+news.benninghoven.com
+enterpriseenrollment.benninghoven.com

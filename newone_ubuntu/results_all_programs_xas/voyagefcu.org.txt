@@ -5,3 +5,10 @@ www.cardwizard.voyagefcu.org
 cert.voyagefcu.org
 cloudvpsserver.voyagefcu.org
 www.voyagefcu.org
+www.cardwizard.voyagefcu.org
+online.voyagefcu.org
+cert.voyagefcu.org
+cloudvpsserver.voyagefcu.org
+www.voyagefcu.org
+cardwizard.voyagefcu.org
+www.cloudvpsserver.voyagefcu.org
