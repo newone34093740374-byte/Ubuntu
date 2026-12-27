@@ -14,3 +14,7 @@ publicar.tucarro.com.co
 mapa.tucarro.com.co
 auth.tucarro.com.co
 carros.tucarro.com.co
+auth.tucarro.com.co
+melidata.tucarro.com.co
+carros.tucarro.com.co
+www.tucarro.com.co

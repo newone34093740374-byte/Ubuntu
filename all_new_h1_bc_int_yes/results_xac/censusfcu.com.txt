@@ -1,0 +1,4 @@
+cert.censusfcu.com
+aticonnect.censusfcu.com
+online.censusfcu.com
+remote.censusfcu.com

@@ -2,3 +2,7 @@ storefront.sgiftcard.eu
 www.sgiftcard.eu
 merchant.sgiftcard.eu
 hm_ita_store.sgiftcard.eu
+merchant.sgiftcard.eu
+www.sgiftcard.eu
+hm_ita_store.sgiftcard.eu
+storefront.sgiftcard.eu
