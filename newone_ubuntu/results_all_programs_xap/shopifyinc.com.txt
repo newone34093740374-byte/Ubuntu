@@ -8,3 +8,13 @@ checkout.pci.shopifyinc.com
 us-east1.checkout.pci.shopifyinc.com
 us-central1.checkout.pci.shopifyinc.com
 us-east1.cs.pci.shopifyinc.com
+admin.shopifyinc.com
+us-east1.cs.pci.shopifyinc.com
+checkout.pci.shopifyinc.com
+bourgeois.sox.shopifyinc.com
+us-central1.checkout.pci.shopifyinc.com
+ww1.shopifyinc.com
+russbot.sox.shopifyinc.com
+us-east1.checkout.pci.shopifyinc.com
+cs.pci.shopifyinc.com
+us-central1.cs.pci.shopifyinc.com

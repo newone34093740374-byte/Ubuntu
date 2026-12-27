@@ -38,3 +38,14 @@ oma-qa-oma-prepaid.everywherepaycard.com
 totalpay-chd-waf.everywherepaycard.com
 chd-qa-chd-prepaid.everywherepaycard.com
 qa.walmart.everywherepaycard.com
+mbd.everywherepaycard.com
+cert-mbd.everywherepaycard.com
+prepaid.everywherepaycard.com
+cert.everywherepaycard.com
+www.walmart.everywherepaycard.com
+www.everywherepaycard.com
+cert.walmart.everywherepaycard.com
+totalpay.everywherepaycard.com
+cert.totalpay.everywherepaycard.com
+cert-prepaid.everywherepaycard.com
+card.everywherepaycard.com

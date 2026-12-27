@@ -20,3 +20,7 @@ terminator.livedemo.plexxi.com
 towmater2.livedemo.plexxi.com
 artifactory.plexxi.com
 *.plexxi.com
+www.plexxi.com
+artifactory.plexxi.com
+bamboo.plexxi.com
+go.plexxi.com
