@@ -12,3 +12,17 @@ bitdefender-rakf6ypxhkjmq4ys8xe5mekepc.stage-alt.ezstest.com
 bitdefender.stage.ezstest.com
 secureiis.stage.ezstest.com
 styleguide.ezstest.com
+*.stage.ezstest.com
+*.load.ezstest.com
+pki1-alt.acmetesting.ezstest.com
+mail.ezstest.com
+stage.ezstest.com
+www.load.ezstest.com
+styleguide.ezstest.com
+secureiis.stage.ezstest.com
+bitdefender.stage.ezstest.com
+load.ezstest.com
+api.stage.ezstest.com
+pki1.acmetesting.ezstest.com
+demo.load.ezstest.com
+bitdefender-rakf6ypxhkjmq4ys8xe5mekepc.stage-alt.ezstest.com
