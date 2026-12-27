@@ -4,3 +4,12 @@ welcome.unibet.ie
 payment.unibet.ie
 api.unibet.ie
 evolivecasino.unibet.ie
+***.unibet.ie
+www.unibet.ie
+support.unibet.ie
+support-qa1.unibet.ie
+payment.unibet.ie
+evolivecasino.unibet.ie
+support-si1.unibet.ie
+welcome.unibet.ie
+*.unibet.ie
