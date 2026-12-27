@@ -3,3 +3,11 @@ online.lajoyacreditunion.coop
 sip.lajoyacreditunion.coop
 cert.lajoyacreditunion.coop
 hostmaster.lajoyacreditunion.coop
+online.lajoyacreditunion.coop
+******.lajoyacreditunion.coop
+digital.lajoyacreditunion.coop
+www.lajoyacreditunion.coop
+sip.lajoyacreditunion.coop
+cert.lajoyacreditunion.coop
+hostmaster.lajoyacreditunion.coop
+***.lajoyacreditunion.coop

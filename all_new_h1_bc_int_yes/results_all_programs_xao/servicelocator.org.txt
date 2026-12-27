@@ -1,0 +1,10 @@
+stagegis.servicelocator.org
+*.servicelocator.org
+rdstage.servicelocator.org
+www-dc4.servicelocator.org
+maps.servicelocator.org
+www.servicelocator.org
+gis.servicelocator.org
+stage.servicelocator.org
+gis-dc4.servicelocator.org
+mail.servicelocator.org

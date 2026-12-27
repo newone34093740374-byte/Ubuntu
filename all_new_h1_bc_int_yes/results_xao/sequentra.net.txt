@@ -4,3 +4,8 @@ us.sequentra.net
 www.us.sequentra.net
 cloud.sequentra.net
 www.sequentra.net
+www.us.sequentra.net
+www.sequentra.net
+mail.sequentra.net
+us.sequentra.net
+cloud.sequentra.net
