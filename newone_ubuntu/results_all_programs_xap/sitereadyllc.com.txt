@@ -4,3 +4,9 @@ mail.sitereadyllc.com
 sip.sitereadyllc.com
 autodiscover.sitereadyllc.com
 lyncdiscover.sitereadyllc.com
+mail.sitereadyllc.com
+autodiscover.sitereadyllc.com
+ftp.sitereadyllc.com
+www.sitereadyllc.com
+lyncdiscover.sitereadyllc.com
+sip.sitereadyllc.com
