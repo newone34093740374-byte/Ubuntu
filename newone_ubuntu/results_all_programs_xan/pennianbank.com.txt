@@ -10,3 +10,15 @@ www.minutelender.pennianbank.com
 businessminutelender.pennianbank.com
 selectminutelender.pennianbank.com
 onlineeducationcenter.pennianbank.com
+minutelender.pennianbank.com
+originate-admin.pennianbank.com
+selectminutelender.pennianbank.com
+paycheckprotection.pennianbank.com
+www.minutelender.pennianbank.com
+www.pennianbank.com
+www.paycheckprotection.pennianbank.com
+businessminutelender.pennianbank.com
+originate.pennianbank.com
+onlineeducationcenter.pennianbank.com
+www.selectminutelender.pennianbank.com
+www.businessminutelender.pennianbank.com

@@ -8,3 +8,13 @@ apis.dev.clearstreet.io
 studio.clearstreet.io
 www.apis.clearstreet.io
 www.clearstreet.io
+apis.clearstreet.io
+sandbox.clearstreet.io
+www.apis.clearstreet.io
+mail.clearstreet.io
+stage.clearstreet.io
+apis.stage.clearstreet.io
+studio.clearstreet.io
+www.clearstreet.io
+apis.dev.clearstreet.io
+dev.clearstreet.io

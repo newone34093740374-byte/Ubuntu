@@ -21,3 +21,16 @@ workinplace.cbre.nl
 urd.cbre.nl
 huurderportaal.cbre.nl
 uat-www.cbre.nl
+workplace.cbre.nl
+compliance.cbre.nl
+news.cbre.nl
+aanbod.cbre.nl
+nieuws.cbre.nl
+old.cbre.nl
+test-workplace.cbre.nl
+managingagent.cbre.nl
+huurderportaal.cbre.nl
+www.cbre.nl
+www.aanbod.cbre.nl
+dateplanner.cbre.nl
+fte1-www.cbre.nl

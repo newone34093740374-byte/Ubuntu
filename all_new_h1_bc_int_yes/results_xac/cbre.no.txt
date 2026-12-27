@@ -16,3 +16,17 @@ uat-www.cbre.no
 www.cbre.no
 www.hig48.cbre.no
 mail.cbre.no
+email.cbre.no
+hig48.cbre.no
+mail.cbre.no
+media.cbre.no
+compliance.cbre.no
+uat.commerciallistings.cbre.no
+uat-www.cbre.no
+lyncdiscover.cbre.no
+blog.cbre.no
+www.hig48.cbre.no
+sip.cbre.no
+www.commerciallistings.cbre.no
+info.cbre.no
+www.cbre.no

@@ -5,3 +5,10 @@ mail.clearsightadvisors.com
 webdisk.clearsightadvisors.com
 www.clearsightadvisors.com
 webmail.clearsightadvisors.com
+cpanel.clearsightadvisors.com
+webmail.clearsightadvisors.com
+cpcontacts.clearsightadvisors.com
+webdisk.clearsightadvisors.com
+cpcalendars.clearsightadvisors.com
+mail.clearsightadvisors.com
+www.clearsightadvisors.com
