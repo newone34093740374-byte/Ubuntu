@@ -1,0 +1,1 @@
+*.corrigopro-qa.com

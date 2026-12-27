@@ -2,3 +2,7 @@ mobile.thfcu.org
 www.thfcu.org
 office.thfcu.org
 autodiscover.thfcu.org
+mobile.thfcu.org
+office.thfcu.org
+autodiscover.thfcu.org
+www.thfcu.org

@@ -2,3 +2,8 @@ play.openmusiclibrary.org
 api.openmusiclibrary.org
 www.openmusiclibrary.org
 forum.openmusiclibrary.org
+forum.openmusiclibrary.org
+play.openmusiclibrary.org
+www.openmusiclibrary.org
+api.openmusiclibrary.org
+fast.openmusiclibrary.org

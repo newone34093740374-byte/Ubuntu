@@ -1,0 +1,13 @@
+dealer.deere.com.au
+jdcompass.deere.com.au
+mstage.deere.com.au
+www.deere.com.au
+m.deere.com.au
+govsales.deere.com.au
+origin-www.deere.com.au
+w.deere.com.au
+jdparts.deere.com.au
+admin.dev.deere.com.au
+fw1.deere.com.au
+pathways.deere.com.au
+idt.deere.com.au
