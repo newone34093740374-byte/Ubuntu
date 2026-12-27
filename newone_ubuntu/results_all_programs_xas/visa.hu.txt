@@ -9,3 +9,7 @@ my-preprod.visa.hu
 my.visa.hu
 7282343-rackspaceorgin.visa.hu
 my-preprod-next.visa.hu
+7282343-rackspaceorgin.visa.hu
+promo.visa.hu
+email.promo.visa.hu
+www.visa.hu
