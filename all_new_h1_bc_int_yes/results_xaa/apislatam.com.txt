@@ -1,0 +1,5 @@
+gpt-engine.dev.apislatam.com
+gpt-engine.apislatam.com
+panel360.apislatam.com
+metatron.intg.apislatam.com
+metatron.dev.apislatam.com

@@ -1,0 +1,12 @@
+sjog.erecruit.com.au
+www.erecruit.com.au
+demo.erecruit.com.au
+projects.erecruit.com.au
+austinhealth.erecruit.com.au
+training.erecruit.com.au
+nswhealthtraining.erecruit.com.au
+*.erecruit.com.au
+mail2.erecruit.com.au
+nswhealth.erecruit.com.au
+mail.erecruit.com.au
+nswjmo.erecruit.com.au
