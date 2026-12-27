@@ -2,3 +2,7 @@ www.pmecollection.com.au
 app.pmecollection.com.au
 s-gr.pmecollection.com.au
 s-app.pmecollection.com.au
+app.pmecollection.com.au
+s-gr.pmecollection.com.au
+s-app.pmecollection.com.au
+www.pmecollection.com.au
