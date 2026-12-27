@@ -43,3 +43,9 @@ qamarketguidenew.abconnect.com
 qareviewforreinsurers.abconnect.com
 marketreview.abconnect.com
 qamarketreview.abconnect.com
+qaabconnectapi.abconnect.com
+abconnect.abconnect.com
+www.qa1.abconnect.com
+agw.abconnect.com
+www.abconnect.com
+marketreview.abconnect.com

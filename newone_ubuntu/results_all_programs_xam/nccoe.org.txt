@@ -28,3 +28,17 @@ core.dpc.nccoe.org
 mi-sentry.govt.mdse.nccoe.org
 ep1.dpc.nccoe.org
 www.nccoe.org
+www.nccoe.org
+gitlab-lb2.ent2.nccoe.org
+mi-core.cdm-lab.nccoe.org
+sentry.dpc.nccoe.org
+dpc.nccoe.org
+fed.dpc.nccoe.org
+mi-core.govt.mdse.nccoe.org
+opc-gitlab2.ent2.nccoe.org
+ep1.dpc.nccoe.org
+tls.nccoe.org
+opc-gitlab1.ent2.nccoe.org
+gitlab-lb.ent2.nccoe.org
+core.dpc.nccoe.org
+mi-sentry.govt.mdse.nccoe.org

@@ -9,3 +9,9 @@ vacations.beta.travelimpressions.com
 vacations.travelimpressions.com
 analytics.travelimpressions.com
 flightcheckin.travelimpressions.com
+www.travelimpressions.com
+analytics.travelimpressions.com
+flightcheckin.travelimpressions.com
+vacations.alpha.travelimpressions.com
+vacations.travelimpressions.com
+vacations.beta.travelimpressions.com
