@@ -1,2 +1,4 @@
 www.natturalabs.com
 autodiscover.natturalabs.com
+autodiscover.natturalabs.com
+www.natturalabs.com

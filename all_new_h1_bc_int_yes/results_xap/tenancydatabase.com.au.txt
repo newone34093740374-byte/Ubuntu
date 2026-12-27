@@ -1,0 +1,3 @@
+www.tenancydatabase.com.au
+***.tenancydatabase.com.au
+*.tenancydatabase.com.au
