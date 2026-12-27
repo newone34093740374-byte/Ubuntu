@@ -3,3 +3,8 @@ api.portalb2b.private.unico.run
 keycloak.test.private.unico.run
 api.analise.people.private.unico.run
 backend-sdk.prod.private.unico.run
+keycloak.test.private.unico.run
+api.analise.people.private.unico.run
+backend-sdk.prod.private.unico.run
+n2.prod.private.unico.run
+api.portalb2b.private.unico.run
