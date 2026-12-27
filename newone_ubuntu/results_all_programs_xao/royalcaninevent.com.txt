@@ -3,3 +3,8 @@ lifestage.royalcaninevent.com
 kr.royalcaninevent.com
 www.royalcaninevent.com
 stg.royalcaninevent.com
+stg.royalcaninevent.com
+lifestage.royalcaninevent.com
+www.royalcaninevent.com
+kr.royalcaninevent.com
+kr2.royalcaninevent.com
