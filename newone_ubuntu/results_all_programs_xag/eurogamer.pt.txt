@@ -3,3 +3,8 @@ www.eurogamer.pt
 eurogamer-pt.eurogamer.pt
 community.eurogamer.pt
 static.eurogamer.pt
+www.eurogamer.pt
+community.eurogamer.pt
+beta.eurogamer.pt
+eurogamer-pt.eurogamer.pt
+static.eurogamer.pt

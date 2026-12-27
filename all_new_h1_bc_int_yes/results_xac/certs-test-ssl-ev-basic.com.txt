@@ -1,0 +1,2 @@
+www.certs-test-ssl-ev-basic.com
+smtp.certs-test-ssl-ev-basic.com
