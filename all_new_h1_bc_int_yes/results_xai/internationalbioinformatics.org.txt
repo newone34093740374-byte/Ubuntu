@@ -1,2 +1,3 @@
 www.internationalbioinformatics.org
 *.internationalbioinformatics.org
+www.internationalbioinformatics.org

@@ -28,3 +28,5 @@ www.cpaglobal.net
 usm-isxpcvp002.int.cpaglobal.net
 www.inn-isxpcvp002.int.cpaglobal.net
 inm-isxpcvp001.int.cpaglobal.net
+int.cpaglobal.net
+az01-sq-test.int.cpaglobal.net
