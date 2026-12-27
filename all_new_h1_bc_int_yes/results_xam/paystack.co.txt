@@ -1,0 +1,11 @@
+www.paystack.co
+js-studio.paystack.co
+js.paystack.co
+dashboard.paystack.co
+developers.paystack.co
+gips.internal.paystack.co
+callcenter.paystack.co
+**********.paystack.co
+*********.paystack.co
+api.paystack.co
+uba-onus.internal.paystack.co
