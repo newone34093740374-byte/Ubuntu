@@ -1,0 +1,5 @@
+staging.foiaonline.gov
+stage-sftp.foiaonline.gov
+stage.foiaonline.gov
+prod-sftp.foiaonline.gov
+www.foiaonline.gov
