@@ -4,3 +4,9 @@ www.sequencebase.com
 usgene.sequencebase.com
 import.sequencebase.com
 www.usgene.sequencebase.com
+data.usage.usgene.sequencebase.com
+www.sequencebase.com
+import.sequencebase.com
+usgene.sequencebase.com
+content.usage.usgene.sequencebase.com
+www.usgene.sequencebase.com

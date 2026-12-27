@@ -1,3 +1,6 @@
 chat-admin.ninjakiwi.me
 rancher.ninjakiwi.me
 mynk-dash.ninjakiwi.me
+rancher.ninjakiwi.me
+chat-admin.ninjakiwi.me
+mynk-dash.ninjakiwi.me

@@ -1,0 +1,6 @@
+sg.cbrepropiedades.com.ar
+mail.cbrepropiedades.com.ar
+static.cbrepropiedades.com.ar
+www.cbrepropiedades.com.ar
+www.sg.cbrepropiedades.com.ar
+*.cbrepropiedades.com.ar
