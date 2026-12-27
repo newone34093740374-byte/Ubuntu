@@ -318,3 +318,27 @@ app.community.gitlab.com	35.202.109.25
 campaign-manager.gitlab.com	35.202.109.25	
 app-staging.community.gitlab.com	35.202.109.25	
 forum.gitlab.com	184.105.99.75	
+auth.staging.gitlab.com	NXDOMAIN	Cloudflare
+support.gitlab.com	216.198.54.11	
+static-objects.staging.gitlab.com	NXDOMAIN	Cloudflare
+ce.gitlab.com	NXDOMAIN	Cloudflare
+cloud.staging.gitlab.com	NXDOMAIN	Cloudflare
+feedback.gitlab.com	NXDOMAIN	Cloudflare
+metrics.gitlab.com	35.185.44.232	
+status.gitlab.com	18.239.69.72	
+developer.gitlab.com	NXDOMAIN	Cloudflare
+api.community.gitlab.com	35.202.109.25	
+hub.gitlab.com	NXDOMAIN	Cloudflare
+registry.pre.gitlab.com	NXDOMAIN	Cloudflare
+registry.staging.gitlab.com	35.237.188.172	
+geo.staging-ref.gitlab.com	34.65.51.8	
+cxr.gitlab.com	NXDOMAIN	Cloudflare
+arewefastyet.gitlab.com	NXDOMAIN	Cloudflare
+api.githubusercontent.com	185.199.108.133	
+translate.gitlab.com	44.223.149.160	
+gitlab.19-1-stable-security-get.env.release.gitlab.net	NXDOMAIN	
+pipelinesghubeus6.actions.githubusercontent.com	20.253.126.26	
+scim.gitlab.com	35.193.81.142	
+registry.gitlab.com	35.227.35.254	
+runway.gitlab.com	NXDOMAIN	Cloudflare
+kas.pre.gitlab.com	NXDOMAIN	Cloudflare
