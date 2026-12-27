@@ -6,3 +6,11 @@ suppliers.drogas.lv
 www.drogas.lv
 testi.drogas.lv
 paygtw.drogas.lv
+appdrglv.drogas.lv
+insite.drogas.lv
+isa.drogas.lv
+suppliers.drogas.lv
+paygtw.drogas.lv
+eskola.drogas.lv
+testi.drogas.lv
+www.drogas.lv

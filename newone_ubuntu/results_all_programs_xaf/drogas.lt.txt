@@ -9,3 +9,14 @@ res.news.drogas.lt
 e-mokykla.drogas.lt
 post.drogas.lt
 isa.drogas.lt
+m.news.drogas.lt
+t.news.drogas.lt
+res.news.drogas.lt
+appdrglt.drogas.lt
+isa.drogas.lt
+post.drogas.lt
+news.drogas.lt
+paygtw.drogas.lt
+campaign.drogas.lt
+e-mokykla.drogas.lt
+www.drogas.lt

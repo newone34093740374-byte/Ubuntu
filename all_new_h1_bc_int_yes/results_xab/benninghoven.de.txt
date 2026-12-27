@@ -1,0 +1,3 @@
+vpn-asa.benninghoven.de
+vpn.benninghoven.de
+www.benninghoven.de

@@ -4,3 +4,9 @@ flamedeerfaq.pepper.pl
 www.pepper.pl
 static.pepper.pl
 assets.pepper.pl
+static.pepper.pl
+flamedeerfaq.pepper.pl
+www.pepper.pl
+repository.pepper.pl
+okazje-dnia.pepper.pl
+assets.pepper.pl
