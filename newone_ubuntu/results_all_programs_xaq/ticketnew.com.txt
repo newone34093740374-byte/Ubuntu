@@ -23,3 +23,16 @@ assetscdn.ticketnew.com
 cdn11.ticketnew.com
 cdn1.ticketnew.com
 *.district-movies.ticketnew.com
+m.ticketnew.com
+cdn.in.ticketnew.com
+o38.ptr8996.ticketnew.com
+beta.ticketnew.com
+img.ticketnew.com
+mail.ticketnew.com
+www.ticketnew.com
+ns1.ticketnew.com
+cdn3.ticketnew.com
+cdn1.ticketnew.com
+ns2.ticketnew.com
+cdn11.ticketnew.com
+cdn2.ticketnew.com

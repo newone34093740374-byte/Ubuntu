@@ -1,2 +1,4 @@
 staging.snackfest.ro
 www.snackfest.ro
+www.snackfest.ro
+staging.snackfest.ro
