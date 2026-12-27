@@ -9,3 +9,14 @@ rm-test.fdms.gov
 mail.fdms.gov
 outage.fdms.gov
 filetransfer-test.fdms.gov
+registration.fdms.gov
+outage-dr.fdms.gov
+filetransfer.fdms.gov
+mail.fdms.gov
+filetransfer-test.fdms.gov
+restricted.fdms.gov
+rm-staging.fdms.gov
+www.fdms.gov
+outage.fdms.gov
+admin.fdms.gov
+rm-test.fdms.gov

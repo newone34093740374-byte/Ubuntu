@@ -5,3 +5,10 @@ atlantic.royalcanin.ca
 sponsorship.royalcanin.ca
 shop.royalcanin.ca
 retail.royalcanin.ca
+events.royalcanin.ca
+contact.royalcanin.ca
+sponsorship.royalcanin.ca
+retail.royalcanin.ca
+shop.royalcanin.ca
+atlantic.royalcanin.ca
+www.royalcanin.ca

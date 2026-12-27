@@ -1,2 +1,4 @@
 boarding.fdmtb.com
 config.fdmtb.com
+boarding.fdmtb.com
+config.fdmtb.com
