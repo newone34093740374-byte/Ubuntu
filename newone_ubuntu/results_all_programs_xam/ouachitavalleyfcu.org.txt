@@ -5,3 +5,6 @@ fonline.ouachitavalleyfcu.org
 cert.ouachitavalleyfcu.org
 fthr-content.ouachitavalleyfcu.org
 www.ouachitavalleyfcu.org
+cert.ouachitavalleyfcu.org
+www.ouachitavalleyfcu.org
+online.ouachitavalleyfcu.org
