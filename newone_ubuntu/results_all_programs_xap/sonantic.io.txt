@@ -3,3 +3,8 @@ downloads.sonantic.io
 o1.ptr370.sonantic.io
 app.sonantic.io
 mlflow.sonantic.io
+mlflow.sonantic.io
+downloads.sonantic.io
+o1.ptr370.sonantic.io
+app.sonantic.io
+www.sonantic.io
