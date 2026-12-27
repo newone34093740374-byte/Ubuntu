@@ -672,3 +672,32 @@ fizzy-beta.37signals.com	NXDOMAIN	Cloudflare
 integrate.37signals.com	NXDOMAIN	Cloudflare
 launchpad.37signals.com	NXDOMAIN	Cloudflare
 sftp-labcorp-special.23andme.com	34.211.97.132	
+virt-gw.sc-chi.37signals.com	204.62.114.247	
+customer.3cx.com	NXDOMAIN	Cloudflare
+api.3cx.com	NXDOMAIN	Cloudflare
+downloads-global.3cx.com	NXDOMAIN	Cloudflare
+helpdesk.3cx.com	NXDOMAIN	Cloudflare
+audioconverter.3cx.com	NXDOMAIN	Cloudflare
+activate.3cx.com	NXDOMAIN	Cloudflare
+cdn.3cx.com	NXDOMAIN	Cloudflare
+cronus.3cx.com	NXDOMAIN	Cloudflare
+stun2.3cx.com	34.40.60.101	
+wcdn.3cx.com	NXDOMAIN	Cloudflare
+stun.3cx.com	34.40.164.62	
+downloads-au.3cx.com	NXDOMAIN	Cloudflare
+help.3cx.com	NXDOMAIN	Cloudflare
+staff.3cx.com	NXDOMAIN	Cloudflare
+stun-us.3cx.com	34.138.123.132	
+integrations.3cx.com	NXDOMAIN	Cloudflare
+www.3cx.com	NXDOMAIN	Cloudflare
+stun-au.3cx.com	34.83.212.229	
+stun-eu.3cx.com	34.138.123.132	
+downloads-eu.3cx.com	NXDOMAIN	Cloudflare
+downloads.3cx.com	NXDOMAIN	Cloudflare
+o4.ptr273.3cx.com	168.245.107.183	
+rps.3cx.com	NXDOMAIN	Cloudflare
+login.3cx.com	NXDOMAIN	Cloudflare
+o1.smtp002.3cx.com	167.89.68.51	
+webapi.3cx.com	NXDOMAIN	Cloudflare
+downloads-cn.3cx.com	NXDOMAIN	Cloudflare
+click.3cx.com	NXDOMAIN	Cloudflare

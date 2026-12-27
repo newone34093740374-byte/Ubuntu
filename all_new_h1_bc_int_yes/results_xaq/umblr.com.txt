@@ -45,3 +45,6 @@ alysonntran.umblr.com
 lolbanners.umblr.com
 www.perceptionz.umblr.com
 bleedingcinderellat.umblr.com
+api.umblr.com
+t.umblr.com
+*.umblr.com
