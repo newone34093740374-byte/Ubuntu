@@ -6,3 +6,7 @@ webmail.tekzone.me
 cpanel.tekzone.me
 www.tekzone.me
 whm.tekzone.me
+cpanel.tekzone.me
+webmail.tekzone.me
+www.tekzone.me
+whm.tekzone.me
