@@ -10,3 +10,15 @@ dialin.mactag.com
 meet.mactag.com
 vc.mactag.com
 autodiscover.mactag.com
+meet.mactag.com
+lyncdiscover.mactag.com
+autodiscover.mactag.com
+webmail.mactag.com
+wc.mactag.com
+dialin.mactag.com
+proxy.mactag.com
+sip.mactag.com
+vc.mactag.com
+mail.mactag.com
+www.mactag.com
+swe.mactag.com

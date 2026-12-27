@@ -1,2 +1,4 @@
 www.esndemo.com
 fx.esndemo.com
+www.esndemo.com
+fx.esndemo.com
