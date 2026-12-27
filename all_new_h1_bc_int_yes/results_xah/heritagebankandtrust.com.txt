@@ -1,0 +1,11 @@
+vpn.heritagebankandtrust.com
+newaccts-admin.heritagebankandtrust.com
+www.mail.heritagebankandtrust.com
+www.heritagebankandtrust.com
+mail.heritagebankandtrust.com
+www.vpn.heritagebankandtrust.com
+www.newaccts-admin.heritagebankandtrust.com
+*.heritagebankandtrust.com
+start.heritagebankandtrust.com
+newaccounts.heritagebankandtrust.com
+www.newaccounts.heritagebankandtrust.com

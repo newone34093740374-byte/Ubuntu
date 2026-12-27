@@ -1,2 +1,5 @@
 mailstore1.secureserver.net.drg-consulting.com
 smtp.secureserver.net.drg-consulting.com
+*.drg-consulting.com
+smtp.secureserver.net.drg-consulting.com
+mailstore1.secureserver.net.drg-consulting.com
