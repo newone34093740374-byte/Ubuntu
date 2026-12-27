@@ -1,2 +1,4 @@
 hostmaster.researchday.com
 www.researchday.com
+hostmaster.researchday.com
+www.researchday.com
