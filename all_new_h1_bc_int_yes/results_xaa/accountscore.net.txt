@@ -7,3 +7,10 @@ www.api.accountscore.net
 dashboard.accountscore.net
 dagbankapi.accountscore.net
 pdf.accountscore.net
+api.accountscore.net
+pdf.accountscore.net
+hostmaster.accountscore.net
+dagbankapi.accountscore.net
+www.accountscore.net
+dagbank.accountscore.net
+dashboard.accountscore.net

@@ -1,0 +1,6 @@
+mail.bankofutica.com
+www.bankofutica.com
+accounts-admin.bankofutica.com
+snowmelt.bankofutica.com
+support.bankofutica.com
+accounts.bankofutica.com

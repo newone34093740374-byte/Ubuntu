@@ -1,2 +1,4 @@
 scm.ipplatform.net
 www.ipplatform.net
+scm.ipplatform.net
+www.ipplatform.net

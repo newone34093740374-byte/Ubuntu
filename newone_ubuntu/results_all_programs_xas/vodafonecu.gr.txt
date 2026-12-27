@@ -10,3 +10,15 @@ ardev1.vodafonecu.gr
 app.vodafonecu.gr
 ardev3.vodafonecu.gr
 game.vodafonecu.gr
+smetrics.vodafonecu.gr
+stage.vodafonecu.gr
+dev2.vodafonecu.gr
+www.vodafonecu.gr
+ardev3.vodafonecu.gr
+arstage.vodafonecu.gr
+gamecms.vodafonecu.gr
+ardev2.vodafonecu.gr
+ardev1.vodafonecu.gr
+game.vodafonecu.gr
+app.vodafonecu.gr
+dev1.vodafonecu.gr

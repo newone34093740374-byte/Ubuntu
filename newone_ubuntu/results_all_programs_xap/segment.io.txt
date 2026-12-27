@@ -5,3 +5,10 @@ api.segment.io
 metadata.segment.io
 nsq.segment.io
 cdn.segment.io
+metadata.segment.io
+cdn.segment.io
+nsq.segment.io
+consul.segment.io
+www.segment.io
+api.segment.io
+cio.segment.io
