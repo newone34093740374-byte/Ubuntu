@@ -1,0 +1,13 @@
+email.jaybirdsport.com
+resource.jaybirdsport.com
+support.jaybirdsport.com
+reign.jaybirdsport.com
+secure.jaybirdsport.com
+api.jaybirdsport.com
+buy.jaybirdsport.com
+origin.jaybirdsport.com
+www.jaybirdsport.com
+ftp.jaybirdsport.com
+dev.jaybirdsport.com
+shop.jaybirdsport.com
+migration.jaybirdsport.com

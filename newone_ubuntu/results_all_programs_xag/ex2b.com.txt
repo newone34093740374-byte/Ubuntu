@@ -4,3 +4,13 @@ c2g.ex2b.com
 chat-mapper.ex2b.com
 pwapi.ex2b.com
 chat.ex2b.com
+chat-mapper.ex2b.com
+chat.ex2b.com
+npw-acs-asia-slb5.ex2b.com
+c2g.ex2b.com
+pwapi.ex2b.com
+www.ex2b.com
+za-stage.ex2b.com
+vu-stage.ex2b.com
+msg.ex2b.com
+pwapi-stage.ex2b.com

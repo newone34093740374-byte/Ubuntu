@@ -1,2 +1,4 @@
 images.shuffle.com
 analytics.shuffle.com
+images.shuffle.com
+analytics.shuffle.com

@@ -8,3 +8,13 @@ latuafrase.pocketcoffee.it
 quality-pasqua2025.pocketcoffee.it
 concorso.pocketcoffee.it
 dev-identity-it.pocketcoffee.it
+pasqua2025.pocketcoffee.it
+quality-pasqua2025.pocketcoffee.it
+prod-identity-it.pocketcoffee.it
+www.pocketcoffee.it
+qa-identity-it.pocketcoffee.it
+qr.pocketcoffee.it
+latuafrase2020.pocketcoffee.it
+concorso.pocketcoffee.it
+latuafrase.pocketcoffee.it
+dev-identity-it.pocketcoffee.it
