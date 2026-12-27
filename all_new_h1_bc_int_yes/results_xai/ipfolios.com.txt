@@ -3,3 +3,8 @@ fax.ipfolios.com
 files.ipfolios.com
 calendar.ipfolios.com
 mail.ipfolios.com
+fax.ipfolios.com
+mail.ipfolios.com
+calendar.ipfolios.com
+files.ipfolios.com
+mobilemail.ipfolios.com
