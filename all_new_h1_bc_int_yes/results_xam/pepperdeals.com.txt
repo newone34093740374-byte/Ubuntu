@@ -1,0 +1,11 @@
+mega.pepperdeals.com
+realtime.pepperdeals.com
+www.pepperdeals.com
+games.pepperdeals.com
+ocular.pepperdeals.com
+social.pepperdeals.com
+static.pepperdeals.com
+games-api.pepperdeals.com
+*.pepperdeals.com
+wec08e2u9fjiweovcwefy.pepperdeals.com
+oauth2-proxy.pepperdeals.com

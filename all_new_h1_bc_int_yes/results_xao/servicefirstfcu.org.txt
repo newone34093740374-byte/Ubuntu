@@ -1,0 +1,13 @@
+admin.newmember.servicefirstfcu.org
+ns2.servicefirstfcu.org
+mainvpn.servicefirstfcu.org
+www.servicefirstfcu.org
+sffcuexchange.servicefirstfcu.org
+mail.servicefirstfcu.org
+online.servicefirstfcu.org
+newmember.servicefirstfcu.org
+cert.servicefirstfcu.org
+autodiscover.servicefirstfcu.org
+ns.servicefirstfcu.org
+morrellvpn.servicefirstfcu.org
+sffcucontrol.servicefirstfcu.org
