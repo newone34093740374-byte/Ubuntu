@@ -1,0 +1,8 @@
+lyncdiscover.drs.ca
+border.drs.ca
+meg.drs.ca
+sip.drs.ca
+sts.drs.ca
+sipexternal.drs.ca
+cdnmoveit.drs.ca
+meet.drs.ca

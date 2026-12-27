@@ -1,2 +1,4 @@
 admin.montgomerybankoriginate.com
 newaccounts.montgomerybankoriginate.com
+newaccounts.montgomerybankoriginate.com
+admin.montgomerybankoriginate.com
