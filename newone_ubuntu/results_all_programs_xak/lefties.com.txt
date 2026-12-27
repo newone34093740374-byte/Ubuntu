@@ -18,3 +18,9 @@ www.lefties.com
 omp.news.lefties.com
 news.lefties.com
 social.lefties.com
+static.lefties.com
+enterpriseenrollment.lefties.com
+social.lefties.com
+news.lefties.com
+www.lefties.com
+omp.news.lefties.com

@@ -125,3 +125,16 @@ station-ingress.lb.saas-3-eu.veriff.me
 magic.us.veriff.me
 default-ingress.lb.crow-eu.veriff.me
 magic.veriff.me
+staging-media.veriff.me
+front-ingress.lb.saas-3-eu.veriff.me
+demo.veriff.me
+default-ingress.lb.falcon-1-eu.veriff.me
+internal-office.veriff.me
+default-ingress.lb.crow-eu.veriff.me
+magic.us.veriff.me
+media.veriff.me
+cdn.veriff.me
+station-ingress.lb.saas-3-eu.veriff.me
+magic.veriff.me
+document-samples.veriff.me
+office.veriff.me

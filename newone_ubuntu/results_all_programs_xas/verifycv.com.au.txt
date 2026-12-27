@@ -4,3 +4,6 @@ lists.verifycv.com.au
 lists.verifycv.com.au
 www.verifycv.com.au
 secure.verifycv.com.au
+www.verifycv.com.au
+lists.verifycv.com.au
+secure.verifycv.com.au

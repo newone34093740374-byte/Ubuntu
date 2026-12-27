@@ -4,3 +4,7 @@ www.stacyssnacks.com
 autodiscover.stacyssnacks.com
 sip.stacyssnacks.com
 www.stacyssnacks.com
+autodiscover.stacyssnacks.com
+sip.stacyssnacks.com
+Sip.stacyssnacks.com
+www.stacyssnacks.com

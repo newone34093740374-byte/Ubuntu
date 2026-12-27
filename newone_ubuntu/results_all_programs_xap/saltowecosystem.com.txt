@@ -1,2 +1,9 @@
 partners.saltowecosystem.com
 partners.saltowecosystem.com
+dev.saltowecosystem.com
+www.partners.saltowecosystem.com
+dev.careers.saltowecosystem.com
+brand-dna.saltowecosystem.com
+www.saltowecosystem.com
+partners.saltowecosystem.com
+support.saltowecosystem.com

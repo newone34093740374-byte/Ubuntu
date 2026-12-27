@@ -12,3 +12,10 @@ enc4.sawyersavings.bank
 desktop.sawyersavings.bank
 online.sawyersavings.bank
 www.sawyersavings.bank
+enc4.sawyersavings.bank
+onlinetest.sawyersavings.bank
+online.sawyersavings.bank
+dev.sawyersavings.bank
+enc3.sawyersavings.bank
+www.sawyersavings.bank
+desktop.sawyersavings.bank

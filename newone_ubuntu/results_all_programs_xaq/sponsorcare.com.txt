@@ -6,3 +6,7 @@ qc.sponsorcare.com
 www.sponsorcare.com
 cert.sponsorcare.com
 www.gslb.sponsorcare.com
+qc.sponsorcare.com
+www.sponsorcare.com
+www.gslb.sponsorcare.com
+cert.sponsorcare.com

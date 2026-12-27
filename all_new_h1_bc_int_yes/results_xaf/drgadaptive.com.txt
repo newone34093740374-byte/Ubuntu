@@ -1,0 +1,4 @@
+api.drgadaptive.com
+staging.api.drgadaptive.com
+next.drgadaptive.com
+www.drgadaptive.com

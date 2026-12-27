@@ -4,3 +4,7 @@ www.samenfittorfs.be
 cloud.samenfittorfs.be
 www.samenfittorfs.be
 hostmaster.samenfittorfs.be
+www.samenfittorfs.be
+hostmaster.samenfittorfs.be
+*.samenfittorfs.be
+cloud.samenfittorfs.be

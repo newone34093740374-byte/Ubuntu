@@ -1,0 +1,2 @@
+*.loctite-superljepilo.ba
+www.loctite-superljepilo.ba

@@ -1,3 +1,6 @@
 auth.callroute.com
 kb.callroute.com
 www.callroute.com
+kb.callroute.com
+www.callroute.com
+auth.callroute.com

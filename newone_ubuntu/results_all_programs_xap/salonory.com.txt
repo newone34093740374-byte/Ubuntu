@@ -4,3 +4,15 @@ www.blog.salonory.com
 studio.salonory.com
 employee.salonory.com
 www.salonory.com
+employee.salonory.com
+www.salonory.com
+www.employee.salonory.com
+res1.mail.salonory.com
+mta-sts.salonory.com
+m1.mail.salonory.com
+studio.salonory.com
+t1.mail.salonory.com
+blog.salonory.com
+www.blog.salonory.com
+www.studio.salonory.com
+member-us.salonory.com

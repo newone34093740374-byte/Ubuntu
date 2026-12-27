@@ -12,3 +12,10 @@ parse.speedspot.org
 www.api.speedspot.org
 cdn.speedspot.org
 db.speedspot.org
+www.api.speedspot.org
+parse.speedspot.org
+*.speedspot.org
+db.speedspot.org
+www.speedspot.org
+cdn.speedspot.org
+api.speedspot.org

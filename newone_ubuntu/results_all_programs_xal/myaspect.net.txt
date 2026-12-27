@@ -1,0 +1,3 @@
+test.myaspect.net
+partners.myaspect.net
+anglo.myaspect.net

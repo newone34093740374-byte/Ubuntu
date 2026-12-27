@@ -1,3 +1,5 @@
 www.samltool.io
 *.samltool.io
 www.samltool.io
+*.samltool.io
+www.samltool.io

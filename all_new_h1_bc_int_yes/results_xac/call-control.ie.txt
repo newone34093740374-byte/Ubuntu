@@ -8,3 +8,13 @@ phonepulse.call-control.ie
 webservices.call-control.ie
 haproxy-telecity.call-control.ie
 paddyweb.call-control.ie
+orl.call-control.ie
+in2tel.call-control.ie
+haproxy-bt.call-control.ie
+phonepulse.call-control.ie
+paddyweb.call-control.ie
+rippleportal.call-control.ie
+testing.call-control.ie
+haproxy-telecity.call-control.ie
+webservices.call-control.ie
+jagweb.call-control.ie

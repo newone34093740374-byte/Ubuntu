@@ -1,1 +1,2 @@
 *.salto-orion.app
+*.salto-orion.app

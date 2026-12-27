@@ -1,0 +1,4 @@
+blog.clevepolicecu.com
+memberapplications.clevepolicecu.com
+memberapplications-admin.clevepolicecu.com
+www.clevepolicecu.com

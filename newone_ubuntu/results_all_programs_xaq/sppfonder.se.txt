@@ -12,3 +12,10 @@ enterpriseregistration.sppfonder.se
 securemail.sppfonder.se
 sip.sppfonder.se
 autodiscover.sppfonder.se
+lyncdiscover.sppfonder.se
+securemail.sppfonder.se
+sip.sppfonder.se
+enterpriseregistration.sppfonder.se
+autodiscover.sppfonder.se
+www.sppfonder.se
+hallbarhetsrapport.sppfonder.se

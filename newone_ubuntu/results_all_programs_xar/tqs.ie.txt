@@ -6,3 +6,4 @@ www.tqs.ie
 *.tqs.ie
 www.mail.tqs.ie
 www.tqs.ie
+www.tqs.ie

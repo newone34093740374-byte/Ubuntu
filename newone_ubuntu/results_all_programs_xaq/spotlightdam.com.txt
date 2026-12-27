@@ -1,2 +1,4 @@
 library.spotlightdam.com
 library.spotlightdam.com
+library.spotlightdam.com
+*.spotlightdam.com

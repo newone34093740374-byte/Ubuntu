@@ -1,3 +1,6 @@
 literature.proquestlearning.com
 fliterature.proquestlearning.com
 literature.proquestlearning.com
+literature.proquestlearning.com
+fliterature.proquestlearning.com
+*.proquestlearning.com

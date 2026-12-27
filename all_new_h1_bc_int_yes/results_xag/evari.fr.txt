@@ -7,3 +7,12 @@ grafana.grafana.evari.fr
 www.evari.fr
 c2s-appliance.evari.fr
 jenkins.evari.fr
+danieapp.evari.fr
+jenkins.evari.fr
+www.evari.fr
+grafana.grafana.evari.fr
+c2s-appliance.evari.fr
+grafana.evari.fr
+11221114.evari.fr
+fb-eu1.evari.fr
+www.c2s-appliance.evari.fr

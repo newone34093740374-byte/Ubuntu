@@ -1,0 +1,3 @@
+sip.cbremega.com
+lyncdiscover.cbremega.com
+autodiscover.cbremega.com

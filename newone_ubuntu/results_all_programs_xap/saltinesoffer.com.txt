@@ -1,0 +1,4 @@
+*.saltinesoffer.com
+www.review.saltinesoffer.com
+www.saltinesoffer.com
+review.saltinesoffer.com

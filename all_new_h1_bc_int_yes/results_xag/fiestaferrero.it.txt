@@ -1,0 +1,6 @@
+qa-identity-it.fiestaferrero.it
+dev-identity-it.fiestaferrero.it
+prod-identity-it.fiestaferrero.it
+quality.fiestaferrero.it
+app.fiestaferrero.it
+www.fiestaferrero.it
