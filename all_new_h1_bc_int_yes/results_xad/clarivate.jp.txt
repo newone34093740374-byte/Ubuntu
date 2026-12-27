@@ -5,3 +5,10 @@ motool.incites.clarivate.jp
 www.clarivate.jp
 test.clarivate.jp
 info.clarivate.jp
+interest.clarivate.jp
+motool.incites.clarivate.jp
+dev.clarivate.jp
+resources.clarivate.jp
+www.clarivate.jp
+test.clarivate.jp
+info.clarivate.jp

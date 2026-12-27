@@ -3,3 +3,8 @@ support.cbreclarion.com
 redirect.cbreclarion.com
 autodiscover.cbreclarion.com
 www.cbreclarion.com
+support.cbreclarion.com
+secure.cbreclarion.com
+autodiscover.cbreclarion.com
+www.cbreclarion.com
+redirect.cbreclarion.com

@@ -1,0 +1,7 @@
+versions.backstage.io
+canon.backstage.io
+demo.backstage.io
+config.backstage.io
+patches.backstage.io
+www.backstage.io
+archive.backstage.io

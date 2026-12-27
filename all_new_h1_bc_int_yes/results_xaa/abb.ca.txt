@@ -3,3 +3,8 @@ www.you.abb.ca
 ftp.abb.ca
 www.abb.ca
 you.abb.ca
+mail2.abb.ca
+ftp.abb.ca
+www.you.abb.ca
+www.abb.ca
+you.abb.ca

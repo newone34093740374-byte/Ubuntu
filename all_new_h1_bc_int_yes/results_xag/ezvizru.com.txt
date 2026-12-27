@@ -3,3 +3,10 @@ apirus.ezvizru.com
 i.ezvizru.com
 www.ezvizru.com
 irus.ezvizru.com
+i.ezvizru.com
+irus.ezvizru.com
+www.ezvizru.com
+rusauth.ezvizru.com
+rusproxy.ezvizru.com
+apiirus.ezvizru.com
+apirus.ezvizru.com

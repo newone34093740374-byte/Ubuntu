@@ -5,3 +5,5 @@ www.embargopublishing.com
 www1.embargopublishing.com
 www.embargopublishing.com
 *.embargopublishing.com
+www1.embargopublishing.com
+www.embargopublishing.com
