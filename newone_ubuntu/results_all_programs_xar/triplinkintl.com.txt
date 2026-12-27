@@ -5,3 +5,15 @@ compass.triplinkintl.com
 gateway.triplinkintl.com
 triplink-yagoservice.triplinkintl.com
 vcc.triplinkintl.com
+hk.triplinkintl.com
+compass.triplinkintl.com
+triplink-yagoservice.triplinkintl.com
+triplink-acs-3ds-sgp.triplinkintl.com
+www.triplinkintl.com
+gateway.triplinkintl.com
+trip-challenge.triplinkintl.com
+ccp.triplinkintl.com
+sg.triplinkintl.com
+vcc.triplinkintl.com
+sandbox.triplinkintl.com
+api.triplinkintl.com

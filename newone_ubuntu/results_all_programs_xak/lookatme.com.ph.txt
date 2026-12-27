@@ -2,3 +2,7 @@ api.lookatme.com.ph
 www.lookatme.com.ph
 medias.lookatme.com.ph
 mediasuat.lookatme.com.ph
+medias.lookatme.com.ph
+mediasuat.lookatme.com.ph
+www.lookatme.com.ph
+api.lookatme.com.ph
