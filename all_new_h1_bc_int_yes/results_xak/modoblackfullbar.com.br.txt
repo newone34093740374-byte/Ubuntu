@@ -1,0 +1,3 @@
+*.fullbarhomologadev.modoblackfullbar.com.br
+*.modoblackfullbar.com.br
+*.fullbarhomologa.modoblackfullbar.com.br
