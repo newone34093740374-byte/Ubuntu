@@ -1,2 +1,4 @@
 console.estccdn.com
 kibana.estccdn.com
+console.estccdn.com
+kibana.estccdn.com
