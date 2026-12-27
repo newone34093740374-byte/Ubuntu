@@ -1,0 +1,15 @@
+hostmaster.eujkd.de
+holsteinisches-brustzentrum.eujkd.de
+smtp.eujkd.de
+www.eujkd.de
+kpi.eujkd.de
+entenrennen-rendsburg.eujkd.de
+gutenbergschule.eujkd.de
+www.kpi.eujkd.de
+vkp.eujkd.de
+diabetologikum-kiel.eujkd.de
+cloud.eujkd.de
+www.entenrennen-rendsburg.eujkd.de
+imap.eujkd.de
+capcellence.eujkd.de
+ars-baltica.eujkd.de
