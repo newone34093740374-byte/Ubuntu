@@ -13,3 +13,8 @@ labs.trademark.vision
 test.trademark.vision
 h8.trademark.vision
 ausdesigns.labs.trademark.vision
+test.trademark.vision
+h8.trademark.vision
+ausdesigns.labs.trademark.vision
+www.trademark.vision
+labs.trademark.vision

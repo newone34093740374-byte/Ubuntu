@@ -1,2 +1,5 @@
 errors.hackerone.net
 www.hackerone.net
+vpn.hackerone.net
+www.hackerone.net
+errors.hackerone.net
