@@ -6,3 +6,11 @@ www.tastyrewards.ca
 autodiscover.tastyrewards.ca
 static.tastyrewards.ca
 media.tastyrewards.ca
+dev.tastyrewards.ca
+www.tastyrewards.ca
+autodiscover.tastyrewards.ca
+cron.tastyrewards.ca
+static.tastyrewards.ca
+csr.shop.tastyrewards.ca
+staging.tastyrewards.ca
+media.tastyrewards.ca

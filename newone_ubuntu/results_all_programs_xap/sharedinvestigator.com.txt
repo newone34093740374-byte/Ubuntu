@@ -10,3 +10,15 @@ sipidmvalidation2.sharedinvestigator.com
 training1.sharedinvestigator.com
 validation2.sharedinvestigator.com
 validation.sharedinvestigator.com
+training1.sharedinvestigator.com
+sipidmvalidation1.sharedinvestigator.com
+api.sharedinvestigator.com
+sipidm.sharedinvestigator.com
+sipidmvalidation2.sharedinvestigator.com
+validation1.sharedinvestigator.com
+sipidmperformance.sharedinvestigator.com
+val1integhub.sharedinvestigator.com
+sipidmvalidation.sharedinvestigator.com
+validation.sharedinvestigator.com
+perfinteghub.sharedinvestigator.com
+validation2.sharedinvestigator.com

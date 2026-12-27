@@ -11,3 +11,16 @@ www.entenrennen-rendsburg.eujkd.de
 www.eujkd.de
 cloud.eujkd.de
 hostmaster.eujkd.de
+cloud.eujkd.de
+www.kpi.eujkd.de
+vkp.eujkd.de
+capcellence.eujkd.de
+hostmaster.eujkd.de
+www.entenrennen-rendsburg.eujkd.de
+entenrennen-rendsburg.eujkd.de
+ars-baltica.eujkd.de
+gutenbergschule.eujkd.de
+diabetologikum-kiel.eujkd.de
+kpi.eujkd.de
+smtp.eujkd.de
+www.eujkd.de
