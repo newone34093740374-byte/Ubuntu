@@ -41,3 +41,11 @@ baas.stripe.dev
 checkout.stripe.dev
 www.roastery.stripe.dev
 climate.stripe.dev
+insiders.stripe.dev
+checkout.stripe.dev
+www.checkout.stripe.dev
+roastery.stripe.dev
+www.roastery.stripe.dev
+www.stripe.dev
+c.stripe.dev
+bfcm.stripe.dev

@@ -2,3 +2,6 @@ www.adaptivesoftware.com
 master.adaptivesoftware.com
 ftp.adaptivesoftware.com
 ldi.adaptivesoftware.com
+master.adaptivesoftware.com
+ldi.adaptivesoftware.com
+www.adaptivesoftware.com
