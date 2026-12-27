@@ -3,3 +3,8 @@ newapplications.northwesternbank.com
 www.northwesternbank.com
 autodiscover.northwesternbank.com
 customerapplications-admin.northwesternbank.com
+www.northwesternbank.com
+autodiscover.northwesternbank.com
+mail.northwesternbank.com
+customerapplications-admin.northwesternbank.com
+newapplications.northwesternbank.com

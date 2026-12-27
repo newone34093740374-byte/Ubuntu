@@ -12,3 +12,17 @@ dsvnlinjirastaging001.servian.com
 staging.servian.com
 psvnlingitlab003.servian.com
 dshibboleth-idp.servian.com
+psvnlingitlab003.servian.com
+jira.servian.com
+source.servian.com
+jira-staging.servian.com
+psvnlinssoauth002.servian.com
+staging.servian.com
+unavailable.servian.com
+www.servian.com
+dsvnlinjirastaging001.servian.com
+dshibboleth.servian.com
+artifactory.servian.com
+psvnvpc0linarti001.servian.com
+dshibboleth-idp.servian.com
+helpdesk.servian.com

@@ -5,3 +5,10 @@ newaccounts.norwaysavings.bank
 newaccounts-admin.norwaysavings.bank
 www.norwaysavings.bank
 ns2.norwaysavings.bank
+ns4.norwaysavings.bank
+ns3.norwaysavings.bank
+www.norwaysavings.bank
+ns2.norwaysavings.bank
+newaccounts.norwaysavings.bank
+ns1.norwaysavings.bank
+newaccounts-admin.norwaysavings.bank
