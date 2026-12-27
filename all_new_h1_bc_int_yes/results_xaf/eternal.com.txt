@@ -1,0 +1,8 @@
+forms.eternal.com
+docs.eternal.com
+www.eternal.com
+peopleapi.eternal.com
+accounts.eternal.com
+private.eternal.com
+people2.eternal.com
+people.eternal.com

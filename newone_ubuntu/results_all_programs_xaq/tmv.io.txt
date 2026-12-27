@@ -96,3 +96,9 @@ kibana.tmv.io
 update.tm.cm.prod.tmv.io
 marcanet.dev.tmv.io
 tmv-api.thai.prod.tmv.io
+cipo.gns.tmv.io
+trademarks.staging.tmv.io
+designs.tmv.io
+designs.staging.tmv.io
+cipo.gns.dev.tmv.io
+patents.tmv.io
