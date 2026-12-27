@@ -1,0 +1,7 @@
+api.redfishvpn.com
+su.redfishvpn.com
+www.redfishvpn.com
+fa.redfishvpn.com
+as.redfishvpn.com
+panel.redfishvpn.com
+*.redfishvpn.com
