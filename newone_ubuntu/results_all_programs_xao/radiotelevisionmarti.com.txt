@@ -4,3 +4,9 @@ gdb.radiotelevisionmarti.com
 ssc.radiotelevisionmarti.com
 tags.radiotelevisionmarti.com
 null.radiotelevisionmarti.com
+null.radiotelevisionmarti.com
+www.radiotelevisionmarti.com
+gdb.radiotelevisionmarti.com
+docs.radiotelevisionmarti.com
+tags.radiotelevisionmarti.com
+ssc.radiotelevisionmarti.com

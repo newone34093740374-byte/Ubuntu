@@ -1,0 +1,13 @@
+mail.bankofbotetourt.com
+autodiscover.bankofbotetourt.com
+www.bankofbotetourt.com
+bobexpedge.bankofbotetourt.com
+mail3.bankofbotetourt.com
+mail2.bankofbotetourt.com
+bobwebaccess.bankofbotetourt.com
+newaccount.bankofbotetourt.com
+investors.bankofbotetourt.com
+archiver.bankofbotetourt.com
+educationcenter.bankofbotetourt.com
+host2.bankofbotetourt.com
+newaccount-admin.bankofbotetourt.com

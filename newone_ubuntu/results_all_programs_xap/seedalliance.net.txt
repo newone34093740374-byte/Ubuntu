@@ -1,2 +1,4 @@
 www.seedalliance.net
 mta-sts.seedalliance.net
+www.seedalliance.net
+mta-sts.seedalliance.net
