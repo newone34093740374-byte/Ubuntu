@@ -1,0 +1,5 @@
+testing.antwerpfreewifi.be
+www.antwerpfreewifi.be
+ns2.antwerpfreewifi.be
+staging.antwerpfreewifi.be
+ns1.antwerpfreewifi.be

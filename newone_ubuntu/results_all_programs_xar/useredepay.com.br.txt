@@ -1,0 +1,2 @@
+checkout.useredepay.com.br
+portal.useredepay.com.br
