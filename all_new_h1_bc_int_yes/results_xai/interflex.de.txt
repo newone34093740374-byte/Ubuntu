@@ -6,3 +6,11 @@ dns.interflex.de
 www.showroom.interflex.de
 dhn-sv-mdm01.interflex.de
 www.interflex.de
+dhn-sv-mdm02.interflex.de
+www.showroom.interflex.de
+dns.interflex.de
+dhn-sv-mdm01.interflex.de
+jenkins.interflex.de
+showroom.interflex.de
+autodiscover.interflex.de
+www.interflex.de

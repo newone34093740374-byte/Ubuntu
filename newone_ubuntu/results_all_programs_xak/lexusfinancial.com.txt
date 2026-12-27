@@ -10,3 +10,7 @@ monogram.lexusfinancial.com
 apigateway-test.lexusfinancial.com
 stage2.lexusfinancial.com
 products.lexusfinancial.com
+apigateway-test.lexusfinancial.com
+products.lexusfinancial.com
+monogram.lexusfinancial.com
+stage2.lexusfinancial.com

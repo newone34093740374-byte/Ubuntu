@@ -9,3 +9,8 @@ webtest.scholaruniverse.com
 cams.scholaruniverse.com
 api.scholaruniverse.com
 cams2.scholaruniverse.com
+cams.scholaruniverse.com
+api.scholaruniverse.com
+www.scholaruniverse.com
+cams2.scholaruniverse.com
+webtest.scholaruniverse.com

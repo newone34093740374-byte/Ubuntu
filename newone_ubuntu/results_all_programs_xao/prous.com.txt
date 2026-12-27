@@ -12,3 +12,9 @@ integritymetrics.prous.com
 webcasts.prous.com
 integrity.prous.com
 buy.journals.prous.com
+integrity.prous.com
+downloads.prous.com
+integritymetrics.prous.com
+www.prous.com
+buy.journals.prous.com
+journals.prous.com
