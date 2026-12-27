@@ -5,3 +5,10 @@ parcel-api.delivery.redcare-apotheke.ch
 r.smtp.redcare-apotheke.ch
 www.redcare-apotheke.ch
 info.redcare-apotheke.ch
+www.redcare-apotheke.ch
+info.redcare-apotheke.ch
+parcel-api.delivery.redcare-apotheke.ch
+r.smtp.redcare-apotheke.ch
+img.smtp.redcare-apotheke.ch
+cdn.redcare-apotheke.ch
+parcel-cdn.delivery.redcare-apotheke.ch
