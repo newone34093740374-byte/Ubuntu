@@ -1,0 +1,5 @@
+mail.republicdoor.com
+www.republicdoor.com
+autodiscover.republicdoor.com
+www.mail.republicdoor.com
+*.republicdoor.com
