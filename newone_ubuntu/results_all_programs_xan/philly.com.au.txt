@@ -3,3 +3,9 @@ staging.philly.com.au
 tagging.philly.com.au
 m.philly.com.au
 promo.philly.com.au
+www.philly.com.au
+m.philly.com.au
+*.philly.com.au
+tagging.philly.com.au
+staging.philly.com.au
+promo.philly.com.au

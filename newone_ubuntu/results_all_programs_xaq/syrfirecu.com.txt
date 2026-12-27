@@ -1,3 +1,6 @@
 cert.syrfirecu.com
 online.syrfirecu.com
 www.syrfirecu.com
+cert.syrfirecu.com
+online.syrfirecu.com
+www.syrfirecu.com
