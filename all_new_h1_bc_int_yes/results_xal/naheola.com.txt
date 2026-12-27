@@ -13,3 +13,11 @@ www.cert.naheola.com
 www.mailsafe.naheola.com
 mailsafe.naheola.com
 www.online.naheola.com
+mailsafe.naheola.com
+www.cert.naheola.com
+*.naheola.com
+www.naheola.com
+online.naheola.com
+cert.naheola.com
+www.online.naheola.com
+www.mailsafe.naheola.com

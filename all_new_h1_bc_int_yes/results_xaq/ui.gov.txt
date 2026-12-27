@@ -1,1 +1,12 @@
 *.ui.gov
+az..des.ui.gov
+labor.state.ny.ui.gov
+www.nj.ui.gov
+secure.ui.gov
+go2gov.ui.gov
+mo.ui.gov
+www.go2.ui.gov
+www.ui.gov
+www.az.ui.gov
+www.ca.ui.gov
+www.wa.ui.gov

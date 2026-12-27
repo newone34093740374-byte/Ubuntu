@@ -239,3 +239,4 @@ dev-footer-locale.app.elstc.co	34.16.22.111
 nginx-ingress-test-01424.ea-registry-production.elstc.co	34.56.16.77	
 nginx-ingress-test-02614.ea-demo-prod.elstc.co	35.188.179.198	
 nginx-ingress-test-44851.ea-demo-prod.elstc.co	35.188.179.198	
+nginx-ingress-test-63940.ea-demo-staging.elstc.co	34.133.107.190	

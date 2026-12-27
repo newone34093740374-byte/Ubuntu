@@ -412,3 +412,5 @@ dev.accounts.2k.com	3.149.109.37
 newsroom-jp.2k.com	150.171.109.35	
 cloudprogsmanager.app.game.2kcoretech.online	34.96.94.153	
 newsroom-asia.2k.com	150.171.109.35	
+dev.discovery.api.2kcoretech.online	18.222.3.204	
+stg.discovery.api.2kcoretech.online	3.133.34.54	
