@@ -8,3 +8,13 @@ notifications.mg.sparkspread.com
 old.sparkspread.com
 server.sparkspread.com
 ads.sparkspread.com
+ads.sparkspread.com
+mg.sparkspread.com
+notifications.mg.sparkspread.com
+new.sparkspread.com
+ns2.sparkspread.com
+server.sparkspread.com
+www.sparkspread.com
+old.sparkspread.com
+220-server.sparkspread.com
+ns1.sparkspread.com

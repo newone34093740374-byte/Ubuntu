@@ -1,0 +1,16 @@
+www.melonapp.com
+cdn.melonapp.com
+compose.melonapp.com
+www.compose.melonapp.com
+email.melonapp.com
+turn.melonapp.com
+www.streaming.melonapp.com
+testrtc.melonapp.com
+dev.melonapp.com
+streaming.melonapp.com
+staging2.melonapp.com
+staging.melonapp.com
+*.melonapp.com
+support.melonapp.com
+www.turn.melonapp.com
+staging3.melonapp.com

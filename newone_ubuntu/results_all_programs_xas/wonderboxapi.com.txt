@@ -2,3 +2,7 @@ logs.wonderboxapi.com
 tool.wonderboxapi.com
 analytics.wonderboxapi.com
 alpha.wonderboxapi.com
+logs.wonderboxapi.com
+tool.wonderboxapi.com
+alpha.wonderboxapi.com
+analytics.wonderboxapi.com

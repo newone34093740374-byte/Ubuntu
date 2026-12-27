@@ -1,0 +1,7 @@
+trim.ui.dvlp.dev-compumark.com
+trim-ui.test.dev-compumark.com
+perseus.ui.test.dev-compumark.com
+perseus-crud-test.eks.dev-compumark.com
+trids-dev.dev-compumark.com
+perseus.ui.dvlp.dev-compumark.com
+brand-landscape-analyzer-dvlp.dev-compumark.com
