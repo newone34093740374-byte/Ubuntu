@@ -1,0 +1,3 @@
+smtp.fr-a.com
+autodiscover.fr-a.com
+www.fr-a.com

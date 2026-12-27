@@ -2,3 +2,9 @@ agent-app-api.pontualmt.com
 www.pontualmt.com
 wp.pontualmt.com
 agent-app.pontualmt.com
+mail.pontualmt.com
+agent-app-api.pontualmt.com
+c.pontualmt.com
+agent-app.pontualmt.com
+www.pontualmt.com
+wp.pontualmt.com

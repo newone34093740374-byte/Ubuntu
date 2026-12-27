@@ -7,3 +7,12 @@ connect.ohcare.com
 mobile.ohcare.com
 sslvpn.ohcare.com
 shoavpn.ohcare.com
+rds.ohcare.com
+connect.ohcare.com
+mail.ohcare.com
+mobile.ohcare.com
+sslvpn.ohcare.com
+wcceca.ohcare.com
+da.ohcare.com
+shoavpn.ohcare.com
+www.ohcare.com
