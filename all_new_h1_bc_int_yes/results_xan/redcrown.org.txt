@@ -1,0 +1,7 @@
+www.barracuda.redcrown.org
+www.redcrown.org
+barracuda.redcrown.org
+cert.redcrown.org
+online.redcrown.org
+autodiscover.redcrown.org
+mail.redcrown.org
