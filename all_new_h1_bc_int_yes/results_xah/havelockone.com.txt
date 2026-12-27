@@ -5,3 +5,10 @@ sharepoint.havelockone.com
 srm.havelockone.com
 hr.havelockone.com
 careerportal.havelockone.com
+srm.havelockone.com
+careerportal.havelockone.com
+www.havelockone.com
+sharepoint.havelockone.com
+apps.havelockone.com
+whistleblower.havelockone.com
+hr.havelockone.com
