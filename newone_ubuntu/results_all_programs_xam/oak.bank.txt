@@ -6,3 +6,8 @@ www.oak.bank
 newapplications.oak.bank
 enc4.oak.bank
 *.oak.bank
+enc4.oak.bank
+openanewaccount.oak.bank
+newapplications.oak.bank
+enc3.oak.bank
+www.oak.bank

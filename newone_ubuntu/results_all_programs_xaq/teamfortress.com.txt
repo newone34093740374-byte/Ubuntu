@@ -6,3 +6,11 @@ preview.teamfortress.com
 beta.teamfortress.com
 admin.wiki.teamfortress.com
 www.teamfortress.com
+store.teamfortress.com
+preview.teamfortress.com
+blog.teamfortress.com
+smtp.wiki.teamfortress.com
+wiki.teamfortress.com
+beta.teamfortress.com
+www.teamfortress.com
+admin.wiki.teamfortress.com

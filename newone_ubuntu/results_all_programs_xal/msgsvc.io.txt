@@ -7,3 +7,12 @@ jamesr-1.dev.msgsvc.io
 ui.dev.msgsvc.io
 test.ui.msgsvc.io
 test.msgsvc.io
+ui.dev.msgsvc.io
+ui.msgsvc.io
+live.ui.msgsvc.io
+jamesr-1.dev.msgsvc.io
+live.msgsvc.io
+test.ui.msgsvc.io
+dev.msgsvc.io
+dev.ui.msgsvc.io
+test.msgsvc.io

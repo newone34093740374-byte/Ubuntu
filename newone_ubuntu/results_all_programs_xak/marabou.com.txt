@@ -1,3 +1,6 @@
 www.marabou.com
 kramkalas.marabou.com
 tagging.marabou.com
+www.marabou.com
+tagging.marabou.com
+kramkalas.marabou.com
