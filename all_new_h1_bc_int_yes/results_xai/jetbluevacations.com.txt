@@ -1,0 +1,6 @@
+friendsandfamily.jetbluevacations.com
+sdk.jetbluevacations.com
+www.jetbluevacations.com
+uat.jetbluevacations.com
+login.jetbluevacations.com
+cms.jetbluevacations.com
