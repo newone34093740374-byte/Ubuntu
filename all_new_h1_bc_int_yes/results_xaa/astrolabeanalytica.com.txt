@@ -1,0 +1,4 @@
+www.astrolabeanalytica.com
+dataentry.astrolabeanalytica.com
+admin.astrolabeanalytica.com
+evaluator.astrolabeanalytica.com
