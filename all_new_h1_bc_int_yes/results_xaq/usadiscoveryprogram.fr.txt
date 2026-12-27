@@ -1,0 +1,2 @@
+*.usadiscoveryprogram.fr
+www.usadiscoveryprogram.fr
