@@ -1,3 +1,8 @@
 vpn.pearce-services.com
 www.pearce-services.com
 email.pearce-services.com
+securemail.pearce-services.com
+vpn.pearce-services.com
+voip2.pearce-services.com
+email.pearce-services.com
+www.pearce-services.com

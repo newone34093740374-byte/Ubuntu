@@ -3,3 +3,13 @@ originate-admin.lanierfcu.org
 originate.lanierfcu.org
 www.lanierfcu.org
 cert.lanierfcu.org
+online.lanierfcu.org
+www.lanierfcu.org
+originate.lanierfcu.org
+originate-admin.lanierfcu.org
+www.cert.lanierfcu.org
+www.originate-admin.lanierfcu.org
+www.originate.lanierfcu.org
+www.online.lanierfcu.org
+cert.lanierfcu.org
+*.lanierfcu.org

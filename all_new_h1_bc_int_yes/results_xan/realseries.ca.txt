@@ -1,2 +1,4 @@
 mail.realseries.ca
 www.realseries.ca
+mail.realseries.ca
+www.realseries.ca
