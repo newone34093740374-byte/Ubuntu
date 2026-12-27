@@ -12,3 +12,17 @@ staff.norlandmanagedservices.com
 sip.norlandmanagedservices.com
 smtp.norlandmanagedservices.com
 cmpint.norlandmanagedservices.com
+staff.norlandmanagedservices.com
+cmpint.norlandmanagedservices.com
+sip.norlandmanagedservices.com
+lyncdiscover.norlandmanagedservices.com
+officewebapp.norlandmanagedservices.com
+autodiscover.norlandmanagedservices.com
+owa.norlandmanagedservices.com
+webmail.norlandmanagedservices.com
+fmcloud.norlandmanagedservices.com
+www.norlandmanagedservices.com
+cmpext.norlandmanagedservices.com
+apps.norlandmanagedservices.com
+smtp.norlandmanagedservices.com
+mail.norlandmanagedservices.com
