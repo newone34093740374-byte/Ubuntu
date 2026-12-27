@@ -1,0 +1,9 @@
+dev.registerde.joico.com
+www.joico.com
+hub.joico.com
+autodiscover.joico.com
+creative.joico.com
+email.joico.com
+rewards.joico.com
+imagequest.joico.com
+sip.joico.com
