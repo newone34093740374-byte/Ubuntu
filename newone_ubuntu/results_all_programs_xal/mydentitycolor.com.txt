@@ -1,0 +1,5 @@
+autodiscover.mydentitycolor.com
+store.mydentitycolor.com
+www.shop.mydentitycolor.com
+www.mydentitycolor.com
+shop.mydentitycolor.com

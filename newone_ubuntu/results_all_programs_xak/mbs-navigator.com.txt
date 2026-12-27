@@ -1,0 +1,10 @@
+mail.toolbox.mbs-navigator.com
+www.mbs-navigator.com
+staging.toolbox.mbs-navigator.com
+login.mbs-navigator.com
+mail.mbs-navigator.com
+access.mbs-navigator.com
+leadcockpit.mbs-navigator.com
+teamwork.mbs-navigator.com
+ftp.mbs-navigator.com
+toolbox.mbs-navigator.com
