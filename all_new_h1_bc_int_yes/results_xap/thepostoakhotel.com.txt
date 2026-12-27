@@ -1,0 +1,6 @@
+menu.thepostoakhotel.com
+www.rguestservice.thepostoakhotel.com
+*.thepostoakhotel.com
+market.thepostoakhotel.com
+www.thepostoakhotel.com
+rguestservice.thepostoakhotel.com
