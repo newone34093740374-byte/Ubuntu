@@ -2,3 +2,5 @@ www.myproquest.com
 mysite.myproquest.com
 www.myproquest.com
 mysite.myproquest.com
+mysite.myproquest.com
+www.myproquest.com

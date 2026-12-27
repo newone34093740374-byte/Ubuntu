@@ -14,3 +14,9 @@ newcustomer.statebnk.com
 vpn.statebnk.com
 autodiscover.statebnk.com
 mail.statebnk.com
+vpn.statebnk.com
+newcustomer-admin.statebnk.com
+mail.statebnk.com
+autodiscover.statebnk.com
+newcustomer.statebnk.com
+www.statebnk.com

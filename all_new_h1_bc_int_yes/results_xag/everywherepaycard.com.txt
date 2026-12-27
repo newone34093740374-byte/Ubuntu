@@ -9,3 +9,14 @@ cert.totalpay.everywherepaycard.com
 totalpay.everywherepaycard.com
 cert.everywherepaycard.com
 cert-prepaid.everywherepaycard.com
+cert-prepaid.everywherepaycard.com
+www.walmart.everywherepaycard.com
+mbd.everywherepaycard.com
+cert.walmart.everywherepaycard.com
+totalpay.everywherepaycard.com
+cert-mbd.everywherepaycard.com
+prepaid.everywherepaycard.com
+cert.totalpay.everywherepaycard.com
+card.everywherepaycard.com
+www.everywherepaycard.com
+cert.everywherepaycard.com

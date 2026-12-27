@@ -1,0 +1,7 @@
+mail.grindr.mobi
+smtp.grindr.mobi
+webmail.grindr.mobi
+pop.grindr.mobi
+e.grindr.mobi
+telemetry.grindr.mobi
+www.grindr.mobi
