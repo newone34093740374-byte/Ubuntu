@@ -2,3 +2,7 @@ sttc-stage.massimodutti.cn
 extranetecommerce.massimodutti.cn
 static.massimodutti.cn
 www.massimodutti.cn
+extranetecommerce.massimodutti.cn
+sttc-stage.massimodutti.cn
+www.massimodutti.cn
+static.massimodutti.cn

@@ -1,3 +1,6 @@
 mail.wirtgen.ee
 www.wirtgen.ee
 vpn-gp.wirtgen.ee
+vpn-gp.wirtgen.ee
+mail.wirtgen.ee
+www.wirtgen.ee

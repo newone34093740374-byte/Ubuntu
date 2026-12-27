@@ -1,0 +1,6 @@
+static-test-exl.cosimg.com
+static-exl.cosimg.com
+static-test.cosimg.com
+static-new.cosimg.com
+static-new-demo.cosimg.com
+static.cosimg.com
