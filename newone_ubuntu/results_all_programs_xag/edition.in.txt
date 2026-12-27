@@ -37,3 +37,16 @@ history.of.rome.complete.edition.in
 shop.edition.in
 old.edition.in
 admin.edition.in
+history.of.rome.complete.edition.in
+old.edition.in
+jumbo.edition.in
+admin.edition.in
+rome.complete.edition.in
+java.edition.in
+api-internal.edition.in
+shop.edition.in
+dashboard.edition.in
+complete.edition.in
+minecraft.java.edition.in
+api.edition.in
+dev.edition.in
