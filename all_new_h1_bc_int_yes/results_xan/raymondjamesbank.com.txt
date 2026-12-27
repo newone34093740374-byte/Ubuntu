@@ -7,3 +7,12 @@ secure.raymondjamesbank.com
 fonline.raymondjamesbank.com
 mortgageapply.raymondjamesbank.com
 www.raymondjamesbank.com
+demo-cert.raymondjamesbank.com
+online.raymondjamesbank.com
+secure.raymondjamesbank.com
+cert.raymondjamesbank.com
+www.raymondjamesbank.com
+mortgageapply.raymondjamesbank.com
+*.raymondjamesbank.com
+cm.raymondjamesbank.com
+fonline.raymondjamesbank.com
