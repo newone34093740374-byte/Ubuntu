@@ -5,3 +5,11 @@ zh9bf5sp6t.scholar.serialsolutions.com
 wa4py6yj8t.search.serialsolutions.com
 search.serialsolutions.com
 sa7mk8cj2x.search.serialsolutions.com
+www.serialsolutions.com
+mail.global.frontbridge.com.serialsolutions.com
+search.serialsolutions.com
+wa4py6yj8t.search.serialsolutions.com
+ulrichsweb.serialsolutions.com
+*.search.serialsolutions.com
+sa7mk8cj2x.search.serialsolutions.com
+zh9bf5sp6t.scholar.serialsolutions.com

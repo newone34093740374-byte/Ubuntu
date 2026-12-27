@@ -1,0 +1,10 @@
+workforce.natcast.org
+click.em.natcast.org
+*.natcast.org
+view.em.natcast.org
+image.em.natcast.org
+membership.natcast.org
+www.natcast.org
+wdata.natcast.org
+mulesoft-test.natcast.org
+cloud.em.natcast.org
