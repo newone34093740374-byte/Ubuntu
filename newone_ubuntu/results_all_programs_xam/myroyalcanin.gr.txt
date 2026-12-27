@@ -12,3 +12,8 @@ mail.myroyalcanin.gr
 b2b.myroyalcanin.gr
 master.myroyalcanin.gr
 mail.b2b.myroyalcanin.gr
+mail.b2b.myroyalcanin.gr
+mail.myroyalcanin.gr
+www.myroyalcanin.gr
+b2b.myroyalcanin.gr
+master.myroyalcanin.gr
