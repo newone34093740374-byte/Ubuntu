@@ -1,0 +1,8 @@
+backend.test-smsservicesnow.com
+services.test-smsservicesnow.com
+svc.test-smsservicesnow.com
+services1.test-smsservicesnow.com
+cm1.test-smsservicesnow.com
+apicm.test-smsservicesnow.com
+apidev.test-smsservicesnow.com
+svc1.test-smsservicesnow.com
