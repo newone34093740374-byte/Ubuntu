@@ -2,3 +2,7 @@ sip.inviva.ca
 mail.inviva.ca
 lyncdiscover.inviva.ca
 www.inviva.ca
+www.inviva.ca
+mail.inviva.ca
+sip.inviva.ca
+lyncdiscover.inviva.ca

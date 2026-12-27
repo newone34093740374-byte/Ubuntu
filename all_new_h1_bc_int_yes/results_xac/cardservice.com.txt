@@ -3,3 +3,8 @@ www.cardservice.com
 filetran-ch.cardservice.com
 mailings.cardservice.com
 www-dr.cardservice.com
+mailings.cardservice.com
+www-dr.cardservice.com
+filetran.cardservice.com
+filetran-ch.cardservice.com
+www.cardservice.com
