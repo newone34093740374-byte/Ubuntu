@@ -6,3 +6,5 @@ usoma11-qa-oma.premieraccesscard.com
 w.premieraccesscard.com
 qa-chd.premieraccesscard.com
 qa.premieraccesscard.com
+cert.premieraccesscard.com
+www.premieraccesscard.com

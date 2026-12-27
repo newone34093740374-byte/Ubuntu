@@ -1,3 +1,8 @@
 www.westtexascu.com
 online.westtexascu.com
 cert.westtexascu.com
+www.cert.westtexascu.com
+www.westtexascu.com
+online.westtexascu.com
+www.online.westtexascu.com
+cert.westtexascu.com

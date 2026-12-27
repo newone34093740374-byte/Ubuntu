@@ -1,0 +1,17 @@
+sentry.amazongames.com
+tools.amazongames.com
+moderationservice.amazongames.com
+gamma.transactionservice.amazongames.com
+preview.amazongames.com
+entitlementservice.amazongames.com
+help.id.amazongames.com
+www.amazongames.com
+transactionservice.amazongames.com
+download.amazongames.com
+beta.moderation.amazongames.com
+gamma.tools.amazongames.com
+support.amazongames.com
+gamma.entitlementservice.amazongames.com
+prod.moderationservice.amazongames.com
+beta.amazongames.com
+catalogservice.amazongames.com
