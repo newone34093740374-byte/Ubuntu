@@ -1,0 +1,3 @@
+help.express.mercadobackoffice.com
+suporte.kpl.mercadobackoffice.com
+developers.mercadobackoffice.com

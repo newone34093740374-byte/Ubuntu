@@ -1,1 +1,3 @@
 www.toasttakeout.com
+*.toasttakeout.com
+www.toasttakeout.com
