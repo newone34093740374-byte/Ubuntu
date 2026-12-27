@@ -1,3 +1,6 @@
 www.westelm.com.kw
 data.westelm.com.kw
 links.mail.westelm.com.kw
+links.mail.westelm.com.kw
+www.westelm.com.kw
+data.westelm.com.kw
