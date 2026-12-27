@@ -3,3 +3,8 @@ www.abb.ch
 shark.abb.ch
 ftp.abb.ch
 www.you.abb.ch
+ftp.abb.ch
+www.you.abb.ch
+shark.abb.ch
+you.abb.ch
+www.abb.ch

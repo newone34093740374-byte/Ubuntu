@@ -1,2 +1,3 @@
 mail1.ipendo-systems.com
 *.ipendo-systems.com
+mail1.ipendo-systems.com

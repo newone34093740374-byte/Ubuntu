@@ -16,3 +16,10 @@ cdn.embark.games
 www.embark.games
 consent.embark.games
 rw1iyxjriele.embark.games
+id.embark.games
+www.embark.games
+support.embark.games
+cdn.embark.games
+consent.embark.games
+rw1iyxjriele.embark.games
+ark-setup.embark.games
