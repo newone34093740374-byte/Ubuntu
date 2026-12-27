@@ -1,3 +1,6 @@
 newaccount.tmhfcu.org
 www.tmhfcu.org
 newaccount-admin.tmhfcu.org
+newaccount.tmhfcu.org
+www.tmhfcu.org
+newaccount-admin.tmhfcu.org
