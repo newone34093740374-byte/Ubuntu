@@ -1,2 +1,4 @@
 go.enlivenhealth.co
 www.enlivenhealth.co
+go.enlivenhealth.co
+www.enlivenhealth.co

@@ -1,2 +1,13 @@
 www.newsos.com
 www.newsos.com
+*.vibed.newsos.com
+wires.newsos.com
+wires.dev.newsos.com
+aslack.dev.newsos.com
+www6.newsos.com
+www.newsos.com
+*.dev.vibed.newsos.com
+*.newsos.com
+vibed.newsos.com
+dev.newsos.com
+aslack.newsos.com
