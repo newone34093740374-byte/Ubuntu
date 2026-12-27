@@ -5,3 +5,10 @@ business-apps-stage.cardservices.bank
 business-apps.cardservices.bank
 consumer.cardservices.bank
 stage-consumer.cardservices.bank
+business-apps.cardservices.bank
+stage-consumer.cardservices.bank
+apply.cardservices.bank
+business-apps-stage.cardservices.bank
+consumer.cardservices.bank
+business-stage.cardservices.bank
+business.cardservices.bank

@@ -4,3 +4,9 @@ auth.k-test.mgbcareconnect.org
 *.mgbcareconnect.org
 *.k-test.mgbcareconnect.org
 app.k-test.mgbcareconnect.org
+app.mgbcareconnect.org
+*.mgbcareconnect.org
+auth.k-test.mgbcareconnect.org
+auth.mgbcareconnect.org
+app.k-test.mgbcareconnect.org
+*.k-test.mgbcareconnect.org

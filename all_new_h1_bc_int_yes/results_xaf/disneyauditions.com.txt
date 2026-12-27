@@ -8,3 +8,13 @@ kiosk.disneyauditions.com
 cdn.media.disneyauditions.com
 prod.disneyauditions.com
 profile.disneyauditions.com
+www.profile.disneyauditions.com
+checkin.disneyauditions.com
+kiosk.disneyauditions.com
+www.disneyauditions.com
+www.kiosk.disneyauditions.com
+www.checkin.disneyauditions.com
+profile.disneyauditions.com
+greenroom.disneyauditions.com
+prod.disneyauditions.com
+cdn.media.disneyauditions.com
