@@ -1,2 +1,4 @@
 www.realestate.kz
 mail.realestate.kz
+www.realestate.kz
+mail.realestate.kz

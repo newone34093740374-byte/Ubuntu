@@ -1,2 +1,4 @@
 whois.nic.gov
 www.nic.gov
+www.nic.gov
+whois.nic.gov

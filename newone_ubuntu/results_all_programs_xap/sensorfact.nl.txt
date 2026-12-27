@@ -2,3 +2,7 @@ static.sensorfact.nl
 dev.sensorfact.nl
 app.sensorfact.nl
 sdn.sensorfact.nl
+sdn.sensorfact.nl
+app.sensorfact.nl
+static.sensorfact.nl
+dev.sensorfact.nl

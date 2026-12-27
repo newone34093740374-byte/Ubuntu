@@ -5,3 +5,10 @@ data-dev.pepfar.gov
 data-dev-2.pepfar.gov
 www.pepfar.gov
 data.pepfar.gov
+dev.data.pepfar.gov
+data.pepfar.gov
+data-staging.pepfar.gov
+data-dev.pepfar.gov
+pepfarfinancial.pepfar.gov
+data-dev-2.pepfar.gov
+www.pepfar.gov
