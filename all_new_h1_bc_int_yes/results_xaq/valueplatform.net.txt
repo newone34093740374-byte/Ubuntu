@@ -1,0 +1,5 @@
+www.gmax.valueplatform.net
+www.valueplatform.net
+gmax.valueplatform.net
+dmax.valueplatform.net
+*.valueplatform.net

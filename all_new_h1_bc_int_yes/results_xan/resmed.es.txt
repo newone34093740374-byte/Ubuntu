@@ -1,0 +1,8 @@
+www.resmed.es
+sst.resmed.es
+www.eudev-www.resmed.es
+dev.resmed.es
+load.sst.resmed.es
+autodiscover.resmed.es
+eudev-www.resmed.es
+mail.resmed.es
