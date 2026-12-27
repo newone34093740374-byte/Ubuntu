@@ -2,3 +2,7 @@ training.reginfo.gov
 mobile.reginfo.gov
 www.reginfo.gov
 sat.reginfo.gov
+sat.reginfo.gov
+training.reginfo.gov
+mobile.reginfo.gov
+www.reginfo.gov

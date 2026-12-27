@@ -10,3 +10,15 @@ sip.monosem.com
 valoterra.monosem.com
 preprod-service.monosem.com
 easyadjust.monosem.com
+service.monosem.com
+admin.monosem.com
+easyadjust.monosem.com
+www.monosem.com
+sip.monosem.com
+mail.monosem.com
+ua.monosem.com
+preprod-service.monosem.com
+ru.monosem.com
+meet.monosem.com
+lyncdiscover.monosem.com
+valoterra.monosem.com

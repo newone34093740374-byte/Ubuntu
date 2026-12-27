@@ -5,3 +5,10 @@ sip.ttfr.com
 msoid.ttfr.com
 mail.ttfr.com
 www.ttfr.com
+sip.ttfr.com
+autodiscover.ttfr.com
+pda.ttfr.com
+msoid.ttfr.com
+www.ttfr.com
+lyncdiscover.ttfr.com
+mail.ttfr.com
