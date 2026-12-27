@@ -6,3 +6,11 @@ newaccounts.thestatebank.com
 vpn2.thestatebank.com
 www.thestatebank.com
 autodiscover.thestatebank.com
+newaccounts-admin.thestatebank.com
+vpn2.thestatebank.com
+resources.thestatebank.com
+www.thestatebank.com
+autodiscover.thestatebank.com
+vpn1.thestatebank.com
+newaccounts.thestatebank.com
+hybrid.thestatebank.com
