@@ -10,3 +10,16 @@ uatstatic.spacespot.com
 test.spacespot.com
 api.spacespot.com
 api-dev.spacespot.com
+test.spacespot.com
+api-uat.spacespot.com
+dev.spacespot.com
+api.spacespot.com
+www.spacespot.com
+uatstatic.spacespot.com
+api-test.spacespot.com
+gallery.spacespot.com
+api-pes.spacespot.com
+pes.spacespot.com
+static.spacespot.com
+uat.spacespot.com
+api-dev.spacespot.com

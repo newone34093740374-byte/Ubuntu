@@ -1,3 +1,6 @@
 ready.witos.com
 www.witos.com
 ready-dev.witos.com
+www.witos.com
+ready-dev.witos.com
+ready.witos.com
