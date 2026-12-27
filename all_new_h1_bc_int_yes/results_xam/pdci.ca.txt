@@ -1,0 +1,8 @@
+staging.pdci.ca
+prod.pdci.ca
+www.pdci.ca
+www.staging.pdci.ca
+targetpharma.pdci.ca
+*.pdci.ca
+***.pdci.ca
+www.prod.pdci.ca
