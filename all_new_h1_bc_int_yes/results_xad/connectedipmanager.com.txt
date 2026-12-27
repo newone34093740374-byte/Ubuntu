@@ -1,0 +1,8 @@
+stgdownload.connectedipmanager.com
+dr.connectedipmanager.com
+origin-stsstage.connectedipmanager.com
+eustage.connectedipmanager.com
+sgstage.connectedipmanager.com
+stsstage.connectedipmanager.com
+pairstage.connectedipmanager.com
+stage.connectedipmanager.com

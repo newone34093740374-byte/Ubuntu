@@ -2,3 +2,8 @@ newmember.siuecu.org
 newaccounts-admin.siuecu.org
 www.siuecu.org
 info.siuecu.org
+www.siuecu.org
+newmember.siuecu.org
+newaccounts-admin.siuecu.org
+info.siuecu.org
+*.siuecu.org
