@@ -1,0 +1,4 @@
+remote.upspower.ca
+www.upspower.ca
+mail.upspower.ca
+autodiscover.upspower.ca
