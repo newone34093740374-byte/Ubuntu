@@ -1,0 +1,15 @@
+partner-native-app.valmo.in
+partner-app-int.valmo.in
+gateway-staging.valmo.in
+static-prd.payment-data.valmo.in
+prod.valmo.in
+www.valmo.in
+atlas.valmo.in
+auth.valmo.in
+prod-app.valmo.in
+staging.valmo.in
+console.valmo.in
+partner-app.valmo.in
+www-int.valmo.in
+apis-ext.valmo.in
+gateway-prod.valmo.in

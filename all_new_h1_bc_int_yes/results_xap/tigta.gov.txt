@@ -2,3 +2,9 @@ tips.tigta.gov
 ns2.tigta.gov
 ns1.tigta.gov
 www.tigta.gov
+ns2.tigta.gov
+*.tigta.gov
+tips.tigta.gov
+www.tigta.gov
+stg.tigta.gov
+ns1.tigta.gov
