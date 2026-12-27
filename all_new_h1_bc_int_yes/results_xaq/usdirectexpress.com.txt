@@ -1,0 +1,9 @@
+***.usdirectexpress.com
+stg.usdirectexpress.com
+qa1-services.usdirectexpress.com
+smtp.usdirectexpress.com
+services.usdirectexpress.com
+web.usdirectexpress.com
+*****.usdirectexpress.com
+www.usdirectexpress.com
+login.usdirectexpress.com
