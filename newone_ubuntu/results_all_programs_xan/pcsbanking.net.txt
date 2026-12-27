@@ -8,3 +8,13 @@ mail1.pcsbanking.net
 cmail.pcsbanking.net
 www.pcsbanking.net
 billpay.pcsbanking.net
+tmail0.pcsbanking.net
+cmail.pcsbanking.net
+tbillpay.pcsbanking.net
+www.pcsbanking.net
+cmail1.pcsbanking.net
+twww.pcsbanking.net
+wmail.pcsbanking.net
+mail1.pcsbanking.net
+mail0.pcsbanking.net
+billpay.pcsbanking.net
