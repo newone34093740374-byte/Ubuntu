@@ -1,3 +1,16 @@
 test.nhfcu.org
 mailsafe.nhfcu.org
 ebranch.nhfcu.org
+www.mailsafe.nhfcu.org
+www.nhfcu.org
+ebranch.nhfcu.org
+nhfnet.nhfcu.org
+www.ebranch.nhfcu.org
+staff.nhfcu.org
+test.nhfcu.org
+www.test.nhfcu.org
+www.edocs.nhfcu.org
+mailsafe.nhfcu.org
+www.staff.nhfcu.org
+edocs.nhfcu.org
+dev.nhfcu.org

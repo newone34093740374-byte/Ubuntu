@@ -1,0 +1,5 @@
+www.shein.com.mx
+*.shein.com.mx
+m.shein.com.mx
+link2-news.shein.com.mx
+***.shein.com.mx
