@@ -6,3 +6,11 @@ cpanel.portfolioauctions.com.au
 www.portfolioauctions.com.au
 webdisk.portfolioauctions.com.au
 mail.portfolioauctions.com.au
+cpanel.portfolioauctions.com.au
+cpcalendars.portfolioauctions.com.au
+webdisk.portfolioauctions.com.au
+mail.portfolioauctions.com.au
+www.portfolioauctions.com.au
+autodiscover.portfolioauctions.com.au
+webmail.portfolioauctions.com.au
+cpcontacts.portfolioauctions.com.au
