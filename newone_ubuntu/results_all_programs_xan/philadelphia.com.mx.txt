@@ -7,3 +7,10 @@ www.philadelphia.com.mx
 tagging.philadelphia.com.mx
 info.philadelphia.com.mx
 mail.philadelphia.com.mx
+info.philadelphia.com.mx
+webform.philadelphia.com.mx
+email.philadelphia.com.mx
+blog.philadelphia.com.mx
+www.philadelphia.com.mx
+tagging.philadelphia.com.mx
+links.e.philadelphia.com.mx
