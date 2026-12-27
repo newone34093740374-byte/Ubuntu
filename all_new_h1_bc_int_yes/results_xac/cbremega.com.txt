@@ -1,3 +1,6 @@
 sip.cbremega.com
 lyncdiscover.cbremega.com
 autodiscover.cbremega.com
+autodiscover.cbremega.com
+lyncdiscover.cbremega.com
+sip.cbremega.com

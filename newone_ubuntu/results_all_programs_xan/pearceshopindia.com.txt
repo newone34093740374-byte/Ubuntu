@@ -1,0 +1,2 @@
+*.pearceshopindia.com
+www.pearceshopindia.com

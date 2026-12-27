@@ -127,3 +127,14 @@ telemetry.lydia.dev.stytch.com
 cname2.live.ollie.dev.stytch.com
 telemetry.allison.dev.stytch.com
 customer-public-assets.dev.stytch.com
+api.staging.stytch.com
+api.stytch.com
+telemetry.stytch.com
+eml.stytch.com
+customer-public-assets.stytch.com
+staging.stytch.com
+test.stytch.com
+js.stytch.com
+static.stytch.com
+www.stytch.com
+web.stytch.com

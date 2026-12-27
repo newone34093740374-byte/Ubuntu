@@ -6,3 +6,7 @@ preview.claude.ai
 assets.claude.ai
 status.claude.ai
 downloads.claude.ai
+downloads.claude.ai
+a-cdn.claude.ai
+assets.claude.ai
+api.claude.ai
