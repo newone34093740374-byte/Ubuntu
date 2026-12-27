@@ -1,0 +1,14 @@
+*.citushealth.ca
+login-dev.citushealth.ca
+observe.citushealth.ca
+www.citushealth.ca
+push.citushealth.ca
+app.citushealth.ca
+login.citushealth.ca
+enroll-nkshealth.citushealth.ca
+mgmt.citushealth.ca
+login-qa.citushealth.ca
+mobile-pwa.citushealth.ca
+metrics.citushealth.ca
+observe.aws.citushealth.ca
+login-uat.citushealth.ca
