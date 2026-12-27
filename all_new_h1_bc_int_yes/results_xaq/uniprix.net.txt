@@ -11,3 +11,15 @@ extranet.uniprix.net
 formations.uniprix.net
 intranet.uniprix.net
 www.intranet.uniprix.net
+www.intranet.uniprix.net
+pos.uniprix.net
+validation.uniprix.net
+servicesweb.uniprix.net
+formations.uniprix.net
+laboratoire.uniprix.net
+www.uniprix.net
+testssl.uniprix.net
+extranet.uniprix.net
+ftp.uniprix.net
+support.uniprix.net
+intranet.uniprix.net
