@@ -2,3 +2,7 @@ originate-admin.westaircomm.com
 training.westaircomm.com
 www.westaircomm.com
 originate.westaircomm.com
+originate-admin.westaircomm.com
+originate.westaircomm.com
+www.westaircomm.com
+training.westaircomm.com
