@@ -1,0 +1,15 @@
+advisors.sfdevpro.chips.gov
+advisors.chips.gov
+api-uat-ms.chips.gov
+*.chips.gov
+staging.davisbacon.chips.gov
+askchips.chips.gov
+www.chips.gov
+applications.sfdevpro.chips.gov
+api-dev-ms.chips.gov
+proxy.sfdevpro.chips.gov
+api-ms.chips.gov
+api-prod-ms.chips.gov
+applications.chips.gov
+askchips.sfdevpro.chips.gov
+proxy-askchips.sfdevpro.chips.gov
