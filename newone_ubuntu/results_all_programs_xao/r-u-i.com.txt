@@ -3,3 +3,8 @@ mail.r-u-i.com
 autodiscover.r-u-i.com
 www.r-u-i.com
 socialmedia.r-u-i.com
+ftp.r-u-i.com
+www.r-u-i.com
+socialmedia.r-u-i.com
+autodiscover.r-u-i.com
+mail.r-u-i.com

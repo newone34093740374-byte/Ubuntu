@@ -1,2 +1,4 @@
 www.wirtgen.fi
 remote.wirtgen.fi
+www.wirtgen.fi
+remote.wirtgen.fi

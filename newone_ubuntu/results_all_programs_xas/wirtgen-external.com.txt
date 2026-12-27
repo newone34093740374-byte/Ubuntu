@@ -1,3 +1,6 @@
 autodiscover.wirtgen-external.com
 lyncdiscover.wirtgen-external.com
 sip.wirtgen-external.com
+autodiscover.wirtgen-external.com
+sip.wirtgen-external.com
+lyncdiscover.wirtgen-external.com
