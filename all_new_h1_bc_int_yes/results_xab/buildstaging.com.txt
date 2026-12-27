@@ -1,0 +1,15 @@
+app-live-admin.buildstaging.com
+api-launcher.buildstaging.com
+api-frontendchallenge.buildstaging.com
+blog.buildstaging.com
+help.buildstaging.com
+schema.datahub.buildstaging.com
+api-abtest.buildstaging.com
+app-checkout-vue.buildstaging.com
+checkout.buildstaging.com
+app-club.buildstaging.com
+www.buildstaging.com
+app-vulcano.buildstaging.com
+app-connect.buildstaging.com
+api-identification.buildstaging.com
+api-security.buildstaging.com

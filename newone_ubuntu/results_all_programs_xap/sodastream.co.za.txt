@@ -1,2 +1,4 @@
 www.sodastream.co.za
 mail.sodastream.co.za
+mail.sodastream.co.za
+www.sodastream.co.za
