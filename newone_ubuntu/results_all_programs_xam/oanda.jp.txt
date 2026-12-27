@@ -4,3 +4,9 @@ fxtradepro.oanda.jp
 widget.oanda.jp
 www.oanda.jp
 practice.oanda.jp
+practice.oanda.jp
+fxtradepro.oanda.jp
+www.oanda.jp
+fxtrade.oanda.jp
+widget.oanda.jp
+maintenance.oanda.jp
