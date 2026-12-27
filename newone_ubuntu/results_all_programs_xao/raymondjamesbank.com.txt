@@ -4,3 +4,9 @@ cm.raymondjamesbank.com
 online.raymondjamesbank.com
 www.raymondjamesbank.com
 demo-cert.raymondjamesbank.com
+secure.raymondjamesbank.com
+online.raymondjamesbank.com
+www.raymondjamesbank.com
+cm.raymondjamesbank.com
+cert.raymondjamesbank.com
+demo-cert.raymondjamesbank.com

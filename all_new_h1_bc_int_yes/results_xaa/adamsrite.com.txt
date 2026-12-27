@@ -17,3 +17,14 @@ mail.adamsrite.com
 www.aemprod.adamsrite.com
 exchange1.adamsrite.com
 mcstaging.adamsrite.com
+mailsweeper.adamsrite.com
+mail.adamsrite.com
+edc.adamsrite.com
+exchange2.adamsrite.com
+mcprod.adamsrite.com
+exchange1.adamsrite.com
+login.adamsrite.com
+uranus.adamsrite.com
+www.adamsrite.com
+mcstaging.adamsrite.com
+webmail.adamsrite.com

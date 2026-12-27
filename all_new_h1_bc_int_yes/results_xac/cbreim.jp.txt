@@ -1,2 +1,4 @@
 www.cbreim.jp
 test.cbreim.jp
+www.cbreim.jp
+test.cbreim.jp
