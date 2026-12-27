@@ -1,2 +1,4 @@
 secure.todaysebiz.com
 testsecure.todaysebiz.com
+testsecure.todaysebiz.com
+secure.todaysebiz.com
