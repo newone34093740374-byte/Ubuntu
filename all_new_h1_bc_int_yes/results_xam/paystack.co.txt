@@ -19,3 +19,13 @@ callcenter.paystack.co
 developers.paystack.co
 watchtower.paystack.co
 api.paystack.co
+callcenter.paystack.co
+js-studio.paystack.co
+uba-onus.internal.paystack.co
+www.paystack.co
+dashboard.paystack.co
+watchtower.paystack.co
+developers.paystack.co
+gips.internal.paystack.co
+api.paystack.co
+js.paystack.co
