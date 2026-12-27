@@ -1,0 +1,7 @@
+www.vaccination-info-service.fr
+pro-pp.vaccination-info-service.fr
+pp.vaccination-info-service.fr
+admin.vaccination-info-service.fr
+admin-pp.vaccination-info-service.fr
+professionnels.vaccination-info-service.fr
+*.vaccination-info-service.fr
