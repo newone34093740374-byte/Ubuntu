@@ -11,3 +11,12 @@ bb.thecoalition.com
 swissre-api.thecoalition.com
 help.thecoalition.com
 docgen.thecoalition.com
+bb.thecoalition.com
+api.thecoalition.com
+admin-tools.thecoalition.com
+www.thecoalition.com
+files.thecoalition.com
+ap.thecoalition.com
+help.thecoalition.com
+platform.thecoalition.com
+blog.thecoalition.com

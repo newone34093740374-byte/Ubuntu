@@ -175,3 +175,9 @@ api.datafortress.unico.app
 transactions.transactional.unico.app
 *.id.uat.unico.app
 *.transactional.unico.app
+transactions.transactional.unico.app
+api.id.unico.app
+fp.unico.app
+cadastro.unico.app
+portal.id.unico.app
+creditcard.transactional.uat.unico.app

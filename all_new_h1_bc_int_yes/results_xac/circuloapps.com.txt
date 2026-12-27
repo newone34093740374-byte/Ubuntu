@@ -1,0 +1,8 @@
+products.circuloapps.com
+mail.circuloapps.com
+pdmx-qa-drupal8.circuloapps.com
+jira.circuloapps.com
+aric-uat.circuloapps.com
+cloud.circuloapps.com
+products-b.circuloapps.com
+devintranet.circuloapps.com
