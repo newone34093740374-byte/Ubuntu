@@ -1,0 +1,10 @@
+staging-trade.coinpass.com
+blog.coinpass.com
+app-staging.coinpass.com
+staging.coinpass.com
+www.coinpass.com
+app.coinpass.com
+prod-trade-b.coinpass.com
+instant.coinpass.com
+uat-trade-b.coinpass.com
+trade.coinpass.com
