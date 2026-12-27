@@ -11,3 +11,9 @@ welcome.mariacasino.dk
 *.service.mariacasino.dk
 support-qa1.mariacasino.dk
 payment.mariacasino.dk
+www.mariacasino.dk
+marketing.mariacasino.dk
+welcome.mariacasino.dk
+chat.mariacasino.dk
+payment.mariacasino.dk
+livecasino.mariacasino.dk

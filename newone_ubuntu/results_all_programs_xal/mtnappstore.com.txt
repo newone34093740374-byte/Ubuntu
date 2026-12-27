@@ -1,2 +1,4 @@
 mail.mtnappstore.com
 www.mtnappstore.com
+www.mtnappstore.com
+mail.mtnappstore.com
