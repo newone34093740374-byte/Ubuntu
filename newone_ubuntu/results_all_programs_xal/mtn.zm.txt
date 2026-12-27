@@ -7,3 +7,12 @@ www.mtnmomo.mtn.zm
 home.mtn.zm
 auth.mtn.zm
 speedtest.mtn.zm
+selfservice.mtn.zm
+www.mtn.zm
+mtnmomo.mtn.zm
+home.mtn.zm
+www.mtnmomo.mtn.zm
+mtnid.mtn.zm
+speedtest.mtn.zm
+auth.mtn.zm
+partnergui.mtn.zm
