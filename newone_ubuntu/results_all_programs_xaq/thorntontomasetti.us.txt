@@ -3,3 +3,7 @@ vpn-ca3.thorntontomasetti.us
 vpn.thorntontomasetti.us
 vpn-il1.thorntontomasetti.us
 ttanywhere.thorntontomasetti.us
+ttanywhere.thorntontomasetti.us
+vpn.thorntontomasetti.us
+www.thorntontomasetti.us
+mail.thorntontomasetti.us

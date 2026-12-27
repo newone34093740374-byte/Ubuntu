@@ -3,3 +3,8 @@ act.operafootball.com
 cms.operafootball.com
 lite.operafootball.com
 www.operafootball.com
+lite.operafootball.com
+www.operafootball.com
+api.operafootball.com
+cms.operafootball.com
+act.operafootball.com
