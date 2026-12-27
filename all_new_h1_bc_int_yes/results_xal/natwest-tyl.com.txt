@@ -11,3 +11,14 @@ boarding.natwest-tyl.com
 supportcentre.natwest-tyl.com
 techops.natwest-tyl.com
 safepay.natwest-tyl.com
+boarding.natwest-tyl.com
+www.natwest-tyl.com
+portal.natwest-tyl.com
+*******.natwest-tyl.com
+boarding-api.natwest-tyl.com
+techops.natwest-tyl.com
+******.natwest-tyl.com
+safepay.natwest-tyl.com
+onboarding.natwest-tyl.com
+supportcentre.natwest-tyl.com
+admin.natwest-tyl.com
