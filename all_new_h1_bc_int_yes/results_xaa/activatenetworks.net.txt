@@ -4,3 +4,9 @@ dppfeedback.activatenetworks.net
 navigator.activatenetworks.net
 staging.activatenetworks.net
 www.activatenetworks.net
+appdemo.activatenetworks.net
+dppfeedback.activatenetworks.net
+staging.activatenetworks.net
+navigator.activatenetworks.net
+www.activatenetworks.net
+ona.activatenetworks.net

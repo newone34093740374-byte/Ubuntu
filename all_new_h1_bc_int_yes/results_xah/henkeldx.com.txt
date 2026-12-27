@@ -5,3 +5,10 @@ auth.ltsd-dev.henkeldx.com
 www.qasalesapp.henkeldx.com
 api.ltsd-dev.henkeldx.com
 developers.henkeldx.com
+www.qasalesapp.henkeldx.com
+www.developers.henkeldx.com
+api.henkeldx.com
+auth.ltsd-dev.henkeldx.com
+api.ltsd-dev.henkeldx.com
+developers.henkeldx.com
+qasalesapp.henkeldx.com
