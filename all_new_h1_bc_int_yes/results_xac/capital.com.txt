@@ -35,3 +35,7 @@ relocate-with-us.capital.com
 test-api-website2.capital.com
 www.test2.capital.com
 click.test.capital.com
+api-website.capital.com
+cmp.capital.com
+img.capital.com
+static.capital.com
