@@ -1,0 +1,15 @@
+portal.pla.com.ar
+sip.pla.com.ar
+sia-uptime.pla.com.ar
+boletoweb.pla.com.ar
+mx20.pla.com.ar
+correo.pla.com.ar
+ipedidos.pla.com.ar
+websia.pla.com.ar
+admintickets.pla.com.ar
+catalogorepuestos.pla.com.ar
+admintickets-dev.pla.com.ar
+mx10.pla.com.ar
+www.pla.com.ar
+proveedores.pla.com.ar
+iservicios.pla.com.ar
