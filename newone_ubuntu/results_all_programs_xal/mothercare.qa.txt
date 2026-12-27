@@ -1,2 +1,4 @@
 data.mothercare.qa
 www.mothercare.qa
+www.mothercare.qa
+data.mothercare.qa
