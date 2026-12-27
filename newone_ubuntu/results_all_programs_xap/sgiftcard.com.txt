@@ -5,3 +5,10 @@ qa-www.sgiftcard.com
 www.sgiftcard.com
 test-www.sgiftcard.com
 storefront.sgiftcard.com
+www.sgiftcard.com
+merchant.sgiftcard.com
+qa-www.sgiftcard.com
+test-merchant.sgiftcard.com
+test-storefront.sgiftcard.com
+storefront.sgiftcard.com
+test-www.sgiftcard.com

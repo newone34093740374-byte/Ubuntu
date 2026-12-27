@@ -3,3 +3,6 @@ www.sftool.gov
 www.api.sftool.gov
 demo.sftool.gov
 api.sftool.gov
+demo.sftool.gov
+api.sftool.gov
+www.sftool.gov
