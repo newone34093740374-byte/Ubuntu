@@ -6,3 +6,11 @@ h230.selkirkfinancial.com
 outmail.selkirkfinancial.com
 smtp.selkirkfinancial.com
 mail.selkirkfinancial.com
+hub.selkirkfinancial.com
+mail.selkirkfinancial.com
+www.selkirkfinancial.com
+h228.selkirkfinancial.com
+outmail.selkirkfinancial.com
+h229.selkirkfinancial.com
+smtp.selkirkfinancial.com
+h230.selkirkfinancial.com

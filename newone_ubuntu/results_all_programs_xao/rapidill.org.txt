@@ -2,3 +2,7 @@ newsite.rapidill.org
 chase.rapidill.org
 mail.rapidill.org
 www.rapidill.org
+chase.rapidill.org
+newsite.rapidill.org
+www.rapidill.org
+mail.rapidill.org

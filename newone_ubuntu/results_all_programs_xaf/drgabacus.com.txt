@@ -4,3 +4,9 @@ ipsen-acs-qa.drgabacus.com
 ipsen-acs.drgabacus.com
 acs-demo.drgabacus.com
 merck-ivcp.drgabacus.com
+ipsen-acs-qa.drgabacus.com
+www.drgabacus.com
+merck-ivcp.drgabacus.com
+acs-demo.drgabacus.com
+ipsen-acs.drgabacus.com
+emd-serono-ivcp.drgabacus.com
