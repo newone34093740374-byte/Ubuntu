@@ -10,3 +10,15 @@ lyncdiscover.sigrade.it
 lyncweb.sigrade.it
 webconf.sigrade.it
 sip.sigrade.it
+dns.sigrade.it
+lyncweb.sigrade.it
+vpn.sigrade.it
+www.sigrade.it
+webmail.sigrade.it
+av.sigrade.it
+lyncdiscover.sigrade.it
+cadp.sigrade.it
+webconf.sigrade.it
+vpnssl.sigrade.it
+mail.sigrade.it
+sip.sigrade.it

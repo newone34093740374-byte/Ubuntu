@@ -1,2 +1,4 @@
 selfservice.ohleg.org
 www.ohleg.org
+www.ohleg.org
+selfservice.ohleg.org
