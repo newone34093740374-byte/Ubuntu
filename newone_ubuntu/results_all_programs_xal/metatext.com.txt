@@ -5,3 +5,4 @@ commerce.metatext.com
 pubqa.metatext.com
 www.metatext.com
 persi.metatext.com
+persi.metatext.com
