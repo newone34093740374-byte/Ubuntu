@@ -1,0 +1,4 @@
+tips.tigta.gov
+ns2.tigta.gov
+ns1.tigta.gov
+www.tigta.gov

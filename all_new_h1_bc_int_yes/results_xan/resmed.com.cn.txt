@@ -1,0 +1,9 @@
+survey.resmed.com.cn
+crm.resmed.com.cn
+china.remote.resmed.com.cn
+www.resmed.com.cn
+hst.resmed.com.cn
+ayb.resmed.com.cn
+digiplay.resmed.com.cn
+china.chinagp.resmed.com.cn
+sample.resmed.com.cn
