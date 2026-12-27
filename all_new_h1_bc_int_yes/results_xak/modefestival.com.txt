@@ -1,0 +1,7 @@
+schedule.modefestival.com
+memory.modefestival.com
+www.modefestival.com
+passes.modefestival.com
+murmur.modefestival.com
+*.passes.modefestival.com
+links.modefestival.com
