@@ -6,3 +6,6 @@ cert.merco.org
 online.merco.org
 ***.merco.org
 ******.merco.org
+cert.merco.org
+www.merco.org
+online.merco.org

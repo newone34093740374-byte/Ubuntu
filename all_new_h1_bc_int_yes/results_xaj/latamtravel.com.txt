@@ -1,3 +1,6 @@
 turnos.latamtravel.com
 www.latamtravel.com
 m.latamtravel.com
+turnos.latamtravel.com
+www.latamtravel.com
+m.latamtravel.com
