@@ -1,0 +1,10 @@
+in2001.biosis.org
+dns.biosis.org
+pipex-gw.york.biosis.org
+in2002.biosis.org
+mail.york.biosis.org
+www.biosis.org
+york.biosis.org
+cruachan.york.biosis.org
+select.biosis.org
+www.york.biosis.org

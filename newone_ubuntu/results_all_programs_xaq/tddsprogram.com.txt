@@ -2,3 +2,7 @@ www.tddsprogram.com
 staging.tddsprogram.com
 next.www.tddsprogram.com
 origin.www.tddsprogram.com
+next.www.tddsprogram.com
+origin.www.tddsprogram.com
+staging.tddsprogram.com
+www.tddsprogram.com
