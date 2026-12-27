@@ -7,3 +7,16 @@ preview.api.miinsurtech.com
 pay.miinsurtech.com
 auto.miinsurtech.com
 ins.admin.miinsurtech.com
+preview.api.miinsurtech.com
+star.miinsurtech.com
+staging-auto.miinsurtech.com
+*.miinsurtech.com
+cdn.auto.miinsurtech.com
+dev-auto.miinsurtech.com
+pay.miinsurtech.com
+ins.admin.miinsurtech.com
+api.miinsurtech.com
+vehicle.miinsurtech.com
+api.staging.miinsurtech.com
+www.miinsurtech.com
+auto.miinsurtech.com
