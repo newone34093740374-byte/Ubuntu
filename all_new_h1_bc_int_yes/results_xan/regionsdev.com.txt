@@ -1,0 +1,13 @@
+testdnscaa.regionsdev.com
+m1.regionsdev.com
+eapi.sbox.ib.regionsdev.com
+expresstrade.regionsdev.com
+quickdeposit.regionsdev.com
+images.regionsdev.com
+m3.regionsdev.com
+m4.regionsdev.com
+testdnscaaapp.regionsdev.com
+m2.regionsdev.com
+www.regionsdev.com
+end.regionsdev.com
+rego-proxy-qa-v1.api.regionsdev.com

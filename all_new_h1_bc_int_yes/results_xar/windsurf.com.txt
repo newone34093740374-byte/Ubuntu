@@ -1,0 +1,10 @@
+www.windsurf.com
+staging-real-2.windsurf.com
+***.windsurf.com
+server.self-serve.windsurf.com
+auth.windsurf.com
+partners.windsurf.com
+login.windsurf.com
+help.windsurf.com
+trust.windsurf.com
+status.windsurf.com
