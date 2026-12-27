@@ -1,0 +1,7 @@
+login.papercrane.io
+development.papercrane.io
+api.papercrane.io
+www.papercrane.io
+login.unify.papercrane.io
+uat.papercrane.io
+unify.papercrane.io
