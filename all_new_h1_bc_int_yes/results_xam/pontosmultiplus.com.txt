@@ -1,0 +1,13 @@
+mqa.pontosmultiplus.com
+*.pontosmultiplus.com
+www.qabook.pontosmultiplus.com
+www.tibook.pontosmultiplus.com
+m.pontosmultiplus.com
+book.pontosmultiplus.com
+qabook.pontosmultiplus.com
+promo.pontosmultiplus.com
+www.book.pontosmultiplus.com
+qa.pontosmultiplus.com
+tibook.pontosmultiplus.com
+www.pontosmultiplus.com
+***.pontosmultiplus.com
