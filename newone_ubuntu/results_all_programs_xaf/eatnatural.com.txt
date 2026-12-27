@@ -4,3 +4,9 @@ qr.eatnatural.com
 de.eatnatural.com
 fr.eatnatural.com
 www.eatnatural.com
+de.eatnatural.com
+qr.eatnatural.com
+it.eatnatural.com
+pollenation.eatnatural.com
+www.eatnatural.com
+fr.eatnatural.com

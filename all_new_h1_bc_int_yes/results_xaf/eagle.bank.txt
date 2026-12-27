@@ -1,0 +1,5 @@
+ns4.eagle.bank
+smartapplication.eagle.bank
+ns2.eagle.bank
+www.eagle.bank
+ns3.eagle.bank
