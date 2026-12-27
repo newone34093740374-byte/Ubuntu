@@ -4,3 +4,14 @@ observe.skagenfunds.de
 test-www.skagenfunds.de
 sip.skagenfunds.de
 lyncdiscover.skagenfunds.de
+*.skagenfunds.de
+securemail.skagenfunds.de
+observe-t.skagenfunds.de
+www.skagenfunds.de
+enterpriseregistration.skagenfunds.de
+lyncdiscover.skagenfunds.de
+sip.skagenfunds.de
+t-www.skagenfunds.de
+test-www.skagenfunds.de
+im.skagenfunds.de
+observe.skagenfunds.de
