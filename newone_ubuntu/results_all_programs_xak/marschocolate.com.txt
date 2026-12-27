@@ -5,3 +5,11 @@ migration.marschocolate.com
 stage.marschocolate.com
 origin.marschocolate.com
 www.marschocolate.com
+wwww.marschocolate.com
+origin.stage.marschocolate.com
+Www.marschocolate.com
+migration.marschocolate.com
+stage.marschocolate.com
+www.marschocolate.com
+migration.stage.marschocolate.com
+origin.marschocolate.com
