@@ -1,0 +1,15 @@
+autodiscover.essabank.com
+www.essabank.com
+mail.essabank.com
+web1.essabank.com
+openonline.essabank.com
+essaowa.essabank.com
+admin-openonline.essabank.com
+indirect.essabank.com
+mail2.essabank.com
+ir.essabank.com
+essaportal2.essabank.com
+cms.essabank.com
+www3.essabank.com
+essasftp.essabank.com
+files.essabank.com

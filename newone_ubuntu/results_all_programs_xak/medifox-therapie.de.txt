@@ -1,0 +1,11 @@
+app.medifox-therapie.de
+ref.medifox-therapie.de
+www.medifox-therapie.de
+teststellung.medifox-therapie.de
+mvertrieb.medifox-therapie.de
+lp.medifox-therapie.de
+vertrieb.medifox-therapie.de
+m.medifox-therapie.de
+mref.medifox-therapie.de
+kundenservice.medifox-therapie.de
+demo.medifox-therapie.de

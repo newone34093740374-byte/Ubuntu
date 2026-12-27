@@ -11,3 +11,16 @@ www.api.soyoustart.com
 news.soyoustart.com
 www.soyoustart.com
 services.soyoustart.com
+ca.soyoustart.com
+forum.soyoustart.com
+us.soyoustart.com
+eu.api.soyoustart.com
+services.soyoustart.com
+api.soyoustart.com
+www.forum.soyoustart.com
+news.soyoustart.com
+eu.soyoustart.com
+www.api.soyoustart.com
+ca.api.soyoustart.com
+community.soyoustart.com
+www.soyoustart.com
