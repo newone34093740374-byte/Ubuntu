@@ -1,2 +1,4 @@
 www.werkenbijgamma.nl
 *.werkenbijgamma.nl
+*.werkenbijgamma.nl
+www.werkenbijgamma.nl

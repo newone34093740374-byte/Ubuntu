@@ -4,3 +4,9 @@ transactions.transactional.unico.app
 api.id.unico.app
 fp.unico.app
 cadastro.unico.app
+creditcard.transactional.uat.unico.app
+cadastro.unico.app
+portal.id.unico.app
+transactions.transactional.unico.app
+fp.unico.app
+api.id.unico.app

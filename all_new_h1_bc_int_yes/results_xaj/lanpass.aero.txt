@@ -1,0 +1,2 @@
+www.lanpass.aero
+*.lanpass.aero
