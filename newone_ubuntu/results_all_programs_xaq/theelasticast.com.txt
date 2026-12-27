@@ -1,2 +1,4 @@
 www.theelasticast.com
 staging.theelasticast.com
+www.theelasticast.com
+staging.theelasticast.com

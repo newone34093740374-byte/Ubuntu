@@ -5,3 +5,12 @@ webmail.unimil.com.br
 pop.unimil.com.br
 www.unimil.com.br
 mail.unimil.com.br
+mobile.unimil.com.br
+cpanel.unimil.com.br
+autodiscover.unimil.com.br
+www.unimil.com.br
+webmail.unimil.com.br
+catalogo.unimil.com.br
+mail.unimil.com.br
+pop.unimil.com.br
+mkt.unimil.com.br
