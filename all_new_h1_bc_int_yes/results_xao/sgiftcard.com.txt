@@ -1,0 +1,7 @@
+merchant.sgiftcard.com
+test-merchant.sgiftcard.com
+storefront.sgiftcard.com
+test-www.sgiftcard.com
+test-storefront.sgiftcard.com
+www.sgiftcard.com
+qa-www.sgiftcard.com

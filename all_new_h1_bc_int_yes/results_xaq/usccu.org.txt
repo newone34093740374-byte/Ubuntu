@@ -1,0 +1,11 @@
+webmail.usccu.org
+autodiscover.usccu.org
+cert.usccu.org
+**.usccu.org
+www.usccu.org
+my.usccu.org
+apply.usccu.org
+******.usccu.org
+online.usccu.org
+adfs.usccu.org
+apply-admin.usccu.org
