@@ -1,1 +1,5 @@
 www.momo.ng
+business.momo.ng
+www.momo.ng
+storefront.momo.ng
+checkout.momo.ng
