@@ -1,0 +1,3 @@
+mail.recapit.com
+mag.recapit.com
+www.recapit.com

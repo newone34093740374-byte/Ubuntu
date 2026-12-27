@@ -1,0 +1,12 @@
+cpcalendars.westport.org
+originate-admin.westport.org
+cpanel.westport.org
+brown.westport.org
+webdisk.westport.org
+webmail.westport.org
+autodiscover.westport.org
+www.brown.westport.org
+cpcontacts.westport.org
+mail.westport.org
+originate.westport.org
+www.westport.org
