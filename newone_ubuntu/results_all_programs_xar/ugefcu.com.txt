@@ -2,3 +2,7 @@ online.ugefcu.com
 cert.ugefcu.com
 www.ugefcu.com
 fonline.ugefcu.com
+www.ugefcu.com
+fonline.ugefcu.com
+cert.ugefcu.com
+online.ugefcu.com

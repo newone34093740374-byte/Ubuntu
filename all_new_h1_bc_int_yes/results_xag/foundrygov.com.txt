@@ -1,0 +1,14 @@
+mallow-container-registry-staging.foundrygov.com
+kanagawa.foundrygov.com
+mallow-mgmt-staging.foundrygov.com
+mallow-staging.foundrygov.com
+pomocdlaukrainy.foundrygov.com
+brick.foundrygov.com
+kamenozoki.foundrygov.com
+stipruskartu.foundrygov.com
+temp.kanagawa.foundrygov.com
+www.foundrygov.com
+mallow-container-registry.foundrygov.com
+mallow-mgmt.foundrygov.com
+colombia.foundrygov.com
+prod.kanagawa.foundrygov.com

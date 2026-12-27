@@ -1,3 +1,6 @@
 www.temperkote.com
 autodiscover.temperkote.com
 mail.temperkote.com
+mail.temperkote.com
+autodiscover.temperkote.com
+www.temperkote.com
