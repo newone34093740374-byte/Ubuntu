@@ -89,3 +89,14 @@ movieoffer.mms.com
 stage.auth.mms.com
 origin.marsconfigurator-v3.admin.service.mms.com
 stage.marsconfigurator.service.mms.com
+nl.mms.com
+peanut.mms.com
+shop.mms.com
+flavorvote.mms.com
+helpuscolor.mms.com
+movieoffer.mms.com
+stage.remix.mms.com
+halloween.mms.com
+movie.mms.com
+flavourvote.mms.com
+union.mms.com

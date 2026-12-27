@@ -1,3 +1,8 @@
 www.logitech-partner.com
 webmail.logitech-partner.com
 mail.logitech-partner.com
+angebote.logitech-partner.com
+www.logitech-partner.com
+webmail.logitech-partner.com
+mail.logitech-partner.com
+metis.logitech-partner.com

@@ -1,2 +1,5 @@
 www.pearce-renewables.com
 shop.pearce-renewables.com
+shop.pearce-renewables.com
+www.pearce-renewables.com
+*.pearce-renewables.com

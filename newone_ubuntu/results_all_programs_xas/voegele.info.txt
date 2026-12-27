@@ -1,0 +1,17 @@
+lyncdiscover.voegele.info
+enterpriseenrollment.voegele.info
+smtp.voegele.info
+dash3.voegele.info
+jvsbc1.voegele.info
+media.voegele.info
+strich3.voegele.info
+www.voegele.info
+enterpriseregistration.voegele.info
+autodiscover.voegele.info
+sip.voegele.info
+news.voegele.info
+outlook.voegele.info
+livebook.voegele.info
+citrix.voegele.info
+smtp2.voegele.info
+firewall.voegele.info

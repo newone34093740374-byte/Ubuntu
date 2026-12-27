@@ -9,3 +9,7 @@ helpdesk.dotgov.gov
 home.dotgov.gov
 registry.dotgov.gov
 domains.dotgov.gov
+www.dotgov.gov
+domains.dotgov.gov
+home.dotgov.gov
+gsa.dotgov.gov

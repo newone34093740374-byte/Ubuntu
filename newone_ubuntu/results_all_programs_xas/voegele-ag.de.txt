@@ -4,3 +4,9 @@ firewall.voegele-ag.de
 ftp.voegele-ag.de
 www.voegele-ag.de
 smtp2.voegele-ag.de
+smtp.voegele-ag.de
+ftp.voegele-ag.de
+smtp2.voegele-ag.de
+www.voegele-ag.de
+firewall.voegele-ag.de
+gateway.voegele-ag.de
