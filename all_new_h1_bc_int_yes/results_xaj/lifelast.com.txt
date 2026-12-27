@@ -1,2 +1,10 @@
 www.lifelast.com
 mail.lifelast.com
+*.lifelast.com
+www.lifelast.com
+webmail.lifelast.com
+cpanel.lifelast.com
+cpcontacts.lifelast.com
+webdisk.lifelast.com
+mail.lifelast.com
+cpcalendars.lifelast.com

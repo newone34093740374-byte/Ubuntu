@@ -1,3 +1,5 @@
 www.newportdata.com
 prod1.newportdata.com
 mail.newportdata.com
+www.newportdata.com
+mail.newportdata.com
