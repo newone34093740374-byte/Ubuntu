@@ -1,2 +1,8 @@
 ***.realhubapp.com
 www.realhubapp.com
+*.redirect.realhubapp.com
+redirect.realhubapp.com
+www.realhubapp.com
+*.mytest.realhubapp.com
+mytest.realhubapp.com
+*.realhubapp.com
