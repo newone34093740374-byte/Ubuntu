@@ -1,1 +1,4 @@
 www.lanchile.com.br
+correo.lanchile.com.br
+*.lanchile.com.br
+www.lanchile.com.br

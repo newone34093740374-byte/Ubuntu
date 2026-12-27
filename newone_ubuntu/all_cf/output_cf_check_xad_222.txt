@@ -366,3 +366,26 @@ topology-rest.staging.runway.gitlab.net	34.128.171.201
 sentry.gitlab.net	NXDOMAIN	Cloudflare
 slackproxy.primary.secauto-live.sec.gitlab.net	34.70.71.242	
 secret-detect-resp.runway.gitlab.net	34.8.215.72	
+kas.3k-hybrid-aws-services.testbed.gitlab.net	52.0.223.85	
+registry.10k.testbed.gitlab.net	34.73.165.75	
+word.primary.secauto-dev.sec.gitlab.net	34.123.229.196	
+h1.secauto-live.sec.gitlab.net	34.122.251.15	
+staging.teleport.gitlab.net	35.243.149.188	
+hba1.example.primary.secauto-dev.sec.gitlab.net	34.123.229.196	
+jomartin-dev-eks.svc.gitlab.net	NXDOMAIN	Cloudflare
+h1-import.h1-import.primary.secauto-dev.sec.gitlab.net	34.123.229.196	
+geo.gitlab.19-4-stable-security-get.env.release.gitlab.net	NXDOMAIN	
+hosted-lookbook.runway.gitlab.net	136.110.159.45	
+1k.testbed.gitlab.net	35.196.18.43	
+sast-service.runway.gitlab.net	34.8.48.53	
+24973824-review-styles-log-jme909.workops.gitlab.net	35.223.212.132	
+example-service-t205j6.runway.gitlab.net	34.102.228.138	
+registry.2k.testbed.gitlab.net	35.231.125.151	
+jdsalaro.default.primary.secauto-dev.sec.gitlab.net	34.123.229.196	
+hello.adietrich-test.primary.secauto-live.sec.gitlab.net	34.70.71.242	
+registry.3k-hybrid-aws-services.testbed.gitlab.net	52.0.223.85	
+h1-import.primary.secauto-dev.sec.gitlab.net	34.123.229.196	
+prod.pages-check.gitlab.net	35.185.44.232	
+registry.ops.gitlab.net	35.238.98.95	
+foo.test.primary.secauto-dev.sec.gitlab.net	34.123.229.196	
+test1.default.primary.secauto-dev.sec.gitlab.net	34.123.229.196	
