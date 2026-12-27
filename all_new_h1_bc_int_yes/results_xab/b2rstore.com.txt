@@ -1,0 +1,2 @@
+*.b2rstore.com
+www.b2rstore.com
