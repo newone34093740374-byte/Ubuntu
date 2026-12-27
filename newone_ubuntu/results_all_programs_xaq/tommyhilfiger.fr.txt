@@ -2,3 +2,8 @@ mx1.shop.tommyhilfiger.fr
 shop.tommyhilfiger.fr
 www.tommyhilfiger.fr
 mx2.shop.tommyhilfiger.fr
+***.tommyhilfiger.fr
+mx2.shop.tommyhilfiger.fr
+www.tommyhilfiger.fr
+shop.tommyhilfiger.fr
+mx1.shop.tommyhilfiger.fr
