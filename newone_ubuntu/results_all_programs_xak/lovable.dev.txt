@@ -8,3 +8,13 @@ rs.lovable.dev
 docs.lovable.dev
 www.lovable.dev
 auth.lovable.dev
+rules.lovable.dev
+email.lovable.dev
+www.lovable.dev
+api.lovable.dev
+docs.lovable.dev
+launched.lovable.dev
+rs.lovable.dev
+auth.lovable.dev
+virtualevents.lovable.dev
+assets.lovable.dev

@@ -363,3 +363,11 @@ mhpinteropprep.trizettoconnect.com
 cpdevinterop.trizettoconnect.com
 platformsaasqa01.trizettoconnect.com
 prodmhptzinterop.management.trizettoconnect.com
+ttappat2payertcpas.trizettoconnect.com
+ttappat2payer.trizettoconnect.com
+ttappat2provider.trizettoconnect.com
+geisingerhealth.trizettoconnect.com
+ttapproviderperf.trizettoconnect.com
+molina.trizettoconnect.com
+status.trizettoconnect.com
+loginghpece.trizettoconnect.com
