@@ -22,3 +22,15 @@ apihub.vfc-int.com
 satis.cm-dev-emea.vfc-int.com
 gitlab.vfc-int.com
 storewifi.cm-prod-nora.vfc-int.com
+whitelabel-qa.vfc-int.com
+apihub.vfc-int.com
+whitelabel-dev.vfc-int.com
+orderhub.cm-qa-emea.vfc-int.com
+storewifi.cm-prod-nora.vfc-int.com
+satis.cm-dev-emea.vfc-int.com
+testsite.vfc-int.com
+customer-registration-cms.cm-prod-emea.vfc-int.com
+api.vfc-int.com
+satis.emea.vfc-int.com
+mattermost.vfc-int.com
+gitlab.vfc-int.com

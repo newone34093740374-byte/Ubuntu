@@ -1,2 +1,4 @@
 www.everywherereward.com
 cert.everywherereward.com
+cert.everywherereward.com
+www.everywherereward.com
