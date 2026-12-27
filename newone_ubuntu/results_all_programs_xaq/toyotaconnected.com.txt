@@ -8,3 +8,14 @@ www.toyotaconnected.com
 tc-nft.toyotaconnected.com
 staging.toyotaconnected.com
 nft.toyotaconnected.com
+****.toyotaconnected.com
+sslvpn.toyotaconnected.com
+tc-nft.toyotaconnected.com
+www.toyotaconnected.com
+staging.toyotaconnected.com
+nft.toyotaconnected.com
+tcna-oktaiwa1.toyotaconnected.com
+backupsslvpn.toyotaconnected.com
+nft-api.toyotaconnected.com
+autodiscover.toyotaconnected.com
+tcna-oktaiwa2.toyotaconnected.com
