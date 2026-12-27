@@ -10,3 +10,9 @@ originateadmin.pcmcu.org
 barracuda.pcmcu.org
 www.pcmcu.org
 autodiscover.pcmcu.org
+originateadmin.pcmcu.org
+newapplications.pcmcu.org
+barracuda.pcmcu.org
+www.pcmcu.org
+autodiscover.pcmcu.org
+homeloanapp.pcmcu.org
