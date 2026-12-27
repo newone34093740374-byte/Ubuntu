@@ -1,0 +1,5 @@
+contadores.bmggranito.com.br
+www.bmggranito.com.br
+gestao.bmggranito.com.br
+checkout.bmggranito.com.br
+portal.bmggranito.com.br

@@ -9,3 +9,14 @@ store.bkk.thegreatroom.co
 store.sg.thegreatroom.co
 setup.thegreatroom.co
 fwsb.thegreatroom.co
+admin.thegreatroom.co
+fwsb.thegreatroom.co
+store.hk.thegreatroom.co
+ct.thegreatroom.co
+members.thegreatroom.co
+www.thegreatroom.co
+setup.thegreatroom.co
+print.thegreatroom.co
+mail.thegreatroom.co
+store.bkk.thegreatroom.co
+store.sg.thegreatroom.co
