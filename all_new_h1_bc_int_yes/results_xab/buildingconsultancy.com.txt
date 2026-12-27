@@ -1,0 +1,6 @@
+mail.buildingconsultancy.com
+smtp.buildingconsultancy.com
+www.buildingconsultancy.com
+shop.buildingconsultancy.com
+pop.buildingconsultancy.com
+ftp.buildingconsultancy.com

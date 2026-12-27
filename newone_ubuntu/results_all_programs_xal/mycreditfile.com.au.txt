@@ -1,0 +1,4 @@
+www.mycreditfile.com.au
+forms.mycreditfile.com.au
+tmx.forms.mycreditfile.com.au
+uat.mycreditfile.com.au
