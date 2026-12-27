@@ -1,0 +1,13 @@
+mail.bankmidsouth.com
+vcard.bankmidsouth.com
+dev.bankmidsouth.com
+newaccounts.bankmidsouth.com
+webconference.bankmidsouth.com
+staging.bankmidsouth.com
+autodiscover.bankmidsouth.com
+www.bankmidsouth.com
+files.bankmidsouth.com
+newaccounts-admin.bankmidsouth.com
+owa.bankmidsouth.com
+exchange.bankmidsouth.com
+vpn-au.bankmidsouth.com

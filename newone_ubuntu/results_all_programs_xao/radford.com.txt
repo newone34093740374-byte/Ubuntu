@@ -2,3 +2,7 @@ secureremote.radford.com
 www.radford.com
 blog.radford.com
 explore.radford.com
+secureremote.radford.com
+blog.radford.com
+www.radford.com
+explore.radford.com

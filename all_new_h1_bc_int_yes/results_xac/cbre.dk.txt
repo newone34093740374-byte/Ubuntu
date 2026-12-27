@@ -6,3 +6,11 @@ aflaesning.cbre.dk
 nyheder.cbre.dk
 uat-www.cbre.dk
 localhost.cbre.dk
+nyheder.cbre.dk
+ejendomme.cbre.dk
+www.cbre.dk
+uat-www.cbre.dk
+aflaesning.cbre.dk
+localhost.cbre.dk
+estatetool.cbre.dk
+news.cbre.dk
