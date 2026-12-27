@@ -10,3 +10,15 @@ webmail.svbt.com
 mail.svbt.com
 server.svbt.com
 accounts-admin.svbt.com
+mail.svbt.com
+server.svbt.com
+accounts.svbt.com
+webmail.svbt.com
+remote.svbt.com
+intranet.svbt.com
+accounts-admin.svbt.com
+www.svbt.com
+ir.svbt.com
+autodiscover.svbt.com
+micronotes.svbt.com
+svbt.com.svbt.com
