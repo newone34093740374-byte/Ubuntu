@@ -1,3 +1,7 @@
 qa.gsmarkets.at
 qa.flatex.gsmarkets.at
 flatex.gsmarkets.at
+flatex.gsmarkets.at
+qa.gsmarkets.at
+www.gsmarkets.at
+qa.flatex.gsmarkets.at

@@ -25,3 +25,12 @@ www.lesfcu.com
 sbs2k8.lesfcu.com
 remote.lesfcu.com
 banking.lesfcu.com
+email.lesfcu.com
+sbs2k8.lesfcu.com
+www.remote.lesfcu.com
+remote.lesfcu.com
+banking.lesfcu.com
+edocs.lesfcu.com
+autodiscover.lesfcu.com
+www.lesfcu.com
+mail.lesfcu.com

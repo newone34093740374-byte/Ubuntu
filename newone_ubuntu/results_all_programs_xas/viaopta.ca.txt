@@ -1,2 +1,4 @@
 www.viaopta.ca
 www.viaopta.ca
+*.viaopta.ca
+www.viaopta.ca

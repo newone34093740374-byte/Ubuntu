@@ -1,3 +1,6 @@
 log.intellimize.co
 api.intellimize.co
 cdn.intellimize.co
+cdn.intellimize.co
+log.intellimize.co
+api.intellimize.co
