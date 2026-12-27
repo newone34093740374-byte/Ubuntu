@@ -6,3 +6,10 @@ gewinnspiel.duplo.de
 www.duploziere.duplo.de
 prod-identity-de.duplo.de
 cms.duplo.de
+cms.duplo.de
+qr.duplo.de
+prod-identity-de.duplo.de
+duploziere.duplo.de
+www.duploziere.duplo.de
+dev-identity-de.duplo.de
+www.duplo.de

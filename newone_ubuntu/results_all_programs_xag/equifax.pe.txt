@@ -5,3 +5,10 @@ sec.equifax.pe
 contingencia.equifax.pe
 sftp.equifax.pe
 www.equifax.pe
+dsec.equifax.pe
+usec.equifax.pe
+contingencia.equifax.pe
+www.equifax.pe
+sftp.equifax.pe
+qsec.equifax.pe
+sec.equifax.pe

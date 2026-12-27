@@ -15,3 +15,13 @@ pages.swzd.com
 api.swzd.com
 hosteddocs.swzd.com
 vpn-eu.swzd.com
+www.swzd.com
+zd2outbound06.notify.swzd.com
+go.swzd.com
+vpn-eu.swzd.com
+dsar.swzd.com
+staging.swzd.com
+a.swzd.com
+vpn.swzd.com
+hosteddocs.swzd.com
+api-staging.swzd.com

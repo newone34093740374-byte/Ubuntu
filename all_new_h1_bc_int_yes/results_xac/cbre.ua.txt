@@ -1,0 +1,5 @@
+autodiscover.cbre.ua
+cov-www.cbre.ua
+www.cbre.ua
+*.cbre.ua
+email.cbre.ua

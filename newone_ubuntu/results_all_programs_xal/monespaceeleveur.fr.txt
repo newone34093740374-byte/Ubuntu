@@ -1,3 +1,6 @@
 *.monespaceeleveur.fr
 preprod.monespaceeleveur.fr
 www.monespaceeleveur.fr
+www.monespaceeleveur.fr
+preprod.monespaceeleveur.fr
+*.monespaceeleveur.fr

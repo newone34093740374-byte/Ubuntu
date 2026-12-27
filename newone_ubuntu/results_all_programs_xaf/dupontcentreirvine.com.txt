@@ -7,3 +7,12 @@ www.dupontcentreirvine.com
 mail.dupontcentreirvine.com
 ftp.dupontcentreirvine.com
 email.dupontcentreirvine.com
+mail.dupontcentreirvine.com
+www.dupontcentreirvine.com
+ftp.dupontcentreirvine.com
+imap.dupontcentreirvine.com
+email.dupontcentreirvine.com
+e.dupontcentreirvine.com
+smtp.dupontcentreirvine.com
+webmail.dupontcentreirvine.com
+pop.dupontcentreirvine.com
