@@ -1,3 +1,6 @@
 lyncdiscover.njsjv.com
 sip.njsjv.com
 autodiscover.njsjv.com
+sip.njsjv.com
+autodiscover.njsjv.com
+lyncdiscover.njsjv.com
