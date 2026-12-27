@@ -3,3 +3,8 @@ ftp.accessplansusa.com
 www.accessplansusa.com
 partners.accessplansusa.com
 affinity.accessplansusa.com
+ns2.accessplansusa.com
+partners.accessplansusa.com
+affinity.accessplansusa.com
+ftp.accessplansusa.com
+www.accessplansusa.com

@@ -9,3 +9,14 @@ oamportal.prodo.fdvs.com
 chd-oamportalpreprod.fdvs.com
 cat.oamportal.fdvs.com
 oamportal.cato.fdvs.com
+oamportal.cato.fdvs.com
+oma-oamportalpreprod.fdvs.com
+oamportal.fdvs.com
+chd-oamportalpreprod.fdvs.com
+www.oamportal.fdvs.com
+cat.oamportal.fdvs.com
+cat-cognos.fdvs.com
+oamportal.prodo.fdvs.com
+oamportal.prodc.fdvs.com
+www.fdvs.com
+oamportalprecat.fdvs.com
