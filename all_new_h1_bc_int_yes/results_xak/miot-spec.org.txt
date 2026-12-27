@@ -1,3 +1,7 @@
 pv.miot-spec.org
 www.miot-spec.org
 poc.miot-spec.org
+*.miot-spec.org
+poc.miot-spec.org
+www.miot-spec.org
+pv.miot-spec.org
