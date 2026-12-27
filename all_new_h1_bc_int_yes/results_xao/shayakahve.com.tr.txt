@@ -1,0 +1,2 @@
+www.shayakahve.com.tr
+*.shayakahve.com.tr
