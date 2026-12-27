@@ -11,3 +11,16 @@ qa.univadis.fr
 devint.univadis.fr
 ckassets.univadis.fr
 preview.univadis.fr
+o.univadis.fr
+devint.univadis.fr
+mobile.univadis.fr
+www.univadis.fr
+ssl.o.univadis.fr
+staging.univadis.fr
+qa.univadis.fr
+content-funding.univadis.fr
+ckassets.univadis.fr
+preview.univadis.fr
+help.univadis.fr
+preprod.univadis.fr
+checkup.univadis.fr

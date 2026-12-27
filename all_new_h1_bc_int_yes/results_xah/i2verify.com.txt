@@ -1,0 +1,5 @@
+betamail.i2verify.com
+app.i2verify.com
+www.i2verify.com
+*.i2verify.com
+beta.i2verify.com
