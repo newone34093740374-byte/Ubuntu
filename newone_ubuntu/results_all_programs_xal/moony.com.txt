@@ -12,3 +12,11 @@ point.moony.com
 ru.moony.com
 *.moony.com
 vn.moony.com
+publish-vn.moony.com
+point.moony.com
+smetrics.moony.com
+app.moony.com
+jp.moony.com
+publish-jp.moony.com
+ru.moony.com
+vn.moony.com

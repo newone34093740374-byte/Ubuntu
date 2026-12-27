@@ -1,2 +1,4 @@
 ftp.picproc.com
 www.picproc.com
+www.picproc.com
+ftp.picproc.com

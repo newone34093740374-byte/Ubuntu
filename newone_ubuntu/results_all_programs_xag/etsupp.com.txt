@@ -1,3 +1,6 @@
 www.etsupp.com
 ezp1.etsupp.com
 ftp.etsupp.com
+www.etsupp.com
+ezp1.etsupp.com
+ftp.etsupp.com

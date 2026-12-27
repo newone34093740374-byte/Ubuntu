@@ -1,0 +1,3 @@
+www.fishwatch.gov
+standby.fishwatch.gov
+*.fishwatch.gov
