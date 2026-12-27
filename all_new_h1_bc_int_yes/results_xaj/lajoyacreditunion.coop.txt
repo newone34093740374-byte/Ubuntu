@@ -19,3 +19,8 @@ cert.lajoyacreditunion.coop
 online.lajoyacreditunion.coop
 digital.lajoyacreditunion.coop
 www.lajoyacreditunion.coop
+hostmaster.lajoyacreditunion.coop
+www.lajoyacreditunion.coop
+online.lajoyacreditunion.coop
+sip.lajoyacreditunion.coop
+cert.lajoyacreditunion.coop

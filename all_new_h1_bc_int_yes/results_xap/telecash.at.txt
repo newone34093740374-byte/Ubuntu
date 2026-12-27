@@ -8,3 +8,8 @@ ams-stage-www.telecash.at
 ams-qa-www.telecash.at
 ams-dev-www.telecash.at
 cld-stage-www.telecash.at
+ams-stage-www.telecash.at
+www.telecash.at
+cld-stage-www.telecash.at
+ams-qa-www.telecash.at
+ams-dev-www.telecash.at

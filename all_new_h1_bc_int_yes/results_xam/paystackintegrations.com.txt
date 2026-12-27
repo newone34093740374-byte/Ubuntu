@@ -27,3 +27,15 @@ feedback-router.paystackintegrations.com
 api-middleware.paystackintegrations.com
 shopify.paystackintegrations.com
 demobank.paystackintegrations.com
+shopify.paystackintegrations.com
+bigcommerce.paystackintegrations.com
+*.production.paystackintegrations.com
+demobank.paystackintegrations.com
+faan.paystackintegrations.com
+xero.paystackintegrations.com
+*.paystackintegrations.com
+fundfcmbaccount.paystackintegrations.com
+plugin-tracker.paystackintegrations.com
+*.staging.paystackintegrations.com
+wix.paystackintegrations.com
+www.paystackintegrations.com
