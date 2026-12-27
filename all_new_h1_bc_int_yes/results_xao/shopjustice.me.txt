@@ -1,0 +1,7 @@
+kw.shopjustice.me
+*.shopjustice.me
+www.kw.shopjustice.me
+sa.shopjustice.me
+www.sa.shopjustice.me
+www.ae.shopjustice.me
+ae.shopjustice.me
