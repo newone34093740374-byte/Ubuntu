@@ -1,3 +1,6 @@
 admin.1000-premiers-jours.fr
 ppd.1000-premiers-jours.fr
 www.1000-premiers-jours.fr
+www.1000-premiers-jours.fr
+admin.1000-premiers-jours.fr
+ppd.1000-premiers-jours.fr

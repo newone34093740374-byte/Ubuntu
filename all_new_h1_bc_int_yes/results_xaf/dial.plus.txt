@@ -3,3 +3,8 @@ mx.www.dial.plus
 mail.dial.plus
 in.mail.dial.plus
 mx.dial.plus
+mail.dial.plus
+mx.dial.plus
+www.dial.plus
+mx.www.dial.plus
+in.mail.dial.plus

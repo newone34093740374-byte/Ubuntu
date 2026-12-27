@@ -1,3 +1,4 @@
 www.greateriefcu.com
 originate.greateriefcu.com
 originate-admin.greateriefcu.com
+www.greateriefcu.com

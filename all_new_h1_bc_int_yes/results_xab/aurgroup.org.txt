@@ -4,3 +4,9 @@ mobile.aurgroup.org
 selfservice.aurgroup.org
 cert.aurgroup.org
 autodiscover.aurgroup.org
+selfservice.aurgroup.org
+agmail.aurgroup.org
+mobile.aurgroup.org
+online.aurgroup.org
+autodiscover.aurgroup.org
+cert.aurgroup.org
