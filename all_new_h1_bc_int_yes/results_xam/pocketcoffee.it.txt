@@ -1,0 +1,10 @@
+qa-identity-it.pocketcoffee.it
+dev-identity-it.pocketcoffee.it
+prod-identity-it.pocketcoffee.it
+quality-pasqua2025.pocketcoffee.it
+concorso.pocketcoffee.it
+www.pocketcoffee.it
+pasqua2025.pocketcoffee.it
+qr.pocketcoffee.it
+latuafrase2020.pocketcoffee.it
+latuafrase.pocketcoffee.it
