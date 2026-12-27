@@ -1,0 +1,9 @@
+share.coupangeats.com
+api.coupangeats.com
+log-customer.coupangeats.com
+store.coupangeats.com
+www.coupangeats.com
+web.coupangeats.com
+join.coupangeats.com
+fintech-aml-web.coupangeats.com
+get.coupangeats.com

@@ -1,0 +1,11 @@
+www.aon.dk
+react-staging.aon.dk
+riskminder-uat.aon.dk
+mobilvalg.aon.dk
+aonweb.aon.dk
+riskminder-qa.aon.dk
+react.aon.dk
+pensiontest.aon.dk
+riskminder.aon.dk
+pension.aon.dk
+myaon.aon.dk

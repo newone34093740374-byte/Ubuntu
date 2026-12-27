@@ -9,3 +9,14 @@ login.sabal.com
 autodiscover.sabal.com
 auth.sabal.com
 enterpriseenrollment.sabal.com
+sip.sabal.com
+mymail.sabal.com
+enterpriseenrollment.sabal.com
+login.sabal.com
+autodiscover.sabal.com
+lending.sabal.com
+auth.sabal.com
+viewpoint.sabal.com
+disc.sabal.com
+www.sabal.com
+snapcrm.sabal.com

@@ -74,3 +74,10 @@ cotiza-uat.sabadellproteccion.com
 retencion-dev.sabadellproteccion.com
 www.avisorenovacionhogar-uat.sabadellproteccion.com
 whatsapp-dev.sabadellproteccion.com
+avisorenovacionhogar-uat.sabadellproteccion.com
+comunicaciones.sabadellproteccion.com
+avisorenovacion.sabadellproteccion.com
+avisorenovacionhogar.sabadellproteccion.com
+comunicaciones-dev.sabadellproteccion.com
+comunicaciones-uat.sabadellproteccion.com
+avisorenovacionhogar-dev.sabadellproteccion.com
