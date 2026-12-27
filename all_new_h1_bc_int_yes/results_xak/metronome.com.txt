@@ -44,3 +44,9 @@ app.staging.metronome.com
 www.metronome.com
 embedded-dashboards.metronome.com
 api.metronome.com
+app.staging.metronome.com
+www.metronome.com
+api.metronome.com
+graphql.metronome.com
+embedded-dashboards.metronome.com
+auth.metronome.com
