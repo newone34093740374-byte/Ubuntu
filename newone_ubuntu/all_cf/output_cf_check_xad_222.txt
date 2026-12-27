@@ -483,3 +483,24 @@ pd-event-logger-7760xa.runway.gitlab.net	34.54.242.30
 events.gitlab.net	3.12.46.215	
 zoekt.gstg.gke.gitlab.net	10.224.34.112	
 hello.example.primary.secauto-live.sec.gitlab.net	34.70.71.242	
+alexandria.sec.gitlab.net	34.111.233.241	
+log.gitlab.net	NXDOMAIN	Cloudflare
+workops.gitlab.net	35.223.212.132	
+klaxon.primary.secauto-live.sec.gitlab.net	34.70.71.242	
+ops.gitlab.net	NXDOMAIN	Cloudflare
+mimir-us-east1.gitlab.net	NXDOMAIN	Cloudflare
+hello.default.primary.secauto-live.sec.gitlab.net	34.70.71.242	
+feedbackbot.feedbackbot.primary.secauto-dev.sec.gitlab.net	34.123.229.196	
+gitlab-com-business-ops-enterprise-apps-integrations-workops.workops.gitlab.net	35.223.212.132	
+sast-service.staging.runway.gitlab.net	35.244.176.99	
+gke-test.witest.primary.secauto-dev.sec.gitlab.net	34.123.229.196	
+example-ops-svc-4vsk85.staging.runway.gitlab.net	34.111.110.5	
+packages.pre.gitlab.net	NXDOMAIN	Cloudflare
+omamori.trust-safety-live.sec.gitlab.net	34.120.192.127	
+api.package-hunter-live.sec.gitlab.net	34.41.232.203	
+omamori.trust-safety-dev.sec.gitlab.net	34.36.137.70	
+10k-hybrid-aws-services.testbed.gitlab.net	18.210.182.34	
+hb1.example.primary.secauto-dev.sec.gitlab.net	34.123.229.196	
+new-test.imander-test.primary.secauto-dev.sec.gitlab.net	34.123.229.196	
+alertmanager-0.ops.gke.gitlab.net	34.102.202.123	
+pulp.pre.gitlab.net	NXDOMAIN	Cloudflare
