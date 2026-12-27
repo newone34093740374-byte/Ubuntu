@@ -14,3 +14,11 @@ perf.merchantselfboarding.com
 cert.merchantselfboarding.com
 dev.merchantselfboarding.com
 qa2.merchantselfboarding.com
+stage.merchantselfboarding.com
+perf.merchantselfboarding.com
+qa2.merchantselfboarding.com
+cert.merchantselfboarding.com
+services.merchantselfboarding.com
+www.merchantselfboarding.com
+dev.merchantselfboarding.com
+qa.merchantselfboarding.com

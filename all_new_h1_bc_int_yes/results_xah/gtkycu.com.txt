@@ -2,3 +2,7 @@ cert.gtkycu.com
 online.gtkycu.com
 www.gtkycu.com
 go.gtkycu.com
+online.gtkycu.com
+cert.gtkycu.com
+www.gtkycu.com
+go.gtkycu.com
