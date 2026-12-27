@@ -1,2 +1,4 @@
 www.vtlseurope.com
 *.vtlseurope.com
+www.vtlseurope.com
+*.vtlseurope.com

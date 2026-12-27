@@ -10,3 +10,10 @@ www.barracuda.redcrown.org
 autodiscover.redcrown.org
 online.redcrown.org
 www.w.redcrown.org
+autodiscover.redcrown.org
+cert.redcrown.org
+barracuda.redcrown.org
+www.redcrown.org
+www.barracuda.redcrown.org
+mail.redcrown.org
+online.redcrown.org
