@@ -1,0 +1,7 @@
+www.igpayment.com
+staging-timeout.igpayment.com
+staging-slow.igpayment.com
+staging.igpayment.com
+testing.igpayment.com
+staging-error.igpayment.com
+subscription.igpayment.com

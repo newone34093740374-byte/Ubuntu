@@ -1,1 +1,3 @@
 www.onthewaterfrontfestival.com
+www.onthewaterfrontfestival.com
+*.onthewaterfrontfestival.com

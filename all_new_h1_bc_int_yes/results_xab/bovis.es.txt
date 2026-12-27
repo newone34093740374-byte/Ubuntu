@@ -1,0 +1,6 @@
+mail.bovis.es
+campus.bovis.es
+webmail.bovis.es
+www.bovis.es
+autodiscover.bovis.es
+vpn.bovis.es
