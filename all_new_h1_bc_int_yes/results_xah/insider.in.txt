@@ -1,0 +1,17 @@
+media.insider.in
+go.insider.in
+data.insider.in
+api.insider.in
+*******.insider.in
+changelog.publish.insider.in
+origin.insider.in
+stats.insider.in
+testing.insider.in
+*********.insider.in
+s.insider.in
+publish.insider.in
+**.insider.in
+sentry.insider.in
+internal.insider.in
+cdn.insider.in
+*****.insider.in
