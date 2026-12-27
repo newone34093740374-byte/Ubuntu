@@ -6,3 +6,14 @@ contenteditor.universalorlandovacations.com
 res.universalorlandovacations.com
 res.beta.universalorlandovacations.com
 res.alpha.universalorlandovacations.com
+www.res.universalorlandovacations.com
+www.universalorlandovacations.com
+osimg.universalorlandovacations.com
+alpha.universalorlandovacations.com
+res.beta.universalorlandovacations.com
+res.universalorlandovacations.com
+reservations.beta.universalorlandovacations.com
+oimg.universalorlandovacations.com
+beta.universalorlandovacations.com
+contenteditor.universalorlandovacations.com
+res.alpha.universalorlandovacations.com

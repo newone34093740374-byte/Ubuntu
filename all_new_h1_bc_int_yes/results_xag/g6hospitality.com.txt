@@ -1,0 +1,16 @@
+www.g6hospitality.com
+portal.g6hospitality.com
+access2.g6hospitality.com
+ratemanagement.g6hospitality.com
+owa2.g6hospitality.com
+i.g6hospitality.com
+autodiscover.g6hospitality.com
+growprcq.g6hospitality.com
+accesstest.g6hospitality.com
+owa.g6hospitality.com
+trms.g6hospitality.com
+vpn.g6hospitality.com
+vpn1.g6hospitality.com
+g6ltm.g6hospitality.com
+g6cem.g6hospitality.com
+g6pricing-stg.g6hospitality.com

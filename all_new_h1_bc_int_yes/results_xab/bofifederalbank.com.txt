@@ -1,0 +1,7 @@
+blog.bofifederalbank.com
+post.bofifederalbank.com
+go.bofifederalbank.com
+hello.bofifederalbank.com
+www.bofifederalbank.com
+bounce.bofifederalbank.com
+cashmanagement.bofifederalbank.com
