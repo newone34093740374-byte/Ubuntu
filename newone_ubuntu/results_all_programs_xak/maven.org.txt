@@ -8,3 +8,13 @@ insecure.repo1.maven.org
 staging.repo2.maven.org
 ipv6.repo1.maven.org
 staging.repo1.maven.org
+repo1.maven.org
+repo.apache.maven.org
+status.maven.org
+insecure.repo1.maven.org
+search-aws.maven.org
+www.maven.org
+search.maven.org
+staging.repo2.maven.org
+staging.repo1.maven.org
+ipv6.repo1.maven.org

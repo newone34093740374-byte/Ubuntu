@@ -20,3 +20,6 @@ party.tinder.com
 emoji.tinder.com
 updates.tinder.com
 go.tinder.com
+swipenight.tinder.com
+staging.tinder.com
+pay.tinder.com
