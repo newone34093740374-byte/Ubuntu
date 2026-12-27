@@ -1,3 +1,6 @@
 mail1.mtnfastmail.com
 mail.mtnfastmail.com
 www.mtnfastmail.com
+mail.mtnfastmail.com
+www.mtnfastmail.com
+mail1.mtnfastmail.com

@@ -1,0 +1,8 @@
+dns1.datacredito.com
+cloud.email.datacredito.com
+tracking.datacredito.com
+www.datacredito.com
+email.datacredito.com
+image.email.datacredito.com
+view.email.datacredito.com
+click.email.datacredito.com
