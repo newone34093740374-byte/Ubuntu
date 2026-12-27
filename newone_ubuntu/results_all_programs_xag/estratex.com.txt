@@ -5,3 +5,10 @@ login.estratex.com
 toast.estratex.com
 apidocs.estratex.com
 staging.estratex.com
+login.estratex.com
+s1.estratex.com
+apidocs.estratex.com
+staging.estratex.com
+toast.estratex.com
+www.estratex.com
+denver.estratex.com
