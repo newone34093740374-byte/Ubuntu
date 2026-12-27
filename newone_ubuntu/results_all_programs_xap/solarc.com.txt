@@ -6,3 +6,11 @@ mail.solarc.com
 cpcalendars.solarc.com
 cpanel.solarc.com
 webmail.solarc.com
+www.solarc.com
+webdisk.solarc.com
+cpanel.solarc.com
+mail.solarc.com
+autodiscover.solarc.com
+cpcontacts.solarc.com
+cpcalendars.solarc.com
+webmail.solarc.com
