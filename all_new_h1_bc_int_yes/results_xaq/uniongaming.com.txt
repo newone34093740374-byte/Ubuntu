@@ -10,3 +10,15 @@ whm.uniongaming.com
 sip.uniongaming.com
 www.uniongaming.com
 cpcontacts.uniongaming.com
+webdisk.uniongaming.com
+whm.uniongaming.com
+www.uniongaming.com
+email.uniongaming.com
+autodiscover.uniongaming.com
+webmail.uniongaming.com
+cpcontacts.uniongaming.com
+cpanel.uniongaming.com
+lyncdiscover.uniongaming.com
+mail.uniongaming.com
+cpcalendars.uniongaming.com
+sip.uniongaming.com

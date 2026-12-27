@@ -7,3 +7,12 @@ webdisk.peatworks.org
 autodiscover.peatworks.org
 teachaccess.peatworks.org
 cpcalendars.peatworks.org
+www.peatworks.org
+cpcontacts.peatworks.org
+teachaccess.peatworks.org
+webmail.peatworks.org
+cpanel.peatworks.org
+webdisk.peatworks.org
+cpcalendars.peatworks.org
+autodiscover.peatworks.org
+mail.peatworks.org
