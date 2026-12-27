@@ -5,3 +5,10 @@ api.up.com.au
 developer.up.com.au
 deakin.up.com.au
 app.up.com.au
+developer.up.com.au
+api.up.com.au
+app.up.com.au
+earlyaccess.up.com.au
+link.up.com.au
+deakin.up.com.au
+www.up.com.au

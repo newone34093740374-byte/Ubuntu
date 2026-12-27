@@ -4,3 +4,9 @@ newsite.theossteam.com
 vpn.theossteam.com
 www.old.theossteam.com
 webmail.theossteam.com
+www.old.theossteam.com
+vpn.theossteam.com
+host.theossteam.com
+www.theossteam.com
+webmail.theossteam.com
+newsite.theossteam.com

@@ -2,3 +2,7 @@ www2.whiteeaglecu.com
 www.whiteeaglecu.com
 cert.whiteeaglecu.com
 online.whiteeaglecu.com
+online.whiteeaglecu.com
+cert.whiteeaglecu.com
+www.whiteeaglecu.com
+www2.whiteeaglecu.com
