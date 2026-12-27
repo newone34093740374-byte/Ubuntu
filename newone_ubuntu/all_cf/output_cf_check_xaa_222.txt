@@ -399,3 +399,27 @@ enroll.23andme.com	NXDOMAIN	Cloudflare
 portal.23andme.com	NXDOMAIN	Cloudflare
 mta.mail.23andme.com	136.147.187.132	
 notify-assets.23andme.com	NXDOMAIN	Cloudflare
+research.23andme.com	NXDOMAIN	Cloudflare
+researchers.23andme.org	NXDOMAIN	Cloudflare
+store.23andme.org	NXDOMAIN	Cloudflare
+trust.23andme.org	NXDOMAIN	Cloudflare
+pubmulti-org.23andme.org	NXDOMAIN	Cloudflare
+sftp-labcorp.23andme.com	35.81.50.67	
+metrics.23andme.org	NXDOMAIN	Cloudflare
+view.mailer.23andme.com	66.231.91.48	
+casper.mv.corp.23andme.com	44.252.169.73	
+t.23andme.org	NXDOMAIN	Cloudflare
+style.23andme.org	NXDOMAIN	Cloudflare
+billing.23andme.org	NXDOMAIN	Cloudflare
+image.mail.23andme.com	88.221.25.178	
+www.23andme.org	NXDOMAIN	Cloudflare
+admin.23andme.org	NXDOMAIN	Cloudflare
+blogcms.23andme.org	NXDOMAIN	Cloudflare
+medical.23andme.org	NXDOMAIN	Cloudflare
+fulfillment-integration.23andme.org	NXDOMAIN	Cloudflare
+education.23andme.org	NXDOMAIN	Cloudflare
+www.23andmeresearchinstitute.org	NXDOMAIN	
+i.23andme.org	34.149.201.224	
+vpn-sv4.23andme.org	64.74.136.243	
+support.23andme.org	216.198.53.11	
+m.23andme.org	34.98.83.137	
