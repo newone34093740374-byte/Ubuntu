@@ -1,3 +1,7 @@
 www.resmed.sg
 mail.resmed.sg
 shop.resmed.sg
+sleepquiz.resmed.sg
+mail.resmed.sg
+www.resmed.sg
+shop.resmed.sg

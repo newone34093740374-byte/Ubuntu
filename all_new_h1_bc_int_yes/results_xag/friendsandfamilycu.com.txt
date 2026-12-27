@@ -1,0 +1,6 @@
+online.friendsandfamilycu.com
+remote.friendsandfamilycu.com
+mail.friendsandfamilycu.com
+mta-sts.remote.friendsandfamilycu.com
+www.friendsandfamilycu.com
+cert.friendsandfamilycu.com

@@ -3,3 +3,4 @@ ecom.resmedshop.de
 www.resmedshop.de
 load.sst.resmedshop.de
 sst.resmedshop.de
+www.resmedshop.de
