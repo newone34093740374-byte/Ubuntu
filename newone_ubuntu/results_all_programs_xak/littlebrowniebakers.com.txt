@@ -10,3 +10,12 @@ cookieplanner.littlebrowniebakers.com
 ourcookiestory.littlebrowniebakers.com
 blog.littlebrowniebakers.com
 www.littlebrowniebakers.com
+staging.littlebrowniebakers.com
+cookieplanner.littlebrowniebakers.com
+cookieclub.littlebrowniebakers.com
+ourcookiestory.littlebrowniebakers.com
+www.littlebrowniebakers.com
+cookieclubpilot.littlebrowniebakers.com
+support.cookieclubpilot.littlebrowniebakers.com
+ebudde.littlebrowniebakers.com
+blog.littlebrowniebakers.com
