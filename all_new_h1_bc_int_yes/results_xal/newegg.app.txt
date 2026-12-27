@@ -1,2 +1,4 @@
 com.newegg.app
 www.newegg.app
+com.newegg.app
+www.newegg.app
