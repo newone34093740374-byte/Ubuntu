@@ -1,0 +1,5 @@
+jenkins.jora.xyz
+employer-admin.jora.xyz
+deploy.jora.xyz
+dev-employer-admin.jora.xyz
+deploy.internal.jora.xyz
