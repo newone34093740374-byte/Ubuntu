@@ -1,0 +1,16 @@
+dvet.petpaw.com
+www2.petpaw.com
+www.petpaw.com
+api-v1.petpaw.com
+share.petpaw.com
+test-share.petpaw.com
+vet-api.petpaw.com
+vet-ui-dev.petpaw.com
+vet.petpaw.com
+release-notes.petpaw.com
+release-dashboard.petpaw.com
+book.petpaw.com
+about.petpaw.com
+manager.petpaw.com
+staging-share.petpaw.com
+royalcanin.petpaw.com
