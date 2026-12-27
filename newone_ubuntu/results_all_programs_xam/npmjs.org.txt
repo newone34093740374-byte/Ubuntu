@@ -10,3 +10,15 @@ www.npmjs.org
 couch.npmjs.org
 yarn.npmjs.org
 api.npmjs.org
+status.npmjs.org
+blog-test.npmjs.org
+registry.npmjs.org
+blog.npmjs.org
+scratch.npmjs.org
+blog-test-2.npmjs.org
+www.npmjs.org
+api.npmjs.org
+couch.npmjs.org
+yarn.npmjs.org
+docs.npmjs.org
+packages.npmjs.org

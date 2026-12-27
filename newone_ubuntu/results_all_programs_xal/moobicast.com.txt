@@ -12,3 +12,17 @@ login.moobicast.com
 ai.moobicast.com
 api2.moobicast.com
 auth-stag.moobicast.com
+ix.moobicast.com
+edm-devt.moobicast.com
+auth.moobicast.com
+api2.moobicast.com
+v2c.moobicast.com
+auth2.moobicast.com
+apps.moobicast.com
+www.moobicast.com
+mail.ix.moobicast.com
+login.moobicast.com
+www.kir.moobicast.com
+auth-stag.moobicast.com
+ai.moobicast.com
+emailer.moobicast.com
