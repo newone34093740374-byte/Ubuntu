@@ -7,3 +7,12 @@ observe-t.skagenfunds.nl
 login.skagenfunds.nl
 observe.skagenfunds.nl
 email.skagenfunds.nl
+securemail.skagenfunds.nl
+investor.skagenfunds.nl
+observe.skagenfunds.nl
+lyncdiscover.skagenfunds.nl
+sip.skagenfunds.nl
+email.skagenfunds.nl
+www.skagenfunds.nl
+observe-t.skagenfunds.nl
+login.skagenfunds.nl

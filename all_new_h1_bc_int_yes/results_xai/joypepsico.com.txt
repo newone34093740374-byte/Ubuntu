@@ -1,0 +1,4 @@
+cl.joypepsico.com
+cr.joypepsico.com
+autodiscover.joypepsico.com
+cl.auth.joypepsico.com

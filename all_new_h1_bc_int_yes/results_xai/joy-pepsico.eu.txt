@@ -1,0 +1,12 @@
+autodiscover.joy-pepsico.eu
+locations.cashback.joy-pepsico.eu
+drop.joy-pepsico.eu
+stage.auth.joy-pepsico.eu
+win.joy-pepsico.eu
+www.joy-pepsico.eu
+www.laureat.joy-pepsico.eu
+cashback.joy-pepsico.eu
+game.cashback.joy-pepsico.eu
+auth.joy-pepsico.eu
+link.cashback.joy-pepsico.eu
+www.win.joy-pepsico.eu

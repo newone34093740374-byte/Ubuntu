@@ -2,3 +2,7 @@ autodiscover.fameco.com
 www.autodiscover.fameco.com
 www.fameco.com
 mail.fameco.com
+www.autodiscover.fameco.com
+mail.fameco.com
+autodiscover.fameco.com
+www.fameco.com

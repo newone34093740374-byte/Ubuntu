@@ -2,3 +2,7 @@ newmember.onecommunityfcu.org
 mailsafe.onecommunityfcu.org
 newmember-admin.onecommunityfcu.org
 www.onecommunityfcu.org
+newmember-admin.onecommunityfcu.org
+mailsafe.onecommunityfcu.org
+newmember.onecommunityfcu.org
+www.onecommunityfcu.org

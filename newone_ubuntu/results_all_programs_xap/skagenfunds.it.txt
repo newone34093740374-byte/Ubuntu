@@ -1,1 +1,4 @@
 www.skagenfunds.it
+www.skagenfunds.it
+t-www.skagenfunds.it
+*.skagenfunds.it

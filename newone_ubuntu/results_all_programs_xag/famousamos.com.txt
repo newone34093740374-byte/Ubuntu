@@ -1,0 +1,4 @@
+prod.famousamos.com
+dev-identity-us.famousamos.com
+www.famousamos.com
+qa.famousamos.com

@@ -5,3 +5,6 @@ lyncdiscover.skagenfunds.lu
 observe.skagenfunds.lu
 *.skagenfunds.lu
 enterpriseregistration.skagenfunds.lu
+www.skagenfunds.lu
+observe.skagenfunds.lu
+observe-t.skagenfunds.lu

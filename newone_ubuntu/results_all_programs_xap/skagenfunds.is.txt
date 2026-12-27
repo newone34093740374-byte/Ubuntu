@@ -1,3 +1,6 @@
 www.skagenfunds.is
 observe.skagenfunds.is
 observe-t.skagenfunds.is
+observe.skagenfunds.is
+observe-t.skagenfunds.is
+www.skagenfunds.is

@@ -1,0 +1,8 @@
+shopify-test-store.judgeme.dev
+linh-ss.judgeme.dev
+www.linh-ss.judgeme.dev
+staging.judgeme.dev
+duda.staging.judgeme.dev
+tracking.staging.judgeme.dev
+cdn.stagingc.judgeme.dev
+www.judgeme.dev
