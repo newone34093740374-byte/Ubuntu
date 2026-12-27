@@ -6,3 +6,7 @@ promo.visa.nl
 7282343-rackspaceorgin.visa.nl
 email.promo.visa.nl
 www.visa.nl
+7282343-rackspaceorgin.visa.nl
+www.visa.nl
+email.promo.visa.nl
+promo.visa.nl

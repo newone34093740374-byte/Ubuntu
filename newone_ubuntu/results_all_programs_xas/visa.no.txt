@@ -12,3 +12,15 @@ email.promo.visa.no
 eunet-gw.visa.no
 eunet-gw.visa.no
 gw.visa.no
+lyncdiscover.visa.no
+7282343-rackspaceorgin.visa.no
+promo.visa.no
+www.visa.no
+email.promo.visa.no
+enterpriseenrollment.visa.no
+gw.visa.no
+eunet-gw.visa.no
+sip.visa.no
+m.visa.no
+enterpriseregistration.visa.no
+msoid.visa.no
