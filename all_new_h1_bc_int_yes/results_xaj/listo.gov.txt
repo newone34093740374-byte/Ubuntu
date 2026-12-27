@@ -1,1 +1,3 @@
 www.listo.gov
+*.listo.gov
+www.listo.gov
