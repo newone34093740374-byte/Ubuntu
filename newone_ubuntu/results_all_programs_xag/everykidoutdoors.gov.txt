@@ -1,2 +1,3 @@
 *.everykidoutdoors.gov
 www.everykidoutdoors.gov
+www.everykidoutdoors.gov
