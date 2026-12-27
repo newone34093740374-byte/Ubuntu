@@ -29,3 +29,16 @@ multicam.mevo.com
 huawei.mevo.com
 app.mevo.com
 wwwm.mevo.com
+mail.mevo.com
+help.mevo.com
+uk.mevo.com
+app.mevo.com
+eu.mevo.com
+uk.shop.mevo.com
+shop.mevo.com
+multicam.mevo.com
+www.mevo.com
+buy.mevo.com
+cdn.mevo.com
+eu.shop.mevo.com
+calendar.mevo.com
