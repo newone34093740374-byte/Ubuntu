@@ -3,3 +3,8 @@ gw-sea.esailcloud.com
 public.esailcloud.com
 gw-alex.esailcloud.com
 gw-cpep.esailcloud.com
+gw-alex.esailcloud.com
+public.esailcloud.com
+gw.esailcloud.com
+gw-cpep.esailcloud.com
+gw-sea.esailcloud.com
