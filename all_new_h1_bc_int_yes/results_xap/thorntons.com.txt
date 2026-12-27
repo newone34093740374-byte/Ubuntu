@@ -1,0 +1,10 @@
+origin-nocache.thorntons.com
+info.thorntons.com
+occ.thorntons.com
+staging.thorntons.com
+info.development.thorntons.com
+occ-staging.thorntons.com
+mailserver.thorntons.com
+help.thorntons.com
+www.thorntons.com
+autodiscover.thorntons.com
