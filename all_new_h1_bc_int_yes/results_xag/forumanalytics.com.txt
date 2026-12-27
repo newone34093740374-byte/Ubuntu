@@ -1,0 +1,5 @@
+autodiscover.forumanalytics.com
+lyncdiscover.forumanalytics.com
+sip.forumanalytics.com
+www.forumanalytics.com
+remote.forumanalytics.com

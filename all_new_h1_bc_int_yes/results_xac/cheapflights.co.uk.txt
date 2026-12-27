@@ -1,0 +1,4 @@
+hotels.cheapflights.co.uk
+global.cheapflights.co.uk
+images.list.cheapflights.co.uk
+www.cheapflights.co.uk
