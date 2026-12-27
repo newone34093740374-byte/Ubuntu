@@ -2,3 +2,6 @@ ownerrewards.aacreditunion.org
 centsmag.aacreditunion.org
 mobile.aacreditunion.org
 navigator.aacreditunion.org
+navigator.aacreditunion.org
+centsmag.aacreditunion.org
+mobile.aacreditunion.org
