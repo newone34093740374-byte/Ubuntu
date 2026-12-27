@@ -4,3 +4,9 @@ go.wifinmbssncb.be
 ns2.wifinmbssncb.be
 staging.wifinmbssncb.be
 stagingstop.wifinmbssncb.be
+stagingstop.wifinmbssncb.be
+go.wifinmbssncb.be
+staging.wifinmbssncb.be
+logout.wifinmbssncb.be
+ns2.wifinmbssncb.be
+stop.wifinmbssncb.be

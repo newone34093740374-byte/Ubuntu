@@ -1,0 +1,16 @@
+live.corporatescorecard.com.au
+cscsql1.corporatescorecard.com.au
+web1.corporatescorecard.com.au
+kingsway.corporatescorecard.com.au
+www.corporatescorecard.com.au
+zmx1.corporatescorecard.com.au
+rapdata.corporatescorecard.com.au
+secure.corporatescorecard.com.au
+nswsmartandskilled.corporatescorecard.com.au
+test.corporatescorecard.com.au
+veda.corporatescorecard.com.au
+mail.corporatescorecard.com.au
+syd-gw.corporatescorecard.com.au
+prod.corporatescorecard.com.au
+rapslive.corporatescorecard.com.au
+nsw.corporatescorecard.com.au
