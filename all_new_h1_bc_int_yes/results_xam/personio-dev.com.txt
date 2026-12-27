@@ -1,0 +1,3 @@
+personio.toolsapi.personio-dev.com
+sse.app.personio-dev.com
+api.personio-dev.com
