@@ -9,3 +9,14 @@ mail.acfcu.org
 app.cobrowsing.acfcu.org
 coprod.acfcu.org
 ftp.acfcu.org
+cobrowsing.acfcu.org
+ftp.acfcu.org
+www.acfcu.org
+m.acfcu.org
+mail.acfcu.org
+app.cobrowsing.acfcu.org
+coprod.acfcu.org
+securetext.acfcu.org
+www.exchange.acfcu.org
+cocert.acfcu.org
+exchange.acfcu.org

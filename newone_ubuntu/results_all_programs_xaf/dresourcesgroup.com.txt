@@ -1,2 +1,5 @@
 www.dresourcesgroup.com
 community.dresourcesgroup.com
+www.dresourcesgroup.com
+community.dresourcesgroup.com
+xwiki.aws.dresourcesgroup.com

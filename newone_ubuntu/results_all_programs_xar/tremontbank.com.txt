@@ -10,3 +10,4 @@ exchange.tremontbank.com
 customerapplications-admin.tremontbank.com
 www.onboardadvisor.tremontbank.com
 legacy.tremontbank.com
+www.tremontbank.com
