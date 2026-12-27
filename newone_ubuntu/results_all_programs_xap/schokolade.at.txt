@@ -4,3 +4,6 @@ tagging.schokolade.at
 tagging.schokolade.at
 www.schokolade.at
 mta-sts.schokolade.at
+tagging.schokolade.at
+mta-sts.schokolade.at
+www.schokolade.at

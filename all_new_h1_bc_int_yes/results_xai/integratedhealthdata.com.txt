@@ -1,2 +1,3 @@
 *.integratedhealthdata.com
 www.integratedhealthdata.com
+www.integratedhealthdata.com
