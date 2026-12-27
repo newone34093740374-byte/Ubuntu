@@ -1,3 +1,6 @@
 upn-1-api-prod.federalalight.com
 qoc-qc.federalalight.com
 controldweb-qc.federalalight.com
+controldweb-qc.federalalight.com
+upn-1-api-prod.federalalight.com
+qoc-qc.federalalight.com

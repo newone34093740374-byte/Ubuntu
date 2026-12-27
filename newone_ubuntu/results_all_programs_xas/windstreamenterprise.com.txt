@@ -11,3 +11,16 @@ officesuite.windstreamenterprise.com
 communities.windstreamenterprise.com
 officesuite-dev.windstreamenterprise.com
 api.windstreamenterprise.com
+officesuite.windstreamenterprise.com
+api.windstreamenterprise.com
+www.windstreamenterprise.com
+ftp.windstreamenterprise.com
+officesuite-dev.windstreamenterprise.com
+fuelforthought.windstreamenterprise.com
+dev.windstreamenterprise.com
+ok.windstreamenterprise.com
+officesuite-uat.windstreamenterprise.com
+www-dev.windstreamenterprise.com
+email.windstreamenterprise.com
+chat.windstreamenterprise.com
+communities.windstreamenterprise.com

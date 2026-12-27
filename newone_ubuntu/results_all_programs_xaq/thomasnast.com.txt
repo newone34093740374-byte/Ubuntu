@@ -35,3 +35,6 @@ user.thomasnast.com
 portal.thomasnast.com
 api.thomasnast.com
 wiwokdetok.thomasnast.com
+staging.thomasnast.com
+www.thomasnast.com
+old.thomasnast.com

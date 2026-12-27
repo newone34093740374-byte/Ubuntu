@@ -1,0 +1,11 @@
+ftp.dejoris.de
+crm.dejoris.de
+remote.dejoris.de
+server.dejoris.de
+autodiscover.dejoris.de
+dejoris-sys-application.server.dejoris.de
+mail.dejoris.de
+pok.dejoris.de
+www.dejoris.de
+dejoris-sys-mail-out.server.dejoris.de
+pok-stage.dejoris.de
