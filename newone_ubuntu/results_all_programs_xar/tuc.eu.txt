@@ -2,3 +2,7 @@ festival.tuc.eu
 gewinnspiel.tuc.eu
 www.tuc.eu
 tagging.tuc.eu
+festival.tuc.eu
+gewinnspiel.tuc.eu
+www.tuc.eu
+tagging.tuc.eu

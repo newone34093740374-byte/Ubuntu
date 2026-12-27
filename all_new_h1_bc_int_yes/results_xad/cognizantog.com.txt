@@ -1,0 +1,5 @@
+sip.cognizantog.com
+lyncdiscover.cognizantog.com
+access.cognizantog.com
+msfs.cognizantog.com
+partners-mfa.cognizantog.com
