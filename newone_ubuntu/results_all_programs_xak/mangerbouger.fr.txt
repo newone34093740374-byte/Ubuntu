@@ -1,3 +1,6 @@
 enquetefm.mangerbouger.fr
 www.mangerbouger.fr
 sso.mangerbouger.fr
+sso.mangerbouger.fr
+enquetefm.mangerbouger.fr
+www.mangerbouger.fr

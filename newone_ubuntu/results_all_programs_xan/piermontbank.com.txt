@@ -1,3 +1,6 @@
 www.piermontbank.com
 newapplications.piermontbank.com
 customerapplications-admin.piermontbank.com
+newapplications.piermontbank.com
+customerapplications-admin.piermontbank.com
+www.piermontbank.com

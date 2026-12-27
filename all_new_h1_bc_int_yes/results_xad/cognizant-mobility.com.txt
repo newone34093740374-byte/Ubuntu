@@ -1,0 +1,10 @@
+wiki.cognizant-mobility.com
+autodiscover.cognizant-mobility.com
+mail.cognizant-mobility.com
+ns1.cognizant-mobility.com
+jira.cognizant-mobility.com
+www.cognizant-mobility.com
+testjira.cognizant-mobility.com
+ns0.cognizant-mobility.com
+cloud.cognizant-mobility.com
+china.cognizant-mobility.com
