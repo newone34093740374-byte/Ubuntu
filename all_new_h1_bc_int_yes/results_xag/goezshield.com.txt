@@ -1,0 +1,2 @@
+*.goezshield.com
+www.goezshield.com

@@ -1,2 +1,4 @@
 www.wirtgen.nl
 vpn-gp.wirtgen.nl
+vpn-gp.wirtgen.nl
+www.wirtgen.nl

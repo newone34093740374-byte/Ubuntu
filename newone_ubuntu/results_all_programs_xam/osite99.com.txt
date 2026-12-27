@@ -1,2 +1,4 @@
 *.osite99.com
 s-odx.osite99.com
+luizdecalcio.osite99.com
+solarwizard.osite99.com

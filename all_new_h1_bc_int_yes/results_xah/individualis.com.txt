@@ -1,0 +1,9 @@
+www.individualis.com
+o10.sg.individualis.com
+jp-dev.individualis.com
+distribution.individualis.com
+jp-qa.individualis.com
+vet.individualis.com
+jp-dr.individualis.com
+shop.individualis.com
+jp.individualis.com
