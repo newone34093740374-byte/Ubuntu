@@ -1,2 +1,4 @@
 www.filinganalytics.io
 wp.filinganalytics.io
+www.filinganalytics.io
+wp.filinganalytics.io
