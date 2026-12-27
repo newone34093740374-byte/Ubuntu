@@ -1,0 +1,16 @@
+eu.sip.effem.com
+password.effem.com
+mydrive.effem.com
+team.effem.com
+epartners.effem.com
+vtm-east1.epartners.effem.com
+domino.eu.effem.com
+ideas.effem.com
+my.effem.com
+vtm-east2.epartners.effem.com
+search.effem.com
+isx-gslb-ext-2609.effem.com
+edge4.effem.com
+marsupdate.effem.com
+samples.effem.com
+fembook.effem.com
