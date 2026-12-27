@@ -46,3 +46,4 @@ versionone.discoverylogic.com
 int.securityservice.discoverylogic.com
 www.discoverylogic.com
 dltt.discoverylogic.com
+www.discoverylogic.com

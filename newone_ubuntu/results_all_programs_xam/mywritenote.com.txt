@@ -5,3 +5,4 @@ trials.mywritenote.com
 beta.mywritenote.com
 betasitetwo.mywritenote.com
 www.mywritenote.com
+www.mywritenote.com
