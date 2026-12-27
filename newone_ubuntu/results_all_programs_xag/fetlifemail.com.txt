@@ -33,3 +33,12 @@ outbound.fetlifemail.com
 inbound02.fetlifemail.com
 notify.fetlifemail.com
 flawless3.fetlifemail.com
+www.fetlifemail.com
+hap1.fetlifemail.com
+mail16.fetlifemail.com
+mail17.fetlifemail.com
+abuse01.fetlifemail.com
+mail18.fetlifemail.com
+mail11.fetlifemail.com
+mail13.fetlifemail.com
+outbound.fetlifemail.com

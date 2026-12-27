@@ -3,3 +3,4 @@ id.opr.news
 www.opr.news
 s.opr.news
 *.opr.news
+in.opr.news
