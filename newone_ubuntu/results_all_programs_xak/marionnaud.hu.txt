@@ -8,3 +8,11 @@ www.marionnaud.hu
 ecom-data.marionnaud.hu
 paygtw.marionnaud.hu
 campaign.marionnaud.hu
+app.marionnaud.hu
+mta-sts.marionnaud.hu
+www.marionnaud.hu
+enterpriseenrollment.marionnaud.hu
+prod-cc.marionnaud.hu
+campaign.marionnaud.hu
+ecom-data.marionnaud.hu
+paygtw.marionnaud.hu
