@@ -7,3 +7,12 @@ test-cdn.digitalpayouts.com
 api.digitalpayouts.com
 qa.digitalpayouts.com
 test.digitalpayouts.com
+qa.digitalpayouts.com
+www.digitalpayouts.com
+api.digitalpayouts.com
+test-cdn.digitalpayouts.com
+test.digitalpayouts.com
+test-api.digitalpayouts.com
+cat.digitalpayouts.com
+qa-api.digitalpayouts.com
+preprod.digitalpayouts.com

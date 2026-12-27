@@ -5,3 +5,10 @@ www.aven.com
 my.aven.com
 staging.aven.com
 go.aven.com
+staging.aven.com
+uat.aven.com
+go.aven.com
+my.aven.com
+test.aven.com
+www.aven.com
+support.aven.com

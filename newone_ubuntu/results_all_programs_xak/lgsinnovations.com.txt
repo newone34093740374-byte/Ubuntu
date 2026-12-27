@@ -44,3 +44,17 @@ gitlab.lgsinnovations.com
 vdi.gslb.lgsinnovations.com
 adfs.lgsinnovations.com
 mail02.lgsinnovations.com
+adfs.lgsinnovations.com
+vdi.lgsinnovations.com
+vpn-east.lgsinnovations.com
+sigplot.lgsinnovations.com
+gitlab.lgsinnovations.com
+vdi.gslb.lgsinnovations.com
+mattermost.lgsinnovations.com
+vdt.gslb.lgsinnovations.com
+cla-assistant.lgsinnovations.com
+vdt.lgsinnovations.com
+www.lgsinnovations.com
+mail01.lgsinnovations.com
+server.lgsinnovations.com
+mail02.lgsinnovations.com
