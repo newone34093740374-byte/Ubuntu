@@ -1,0 +1,7 @@
+hackerone.stg.runbook.pagerduty.cloud
+*.runbook.pagerduty.cloud
+*.snd.runbook.pagerduty.cloud
+runbook.pagerduty.cloud
+*.stg.runbook.pagerduty.cloud
+********.*******.pagerduty.cloud
+status.runbook.pagerduty.cloud
