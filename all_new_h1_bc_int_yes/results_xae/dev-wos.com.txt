@@ -1,0 +1,2 @@
+www-uw2.int1.dev-wos.com
+www-uw2.qa1.dev-wos.com
