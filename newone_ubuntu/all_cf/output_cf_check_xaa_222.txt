@@ -359,3 +359,43 @@ go.23andme.com	NXDOMAIN	Cloudflare
 cloud.mailer.23andme.com	66.231.91.36	
 auth.23andme.com	NXDOMAIN	Cloudflare
 email.mg-otp.23andme.com	34.110.180.34	
+mta2.mailer.23andme.com	136.147.142.241	
+education.23andme.com	NXDOMAIN	Cloudflare
+zendesk1.23andme.com	216.198.53.2	
+permalinks.23andme.com	NXDOMAIN	Cloudflare
+merch.23andme.com	NXDOMAIN	Cloudflare
+email.mg-system.23andme.com	NXDOMAIN	Cloudflare
+8.mailgun.23andme.com	198.244.49.8	
+okta.23andme.com	NXDOMAIN	Cloudflare
+view.mail.23andme.com	68.232.201.126	
+therapeutics.23andme.com	NXDOMAIN	Cloudflare
+usability.23andme.com	NXDOMAIN	Cloudflare
+mta.mailer.23andme.com	136.147.142.236	
+mta4.mailer.23andme.com	136.147.142.243	
+sbc006-2.1und1.sip.1und1.net	82.119.174.230	
+sbctestlab.1und1.sip.1und1.net	62.214.96.186	
+mta3.mail.23andme.com	136.147.181.2	
+pvpstage.1und1.net	212.7.147.113	
+infopoint.1und1.net	212.7.147.5	
+auth0.23andme.com	NXDOMAIN	Cloudflare
+investors.23andme.com	NXDOMAIN	Cloudflare
+admin2.23andme.com	NXDOMAIN	Cloudflare
+int.customercare.23andme.com	NXDOMAIN	Cloudflare
+pub.23andme.com	NXDOMAIN	Cloudflare
+style.23andme.com	NXDOMAIN	Cloudflare
+objects.23andme.com	NXDOMAIN	Cloudflare
+mta2.mail.23andme.com	136.147.181.1	
+gis.23andme.com	NXDOMAIN	Cloudflare
+www.23andme.com	NXDOMAIN	Cloudflare
+zendesk2.23andme.com	216.198.54.2	
+spitoon.23andme.com	NXDOMAIN	Cloudflare
+refer.23andme.com	NXDOMAIN	Cloudflare
+blog.23andme.com	NXDOMAIN	Cloudflare
+mediacenter.23andme.com	NXDOMAIN	Cloudflare
+customercare.23andme.com	NXDOMAIN	Cloudflare
+click.mail.23andme.com	68.232.201.125	
+mta3.mailer.23andme.com	136.147.142.242	
+enroll.23andme.com	NXDOMAIN	Cloudflare
+portal.23andme.com	NXDOMAIN	Cloudflare
+mta.mail.23andme.com	136.147.187.132	
+notify-assets.23andme.com	NXDOMAIN	Cloudflare
