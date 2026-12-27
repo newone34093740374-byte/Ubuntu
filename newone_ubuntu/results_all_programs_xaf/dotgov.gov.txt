@@ -20,3 +20,14 @@ www2.dotgov.gov
 www.dotgov.gov
 trustanchor.dotgov.gov
 helpdesk.dotgov.gov
+www2.dotgov.gov
+registry.dotgov.gov
+helpdesk.dotgov.gov
+trustanchor.dotgov.gov
+home.dotgov.gov
+www3.dotgov.gov
+helpdesk2.dotgov.gov
+www.dotgov.gov
+csr.dotgov.gov
+domains.dotgov.gov
+gsa.dotgov.gov
