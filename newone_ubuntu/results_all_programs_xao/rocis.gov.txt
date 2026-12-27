@@ -5,3 +5,10 @@ sat.rocis.gov
 train2.rocis.gov
 uat2.rocis.gov
 training.rocis.gov
+uat2.rocis.gov
+www.rocis.gov
+train2.rocis.gov
+oem.rocis.gov
+uat.rocis.gov
+sat.rocis.gov
+training.rocis.gov

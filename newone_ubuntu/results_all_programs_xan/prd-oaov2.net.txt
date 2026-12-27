@@ -1,1 +1,3 @@
 hostmaster.prd-oaov2.net
+hostmaster.prd-oaov2.net
+pla-nl-x.prd-oaov2.net
