@@ -8,3 +8,13 @@ cpanel.preventasjohndeere.com
 dev2.preventasjohndeere.com
 suplantado.preventasjohndeere.com
 cpcalendars.preventasjohndeere.com
+cpcontacts.preventasjohndeere.com
+2025.preventasjohndeere.com
+cpcalendars.preventasjohndeere.com
+dev2.preventasjohndeere.com
+mail.preventasjohndeere.com
+dev.preventasjohndeere.com
+webmail.preventasjohndeere.com
+www.preventasjohndeere.com
+cpanel.preventasjohndeere.com
+suplantado.preventasjohndeere.com

@@ -1,2 +1,4 @@
 dev.whatcanyoudocampaign.org
 www.whatcanyoudocampaign.org
+dev.whatcanyoudocampaign.org
+www.whatcanyoudocampaign.org

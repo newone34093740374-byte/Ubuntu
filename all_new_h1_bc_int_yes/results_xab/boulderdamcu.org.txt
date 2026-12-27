@@ -1,0 +1,8 @@
+www.boulderdamcu.org
+autodiscover.boulderdamcu.org
+webmail2.boulderdamcu.org
+webmail.boulderdamcu.org
+cert.boulderdamcu.org
+online.boulderdamcu.org
+smtp2.boulderdamcu.org
+smtp.boulderdamcu.org
