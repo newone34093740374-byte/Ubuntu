@@ -1,0 +1,5 @@
+enterpriseregistration.coupangls.com
+*.coupangls.com
+*.tw.coupangls.com
+tw.coupangls.com
+www.coupangls.com
