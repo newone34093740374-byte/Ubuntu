@@ -6,3 +6,11 @@ webdisk.promoritz.com
 cpcontacts.promoritz.com
 mail.promoritz.com
 cpanel.promoritz.com
+169.62.152.134.promoritz.com
+mail.promoritz.com
+www.promoritz.com
+cpcontacts.promoritz.com
+webdisk.promoritz.com
+webmail.promoritz.com
+cpcalendars.promoritz.com
+cpanel.promoritz.com

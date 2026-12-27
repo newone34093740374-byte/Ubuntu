@@ -5,3 +5,10 @@ mail.promofield.pe
 cpcontacts.promofield.pe
 cpanel.promofield.pe
 webdisk.promofield.pe
+webmail.promofield.pe
+cpcontacts.promofield.pe
+webdisk.promofield.pe
+cpanel.promofield.pe
+mail.promofield.pe
+cpcalendars.promofield.pe
+www.promofield.pe

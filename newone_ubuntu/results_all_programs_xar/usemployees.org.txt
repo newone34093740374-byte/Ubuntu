@@ -1,0 +1,5 @@
+autodiscover.usemployees.org
+www.usemployees.org
+mail.usemployees.org
+cert.usemployees.org
+online.usemployees.org
