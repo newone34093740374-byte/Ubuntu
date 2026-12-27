@@ -1,3 +1,12 @@
 ws.qualified-dev.com
 app.qualified-dev.com
 api.qualified-dev.com
+js.qualified-dev.com
+app.qualified-dev.com
+assets.qualified-dev.com
+api.qualified-dev.com
+ws.qualified-dev.com
+www.qualified-dev.com
+piper-zoom.qualified-dev.com
+schedule.qualified-dev.com
+go.qualified-dev.com

@@ -4,3 +4,6 @@ newsroom.transunioncentralamerica.com
 newsroom.transunioncentralamerica.com
 cmsstage.transunioncentralamerica.com
 www.transunioncentralamerica.com
+cmsstage.transunioncentralamerica.com
+newsroom.transunioncentralamerica.com
+www.transunioncentralamerica.com
