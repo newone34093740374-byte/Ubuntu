@@ -1,2 +1,5 @@
 links.linktree-extensions.com
 www.linktree-extensions.com
+links.linktree-extensions.com
+*.linktree-extensions.com
+www.linktree-extensions.com
