@@ -19,3 +19,10 @@ cpanel.natronresources.com
 webdisk.natronresources.com
 sucuriip.natronresources.com
 mail.natronresources.com
+autodiscover.natronresources.com
+sucuriip.natronresources.com
+www.natronresources.com
+webmail.natronresources.com
+webdisk.natronresources.com
+cpanel.natronresources.com
+mail.natronresources.com

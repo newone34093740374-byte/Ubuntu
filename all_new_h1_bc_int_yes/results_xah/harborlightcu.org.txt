@@ -5,3 +5,13 @@ www.harborlightcu.org
 cogswell.harborlightcu.org
 holton.harborlightcu.org
 autorefi.harborlightcu.org
+cert.harborlightcu.org
+autorefi.harborlightcu.org
+ww.harborlightcu.org
+fonline.harborlightcu.org
+mta-sts.harborlightcu.org
+online.harborlightcu.org
+holton.harborlightcu.org
+cogswell.harborlightcu.org
+start.harborlightcu.org
+www.harborlightcu.org

@@ -1,0 +1,2 @@
+www.miles.pictures
+*.miles.pictures

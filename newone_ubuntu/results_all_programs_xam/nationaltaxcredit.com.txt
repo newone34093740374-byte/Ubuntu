@@ -25,3 +25,12 @@ hms.nationaltaxcredit.com
 vm2.nationaltaxcredit.com
 vm-server.nationaltaxcredit.com
 hmsdb.nationaltaxcredit.com
+external.nationaltaxcredit.com
+hmsts.nationaltaxcredit.com
+hms.nationaltaxcredit.com
+vm2.nationaltaxcredit.com
+test.nationaltaxcredit.com
+www.nationaltaxcredit.com
+hmsdb.nationaltaxcredit.com
+server.nationaltaxcredit.com
+vm-server.nationaltaxcredit.com
