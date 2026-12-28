@@ -1,0 +1,8 @@
+citrix.southerncancercenter.com
+untangle.southerncancercenter.com
+portal.southerncancercenter.com
+scc-exchange.southerncancercenter.com
+www.southerncancercenter.com
+www.mail.southerncancercenter.com
+mail.southerncancercenter.com
+*.southerncancercenter.com
