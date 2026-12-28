@@ -1,0 +1,10 @@
+w.omnipaygroup.com
+www2.omnipaygroup.com
+cn3.omnipaygroup.com
+cn3-syd2.omnipaygroup.com
+esh-www.omnipaygroup.com
+www.omnipaygroup.com
+autodiscover.omnipaygroup.com
+www.gslb.omnipaygroup.com
+equ-www.omnipaygroup.com
+cn3-syd1.omnipaygroup.com
