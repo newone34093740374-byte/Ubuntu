@@ -1,0 +1,11 @@
+***************.vineapps.com
+map.vineapps.com
+vinelink-dev.vineapps.com
+new.vineapps.com
+edge-prod.vineapps.com
+vinelink-qa.vineapps.com
+********.vineapps.com
+dashboard.vineapps.com
+vinelink-mobile.vineapps.com
+vinelink.vineapps.com
+vnr.vineapps.com
