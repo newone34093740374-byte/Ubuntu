@@ -1,3 +1,7 @@
 ns2.msb.gov
 www.msb.gov
 ns1.msb.gov
+*.msb.gov
+ns2.msb.gov
+www.msb.gov
+ns1.msb.gov
