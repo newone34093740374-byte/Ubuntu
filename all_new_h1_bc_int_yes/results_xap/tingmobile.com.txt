@@ -1,0 +1,14 @@
+*.pre.tingmobile.com
+prod.tingmobile.com
+*.prod.tingmobile.com
+*.tingmobile.com
+pre.tingmobile.com
+***.tingmobile.com
+dev.tingmobile.com
+*.qa.tingmobile.com
+help.tingmobile.com
+phones.tingmobile.com
+******.tingmobile.com
+qa.tingmobile.com
+www.tingmobile.com
+*.dev.tingmobile.com

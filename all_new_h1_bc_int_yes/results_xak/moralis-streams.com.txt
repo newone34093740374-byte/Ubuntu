@@ -1,0 +1,2 @@
+api.moralis-streams.com
+*.moralis-streams.com
