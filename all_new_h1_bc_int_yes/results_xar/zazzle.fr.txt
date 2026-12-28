@@ -1,0 +1,11 @@
+forum.zazzle.fr
+*.zazzle.fr
+www.zazzle.fr
+cs.zazzle.fr
+internal.zazzle.fr
+***.zazzle.fr
+tracks.www.zazzle.fr
+zsock.zazzle.fr
+www-preview.zazzle.fr
+internal-now.zazzle.fr
+ssl.zazzle.fr

@@ -1,0 +1,7 @@
+staging.visa.co.nz
+2467123-origin.staging.visa.co.nz
+9174251-origin.www.visa.co.nz
+localhost.visa.co.nz
+www.visa.co.nz
+dev.visa.co.nz
+review.visa.co.nz
