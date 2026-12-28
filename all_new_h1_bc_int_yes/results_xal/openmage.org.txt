@@ -1,0 +1,8 @@
+migrate.openmage.org
+demo-admin.openmage.org
+mail.openmage.org
+nginxdemo-admin.openmage.org
+www.openmage.org
+nginxdemo.openmage.org
+docs.openmage.org
+demo.openmage.org
