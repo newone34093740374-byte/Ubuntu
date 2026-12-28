@@ -1,0 +1,10 @@
+webmail.wordpressfoundation.org
+webdisk.wordpressfoundation.org
+www.wordpressfoundation.org
+cpanel.wordpressfoundation.org
+whm.wordpressfoundation.org
+*.wordpressfoundation.org
+cpcalendars.wordpressfoundation.org
+mail.wordpressfoundation.org
+ftp.wordpressfoundation.org
+cpcontacts.wordpressfoundation.org
