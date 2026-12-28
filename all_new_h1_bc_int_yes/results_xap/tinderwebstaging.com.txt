@@ -1,0 +1,17 @@
+liteqa.tinderwebstaging.com
+swipelife.tinderwebstaging.com
+designsystem.tinderwebstaging.com
+ux.tinderwebstaging.com
+qa.tinderwebstaging.com
+policies.tinderwebstaging.com
+lite.tinderwebstaging.com
+trust.tinderwebstaging.com
+identity.tinderwebstaging.com
+cmp.tinderwebstaging.com
+netlify-eval.tinderwebstaging.com
+swipenight.tinderwebstaging.com
+taz.tinderwebstaging.com
+data.tinderwebstaging.com
+rod.tinderwebstaging.com
+revenue.tinderwebstaging.com
+engagement.tinderwebstaging.com

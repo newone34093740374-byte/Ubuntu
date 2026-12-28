@@ -1,0 +1,3 @@
+*.sigfox.nl
+flow.sigfox.nl
+www.sigfox.nl
