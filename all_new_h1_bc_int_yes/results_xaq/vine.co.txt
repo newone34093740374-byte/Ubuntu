@@ -1,0 +1,7 @@
+devel.vine.co
+v.cdn.vine.co
+www.vine.co
+admin.vine.co
+mtc.cdn.vine.co
+archive.vine.co
+platform.vine.co
