@@ -1,0 +1,7 @@
+sst.resmed.pt
+eudev-www.resmed.pt
+www.resmed.pt
+load.sst.resmed.pt
+dev.resmed.pt
+mail.resmed.pt
+www.eudev-www.resmed.pt
