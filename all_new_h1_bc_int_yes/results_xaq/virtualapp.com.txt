@@ -1,0 +1,4 @@
+sftp-dr.virtualapp.com
+***.virtualapp.com
+www.virtualapp.com
+dr.virtualapp.com
