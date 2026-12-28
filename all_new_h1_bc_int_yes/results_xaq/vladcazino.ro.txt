@@ -1,0 +1,10 @@
+autodiscover.vladcazino.ro
+payment.vladcazino.ro
+***.vladcazino.ro
+brand.vladcazino.ro
+em.service.vladcazino.ro
+em.email.vladcazino.ro
+welcome.vladcazino.ro
+www.vladcazino.ro
+api.vladcazino.ro
+evolivecasino.vladcazino.ro

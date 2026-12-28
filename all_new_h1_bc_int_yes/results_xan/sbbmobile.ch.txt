@@ -1,0 +1,16 @@
+app.sbbmobile.ch
+atest.sbbmobile.ch
+aint.sbbmobile.ch
+c1.sbbmobile.ch
+p1dev.sbbmobile.ch
+appdev.sbbmobile.ch
+c1int.sbbmobile.ch
+p1int.sbbmobile.ch
+apptest.sbbmobile.ch
+a.sbbmobile.ch
+binaries.sbbmobile.ch
+int-binaries.sbbmobile.ch
+p1.sbbmobile.ch
+p1test.sbbmobile.ch
+appint.sbbmobile.ch
+c1test.sbbmobile.ch
