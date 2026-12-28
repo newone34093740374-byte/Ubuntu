@@ -1,0 +1,16 @@
+forgerock.preempt.com
+blog.preempt.com
+downloads.preempt.com
+mta-sts.preempt.com
+www.preempt.com
+qa-adfs.preempt.com
+dev-pingfed.preempt.com
+inspector.preempt.com
+info.preempt.com
+rsa-cas.preempt.com
+qa-mfa.preempt.com
+support.preempt.com
+adfs.preempt.com
+5dkxhgdhg1h09dsrl1yvjxggbn3y7v8x.preempt.com
+dev-mfa.preempt.com
+ftp.preempt.com
