@@ -1,0 +1,9 @@
+www.u.k.visa.com.ph
+*.visa.com.ph
+8910432-origin.staging.visa.com.ph
+staging.visa.com.ph
+www.uk.visa.com.ph
+www.visa.com.ph
+localhost.visa.com.ph
+dev.visa.com.ph
+7112956-origin.www.visa.com.ph
