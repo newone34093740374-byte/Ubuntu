@@ -1,0 +1,5 @@
+observe.skagenfunds.ch
+*.skagenfunds.ch
+t-www.skagenfunds.ch
+www.skagenfunds.ch
+observe-t.skagenfunds.ch

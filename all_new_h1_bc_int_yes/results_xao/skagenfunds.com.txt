@@ -1,0 +1,9 @@
+login.skagenfunds.com
+sip.skagenfunds.com
+securemail.skagenfunds.com
+lyncdiscover.skagenfunds.com
+www.skagenfunds.com
+observe.skagenfunds.com
+email.skagenfunds.com
+investor.skagenfunds.com
+observe-t.skagenfunds.com
