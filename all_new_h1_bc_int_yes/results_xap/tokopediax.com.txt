@@ -1,0 +1,3 @@
+oec22-normal-alisg.tokopediax.com
+*.tokopediax.com
+pay.tokopediax.com
