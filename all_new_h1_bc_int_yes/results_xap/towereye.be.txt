@@ -1,0 +1,12 @@
+portalstage.towereye.be
+marketing.towereye.be
+vms12.towereye.be
+portaldev.towereye.be
+odoo.towereye.be
+servicedesk.towereye.be
+stream.towereye.be
+www.towereye.be
+hostmaster.towereye.be
+portal.towereye.be
+remote.towereye.be
+anpr.towereye.be

@@ -1,0 +1,14 @@
+dc-e7bdce275f67.vidaxl.ca
+metrics.fr.vidaxl.ca
+staging.vidaxl.ca
+_dc-mx.278625a484ee.vidaxl.ca
+staging-fr.vidaxl.ca
+www.vidaxl.ca
+development-fr.vidaxl.ca
+*.vidaxl.ca
+metrics.en.vidaxl.ca
+fr.vidaxl.ca
+staging-en.vidaxl.ca
+development.vidaxl.ca
+en.vidaxl.ca
+development-en.vidaxl.ca

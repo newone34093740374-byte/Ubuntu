@@ -1,0 +1,12 @@
+*.ohcare.com
+mobile.ohcare.com
+da.ohcare.com
+rds.ohcare.com
+slx.ohcare.com
+www.ohcare.com
+wcceca.ohcare.com
+sslvpn.ohcare.com
+mail.ohcare.com
+connect.ohcare.com
+shoavpn.ohcare.com
+citrix.ohcare.com

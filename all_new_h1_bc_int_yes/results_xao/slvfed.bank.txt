@@ -1,0 +1,6 @@
+enc4.slvfed.bank
+www.slvfed.bank
+enc3.slvfed.bank
+mail.slvfed.bank
+secure.slvfed.bank
+autodiscover.slvfed.bank
