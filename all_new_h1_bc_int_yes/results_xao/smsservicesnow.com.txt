@@ -1,0 +1,13 @@
+*****.smsservicesnow.com
+service.smsservicesnow.com
+alert.smsservicesnow.com
+w.smsservicesnow.com
+beta.smsservicesnow.com
+admin.smsservicesnow.com
+***.smsservicesnow.com
+api.smsservicesnow.com
+alerts.smsservicesnow.com
+api1.smsservicesnow.com
+prod.smsservicesnow.com
+****.smsservicesnow.com
+www.smsservicesnow.com
