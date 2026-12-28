@@ -1,0 +1,14 @@
+*.verifycv.com.au
+www.verifycv.com.au
+cta3.verifycv.com.au
+cta7.verifycv.com.au
+cta.verifycv.com.au
+cta6.verifycv.com.au
+cta5.verifycv.com.au
+cta1.verifycv.com.au
+secure.verifycv.com.au
+cta2.verifycv.com.au
+cta9.verifycv.com.au
+cta4.verifycv.com.au
+cta8.verifycv.com.au
+lists.verifycv.com.au
