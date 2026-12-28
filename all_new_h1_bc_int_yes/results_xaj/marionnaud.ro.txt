@@ -1,0 +1,10 @@
+paygtw.marionnaud.ro
+mta-sts.marionnaud.ro
+prod-cc.marionnaud.ro
+ecom-data.marionnaud.ro
+campaign.marionnaud.ro
+app.marionnaud.ro
+***.marionnaud.ro
+mail.marionnaud.ro
+enterpriseenrollment.marionnaud.ro
+www.marionnaud.ro
