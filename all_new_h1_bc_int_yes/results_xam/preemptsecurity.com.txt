@@ -1,0 +1,6 @@
+mta-sts.preemptsecurity.com
+autodiscover.preemptsecurity.com
+email.preemptsecurity.com
+enterpriseenrollment.preemptsecurity.com
+www.preemptsecurity.com
+*.preemptsecurity.com
