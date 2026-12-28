@@ -1,0 +1,13 @@
+analytics.pravana.com
+www.spotfire.pravana.com
+www.mo.pravana.com
+mail.pravana.com
+exchange.pravana.com
+www.pravana.com
+jcaballero.pravana.com
+***.pravana.com
+autodiscover.pravana.com
+home.pravana.com
+remote.pravana.com
+email.pravana.com
+www.mail.pravana.com
