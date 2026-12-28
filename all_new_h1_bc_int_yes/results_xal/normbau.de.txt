@@ -1,0 +1,15 @@
+www.shop.normbau.de
+stats.normbau.de
+www.normbau.de
+fr.normbau.de
+nl.normbau.de
+shop.normbau.de
+en.normbau.de
+files.normbau.de
+www.extranet.normbau.de
+extranet.normbau.de
+www.files.normbau.de
+www.en.normbau.de
+*.normbau.de
+wwww.normbau.de
+es.normbau.de
