@@ -1,0 +1,2 @@
+*.mtnglobalservices.com
+www.mtnglobalservices.com

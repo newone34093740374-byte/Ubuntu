@@ -1,0 +1,16 @@
+jenkins.vidaxl.io
+otterly.staging.vidaxl.io
+qa-db.vidaxl.io
+drone.vidaxl.io
+qa1-apigateway.vidaxl.io
+apigateway.vidaxl.io
+nonguessable.staging-db.vidaxl.io
+nonguessable.qa.vidaxl.io
+staging.vidaxl.io
+app.vidaxl.io
+nonguessable.staging-apigateway.vidaxl.io
+qa.vidaxl.io
+staging-apigateway.vidaxl.io
+otterly.qa1-apigateway.vidaxl.io
+nonguessable.qa-db.vidaxl.io
+staging-db.vidaxl.io
