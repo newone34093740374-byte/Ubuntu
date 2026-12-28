@@ -1,0 +1,14 @@
+uat.spacespot.com
+api-pes.spacespot.com
+*.spacespot.com
+www.spacespot.com
+static.spacespot.com
+api.spacespot.com
+api-test.spacespot.com
+api-dev.spacespot.com
+gallery.spacespot.com
+test.spacespot.com
+pes.spacespot.com
+uatstatic.spacespot.com
+api-uat.spacespot.com
+dev.spacespot.com
