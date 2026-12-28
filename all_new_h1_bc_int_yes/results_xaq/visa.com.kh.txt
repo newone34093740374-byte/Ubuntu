@@ -1,0 +1,2 @@
+www.visa.com.kh
+*.visa.com.kh
