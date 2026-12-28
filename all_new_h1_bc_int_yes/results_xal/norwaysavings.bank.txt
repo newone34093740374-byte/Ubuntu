@@ -1,0 +1,7 @@
+ns3.norwaysavings.bank
+ns2.norwaysavings.bank
+newaccounts-admin.norwaysavings.bank
+ns4.norwaysavings.bank
+ns1.norwaysavings.bank
+www.norwaysavings.bank
+newaccounts.norwaysavings.bank
