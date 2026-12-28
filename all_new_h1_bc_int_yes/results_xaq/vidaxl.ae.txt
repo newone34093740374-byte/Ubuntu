@@ -1,0 +1,9 @@
+staging-en.vidaxl.ae
+en.vidaxl.ae
+staging.vidaxl.ae
+development-ar.vidaxl.ae
+www.vidaxl.ae
+ar.vidaxl.ae
+development.vidaxl.ae
+staging-ar.vidaxl.ae
+development-en.vidaxl.ae
