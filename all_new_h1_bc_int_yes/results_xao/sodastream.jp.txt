@@ -1,0 +1,4 @@
+dev.sodastream.jp
+stg.sodastream.jp
+***.sodastream.jp
+www.sodastream.jp
