@@ -1,0 +1,8 @@
+cdn.info.xpempresas.com.br
+data.info.xpempresas.com.br
+cadastro.xpempresas.com.br
+www.xpempresas.com.br
+portal.xpempresas.com.br
+sso.xpempresas.com.br
+lp.xpempresas.com.br
+lps.xpempresas.com.br

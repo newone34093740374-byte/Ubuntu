@@ -1,0 +1,9 @@
+www.vidaxl.fi
+staging.vidaxl.fi
+mqvyob.vidaxl.fi
+pwa-qas.vidaxl.fi
+att.test.vidaxl.fi
+home.vidaxl.fi
+test.vidaxl.fi
+acc.vidaxl.fi
+development.vidaxl.fi

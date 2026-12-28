@@ -1,0 +1,11 @@
+mail.vidaxl.es
+www.vidaxl.es
+staging.vidaxl.es
+test.vidaxl.es
+home.vidaxl.es
+***.vidaxl.es
+development.vidaxl.es
+att.test.vidaxl.es
+pwa-qas.vidaxl.es
+hmvbmf.vidaxl.es
+acc.vidaxl.es
