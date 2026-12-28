@@ -1,0 +1,11 @@
+italia.sodastream.it
+smtp.sodastream.it
+mail.sodastream.it
+landing.sodastream.it
+b2b.sodastream.it
+***.sodastream.it
+www.landing.sodastream.it
+capig.sodastream.it
+sgtm.sodastream.it
+www.italia.sodastream.it
+www.sodastream.it
