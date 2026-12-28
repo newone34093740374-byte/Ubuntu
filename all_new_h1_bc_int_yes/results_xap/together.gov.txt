@@ -1,0 +1,5 @@
+staging-form.together.gov
+www.together.gov
+form.together.gov
+*.together.gov
+staging.together.gov
