@@ -1,2 +1,4 @@
 *.savingsbonds.gov
 www.savingsbonds.gov
+*.savingsbonds.gov
+www.savingsbonds.gov
