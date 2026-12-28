@@ -1,0 +1,7 @@
+owa.southstarbank.com
+datamart.southstarbank.com
+support.southstarbank.com
+newaccounts.southstarbank.com
+autodiscover.southstarbank.com
+open.southstarbank.com
+www.southstarbank.com
