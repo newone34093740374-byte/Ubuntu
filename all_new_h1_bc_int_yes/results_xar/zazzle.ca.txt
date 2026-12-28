@@ -1,0 +1,5 @@
+zsock.zazzle.ca
+www.zazzle.ca
+**.zazzle.ca
+forum.zazzle.ca
+***.zazzle.ca
