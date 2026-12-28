@@ -1,0 +1,4 @@
+testbed.spaceweather.gov
+api.spaceweather.gov
+*.spaceweather.gov
+www.spaceweather.gov
