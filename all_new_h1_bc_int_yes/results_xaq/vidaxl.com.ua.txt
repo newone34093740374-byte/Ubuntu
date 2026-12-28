@@ -1,0 +1,6 @@
+development-uk.vidaxl.com.ua
+staging-uk.vidaxl.com.ua
+development.vidaxl.com.ua
+staging.vidaxl.com.ua
+uk.vidaxl.com.ua
+www.vidaxl.com.ua
