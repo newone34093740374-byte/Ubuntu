@@ -1,0 +1,10 @@
+cert.oceanfinancial.org
+www.oceanfinancial.org
+mx01.oceanfinancial.org
+online.oceanfinancial.org
+smtp.oceanfinancial.org
+autodiscover.oceanfinancial.org
+chk.oceanfinancial.org
+newaccounts.oceanfinancial.org
+mx02.oceanfinancial.org
+newaccounts-admin.oceanfinancial.org
