@@ -1,0 +1,8 @@
+*.mapmr.com
+sonae.mapmr.com
+veon.mapmr.com
+hostmaster.mapmr.com
+vfretail.mapmr.com
+www.mapmr.com
+****.mapmr.com
+***.mapmr.com
