@@ -1,0 +1,10 @@
+em.snacks.com
+secure.snacks.com
+share.snacks.com
+www.snacks.com
+mail.snacks.com
+image.em.snacks.com
+csr.snacks.com
+view.em.snacks.com
+***.snacks.com
+cloud.em.snacks.com
