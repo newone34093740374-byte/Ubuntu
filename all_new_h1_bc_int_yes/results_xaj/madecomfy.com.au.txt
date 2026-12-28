@@ -1,0 +1,12 @@
+my.madecomfy.com.au
+blog.madecomfy.com.au
+affiliate.madecomfy.com.au
+bookings.madecomfy.com.au
+api.madecomfy.com.au
+help.madecomfy.com.au
+docs.madecomfy.com.au
+hosting.madecomfy.com.au
+staging-api.madecomfy.com.au
+mystg.madecomfy.com.au
+trust.madecomfy.com.au
+www.madecomfy.com.au
