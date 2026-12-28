@@ -1,0 +1,9 @@
+links.mail.potterybarn.ae
+www.potterybarn.ae
+mailalshaya.potterybarn.ae
+ip1.mail.potterybarn.ae
+oossod.potterybarn.ae
+*.potterybarn.ae
+ip3.mail.potterybarn.ae
+data.potterybarn.ae
+ip4.mail.potterybarn.ae

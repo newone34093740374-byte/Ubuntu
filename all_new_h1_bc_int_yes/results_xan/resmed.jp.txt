@@ -24,3 +24,16 @@ app.resmed.jp
 sleepassessment-uat.resmed.jp
 eudev-webinars.resmed.jp
 shop.resmed.jp
+hospitalsearch.resmed.jp
+view.email.resmed.jp
+image.email.resmed.jp
+eudev-webinars.resmed.jp
+customer.resmed.jp
+www.resmed.jp
+sleepassessment.resmed.jp
+eudev-www.resmed.jp
+click.email.resmed.jp
+shop.resmed.jp
+sleepspot.resmed.jp
+cloud.email.resmed.jp
+mail.resmed.jp
