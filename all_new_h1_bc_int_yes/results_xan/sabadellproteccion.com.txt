@@ -1,0 +1,12 @@
+promocion.sabadellproteccion.com
+avisorenovacionhogar-dev.sabadellproteccion.com
+tracking.comunicaciones-uat.sabadellproteccion.com
+tracking.comunicaciones.sabadellproteccion.com
+comunicaciones-dev.sabadellproteccion.com
+eventos-comunicacion.sabadellproteccion.com
+whatsappasistcarretera.sabadellproteccion.com
+comunicaciones.sabadellproteccion.com
+avisorenovacionhogar-uat.sabadellproteccion.com
+avisorenovacion.sabadellproteccion.com
+comunicaciones-uat.sabadellproteccion.com
+avisorenovacionhogar.sabadellproteccion.com
