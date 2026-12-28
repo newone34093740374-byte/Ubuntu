@@ -1,0 +1,4 @@
+login.ezproxy.pqebooks.com
+acs.pqebooks.com
+ezproxy.pqebooks.com
+*.ezproxy.pqebooks.com
