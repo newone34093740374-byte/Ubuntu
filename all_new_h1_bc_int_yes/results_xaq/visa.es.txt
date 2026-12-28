@@ -1,0 +1,16 @@
+enterpriseregistration.visa.es
+autodiscover.cashbackvisa.visa.es
+enterpriseenrollment.visa.es
+cashback.visa.es
+www.futbol.visa.es
+sip.visa.es
+my.visa.es
+cashbackvisa.visa.es
+futbol.visa.es
+www.cashback.visa.es
+my-preprod-next.visa.es
+wap.visa.es
+lyncdiscover.visa.es
+www.visa.es
+my-preprod.visa.es
+*.visa.es
