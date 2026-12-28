@@ -1,0 +1,15 @@
+*.simplepoll.rocks
+e.simplepoll.rocks
+hq.simplepoll.rocks
+metabase.simplepoll.rocks
+blog.simplepoll.rocks
+static-s3.simplepoll.rocks
+pha.simplepoll.rocks
+webflow.simplepoll.rocks
+biztools.simplepoll.rocks
+billing.simplepoll.rocks
+content.simplepoll.rocks
+int.simplepoll.rocks
+retool.simplepoll.rocks
+help.simplepoll.rocks
+www.simplepoll.rocks
