@@ -1,0 +1,8 @@
+jp.moony.com
+vn.moony.com
+publish-vn.moony.com
+point.moony.com
+smetrics.moony.com
+ru.moony.com
+app.moony.com
+publish-jp.moony.com
