@@ -1,0 +1,16 @@
+webhook.sipx.info
+fetch.sipx.info
+dev.sipx.info
+ww12.sipx.info
+www.sipx.info
+api.dc-d0837d96ca61.sipx.info
+dc-d0837d96ca61.sipx.info
+admin.dc-d0837d96ca61.sipx.info
+*.sipx.info
+dev.ww12.sipx.info
+staging.sipx.info
+staging.ww12.sipx.info
+test.sipx.info
+mta-sts.dc-d0837d96ca61.sipx.info
+m.sipx.info
+ww99.sipx.info
