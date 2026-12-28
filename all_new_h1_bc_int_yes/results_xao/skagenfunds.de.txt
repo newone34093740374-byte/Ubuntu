@@ -1,0 +1,11 @@
+lyncdiscover.skagenfunds.de
+sip.skagenfunds.de
+enterpriseregistration.skagenfunds.de
+t-www.skagenfunds.de
+securemail.skagenfunds.de
+test-www.skagenfunds.de
+im.skagenfunds.de
+www.skagenfunds.de
+observe.skagenfunds.de
+*.skagenfunds.de
+observe-t.skagenfunds.de
