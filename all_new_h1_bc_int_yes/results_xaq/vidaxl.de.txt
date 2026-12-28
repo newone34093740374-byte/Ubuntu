@@ -1,0 +1,10 @@
+cvzvun.vidaxl.de
+att.test.vidaxl.de
+acc.vidaxl.de
+test.vidaxl.de
+www.vidaxl.de
+pwa-qas.vidaxl.de
+mail.vidaxl.de
+staging.vidaxl.de
+development.vidaxl.de
+***.vidaxl.de
