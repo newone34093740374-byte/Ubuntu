@@ -1,0 +1,12 @@
+app-staging.simpletax.ca
+aid-staging.simpletax.ca
+app.simpletax.ca
+aide-staging.simpletax.ca
+aide.simpletax.ca
+www.simpletax.ca
+***.simpletax.ca
+spgo.simpletax.ca
+help-staging.simpletax.ca
+help.simpletax.ca
+www-staging.simpletax.ca
+staging.simpletax.ca
