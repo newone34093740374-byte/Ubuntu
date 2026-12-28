@@ -1,0 +1,9 @@
+indonesia-uat.vfsevisa.id
+indonesia-uat-app.vfsevisa.id
+idnportal.vfsevisa.id
+indonesia-uat-ops.vfsevisa.id
+indonesiavoa.vfsevisa.id
+idn-api-ops.vfsevisa.id
+www.vfsevisa.id
+idnonline.vfsevisa.id
+idn-api-app.vfsevisa.id
