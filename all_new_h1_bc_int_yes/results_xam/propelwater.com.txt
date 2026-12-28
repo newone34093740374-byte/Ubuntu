@@ -1,0 +1,6 @@
+policy.propelwater.com
+www.propelwater.com
+origin-www.propelwater.com
+stage.propelwater.com
+shop.propelwater.com
+www.shop.propelwater.com
