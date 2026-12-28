@@ -1,0 +1,4 @@
+*.rtbscale.com
+*.b-us.rtbscale.com
+res.rtbscale.com
+b-us.rtbscale.com
