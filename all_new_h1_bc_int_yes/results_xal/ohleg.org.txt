@@ -1,0 +1,10 @@
+seweb.ohleg.org
+***********.ohleg.org
+*****.ohleg.org
+m.ohleg.org
+selfservice.ohleg.org
+www.ohleg.org
+*******.ohleg.org
+***.ohleg.org
+*.ohleg.org
+******.ohleg.org

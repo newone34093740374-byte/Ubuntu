@@ -1,0 +1,5 @@
+live.royalcaninfoundation.org
+dev.royalcaninfoundation.org
+qa.royalcaninfoundation.org
+www.royalcaninfoundation.org
+test.royalcaninfoundation.org
