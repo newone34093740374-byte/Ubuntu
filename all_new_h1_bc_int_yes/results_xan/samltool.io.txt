@@ -1,0 +1,2 @@
+www.samltool.io
+*.samltool.io
