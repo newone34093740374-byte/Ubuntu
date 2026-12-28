@@ -1,0 +1,2 @@
+static.savi.xyz
+static-dapp.savi.xyz
