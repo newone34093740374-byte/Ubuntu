@@ -1,0 +1,11 @@
+sbmwgj.vidaxl.hu
+www.vidaxl.hu
+test.vidaxl.hu
+***.vidaxl.hu
+staging.vidaxl.hu
+development.vidaxl.hu
+*.vidaxl.hu
+att.test.vidaxl.hu
+acc.vidaxl.hu
+metrics.vidaxl.hu
+pwa-qas.vidaxl.hu
