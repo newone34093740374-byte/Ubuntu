@@ -1,0 +1,6 @@
+www.okaloosafcu.org
+originate.okaloosafcu.org
+www.originate.okaloosafcu.org
+text.okaloosafcu.org
+originate-admin.okaloosafcu.org
+www.originate-admin.okaloosafcu.org
