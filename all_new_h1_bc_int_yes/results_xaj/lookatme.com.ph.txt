@@ -1,0 +1,7 @@
+m3.email.lookatme.com.ph
+mediasuat.lookatme.com.ph
+medias.lookatme.com.ph
+www.lookatme.com.ph
+api.lookatme.com.ph
+analytic.lookatme.com.ph
+lookatmebridge.lookatme.com.ph
