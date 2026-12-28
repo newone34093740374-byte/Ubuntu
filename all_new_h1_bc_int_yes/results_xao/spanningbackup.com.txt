@@ -1,0 +1,10 @@
+api-eu.spanningbackup.com
+api-us.spanningbackup.com
+o365.spanningbackup.com
+o365-docs.spanningbackup.com
+bs-a-p-blb.spanningbackup.com
+o365-us.spanningbackup.com
+api.spanningbackup.com
+us.spanningbackup.com
+o365-eu.spanningbackup.com
+blog.spanningbackup.com
