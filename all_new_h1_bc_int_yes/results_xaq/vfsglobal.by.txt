@@ -1,0 +1,17 @@
+_dc-mx.54b5b0ef6df7.vfsglobal.by
+www.vfsglobal.by
+payments.vfsglobal.by
+cpcalendars.vfsglobal.by
+ipv6.vfsglobal.by
+mail.vfsglobal.by
+webmail.vfsglobal.by
+cpanel.vfsglobal.by
+www.mail.vfsglobal.by
+webdisk.vfsglobal.by
+cpcontacts.vfsglobal.by
+visa.vfsglobal.by
+atlantisuat-abs.vfsglobal.by
+services.vfsglobal.by
+atlantis-abs-uk.vfsglobal.by
+*.vfsglobal.by
+autodiscover.vfsglobal.by
