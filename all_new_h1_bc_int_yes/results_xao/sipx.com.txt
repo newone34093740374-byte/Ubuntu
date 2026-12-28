@@ -1,0 +1,3 @@
+www.sipx.com
+service.sipx.com
+*.sipx.com
