@@ -1,0 +1,11 @@
+lending.sabal.com
+autodiscover.sabal.com
+sip.sabal.com
+disc.sabal.com
+auth.sabal.com
+snapcrm.sabal.com
+www.sabal.com
+enterpriseenrollment.sabal.com
+login.sabal.com
+viewpoint.sabal.com
+mymail.sabal.com
