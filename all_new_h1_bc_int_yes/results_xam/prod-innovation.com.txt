@@ -1,0 +1,8 @@
+docdel.prod.prod-innovation.com
+ipwebservices.prod-innovation.com
+prod.prod-innovation.com
+oms.internal-prod.prod-innovation.com
+docdel.internal-prod.prod-innovation.com
+clips.prod.prod-innovation.com
+fhwebsite.prod.prod-innovation.com
+domotools-primary.prod-innovation.com
