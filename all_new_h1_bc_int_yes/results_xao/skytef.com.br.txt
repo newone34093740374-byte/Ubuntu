@@ -1,0 +1,9 @@
+mdm.skytef.com.br
+www.skytef.com.br
+mdm-uat.skytef.com.br
+produtos.skytef.com.br
+mail.skytef.com.br
+sgs.skytef.com.br
+extranet.skytef.com.br
+sgc.skytef.com.br
+hub.skytef.com.br
