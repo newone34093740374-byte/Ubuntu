@@ -1,0 +1,10 @@
+eu.skullcandy.fr
+it.skullcandy.fr
+dev.skullcandy.fr
+www.skullcandy.fr
+fr.skullcandy.fr
+uk.skullcandy.fr
+*.skullcandy.fr
+prod.skullcandy.fr
+stayloud.skullcandy.fr
+es.skullcandy.fr
