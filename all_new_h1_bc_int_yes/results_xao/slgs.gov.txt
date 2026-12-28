@@ -1,1 +1,3 @@
 www.slgs.gov
+*.slgs.gov
+www.slgs.gov
