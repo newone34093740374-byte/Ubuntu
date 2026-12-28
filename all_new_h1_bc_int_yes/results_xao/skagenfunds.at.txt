@@ -1,0 +1,5 @@
+observe-t.skagenfunds.at
+t-www.skagenfunds.at
+*.skagenfunds.at
+www.skagenfunds.at
+observe.skagenfunds.at
