@@ -1,0 +1,5 @@
+uat.onesipportal.com
+quicksight.onesipportal.com
+*.onesipportal.com
+www.onesipportal.com
+dev.onesipportal.com

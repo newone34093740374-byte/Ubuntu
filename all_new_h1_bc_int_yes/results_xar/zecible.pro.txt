@@ -1,0 +1,4 @@
+mta-sts.zecible.pro
+odoo-dev.zecible.pro
+www.zecible.pro
+odoo.zecible.pro

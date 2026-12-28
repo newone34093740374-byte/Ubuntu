@@ -1,0 +1,13 @@
+ext-delivery.za1.mtnsecure.com
+authza1.mtnsecure.com
+branding.mtnsecure.com
+myarchive.mtnsecure.com
+sslvpn.mtnsecure.com
+ftp.mtnsecure.com
+stagemailadmin.mtnsecure.com
+www.mtnsecure.com
+mxza1.mtnsecure.com
+sslvpn.za1.mtnsecure.com
+archive.mtnsecure.com
+relayza1.mtnsecure.com
+mailadmin.mtnsecure.com
