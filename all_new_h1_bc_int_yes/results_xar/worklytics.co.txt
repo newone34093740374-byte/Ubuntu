@@ -1,0 +1,16 @@
+intl.worklytics.co
+groups.worklytics.co
+www.worklytics.co
+mrkt-wp.worklytics.co
+www2.worklytics.co
+o1.send.worklytics.co
+app.worklytics.co
+docs.worklytics.co
+eu.worklytics.co
+in.worklytics.co
+trust.worklytics.co
+calendar.worklytics.co
+mail.worklytics.co
+staging.worklytics.co
+drive.worklytics.co
+app-eu.worklytics.co
