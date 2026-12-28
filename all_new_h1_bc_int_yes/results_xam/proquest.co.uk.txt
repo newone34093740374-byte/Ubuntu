@@ -1,0 +1,12 @@
+meet.proquest.co.uk
+*.proquest.co.uk
+autodiscover.proquest.co.uk
+knowuk.associates.proquest.co.uk
+Meet.proquest.co.uk
+mercury.proquest.co.uk
+search.proquest.co.uk
+visitwww.proquest.co.uk
+www.proquest.co.uk
+Autodiscover.proquest.co.uk
+default.shtmlwww.proquest.co.uk
+sip.proquest.co.uk
