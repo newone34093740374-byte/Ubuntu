@@ -1,0 +1,10 @@
+*.transaxgateway.com
+profitstars.transaxgateway.com
+developer.transaxgateway.com
+www.secure.transaxgateway.com
+gateway.transaxgateway.com
+blog.transaxgateway.com
+secure.transaxgateway.com
+www.transaxgateway.com
+www.profitstars.transaxgateway.com
+static.transaxgateway.com

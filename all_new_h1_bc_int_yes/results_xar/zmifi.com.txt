@@ -1,0 +1,6 @@
+mail.zmifi.com
+sharepb.zmifi.com
+mifi.zmifi.com
+service.zmifi.com
+www.zmifi.com
+bbs.zmifi.com
