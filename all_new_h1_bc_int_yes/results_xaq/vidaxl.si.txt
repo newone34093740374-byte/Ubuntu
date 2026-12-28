@@ -1,0 +1,10 @@
+wyelmp.vidaxl.si
+att.test.vidaxl.si
+staging.vidaxl.si
+pwa-qas.vidaxl.si
+www.vidaxl.si
+test.vidaxl.si
+home.vidaxl.si
+***.vidaxl.si
+development.vidaxl.si
+acc.vidaxl.si
