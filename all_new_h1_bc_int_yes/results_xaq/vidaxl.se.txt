@@ -1,0 +1,12 @@
+www.vidaxl.se
+staging.vidaxl.se
+att.test.vidaxl.se
+test.vidaxl.se
+mail.vidaxl.se
+home.vidaxl.se
+plbcsd.vidaxl.se
+***.vidaxl.se
+sgtm.vidaxl.se
+pwa-qas.vidaxl.se
+development.vidaxl.se
+acc.vidaxl.se

@@ -1,0 +1,16 @@
+petfollowup.royalcanin.co.nz
+www.promos.royalcanin.co.nz
+vetfollowup.royalcanin.co.nz
+breeders.royalcanin.co.nz
+promos.royalcanin.co.nz
+healthypets.royalcanin.co.nz
+boarding.royalcanin.co.nz
+stage.breeders.royalcanin.co.nz
+sandbox.promos.royalcanin.co.nz
+proshop.royalcanin.co.nz
+www.healthypets.royalcanin.co.nz
+www.breeders.royalcanin.co.nz
+*.royalcanin.co.nz
+www.royalcanin.co.nz
+***.******.royalcanin.co.nz
+www.vetfollowup.royalcanin.co.nz
