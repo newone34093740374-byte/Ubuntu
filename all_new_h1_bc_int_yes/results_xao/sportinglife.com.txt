@@ -1,0 +1,15 @@
+m.staging.sportinglife.com
+pick7.sportinglife.com
+www.sportinglife.com
+stagings.sportinglife.com
+www.example.sportinglife.com
+mail.sportinglife.com
+example.sportinglife.com
+*.sportinglife.com
+staging.sportinglife.com
+nagme.sportinglife.com
+www.staging.sportinglife.com
+m.sportinglife.com
+offers.sportinglife.com
+www.pick7.sportinglife.com
+horses.sportinglife.com
