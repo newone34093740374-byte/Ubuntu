@@ -1,0 +1,7 @@
+xsp-ucc.mtnss.com
+momopartnerportal.mtnss.com
+cnkb.mtnss.com
+xsp.ucc.mtnss.com
+isp.mtnss.com
+hotspot.mtnss.com
+adselfservice.mtnss.com
