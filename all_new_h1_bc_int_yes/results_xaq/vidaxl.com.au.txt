@@ -1,0 +1,11 @@
+mail.vidaxl.com.au
+home.vidaxl.com.au
+att.test.vidaxl.com.au
+***.vidaxl.com.au
+ptrenx.vidaxl.com.au
+development.vidaxl.com.au
+pwa-qas.vidaxl.com.au
+test.vidaxl.com.au
+staging.vidaxl.com.au
+acc.vidaxl.com.au
+www.vidaxl.com.au
