@@ -1,0 +1,7 @@
+usoma11-qa-oma.premieraccesscard.com
+qa.premieraccesscard.com
+qa-oma.premieraccesscard.com
+www.premieraccesscard.com
+cert.premieraccesscard.com
+connect.premieraccesscard.com
+qa-chd.premieraccesscard.com
