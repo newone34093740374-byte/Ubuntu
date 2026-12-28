@@ -1,0 +1,12 @@
+email.monosemusa.com
+webdisk.admin.monosemusa.com
+www.monosemusa.com
+www.admin.monosemusa.com
+autodiscover.monosemusa.com
+msoid.monosemusa.com
+webdisk.monosemusa.com
+cpanel.monosemusa.com
+*.monosemusa.com
+mail.monosemusa.com
+admin.monosemusa.com
+whm.monosemusa.com

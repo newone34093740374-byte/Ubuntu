@@ -1,0 +1,7 @@
+auth.nordaccount.com
+s1.nordaccount.com
+my.nordaccount.com
+**.nordaccount.com
+***.nordaccount.com
+***.**.nordaccount.com
+collect.nordaccount.com

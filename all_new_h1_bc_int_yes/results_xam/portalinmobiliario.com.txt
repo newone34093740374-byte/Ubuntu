@@ -1,0 +1,7 @@
+autodiscover.portalinmobiliario.com
+m.portalinmobiliario.com
+*.portalinmobiliario.com
+***.portalinmobiliario.com
+e.portalinmobiliario.com
+www.portalinmobiliario.com
+ar.portalinmobiliario.com

@@ -1,0 +1,8 @@
+status.nordlayer.com
+**.nordlayer.com
+content.nordlayer.com
+cp.nordlayer.com
+www.nordlayer.com
+mixmaxtracking.nordlayer.com
+help.nordlayer.com
+partner.nordlayer.com
