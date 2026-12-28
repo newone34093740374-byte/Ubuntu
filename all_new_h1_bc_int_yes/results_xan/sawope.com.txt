@@ -1,0 +1,9 @@
+webmail.sawope.com
+munin.sawope.com
+www.sawope.com
+admin.sawope.com
+old.sawope.com
+prod.sawope.com
+email.sawope.com
+mail.sawope.com
+new.sawope.com
