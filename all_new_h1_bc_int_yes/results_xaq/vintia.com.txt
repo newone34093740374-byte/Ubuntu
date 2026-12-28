@@ -1,0 +1,16 @@
+intranet.vintia.com
+status-recreatex.vintia.com
+help.test.vintia.com
+mx.mx.mx.vintia.com
+pardot.vintia.com
+dawamyapi.vintia.com
+ideas.vintia.com
+help.vintia.com
+careers.vintia.com
+asfaleia.vintia.com
+dev.vintia.com
+status.vintia.com
+www.vintia.com
+status-enviso.vintia.com
+support.vintia.com
+baeder-suite.vintia.com

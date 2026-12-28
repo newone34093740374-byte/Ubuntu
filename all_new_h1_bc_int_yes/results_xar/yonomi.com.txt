@@ -1,0 +1,7 @@
+login-dev.yonomi.com
+www.yonomi.com
+developers.yonomi.com
+developers-dev.yonomi.com
+login.yonomi.com
+developers-stg.yonomi.com
+developers-local.yonomi.com
