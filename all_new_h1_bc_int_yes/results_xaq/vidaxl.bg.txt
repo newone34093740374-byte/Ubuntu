@@ -1,0 +1,9 @@
+www.vidaxl.bg
+wjtekf.vidaxl.bg
+staging.vidaxl.bg
+***.vidaxl.bg
+test.vidaxl.bg
+pwa-qas.vidaxl.bg
+development.vidaxl.bg
+acc.vidaxl.bg
+home.vidaxl.bg
