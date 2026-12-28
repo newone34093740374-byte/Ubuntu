@@ -1,0 +1,3 @@
+dns002.vedaresource.com.au
+dns003.vedaresource.com.au
+dns001.vedaresource.com.au
