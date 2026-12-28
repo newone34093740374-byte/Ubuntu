@@ -1,0 +1,10 @@
+acc.vidaxl.it
+pwa-qas.vidaxl.it
+wevbgr.vidaxl.it
+development.vidaxl.it
+***.vidaxl.it
+www.vidaxl.it
+att.test.vidaxl.it
+test.vidaxl.it
+home.vidaxl.it
+staging.vidaxl.it

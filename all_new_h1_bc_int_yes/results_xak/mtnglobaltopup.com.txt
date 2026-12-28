@@ -1,0 +1,2 @@
+*.mtnglobaltopup.com
+www.mtnglobaltopup.com
