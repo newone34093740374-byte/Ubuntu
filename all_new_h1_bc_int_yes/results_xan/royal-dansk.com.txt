@@ -1,0 +1,3 @@
+www.royal-dansk.com
+*.royal-dansk.com
+prod.royal-dansk.com
