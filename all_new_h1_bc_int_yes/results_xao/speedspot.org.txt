@@ -1,0 +1,8 @@
+db.speedspot.org
+api.speedspot.org
+parse.speedspot.org
+www.api.speedspot.org
+*****.speedspot.org
+www.speedspot.org
+***.speedspot.org
+cdn.speedspot.org

@@ -1,0 +1,9 @@
+cert.spiritofak.com
+online.spiritofak.com
+www.spiritofak.com
+edoc.spiritofak.com
+edocs.spiritofak.com
+soafcu.spiritofak.com
+mortgage.spiritofak.com
+webmail.spiritofak.com
+autodiscover.spiritofak.com
