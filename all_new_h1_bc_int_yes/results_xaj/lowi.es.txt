@@ -1,0 +1,14 @@
+*****.lowi.es
+auth.lowi.es
+dev-retail.gw.lowi.es
+pre-retail.gw.lowi.es
+statics.lowi.es
+***.lowi.es
+assistants.api.lowi.es
+login.lowi.es
+clientes.lowi.es
+******.lowi.es
+www.lowi.es
+********.lowi.es
+retail.lowi.es
+teampass.lowi.es
