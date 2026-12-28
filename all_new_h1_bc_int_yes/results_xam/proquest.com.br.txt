@@ -1,0 +1,7 @@
+colors.proquest.com.br
+*.colors.proquest.com.br
+www.proquest.com.br
+*.kolor.proquest.com.br
+color.proquest.com.br
+kolor.proquest.com.br
+*.proquest.com.br
