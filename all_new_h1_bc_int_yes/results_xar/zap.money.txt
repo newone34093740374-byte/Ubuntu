@@ -1,0 +1,10 @@
+*.zap.money
+cpcontacts.zap.money
+mail.zap.money
+autodiscover.zap.money
+cpanel.zap.money
+www.zap.money
+webdisk.zap.money
+webmail.zap.money
+git-dev.zap.money
+cpcalendars.zap.money
