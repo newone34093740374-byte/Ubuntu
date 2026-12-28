@@ -1,0 +1,5 @@
+test.spacespot.es
+uat.spacespot.es
+www.spacespot.es
+dev.spacespot.es
+pes.spacespot.es
