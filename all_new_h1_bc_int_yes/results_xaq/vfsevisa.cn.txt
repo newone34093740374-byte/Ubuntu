@@ -1,0 +1,5 @@
+brazil.vfsevisa.cn
+*.vfsevisa.cn
+phlportal.vfsevisa.cn
+phlonline.vfsevisa.cn
+phlapi.vfsevisa.cn
