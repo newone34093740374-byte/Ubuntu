@@ -1,0 +1,7 @@
+support.zimpler.com
+docs.zimpler.com
+careers.zimpler.com
+news.zimpler.com
+www.zimpler.com
+blog.zimpler.com
+dev.zimpler.com
