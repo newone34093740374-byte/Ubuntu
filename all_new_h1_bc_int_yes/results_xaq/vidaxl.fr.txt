@@ -1,0 +1,14 @@
+mail.vidaxl.fr
+test.vidaxl.fr
+att.test.vidaxl.fr
+***.vidaxl.fr
+beta.vidaxl.fr
+home.vidaxl.fr
+localhost.vidaxl.fr
+pwa-qas.vidaxl.fr
+www.vidaxl.fr
+sem.vidaxl.fr
+development.vidaxl.fr
+kqkcoq.vidaxl.fr
+staging.vidaxl.fr
+acc.vidaxl.fr

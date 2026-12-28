@@ -1,0 +1,10 @@
+pwa-qas.vidaxl.gr
+fzeidx.vidaxl.gr
+development.vidaxl.gr
+test.vidaxl.gr
+home.vidaxl.gr
+staging.vidaxl.gr
+att.test.vidaxl.gr
+***.vidaxl.gr
+acc.vidaxl.gr
+www.vidaxl.gr

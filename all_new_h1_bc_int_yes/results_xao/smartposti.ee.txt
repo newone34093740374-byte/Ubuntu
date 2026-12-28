@@ -1,0 +1,7 @@
+my.smartposti.ee
+my-preproduction.smartposti.ee
+info.smartposti.ee
+link.smartposti.ee
+www.smartposti.ee
+*.smartposti.ee
+my-tst.smartposti.ee
