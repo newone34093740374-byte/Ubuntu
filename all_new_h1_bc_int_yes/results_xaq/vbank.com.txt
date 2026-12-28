@@ -1,0 +1,12 @@
+mail-out.vbank.com
+webmail.vbank.com
+sharefile.vbank.com
+mail.vbank.com
+autodiscover.vbank.com
+customerapplications-admin.vbank.com
+www.vbank.com
+legacy.vbank.com
+awconsole.vbank.com
+vpn.vbank.com
+employee.vbank.com
+customerapplications.vbank.com

@@ -5,3 +5,15 @@ www.resmed.co.uk
 eudev-www.resmed.co.uk
 airmini.resmed.co.uk
 euuat-www.resmed.co.uk
+euuat-www.resmed.co.uk
+www.euuat-www.resmed.co.uk
+autodiscover.resmed.co.uk
+dev-master.resmed.co.uk
+dev.resmed.co.uk
+mail.resmed.co.uk
+load.sst.resmed.co.uk
+sst.resmed.co.uk
+www.resmed.co.uk
+eudev-www.resmed.co.uk
+airmini.resmed.co.uk
+www.eudev-www.resmed.co.uk
