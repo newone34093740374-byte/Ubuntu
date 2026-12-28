@@ -1,0 +1,17 @@
+fax.tncancer.com
+expresswayc.tncancer.com
+*.tncancer.com
+tnccupssub.ad.tncancer.com
+tncucmsub.ad.tncancer.com
+www.fax.tncancer.com
+www.expresswayc.tncancer.com
+emr.tncancer.com
+support.tncancer.com
+tncucmpub.ad.tncancer.com
+tcsconps001.ad.tncancer.com
+ad.tncancer.com
+jabber.tncancer.com
+www.tcsconps001.ad.tncancer.com
+tnccupspub.ad.tncancer.com
+www.tncancer.com
+www.jabber.tncancer.com
