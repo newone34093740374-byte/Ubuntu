@@ -1,0 +1,8 @@
+www.toysrus.fr
+smetrics.toysrus.fr
+playwithus.toysrus.fr
+***.toysrus.fr
+*.toysrus.fr
+t.toysrus.fr
+m.toysrus.fr
+newsservice.toysrus.fr

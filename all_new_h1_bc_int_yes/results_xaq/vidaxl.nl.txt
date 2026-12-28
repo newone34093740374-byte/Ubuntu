@@ -1,0 +1,13 @@
+beta.vidaxl.nl
+development.vidaxl.nl
+staging.vidaxl.nl
+***.vidaxl.nl
+acc.vidaxl.nl
+whoami1.vidaxl.nl
+www.vidaxl.nl
+att.test.vidaxl.nl
+metrics.vidaxl.nl
+*.vidaxl.nl
+test.vidaxl.nl
+vhrbxb.vidaxl.nl
+pwa-qas.vidaxl.nl
