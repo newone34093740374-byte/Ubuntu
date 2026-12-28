@@ -1,0 +1,12 @@
+generic-assets.ripiotrade.co
+apidocs.ripiotrade.co
+*.ripiotrade.co
+ws.ripiotrade.co
+publicapi.ripiotrade.co
+api.ripiotrade.co
+generic-assets.ripiotrade.co
+apidocs.ripiotrade.co
+*.ripiotrade.co
+ws.ripiotrade.co
+publicapi.ripiotrade.co
+api.ripiotrade.co
