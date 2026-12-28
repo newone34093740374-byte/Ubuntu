@@ -1,0 +1,3 @@
+originate-admin.vcnbfamily.com
+www.vcnbfamily.com
+originate-ui.vcnbfamily.com
