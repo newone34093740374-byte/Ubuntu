@@ -1,0 +1,3 @@
+www.vfcu.net
+cert.vfcu.net
+colb.vfcu.net
