@@ -1,0 +1,5 @@
+info.siuecu.org
+*.siuecu.org
+www.siuecu.org
+newaccounts-admin.siuecu.org
+newmember.siuecu.org
