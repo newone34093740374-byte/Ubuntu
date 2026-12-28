@@ -1,0 +1,7 @@
+test.ppb.com
+johntest.ppb.com
+*.vpn.ppb.com
+jiraretail.ppb.com
+www.ppb.com
+vpn.ppb.com
+tools.ppb.com
