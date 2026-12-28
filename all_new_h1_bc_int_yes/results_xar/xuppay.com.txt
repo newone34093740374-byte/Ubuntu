@@ -1,0 +1,5 @@
+www.xuppay.com
+autodiscover.xuppay.com
+staging3.developer.xuppay.com
+developer.xuppay.com
+vpn.xuppay.com

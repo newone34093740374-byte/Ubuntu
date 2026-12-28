@@ -1,0 +1,9 @@
+***.vidaxl.lt
+acc.vidaxl.lt
+staging.vidaxl.lt
+test.vidaxl.lt
+www.vidaxl.lt
+pwa-qas.vidaxl.lt
+development.vidaxl.lt
+ztgblo.vidaxl.lt
+att.test.vidaxl.lt
