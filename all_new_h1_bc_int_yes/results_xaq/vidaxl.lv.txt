@@ -1,0 +1,11 @@
+acc.vidaxl.lv
+gfgcwf.vidaxl.lv
+att.test.vidaxl.lv
+test.vidaxl.lv
+metrics.vidaxl.lv
+*.vidaxl.lv
+pwa-qas.vidaxl.lv
+staging.vidaxl.lv
+www.vidaxl.lv
+development.vidaxl.lv
+***.vidaxl.lv
