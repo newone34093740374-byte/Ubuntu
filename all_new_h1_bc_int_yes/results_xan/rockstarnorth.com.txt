@@ -1,0 +1,10 @@
+mail.rockstarnorth.com
+discoverreceiver.rockstarnorth.com
+owa.rockstarnorth.com
+www.rockstarnorth.com
+stage.rockstarnorth.com
+sip.rockstarnorth.com
+glengoyne.rockstarnorth.com
+autodiscover.rockstarnorth.com
+dev.rockstarnorth.com
+lyncdiscover.rockstarnorth.com
