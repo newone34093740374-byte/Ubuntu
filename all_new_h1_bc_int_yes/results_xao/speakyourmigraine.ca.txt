@@ -1,0 +1,7 @@
+inte.fallstreak.speakyourmigraine.ca
+mta.email.speakyourmigraine.ca
+email.speakyourmigraine.ca
+www.speakyourmigraine.ca
+prod.fallstreak.speakyourmigraine.ca
+wwwwaf.speakyourmigraine.ca
+prep.fallstreak.speakyourmigraine.ca

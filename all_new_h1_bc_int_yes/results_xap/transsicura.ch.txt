@@ -1,0 +1,10 @@
+mta-sts.transsicura.ch
+lms.transsicura.ch
+www.transsicura.ch
+jobs.transsicura.ch
+test-www.transsicura.ch
+int-www.transsicura.ch
+autodiscover.transsicura.ch
+enterpriseenrollment.transsicura.ch
+dev-www.transsicura.ch
+enterpriseregistration.transsicura.ch

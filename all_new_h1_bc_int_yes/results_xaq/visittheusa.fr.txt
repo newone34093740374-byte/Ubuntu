@@ -1,0 +1,4 @@
+m.visittheusa.fr
+*.visittheusa.fr
+www.visittheusa.fr
+traveltrade.visittheusa.fr
