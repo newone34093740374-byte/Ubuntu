@@ -1,0 +1,15 @@
+res.email.savers.co.uk
+campaign.savers.co.uk
+ecom-data.savers.co.uk
+mta-sts.email.savers.co.uk
+prod-cc.savers.co.uk
+m.email.savers.co.uk
+www.savers.co.uk
+***.savers.co.uk
+media.savers.co.uk
+mta-sts.savers.co.uk
+api.savers.co.uk
+email.savers.co.uk
+t.email.savers.co.uk
+appsv.savers.co.uk
+app.savers.co.uk
