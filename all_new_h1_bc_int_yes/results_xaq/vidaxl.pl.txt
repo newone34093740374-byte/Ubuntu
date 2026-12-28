@@ -1,0 +1,11 @@
+www.vidaxl.pl
+test.vidaxl.pl
+ynagqs.vidaxl.pl
+development.vidaxl.pl
+mail.vidaxl.pl
+staging.vidaxl.pl
+***.vidaxl.pl
+acc.vidaxl.pl
+home.vidaxl.pl
+att.test.vidaxl.pl
+pwa-qas.vidaxl.pl
