@@ -1,0 +1,6 @@
+mail2.saratogafcu.org
+cert.saratogafcu.org
+www.saratogafcu.org
+online.saratogafcu.org
+vpn.saratogafcu.org
+mail.saratogafcu.org

@@ -1,0 +1,6 @@
+****.zipcode.com.br
+service.zipcode.com.br
+ftponline.zipcode.com.br
+*********.zipcode.com.br
+ftp.zipcode.com.br
+ziponline.zipcode.com.br
