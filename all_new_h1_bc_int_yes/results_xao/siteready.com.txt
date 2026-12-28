@@ -1,0 +1,8 @@
+guides.siteready.com
+*.siteready.com
+www.guides.siteready.com
+ftp.siteready.com
+www.siteready.com
+autodiscover.siteready.com
+ws.siteready.com
+legacy.siteready.com

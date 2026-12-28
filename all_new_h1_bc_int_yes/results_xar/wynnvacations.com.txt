@@ -1,0 +1,4 @@
+reservations.wynnvacations.com
+beta.wynnvacations.com
+www.wynnvacations.com
+alpha.wynnvacations.com
