@@ -1,0 +1,5 @@
+mimocode-cdn.xiaomimimo.com
+aistudio-cdn.xiaomimimo.com
+api.xiaomimimo.com
+token-plan-cn.xiaomimimo.com
+*.xiaomimimo.com
