@@ -1,0 +1,7 @@
+*.marionnaud.paris
+news.marionnaud.paris
+mta-sts.marionnaud.paris
+mta-sts.news.marionnaud.paris
+res.news.marionnaud.paris
+m.news.marionnaud.paris
+t.news.marionnaud.paris

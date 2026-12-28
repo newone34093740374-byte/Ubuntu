@@ -1,0 +1,5 @@
+ftp.somat.com
+www.somat.com
+zeus.somat.com
+devzero.somat.com
+intranet.somat.com
