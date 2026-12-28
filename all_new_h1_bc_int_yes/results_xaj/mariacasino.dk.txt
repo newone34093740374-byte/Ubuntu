@@ -1,0 +1,15 @@
+support-si1.mariacasino.dk
+welcome.mariacasino.dk
+m.mariacasino.dk
+*.mariacasino.dk
+evolivecasino.mariacasino.dk
+livecasino.mariacasino.dk
+*.service.mariacasino.dk
+payment.mariacasino.dk
+support-qa1.mariacasino.dk
+support.mariacasino.dk
+chat.mariacasino.dk
+*.email.mariacasino.dk
+***.mariacasino.dk
+www.mariacasino.dk
+marketing.mariacasino.dk
