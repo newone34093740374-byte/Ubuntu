@@ -6,3 +6,11 @@ load.sst.resmed.es
 autodiscover.resmed.es
 eudev-www.resmed.es
 mail.resmed.es
+dev.resmed.es
+www.eudev-www.resmed.es
+load.sst.resmed.es
+sst.resmed.es
+eudev-www.resmed.es
+www.resmed.es
+mail.resmed.es
+autodiscover.resmed.es
