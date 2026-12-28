@@ -1,0 +1,9 @@
+cpanel.snbbankna.com
+zixgateway01.snbbankna.com
+www.snbbankna.com
+customerapplications-admin.snbbankna.com
+newapplications.snbbankna.com
+vpn.snbbankna.com
+mail.snbbankna.com
+webdisk.snbbankna.com
+autodiscover.snbbankna.com
