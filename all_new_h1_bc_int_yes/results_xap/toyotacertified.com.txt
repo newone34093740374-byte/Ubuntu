@@ -1,0 +1,12 @@
+origin.www.toyotacertified.com
+origin.legacy.staging.toyotacertified.com
+staging.touch.toyotacertified.com
+www.toyotacertified.com
+metrics.toyotacertified.com
+origin.touch.toyotacertified.com
+origin.toyotacertified.com
+staging.toyotacertified.com
+touch.toyotacertified.com
+rt.toyotacertified.com
+origin.legacy.staging.touch.toyotacertified.com
+next.staging.toyotacertified.com

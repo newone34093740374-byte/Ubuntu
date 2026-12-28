@@ -1,0 +1,9 @@
+***.vidaxl.dk
+yszedg.vidaxl.dk
+www.vidaxl.dk
+pwa-qas.vidaxl.dk
+att.test.vidaxl.dk
+acc.vidaxl.dk
+staging.vidaxl.dk
+test.vidaxl.dk
+development.vidaxl.dk
