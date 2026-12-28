@@ -1,1 +1,3 @@
 www.wizard.gov
+*.wizard.gov
+www.wizard.gov
