@@ -1,0 +1,14 @@
+engage-access.zentra.co
+*.zentra.co
+www.zentra.co
+*.preview.living.zentra.co
+living.zentra.co
+manual.living.zentra.co
+status.zentra.co
+preview.living.zentra.co
+t1.mktg.zentra.co
+res1.mktg.zentra.co
+m1.mktg.zentra.co
+gpemxr1wgu6n3ziwv7yf3cjt2lih2e0.engage-access.zentra.co
+*.living.zentra.co
+server.zentra.co
