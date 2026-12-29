@@ -1934,3 +1934,6 @@ host219-74.mtnfastmail.com
 ciscovpn.mtnfastmail.com
 15.mail1.11.pop3.mtnfastmail.com
 16sit.community.nw.ops.mtnfastmail.com
+www.mtnfastmail.com
+mail.mtnfastmail.com
+mail1.mtnfastmail.com
