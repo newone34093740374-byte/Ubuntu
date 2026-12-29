@@ -2,3 +2,7 @@ site.rewire.com
 www.rewire.com
 rates.rewire.com
 webmail.rewire.com
+site.rewire.com
+webmail.rewire.com
+www.rewire.com
+rates.rewire.com
