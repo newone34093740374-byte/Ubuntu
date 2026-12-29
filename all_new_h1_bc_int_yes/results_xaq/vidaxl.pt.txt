@@ -10,3 +10,13 @@ www.vidaxl.pt
 *.vidaxl.pt
 test.vidaxl.pt
 home.vidaxl.pt
+home.vidaxl.pt
+acc.vidaxl.pt
+pwa-qas.vidaxl.pt
+staging.vidaxl.pt
+test.vidaxl.pt
+***.vidaxl.pt
+colgui.vidaxl.pt
+www.vidaxl.pt
+att.test.vidaxl.pt
+development.vidaxl.pt

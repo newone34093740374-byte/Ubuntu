@@ -9,3 +9,14 @@ vetservices.royalcanin.pt
 smtp.royalcanin.pt
 profissionais.royalcanin.pt
 my.royalcanin.pt
+**.royalcanin.pt
+id.royalcanin.pt
+***.******.royalcanin.pt
+vetservices.royalcanin.pt
+smtp.royalcanin.pt
+*************.royalcanin.pt
+www.royalcanin.pt
+my.royalcanin.pt
+***.royalcanin.pt
+profissionais.royalcanin.pt
+multifunction.royalcanin.pt
