@@ -1,0 +1,12 @@
+api.stytch.com
+test-customer-public-assets.stytch.com
+test.stytch.com
+web.stytch.com
+www.stytch.com
+api.staging.stytch.com
+staging.stytch.com
+static.stytch.com
+elements.stytch.com
+luxuriant-poetry-1700.customers.stytch.com
+js.stytch.com
+eml.stytch.com
