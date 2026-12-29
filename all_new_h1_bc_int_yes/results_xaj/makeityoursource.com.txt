@@ -7,3 +7,12 @@ gaf.makeityoursource.com
 indicium.makeityoursource.com
 motorolasolutions.makeityoursource.com
 www.aon.makeityoursource.com
+mfrm.makeityoursource.com
+www.makeityoursource.com
+indicium.makeityoursource.com
+miys-imp.makeityoursource.com
+gaf.makeityoursource.com
+www.aon.makeityoursource.com
+aon.makeityoursource.com
+motorolasolutions.makeityoursource.com
+miys-prd.makeityoursource.com
