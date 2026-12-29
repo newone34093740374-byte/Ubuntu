@@ -1,0 +1,13 @@
+w.qype.fr
+blog.qype.fr
+iphone.qype.fr
+viq.qype.fr
+external.qype.fr
+www.qype.fr
+*.qype.fr
+m.qype.fr
+www.wwwwww.qype.fr
+ww.qype.fr
+staging.qype.fr
+i.qype.fr
+www.bbc.qype.fr
