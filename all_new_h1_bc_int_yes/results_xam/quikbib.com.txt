@@ -1,0 +1,7 @@
+ms.quikbib.com
+*.quikbib.com
+temp.quikbib.com
+staging.quikbib.com
+www.quikbib.com
+prep.quikbib.com
+temp-as.quikbib.com
