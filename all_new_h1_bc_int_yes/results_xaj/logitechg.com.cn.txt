@@ -6,3 +6,11 @@ np.logitechg.com.cn
 services.logitechg.com.cn
 gcloud-res.logitechg.com.cn
 webtarget.logitechg.com.cn
+gcloud-res.logitechg.com.cn
+www.logitechg.com.cn
+webanalytics.logitechg.com.cn
+datapipeline.services.logitechg.com.cn
+webtarget.logitechg.com.cn
+datapipeline-cn.services.logitechg.com.cn
+np.logitechg.com.cn
+services.logitechg.com.cn
