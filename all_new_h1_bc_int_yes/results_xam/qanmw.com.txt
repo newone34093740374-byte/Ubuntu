@@ -1,0 +1,12 @@
+cameo.qanmw.com
+eng-smtp-test.qanmw.com
+eng-smtp.qanmw.com
+as-diag.2012r2.qanmw.com
+platypus.qanmw.com
+dell-sds.qanmw.com
+manatee.qanmw.com
+aste-330.2012r2.qanmw.com
+narwhal.qanmw.com
+as-ios.2012r2.qanmw.com
+dell-diag.qanmw.com
+as-fastpath.2012r2.qanmw.com

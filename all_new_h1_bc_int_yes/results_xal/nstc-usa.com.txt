@@ -1,1 +1,2 @@
 *.nstc-usa.com
+*.nstc-usa.com
