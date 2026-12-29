@@ -2,3 +2,7 @@ sso.cacre.com
 www.cacre.com
 ssl01.cacre.com
 fileshare.cacre.com
+ssl01.cacre.com
+fileshare.cacre.com
+www.cacre.com
+sso.cacre.com

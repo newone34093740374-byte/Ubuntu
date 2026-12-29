@@ -5,3 +5,6 @@ load.sst.resmed.pt
 dev.resmed.pt
 mail.resmed.pt
 www.eudev-www.resmed.pt
+mail.resmed.pt
+www.resmed.pt
+eudev-www.resmed.pt
