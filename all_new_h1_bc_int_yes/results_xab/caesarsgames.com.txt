@@ -1,3 +1,6 @@
 new.caesarsgames.com
 php.caesarsgames.com
 www.caesarsgames.com
+new.caesarsgames.com
+www.caesarsgames.com
+php.caesarsgames.com
