@@ -9,3 +9,14 @@ cdn.veriff.me
 default-ingress.lb.crow-eu.veriff.me
 internal-office.veriff.me
 station-ingress.lb.saas-3-eu.veriff.me
+cdn.veriff.me
+station-ingress.lb.saas-3-eu.veriff.me
+internal-office.veriff.me
+staging-media.veriff.me
+demo.veriff.me
+document-samples.veriff.me
+front-ingress.lb.saas-3-eu.veriff.me
+default-ingress.lb.falcon-1-eu.veriff.me
+media.veriff.me
+office.veriff.me
+default-ingress.lb.crow-eu.veriff.me
