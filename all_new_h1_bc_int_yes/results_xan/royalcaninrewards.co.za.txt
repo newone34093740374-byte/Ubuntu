@@ -1,1 +1,3 @@
 www.royalcaninrewards.co.za
+www.royalcaninrewards.co.za
+*.royalcaninrewards.co.za

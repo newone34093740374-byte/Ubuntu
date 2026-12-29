@@ -10,3 +10,15 @@ test.vidaxl.ro
 home.vidaxl.ro
 metrics.vidaxl.ro
 att.test.vidaxl.ro
+staging.vidaxl.ro
+att.test.vidaxl.ro
+acc.vidaxl.ro
+development.vidaxl.ro
+pwa-qas.vidaxl.ro
+***.vidaxl.ro
+www.vidaxl.ro
+test.vidaxl.ro
+*.vidaxl.ro
+home.vidaxl.ro
+upwkcv.vidaxl.ro
+metrics.vidaxl.ro

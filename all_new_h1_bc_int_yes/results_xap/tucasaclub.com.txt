@@ -1,0 +1,10 @@
+api.tucasaclub.com
+promociones.tucasaclub.com
+tangit.tucasaclub.com
+www.tucasaclub.com
+token.tucasaclub.com
+data.email.tucasaclub.com
+*********.tucasaclub.com
+***.tucasaclub.com
+member-es.tucasaclub.com
+testaclub.tucasaclub.com
