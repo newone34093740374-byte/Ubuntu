@@ -1,2 +1,12 @@
 ideas.macrohelix.com
 www.macrohelix.com
+ideas.macrohelix.com
+LyncdiscoverInternal.macrohelix.com
+info.macrohelix.com
+sip.macrohelix.com
+www.macrohelix.com
+meet.macrohelix.com
+skypeae.macrohelix.com
+Lyncdiscover.macrohelix.com
+*.macrohelix.com
+webcon.macrohelix.com
