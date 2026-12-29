@@ -22,3 +22,15 @@ www.meinresmed.resmed-healthcare.de
 image.email.resmed-healthcare.de
 meinresmed.resmed-healthcare.de
 www.resmed-healthcare.de
+dev.meinresmed.resmed-healthcare.de
+www.meinresmed.resmed-healthcare.de
+image.email.resmed-healthcare.de
+meinresmed.resmed-healthcare.de
+staging.resmed-healthcare.de
+view.email.resmed-healthcare.de
+uat.meinresmed.resmed-healthcare.de
+dev.resmed-healthcare.de
+www.resmed-healthcare.de
+click.email.resmed-healthcare.de
+mail.resmed-healthcare.de
+cloud.email.resmed-healthcare.de
