@@ -5,3 +5,10 @@ www.bykea.pk
 webmail.bykea.pk
 mail.bykea.pk
 autodiscover.bykea.pk
+www.bykea.pk
+autodiscover.bykea.pk
+webmail.bykea.pk
+cpcalendars.bykea.pk
+cpanel.bykea.pk
+cpcontacts.bykea.pk
+mail.bykea.pk

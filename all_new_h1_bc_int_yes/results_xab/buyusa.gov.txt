@@ -1,3 +1,6 @@
 tms.buyusa.gov
 search.buyusa.gov
 www.buyusa.gov
+tms.buyusa.gov
+search.buyusa.gov
+www.buyusa.gov

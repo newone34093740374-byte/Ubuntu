@@ -8,3 +8,13 @@ newaccts-admin.bvnb.com
 webmail.bvnb.com
 bvnb.com.bvnb.com
 cpcalendars.bvnb.com
+cpcontacts.bvnb.com
+cpanel.bvnb.com
+invest.bvnb.com
+webdisk.bvnb.com
+bvnb.com.bvnb.com
+cpcalendars.bvnb.com
+newaccts.bvnb.com
+www.bvnb.com
+newaccts-admin.bvnb.com
+webmail.bvnb.com

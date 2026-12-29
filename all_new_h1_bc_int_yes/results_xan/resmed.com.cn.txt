@@ -29,3 +29,11 @@ wsd26.resmed.com.cn
 www.resmed.com.cn
 ayb.resmed.com.cn
 dawn-dev.resmed.com.cn
+hst.resmed.com.cn
+china.remote.resmed.com.cn
+survey.resmed.com.cn
+ayb.resmed.com.cn
+china.chinagp.resmed.com.cn
+digiplay.resmed.com.cn
+sample.resmed.com.cn
+www.resmed.com.cn

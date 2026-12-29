@@ -5,3 +5,10 @@ my.nordaccount.com
 ***.nordaccount.com
 ***.**.nordaccount.com
 collect.nordaccount.com
+***.nordaccount.com
+s1.nordaccount.com
+collect.nordaccount.com
+**.nordaccount.com
+auth.nordaccount.com
+my.nordaccount.com
+***.**.nordaccount.com

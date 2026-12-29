@@ -2,3 +2,5 @@ onlinestore.resmedchina.cn
 onlinestore-dev.resmedchina.cn
 onlinestore-dev.resmedchina.cn
 onlinestore.resmedchina.cn
+onlinestore.resmedchina.cn
+onlinestore-dev.resmedchina.cn

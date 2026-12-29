@@ -2,3 +2,7 @@ mail.monosem.com.pl
 valoterra.monosem.com.pl
 service.monosem.com.pl
 www.monosem.com.pl
+valoterra.monosem.com.pl
+service.monosem.com.pl
+www.monosem.com.pl
+mail.monosem.com.pl

@@ -1,0 +1,16 @@
+preprod.office.bux.com
+***.bux.com
+dev.v2.office.bux.com
+v2.office.staging.bux.com
+*******.***.bux.com
+*******.bux.com
+office.bux.com
+*********.bux.com
+preprod.support.bux.com
+chp.bux.com
+****.bux.com
+***.***.bux.com
+preprod.v2.office.bux.com
+v2.office.bux.com
+****.*******.bux.com
+drew.bux.com

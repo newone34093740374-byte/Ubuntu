@@ -4,3 +4,6 @@ remote.norfolkfirefcu.org
 www.remote.norfolkfirefcu.org
 *.norfolkfirefcu.org
 www.norfolkfirefcu.org
+www.norfolkfirefcu.org
+mail.norfolkfirefcu.org
+www.remote.norfolkfirefcu.org
