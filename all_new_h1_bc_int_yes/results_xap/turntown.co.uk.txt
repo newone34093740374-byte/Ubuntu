@@ -1,0 +1,6 @@
+autodiscover.turntown.co.uk
+www.http.remote.turntown.co.uk
+www.turntown.co.uk
+www.remote.turntown.co.uk
+lyncdiscover.turntown.co.uk
+srv1.turntown.co.uk
