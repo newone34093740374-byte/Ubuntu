@@ -5,3 +5,11 @@ dataminer2.mrg.net
 svsptest.text.mrg.net
 support.mrg.net
 www.mrg.net
+upsilon.mrg.net
+svsptest.text.mrg.net
+support.mrg.net
+secure.mrg.net
+pf.mrg.net
+www.mrg.net
+dataminer2.mrg.net
+*.mrg.net
