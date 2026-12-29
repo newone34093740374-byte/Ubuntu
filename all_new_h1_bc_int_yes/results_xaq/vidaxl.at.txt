@@ -6,3 +6,14 @@ staging.vidaxl.at
 www.vidaxl.at
 ***.vidaxl.at
 att.test.vidaxl.at
+att.test.vidaxl.at
+www.vidaxl.at
+metrics.vidaxl.at
+staging.vidaxl.at
+pwa-qas.vidaxl.at
+home.vidaxl.at
+development.vidaxl.at
+mail.vidaxl.at
+wozdcc.vidaxl.at
+*.vidaxl.at
+***.vidaxl.at
