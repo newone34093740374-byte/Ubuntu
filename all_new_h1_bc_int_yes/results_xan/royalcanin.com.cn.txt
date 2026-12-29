@@ -3,3 +3,8 @@ www.royalcanin.com.cn
 mdm.royalcanin.com.cn
 mwcvisitor.royalcanin.com.cn
 spt-bulter-api.royalcanin.com.cn
+www.royalcanin.com.cn
+mail.royalcanin.com.cn
+spt-bulter-api.royalcanin.com.cn
+mwcvisitor.royalcanin.com.cn
+mdm.royalcanin.com.cn
