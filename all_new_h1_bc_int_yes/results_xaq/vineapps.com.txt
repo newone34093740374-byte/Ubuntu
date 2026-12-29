@@ -9,3 +9,14 @@ dashboard.vineapps.com
 vinelink-mobile.vineapps.com
 vinelink.vineapps.com
 vnr.vineapps.com
+edge-prod.vineapps.com
+***************.vineapps.com
+vinelink-mobile.vineapps.com
+vinelink-qa.vineapps.com
+vnr.vineapps.com
+vinelink.vineapps.com
+********.vineapps.com
+map.vineapps.com
+dashboard.vineapps.com
+new.vineapps.com
+vinelink-dev.vineapps.com

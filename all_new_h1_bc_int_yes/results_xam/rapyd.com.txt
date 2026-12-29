@@ -1,0 +1,6 @@
+www.rapyd.com
+test.rapyd.com
+svn.rapyd.com
+discord.rapyd.com
+sandbox.rapyd.com
+trac.rapyd.com
