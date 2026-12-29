@@ -8,3 +8,13 @@ meetuat.officesuite.live
 meet-eus.officesuite.live
 meet.officesuite.live
 www.officesuite.live
+meet.officesuite.live
+meetuatv2.officesuite.live
+meet-wus.officesuite.live
+test.officesuite.live
+meetdevv2.officesuite.live
+meet-eus.officesuite.live
+*.officesuite.live
+meetuat.officesuite.live
+meetdev.officesuite.live
+www.officesuite.live
