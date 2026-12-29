@@ -18,3 +18,17 @@ www.officewebapp.norlandmanagedservices.com
 lyncdiscover.norlandmanagedservices.com
 sip.norlandmanagedservices.com
 staff.norlandmanagedservices.com
+fmcloud.norlandmanagedservices.com
+cmpext.norlandmanagedservices.com
+sip.norlandmanagedservices.com
+autodiscover.norlandmanagedservices.com
+officewebapp.norlandmanagedservices.com
+owa.norlandmanagedservices.com
+smtp.norlandmanagedservices.com
+www.norlandmanagedservices.com
+cmpint.norlandmanagedservices.com
+webmail.norlandmanagedservices.com
+apps.norlandmanagedservices.com
+staff.norlandmanagedservices.com
+mail.norlandmanagedservices.com
+lyncdiscover.norlandmanagedservices.com
