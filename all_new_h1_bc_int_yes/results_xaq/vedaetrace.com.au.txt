@@ -2,3 +2,8 @@ uat.api.vedaetrace.com.au
 api.vedaetrace.com.au
 uat.vedaetrace.com.au
 www.vedaetrace.com.au
+api.vedaetrace.com.au
+w.vedaetrace.com.au
+uat.api.vedaetrace.com.au
+www.vedaetrace.com.au
+uat.vedaetrace.com.au
