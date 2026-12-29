@@ -6,3 +6,12 @@ www.vert.de
 blog.vert.de
 eqx-bestellung.vert.de
 mehr.vert.de
+eqx-bestellung.vert.de
+mail.vert.de
+www.vert.de
+zero.vert.de
+blog.vert.de
+hostmaster.vert.de
+esh-bestellung.vert.de
+bestellung.vert.de
+mehr.vert.de
