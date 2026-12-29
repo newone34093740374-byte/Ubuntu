@@ -1,0 +1,2 @@
+www.queenvictoriadiaries.com
+*.queenvictoriadiaries.com

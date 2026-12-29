@@ -8,3 +8,13 @@ www.rocketball.com
 www.om.rocketball.com
 mdev.rocketball.com
 *.rocketball.com
+*.rocketball.com
+mail.rocketball.com
+www.rocketball.com
+www.om.rocketball.com
+portal.rocketball.com
+support.rocketball.com
+mdev.rocketball.com
+om.rocketball.com
+www.tableau.rocketball.com
+tableau.rocketball.com
