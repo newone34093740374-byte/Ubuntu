@@ -1,0 +1,2 @@
+xxx.py.pl
+zakupy.py.pl
