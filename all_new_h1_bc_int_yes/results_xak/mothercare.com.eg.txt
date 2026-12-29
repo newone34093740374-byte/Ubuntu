@@ -1,2 +1,4 @@
 www.mothercare.com.eg
 data.mothercare.com.eg
+www.mothercare.com.eg
+data.mothercare.com.eg
