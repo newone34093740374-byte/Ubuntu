@@ -1,0 +1,12 @@
+e.ttfr.com
+ftp.ttfr.com
+sip.ttfr.com
+autodiscover.ttfr.com
+pda.ttfr.com
+webmail.ttfr.com
+msoid.ttfr.com
+mail.ttfr.com
+email.ttfr.com
+lyncdiscover.ttfr.com
+www.ttfr.com
+mobilemail.ttfr.com
