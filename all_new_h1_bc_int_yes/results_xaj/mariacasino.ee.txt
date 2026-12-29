@@ -6,3 +6,11 @@ chat.mariacasino.ee
 payment.mariacasino.ee
 *.mariacasino.ee
 marketing.mariacasino.ee
+payment.mariacasino.ee
+welcome.mariacasino.ee
+***.mariacasino.ee
+*.mariacasino.ee
+chat.mariacasino.ee
+www.mariacasino.ee
+evolivecasino.mariacasino.ee
+marketing.mariacasino.ee

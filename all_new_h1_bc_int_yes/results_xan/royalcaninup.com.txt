@@ -11,3 +11,11 @@ dashboard.royalcaninup.com
 *.royalcaninup.com
 www.royalcaninup.com
 dev-colletivet.royalcaninup.com
+qrdemo.royalcaninup.com
+oktadev.royalcaninup.com
+www.royalcaninup.com
+preprod.royalcaninup.com
+dev2.royalcaninup.com
+dev.royalcaninup.com
+uat.royalcaninup.com
+demo.royalcaninup.com

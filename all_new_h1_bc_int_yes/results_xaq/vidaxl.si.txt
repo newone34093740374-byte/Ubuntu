@@ -8,3 +8,13 @@ home.vidaxl.si
 ***.vidaxl.si
 development.vidaxl.si
 acc.vidaxl.si
+acc.vidaxl.si
+development.vidaxl.si
+pwa-qas.vidaxl.si
+home.vidaxl.si
+staging.vidaxl.si
+***.vidaxl.si
+www.vidaxl.si
+att.test.vidaxl.si
+test.vidaxl.si
+wyelmp.vidaxl.si
