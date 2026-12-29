@@ -1,2 +1,5 @@
 training.norlandcafm.co.uk
 evolution.norlandcafm.co.uk
+training.norlandcafm.co.uk
+evolution.norlandcafm.co.uk
+*.norlandcafm.co.uk
