@@ -1,1 +1,4 @@
 www.logoseer.com
+instacart.logoseer.com
+dev.logoseer.com
+www.logoseer.com

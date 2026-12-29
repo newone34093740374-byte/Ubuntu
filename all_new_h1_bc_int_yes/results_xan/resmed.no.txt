@@ -4,3 +4,9 @@ www.resmed.no
 narval.resmed.no
 origin.resmed.no
 autodiscover.resmed.no
+origin.resmed.no
+autodiscover.resmed.no
+eudev-www.resmed.no
+www.resmed.no
+mail.resmed.no
+narval.resmed.no
