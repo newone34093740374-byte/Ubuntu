@@ -1,0 +1,2 @@
+www.nstcusa.com
+*.nstcusa.com
