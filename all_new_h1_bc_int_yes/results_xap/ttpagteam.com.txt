@@ -1,0 +1,3 @@
+autodiscover.ttpagteam.com
+enterpriseenrollment.ttpagteam.com
+lyncdiscover.ttpagteam.com
