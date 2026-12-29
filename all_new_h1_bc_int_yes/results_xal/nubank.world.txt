@@ -351,3 +351,13 @@ prod-global-adr.ist.nubank.world
 prod-global-playbooks.ist.nubank.world
 adfs.ist.nubank.world
 prod-nuretro.ist.nubank.world
+ist.nubank.world
+prod-inventory.ist.nubank.world
+staging-global-webapp-proxy-webhooks.ist.nubank.world
+staging-global-webapp-proxy.ist.nubank.world
+zta.nubank.world
+backoffice.ist.nubank.world
+prod-global-adr.ist.nubank.world
+prod-global-playbooks.ist.nubank.world
+adfs.ist.nubank.world
+prod-nuretro.ist.nubank.world
