@@ -1,2 +1,4 @@
 www.mtnbanking.com
 mail.mtnbanking.com
+www.mtnbanking.com
+mail.mtnbanking.com
