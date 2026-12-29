@@ -15,3 +15,8 @@ ws.ripiotrade.co
 api.ripiotrade.co
 generic-assets.ripiotrade.co
 apidocs.ripiotrade.co
+publicapi.ripiotrade.co
+ws.ripiotrade.co
+api.ripiotrade.co
+generic-assets.ripiotrade.co
+apidocs.ripiotrade.co
