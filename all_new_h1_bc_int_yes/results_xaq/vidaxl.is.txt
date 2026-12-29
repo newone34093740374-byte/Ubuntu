@@ -7,3 +7,12 @@ _dc-mx.559c838a96d1.vidaxl.is
 is.vidaxl.is
 dc-a90aa988c321.vidaxl.is
 staging.vidaxl.is
+dc-a90aa988c321.vidaxl.is
+development-is.vidaxl.is
+en.vidaxl.is
+_dc-mx.559c838a96d1.vidaxl.is
+development.vidaxl.is
+staging.vidaxl.is
+is.vidaxl.is
+staging-is.vidaxl.is
+www.vidaxl.is
