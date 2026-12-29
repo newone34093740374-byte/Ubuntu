@@ -344,3 +344,10 @@ litellm.ist.nubank.world
 kafka-pix-bootstrap.s12.prod-br.isc.nubank.world
 backoffice.ist.nubank.world
 ztna.ist.nubank.world
+ist.nubank.world
+prod-inventory.ist.nubank.world
+backoffice.ist.nubank.world
+prod-global-adr.ist.nubank.world
+prod-global-playbooks.ist.nubank.world
+adfs.ist.nubank.world
+prod-nuretro.ist.nubank.world
