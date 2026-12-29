@@ -6,3 +6,11 @@ smetrics.moony.com
 ru.moony.com
 app.moony.com
 publish-jp.moony.com
+vn.moony.com
+ru.moony.com
+smetrics.moony.com
+jp.moony.com
+point.moony.com
+app.moony.com
+publish-jp.moony.com
+publish-vn.moony.com

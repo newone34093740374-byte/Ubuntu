@@ -6,3 +6,14 @@ secure.swiftcheck.veda.co.nz
 subscribe.veda.co.nz
 xfer.veda.co.nz
 mogo.veda.co.nz
+sip.veda.co.nz
+secure.swiftcheck.veda.co.nz
+anzservicestest.veda.co.nz
+subscribe.veda.co.nz
+lab.veda.co.nz
+meet.veda.co.nz
+testxfer.veda.co.nz
+ww.veda.co.nz
+www.veda.co.nz
+xfer.veda.co.nz
+mogo.veda.co.nz
