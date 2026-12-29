@@ -4,3 +4,9 @@ royalrebels.royalarena.dk
 vpn.royalarena.dk
 partnerportal.royalarena.dk
 www.royalarena.dk
+partnerportal.royalarena.dk
+app.royalarena.dk
+cmx.royalarena.dk
+vpn.royalarena.dk
+royalrebels.royalarena.dk
+www.royalarena.dk
