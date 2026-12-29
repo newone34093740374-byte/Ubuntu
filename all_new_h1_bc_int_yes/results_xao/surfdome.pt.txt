@@ -1,0 +1,6 @@
+staging.surfdome.pt
+new.surfdome.pt
+dev.surfdome.pt
+***.surfdome.pt
+www.dev.surfdome.pt
+www.surfdome.pt

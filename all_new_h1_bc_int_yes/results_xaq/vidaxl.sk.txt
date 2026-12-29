@@ -9,3 +9,14 @@ home.vidaxl.sk
 eennme.vidaxl.sk
 test.vidaxl.sk
 www.vidaxl.sk
+development.vidaxl.sk
+home.vidaxl.sk
+staging.vidaxl.sk
+pwa-qas.vidaxl.sk
+www.vidaxl.sk
+eennme.vidaxl.sk
+acc.vidaxl.sk
+att.test.vidaxl.sk
+mail.vidaxl.sk
+***.vidaxl.sk
+test.vidaxl.sk

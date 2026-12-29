@@ -4,3 +4,11 @@ cpcalendars.royalcaninvetdiets.com.sg
 webdisk.royalcaninvetdiets.com.sg
 www.royalcaninvetdiets.com.sg
 mail.royalcaninvetdiets.com.sg
+cpanel.royalcaninvetdiets.com.sg
+*.royalcaninvetdiets.com.sg
+webdisk.royalcaninvetdiets.com.sg
+cpcontacts.royalcaninvetdiets.com.sg
+www.royalcaninvetdiets.com.sg
+webmail.royalcaninvetdiets.com.sg
+cpcalendars.royalcaninvetdiets.com.sg
+mail.royalcaninvetdiets.com.sg
