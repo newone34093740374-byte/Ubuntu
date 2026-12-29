@@ -2,3 +2,4 @@ load.sst.resmed.mx
 www.resmed.mx
 sst.resmed.mx
 www.resmed.mx
+www.resmed.mx
