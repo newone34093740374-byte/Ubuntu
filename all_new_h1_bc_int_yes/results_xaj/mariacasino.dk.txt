@@ -13,3 +13,12 @@ chat.mariacasino.dk
 ***.mariacasino.dk
 www.mariacasino.dk
 marketing.mariacasino.dk
+livecasino.mariacasino.dk
+welcome.mariacasino.dk
+chat.mariacasino.dk
+***.mariacasino.dk
+marketing.mariacasino.dk
+www.mariacasino.dk
+*.mariacasino.dk
+payment.mariacasino.dk
+m.mariacasino.dk

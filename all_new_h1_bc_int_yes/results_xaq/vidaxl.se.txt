@@ -10,3 +10,17 @@ sgtm.vidaxl.se
 pwa-qas.vidaxl.se
 development.vidaxl.se
 acc.vidaxl.se
+att.test.vidaxl.se
+staging.vidaxl.se
+plbcsd.vidaxl.se
+test.vidaxl.se
+mail.vidaxl.se
+acc.vidaxl.se
+www.vidaxl.se
+*.vidaxl.se
+home.vidaxl.se
+pwa-qas.vidaxl.se
+development.vidaxl.se
+metrics.vidaxl.se
+sgtm.vidaxl.se
+***.vidaxl.se
