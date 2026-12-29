@@ -1,2 +1,3 @@
 www.logstash.net
 *.logstash.net
+www.logstash.net
