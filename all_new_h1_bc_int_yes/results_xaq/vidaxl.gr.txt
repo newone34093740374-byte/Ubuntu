@@ -8,3 +8,13 @@ att.test.vidaxl.gr
 ***.vidaxl.gr
 acc.vidaxl.gr
 www.vidaxl.gr
+***.vidaxl.gr
+acc.vidaxl.gr
+home.vidaxl.gr
+test.vidaxl.gr
+www.vidaxl.gr
+fzeidx.vidaxl.gr
+staging.vidaxl.gr
+development.vidaxl.gr
+att.test.vidaxl.gr
+pwa-qas.vidaxl.gr
