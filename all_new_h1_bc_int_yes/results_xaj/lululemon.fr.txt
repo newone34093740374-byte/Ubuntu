@@ -2,3 +2,8 @@ qa.lululemon.fr
 www.lululemon.fr
 metrics.lululemon.fr
 smetrics.lululemon.fr
+www.lululemon.fr
+smetrics.lululemon.fr
+qa.lululemon.fr
+*.lululemon.fr
+metrics.lululemon.fr
