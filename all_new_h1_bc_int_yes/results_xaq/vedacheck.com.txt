@@ -8,3 +8,13 @@ commercial.vedacheck.com
 oat.vedacheck.com
 cte.vedacheck.com
 cdn.vedacheck.com
+commercial.vedacheck.com
+commercial-cta.vedacheck.com
+cte.vedacheck.com
+individuals.vedacheck.com
+cta.vedacheck.com
+www.vedacheck.com
+visualspace.vedacheck.com
+unavailable.vedacheck.com
+oat.vedacheck.com
+cdn.vedacheck.com
