@@ -1,2 +1,7 @@
 job.ryadom.kz
 api.ryadom.kz
+landing.ryadom.kz
+job.ryadom.kz
+web.ryadom.kz
+api.ryadom.kz
+imgproxy.ryadom.kz
