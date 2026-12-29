@@ -1,3 +1,13 @@
 www.vfcu.net
 cert.vfcu.net
 colb.vfcu.net
+www.smtp.vfcu.net
+online.vfcu.net
+www.vfcu.net
+*.vfcu.net
+www.cert.vfcu.net
+www.online.vfcu.net
+smtp.vfcu.net
+colb.vfcu.net
+cert.vfcu.net
+www.colb.vfcu.net
