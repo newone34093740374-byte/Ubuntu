@@ -12,3 +12,14 @@ staging-en.vidaxl.ca
 development.vidaxl.ca
 en.vidaxl.ca
 development-en.vidaxl.ca
+staging.vidaxl.ca
+en.vidaxl.ca
+staging-fr.vidaxl.ca
+development-fr.vidaxl.ca
+development-en.vidaxl.ca
+staging-en.vidaxl.ca
+www.vidaxl.ca
+dc-e7bdce275f67.vidaxl.ca
+development.vidaxl.ca
+_dc-mx.278625a484ee.vidaxl.ca
+fr.vidaxl.ca
