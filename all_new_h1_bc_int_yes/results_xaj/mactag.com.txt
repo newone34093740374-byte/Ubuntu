@@ -31,3 +31,16 @@ wc.mactag.com
 proxy.mactag.com
 www.radiussrvr.mactag.com
 meet.mactag.com
+meet.mactag.com
+wc.mactag.com
+vc.mactag.com
+www.mactag.com
+dialin.mactag.com
+sip.mactag.com
+ftp.mactag.com
+webmail.mactag.com
+proxy.mactag.com
+swe.mactag.com
+autodiscover.mactag.com
+lyncdiscover.mactag.com
+mail.mactag.com
