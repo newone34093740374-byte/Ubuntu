@@ -1,0 +1,6 @@
+mail.rapidill.org
+newsite.rapidill.org
+*.dev.bedrock.rapidill.org
+*.rapidill.org
+www.rapidill.org
+chase.rapidill.org
