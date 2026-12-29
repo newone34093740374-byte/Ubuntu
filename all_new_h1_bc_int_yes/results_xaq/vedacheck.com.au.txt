@@ -1,2 +1,4 @@
 www.vedacheck.com.au
 auth.vedacheck.com.au
+auth.vedacheck.com.au
+www.vedacheck.com.au
