@@ -1,3 +1,6 @@
 customerapplications-admin.riegelfcu.org
 newapplications.riegelfcu.org
 www.riegelfcu.org
+customerapplications-admin.riegelfcu.org
+newapplications.riegelfcu.org
+www.riegelfcu.org
