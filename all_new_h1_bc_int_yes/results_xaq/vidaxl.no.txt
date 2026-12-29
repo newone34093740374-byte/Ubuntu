@@ -9,3 +9,16 @@ pwa-qas.vidaxl.no
 ***.vidaxl.no
 development.vidaxl.no
 home.vidaxl.no
+metrics.vidaxl.no
+staging.vidaxl.no
+development.vidaxl.no
+acc.vidaxl.no
+home.vidaxl.no
+***.****.vidaxl.no
+bqacmp.vidaxl.no
+*.vidaxl.no
+att.test.vidaxl.no
+pwa-qas.vidaxl.no
+test.vidaxl.no
+www.vidaxl.no
+***.vidaxl.no

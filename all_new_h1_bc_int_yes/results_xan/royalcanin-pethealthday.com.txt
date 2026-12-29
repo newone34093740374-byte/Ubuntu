@@ -1,2 +1,4 @@
 www.royalcanin-pethealthday.com
 *.royalcanin-pethealthday.com
+*.royalcanin-pethealthday.com
+www.royalcanin-pethealthday.com

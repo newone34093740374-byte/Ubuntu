@@ -1,0 +1,14 @@
+docs.superhuman.com
+admin.superhuman.com
+events.superhuman.com
+mail.superhuman.com
+accounts.superhuman.com
+metabase.superhuman.com
+media.superhuman.com
+id.superhuman.com
+www.superhuman.com
+download-windows.superhuman.com
+emojis.superhuman.com
+be.superhuman.com
+billing.mail.superhuman.com
+mops.superhuman.com
