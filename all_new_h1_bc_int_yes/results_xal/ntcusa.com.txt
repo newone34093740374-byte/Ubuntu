@@ -6,3 +6,11 @@ hms.ntcusa.com
 smtp.ntcusa.com
 www.hglover.ntcusa.com
 jamestuggle.ntcusa.com
+hms.ntcusa.com
+hms-uat.ntcusa.com
+api.ntcusa.com
+www.ntcusa.com
+demo.ntcusa.com
+*.ntcusa.com
+api-uat.ntcusa.com
+smtp.ntcusa.com
