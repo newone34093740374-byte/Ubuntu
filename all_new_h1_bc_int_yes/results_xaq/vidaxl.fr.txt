@@ -12,3 +12,17 @@ development.vidaxl.fr
 kqkcoq.vidaxl.fr
 staging.vidaxl.fr
 acc.vidaxl.fr
+home.vidaxl.fr
+beta.vidaxl.fr
+staging.vidaxl.fr
+att.test.vidaxl.fr
+***.vidaxl.fr
+development.vidaxl.fr
+www.vidaxl.fr
+acc.vidaxl.fr
+test.vidaxl.fr
+mail.vidaxl.fr
+localhost.vidaxl.fr
+sem.vidaxl.fr
+pwa-qas.vidaxl.fr
+kqkcoq.vidaxl.fr
