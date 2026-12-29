@@ -19,3 +19,10 @@ www.northwesternbank.com
 www.fixchexsystems.northwesternbank.com
 newapplications.northwesternbank.com
 www.customerapplications-admin.northwesternbank.com
+www.northwesternbank.com
+mail.northwesternbank.com
+server1.northwesternbank.com
+w.northwesternbank.com
+autodiscover.northwesternbank.com
+newapplications.northwesternbank.com
+customerapplications-admin.northwesternbank.com
