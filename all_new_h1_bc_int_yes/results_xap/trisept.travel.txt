@@ -1,0 +1,5 @@
+shop.wyndhamvacationownership.trisept.travel
+www.shop.wyndhamvacationownership.trisept.travel
+shop.beta.wyndhamvacationownership.trisept.travel
+shop.alpha.wyndhamvacationownership.trisept.travel
+shop.dev.wyndhamvacationownership.trisept.travel
