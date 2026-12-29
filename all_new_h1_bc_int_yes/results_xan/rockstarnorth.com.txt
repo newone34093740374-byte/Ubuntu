@@ -8,3 +8,13 @@ glengoyne.rockstarnorth.com
 autodiscover.rockstarnorth.com
 dev.rockstarnorth.com
 lyncdiscover.rockstarnorth.com
+owa.rockstarnorth.com
+dev.rockstarnorth.com
+lyncdiscover.rockstarnorth.com
+stage.rockstarnorth.com
+autodiscover.rockstarnorth.com
+www.rockstarnorth.com
+mail.rockstarnorth.com
+glengoyne.rockstarnorth.com
+sip.rockstarnorth.com
+discoverreceiver.rockstarnorth.com
