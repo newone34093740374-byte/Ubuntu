@@ -8,3 +8,14 @@ home.vidaxl.ie
 development.vidaxl.ie
 www.vidaxl.ie
 staging.vidaxl.ie
+test.vidaxl.ie
+ltqpej.vidaxl.ie
+att.test.vidaxl.ie
+staging.vidaxl.ie
+development.vidaxl.ie
+***.vidaxl.ie
+pwa-qas.vidaxl.ie
+acc.vidaxl.ie
+metrics.vidaxl.ie
+home.vidaxl.ie
+www.vidaxl.ie
