@@ -1,0 +1,9 @@
+loginghpece.trizettoconnect.com
+geisingerhealth.trizettoconnect.com
+ttappat2payertcpas.trizettoconnect.com
+ttappat2provider.trizettoconnect.com
+ttappat2payer.trizettoconnect.com
+status.trizettoconnect.com
+ichp.trizettoconnect.com
+molina.trizettoconnect.com
+ttapproviderperf.trizettoconnect.com
