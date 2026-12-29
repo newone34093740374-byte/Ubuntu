@@ -32,3 +32,7 @@ gateway2.vintia.cloud
 zeroclient.vintia.cloud
 sessioncontrol.vintia.cloud
 scheduler.vintia.cloud
+edge-login.vintia.cloud
+edgeupdate-packages.vintia.cloud
+infoplay.vintia.cloud
+edgeupdate-api.vintia.cloud

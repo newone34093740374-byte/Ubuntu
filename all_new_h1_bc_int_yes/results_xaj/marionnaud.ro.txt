@@ -8,3 +8,13 @@ app.marionnaud.ro
 mail.marionnaud.ro
 enterpriseenrollment.marionnaud.ro
 www.marionnaud.ro
+prod-cc.marionnaud.ro
+app.marionnaud.ro
+www.marionnaud.ro
+mta-sts.marionnaud.ro
+ecom-data.marionnaud.ro
+enterpriseenrollment.marionnaud.ro
+paygtw.marionnaud.ro
+mail.marionnaud.ro
+campaign.marionnaud.ro
+***.marionnaud.ro
