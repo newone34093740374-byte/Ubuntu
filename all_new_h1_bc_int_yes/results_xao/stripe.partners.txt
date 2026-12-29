@@ -1,0 +1,4 @@
+portal.stripe.partners
+qa-c.stripe.partners
+www.stripe.partners
+c.stripe.partners
