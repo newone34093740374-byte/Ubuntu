@@ -1,2 +1,4 @@
 kbounces.ropharmacy.com
 *.ropharmacy.com
+kbounces.ropharmacy.com
+www.ropharmacy.com
