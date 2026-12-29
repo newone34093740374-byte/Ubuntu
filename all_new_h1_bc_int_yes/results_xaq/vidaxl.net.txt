@@ -29,3 +29,11 @@ zendesk-search.vidaxl.net
 cs-api-test.vidaxl.net
 cs-api.vidaxl.net
 cs-services-acc.vidaxl.net
+cs-services.vidaxl.net
+cs-services-acc.vidaxl.net
+cs-docs.vidaxl.net
+extr.vidaxl.net
+support.vidaxl.net
+cs-services-test.vidaxl.net
+cs-docs-test.vidaxl.net
+cs-docs-acc.vidaxl.net

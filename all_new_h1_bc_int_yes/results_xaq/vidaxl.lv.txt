@@ -9,3 +9,12 @@ staging.vidaxl.lv
 www.vidaxl.lv
 development.vidaxl.lv
 ***.vidaxl.lv
+pwa-qas.vidaxl.lv
+***.vidaxl.lv
+att.test.vidaxl.lv
+acc.vidaxl.lv
+test.vidaxl.lv
+gfgcwf.vidaxl.lv
+www.vidaxl.lv
+staging.vidaxl.lv
+development.vidaxl.lv
