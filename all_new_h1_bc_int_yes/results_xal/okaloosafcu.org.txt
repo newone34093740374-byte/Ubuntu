@@ -4,3 +4,6 @@ www.originate.okaloosafcu.org
 text.okaloosafcu.org
 originate-admin.okaloosafcu.org
 www.originate-admin.okaloosafcu.org
+originate.okaloosafcu.org
+originate-admin.okaloosafcu.org
+www.okaloosafcu.org
