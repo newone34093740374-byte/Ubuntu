@@ -1,0 +1,15 @@
+prod-cc.trekpleister.nl
+klantenservice.trekpleister.nl
+mail.trekpleister.nl
+***.trekpleister.nl
+mta-sts.klantenservice.trekpleister.nl
+mta-sts.trekpleister.nl
+service.trekpleister.nl
+folder.trekpleister.nl
+m.mail.trekpleister.nl
+ecom-data.trekpleister.nl
+t.mail.trekpleister.nl
+www.trekpleister.nl
+cartridge.trekpleister.nl
+res.mail.trekpleister.nl
+fb.trekpleister.nl
