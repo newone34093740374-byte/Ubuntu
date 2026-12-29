@@ -1,0 +1,14 @@
+ww2.triseptapi.com
+beta.triseptapi.com
+hotel.alpha.triseptapi.com
+jackpot.triseptapi.com
+hv.triseptapi.com
+hotel.triseptapi.com
+hubinquiry.triseptapi.com
+alpha.triseptapi.com
+hotel.beta.triseptapi.com
+dev.triseptapi.com
+spirit.triseptapi.com
+www.triseptapi.com
+hotel.dev.triseptapi.com
+doh.triseptapi.com
