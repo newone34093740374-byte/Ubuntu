@@ -1,0 +1,8 @@
+api.staging-enviso.io
+trade.staging-enviso.io
+cloud.staging-enviso.io
+widget.staging-enviso.io
+loadbalancer.staging-enviso.io
+sales.staging-enviso.io
+booking.staging-enviso.io
+login.staging-enviso.io
