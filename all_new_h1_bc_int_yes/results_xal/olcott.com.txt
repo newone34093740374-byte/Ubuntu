@@ -3,3 +3,7 @@ client.olcott.com
 ns1.olcott.com
 mail.olcott.com
 www.client.olcott.com
+www.olcott.com
+mail.olcott.com
+www.client.olcott.com
+ns1.olcott.com
