@@ -1,0 +1,10 @@
+cdn.steamcommunity.com
+static.steamcommunity.com
+mta2.steamcommunity.com
+smtp.steamcommunity.com
+preview.steamcommunity.com
+media.steamcommunity.com
+www.steamcommunity.com
+beta.steamcommunity.com
+staging.steamcommunity.com
+origin.steamcommunity.com
