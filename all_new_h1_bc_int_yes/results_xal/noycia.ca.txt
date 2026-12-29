@@ -6,3 +6,8 @@ www.noycia.ca
 dev.dol.noycia.ca
 stg.dol.noycia.ca
 *.noycia.ca
+prod.dol.noycia.ca
+qa.dol.noycia.ca
+uat.dol.noycia.ca
+www.noycia.ca
+dev.dol.noycia.ca
