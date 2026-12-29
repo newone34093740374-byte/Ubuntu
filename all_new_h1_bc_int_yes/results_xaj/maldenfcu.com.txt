@@ -9,3 +9,10 @@ mail.maldenfcu.com
 webmail.maldenfcu.com
 cpcalendars.maldenfcu.com
 cpcontacts.maldenfcu.com
+cpanel.maldenfcu.com
+mail.maldenfcu.com
+online.maldenfcu.com
+autodiscover.maldenfcu.com
+www.maldenfcu.com
+webdisk.maldenfcu.com
+cert.maldenfcu.com
