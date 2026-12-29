@@ -5,3 +5,15 @@ ns4.norwaysavings.bank
 ns1.norwaysavings.bank
 www.norwaysavings.bank
 newaccounts.norwaysavings.bank
+hive.norwaysavings.bank
+041459199.norwaysavings.bank
+ns4.norwaysavings.bank
+surveys.norwaysavings.bank
+*.norwaysavings.bank
+ns2.norwaysavings.bank
+mortgagego.norwaysavings.bank
+ns3.norwaysavings.bank
+www.norwaysavings.bank
+newaccounts-admin.norwaysavings.bank
+ns1.norwaysavings.bank
+newaccounts.norwaysavings.bank
