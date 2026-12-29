@@ -11,3 +11,12 @@ vpn2.npac.com
 pubserv.npac.com
 ww.npac.com
 neuvpn2.npac.com
+tut.npac.com
+vpn2.npac.com
+ca.npac.com
+www.ca.npac.com
+sow.npac.com
+vpn.npac.com
+www.npac.com
+neuvpn2.npac.com
+neuvpn.npac.com
