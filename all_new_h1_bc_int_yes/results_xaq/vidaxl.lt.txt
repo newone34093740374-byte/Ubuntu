@@ -7,3 +7,12 @@ pwa-qas.vidaxl.lt
 development.vidaxl.lt
 ztgblo.vidaxl.lt
 att.test.vidaxl.lt
+***.vidaxl.lt
+test.vidaxl.lt
+acc.vidaxl.lt
+ztgblo.vidaxl.lt
+www.vidaxl.lt
+pwa-qas.vidaxl.lt
+development.vidaxl.lt
+att.test.vidaxl.lt
+staging.vidaxl.lt

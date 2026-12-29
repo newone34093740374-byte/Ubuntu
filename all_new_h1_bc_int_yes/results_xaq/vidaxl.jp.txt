@@ -4,3 +4,9 @@ dc-aa1c7acbb2ee.vidaxl.jp
 staging.vidaxl.jp
 www.vidaxl.jp
 _dc-mx.f22ac03dfd24.vidaxl.jp
+development.vidaxl.jp
+sfcc-www.vidaxl.jp
+staging.vidaxl.jp
+www.vidaxl.jp
+_dc-mx.f22ac03dfd24.vidaxl.jp
+dc-aa1c7acbb2ee.vidaxl.jp
