@@ -1,2 +1,4 @@
 oneclick.nutanix.dev
 www.nutanix.dev
+www.nutanix.dev
+oneclick.nutanix.dev
