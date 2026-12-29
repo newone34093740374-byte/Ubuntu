@@ -1,0 +1,10 @@
+*******.rakutentrade.my
+***.rakutentrade.my
+www.rakutentrade.my
+feed01.rakutentrade.my
+musashi.rakutentrade.my
+sit.rakutentrade.my
+ns4.rakutentrade.my
+uat.rakutentrade.my
+ns3.rakutentrade.my
+mat.rakutentrade.my

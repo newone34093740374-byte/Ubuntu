@@ -4,3 +4,6 @@ x-small.royalcanin.ro
 crescatori.royalcanin.ro
 www.royalcanin.ro
 *.royalcanin.ro
+www.royalcanin.ro
+multifunctiondiet.royalcanin.ro
+crescatori.royalcanin.ro

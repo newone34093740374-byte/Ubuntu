@@ -1,0 +1,16 @@
+store.surefireag.com
+surefireag.surefireag.com
+elink.surefireag.com
+marksmanstaging.surefireag.com
+crm.surefireag.com
+core.surefireag.com
+site.staging.marksman.surefireag.com
+staging.marksman.surefireag.com
+site.marksman.surefireag.com
+support.surefireag.com
+supportstaging.surefireag.com
+toolbox.surefireag.com
+www.surefireag.com
+sts1.surefireag.com
+marksman.surefireag.com
+quickdraw.surefireag.com
