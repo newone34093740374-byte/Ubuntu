@@ -1,1 +1,3 @@
 pwa-qas.vidaxl.uk
+pwa-qas.vidaxl.uk
+*.vidaxl.uk
