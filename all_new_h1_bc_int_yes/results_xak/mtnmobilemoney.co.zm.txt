@@ -1,2 +1,4 @@
 *.mtnmobilemoney.co.zm
 www.mtnmobilemoney.co.zm
+*.mtnmobilemoney.co.zm
+www.mtnmobilemoney.co.zm
