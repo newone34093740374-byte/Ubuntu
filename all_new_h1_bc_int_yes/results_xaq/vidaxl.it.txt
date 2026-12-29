@@ -8,3 +8,13 @@ att.test.vidaxl.it
 test.vidaxl.it
 home.vidaxl.it
 staging.vidaxl.it
+acc.vidaxl.it
+www.vidaxl.it
+wevbgr.vidaxl.it
+att.test.vidaxl.it
+home.vidaxl.it
+***.vidaxl.it
+pwa-qas.vidaxl.it
+test.vidaxl.it
+staging.vidaxl.it
+development.vidaxl.it
