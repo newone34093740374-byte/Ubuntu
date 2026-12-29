@@ -2,3 +2,7 @@ pedidos.royalcanin.com.ar
 mail.mkt.royalcanin.com.ar
 www.pedidos.royalcanin.com.ar
 www.royalcanin.com.ar
+www.royalcanin.com.ar
+mail.mkt.royalcanin.com.ar
+pedidos.royalcanin.com.ar
+www.pedidos.royalcanin.com.ar
