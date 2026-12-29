@@ -9,3 +9,14 @@ assets.cadelux.lu
 autodiscover.cadelux.lu
 connect.dvlp.cadelux.lu
 lyncdiscover.cadelux.lu
+assets.cadelux.lu
+sip.cadelux.lu
+connect.cadelux.lu
+autodiscover.cadelux.lu
+lyncdiscover.cadelux.lu
+connect.dvlp.cadelux.lu
+www.cadelux.lu
+cdn.cadelux.lu
+sip2.cadelux.lu
+meet.cadelux.lu
+connect.acpt.cadelux.lu
