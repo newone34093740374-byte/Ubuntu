@@ -7,3 +7,14 @@ acc.vidaxl.dk
 staging.vidaxl.dk
 test.vidaxl.dk
 development.vidaxl.dk
+yszedg.vidaxl.dk
+test.vidaxl.dk
+oblad.no.test.vidaxl.dk
+***.vidaxl.dk
+acc.vidaxl.dk
+home.vidaxl.dk
+att.test.vidaxl.dk
+staging.vidaxl.dk
+pwa-qas.vidaxl.dk
+www.vidaxl.dk
+development.vidaxl.dk
