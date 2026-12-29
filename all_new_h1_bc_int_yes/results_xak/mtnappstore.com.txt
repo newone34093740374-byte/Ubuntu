@@ -1,3 +1,6 @@
 mail.mtnappstore.com
 www.mtnappstore.com
 wap.mtnappstore.com
+wap.mtnappstore.com
+www.mtnappstore.com
+mail.mtnappstore.com
