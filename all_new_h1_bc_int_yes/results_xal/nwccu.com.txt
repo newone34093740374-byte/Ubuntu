@@ -3,3 +3,11 @@ newmember.nwccu.com
 newmember-admin.nwccu.com
 mortgages.nwccu.com
 www.nwccu.com
+www.newmember.nwccu.com
+https://www.nwccu.com
+www.nwccu.com
+newmember-admin.nwccu.com
+ec2.nwccu.com
+www.newmember-admin.nwccu.com
+newmember.nwccu.com
+mortgages.nwccu.com
