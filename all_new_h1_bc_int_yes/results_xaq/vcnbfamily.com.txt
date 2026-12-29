@@ -1,3 +1,6 @@
 originate-admin.vcnbfamily.com
 www.vcnbfamily.com
 originate-ui.vcnbfamily.com
+www.vcnbfamily.com
+originate-admin.vcnbfamily.com
+originate-ui.vcnbfamily.com
