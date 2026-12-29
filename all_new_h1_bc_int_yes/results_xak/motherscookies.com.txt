@@ -2,3 +2,7 @@ www.motherscookies.com
 dev-identity-us.motherscookies.com
 prod.motherscookies.com
 qa.motherscookies.com
+dev-identity-us.motherscookies.com
+qa.motherscookies.com
+prod.motherscookies.com
+www.motherscookies.com
