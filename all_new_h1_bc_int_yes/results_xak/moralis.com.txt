@@ -2,3 +2,7 @@ admin.moralis.com
 developers.moralis.com
 docs.moralis.com
 www.moralis.com
+docs.moralis.com
+admin.moralis.com
+www.moralis.com
+developers.moralis.com
