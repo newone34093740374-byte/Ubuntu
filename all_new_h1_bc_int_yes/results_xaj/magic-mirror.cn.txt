@@ -4,3 +4,9 @@ api.ar.magic-mirror.cn
 console.ar.magic-mirror.cn
 test-api.ar.magic-mirror.cn
 test-api.mini.magic-mirror.cn
+test-api.ar.magic-mirror.cn
+test-api.mini.magic-mirror.cn
+test-console.ar.magic-mirror.cn
+api.mini.magic-mirror.cn
+api.ar.magic-mirror.cn
+console.ar.magic-mirror.cn
