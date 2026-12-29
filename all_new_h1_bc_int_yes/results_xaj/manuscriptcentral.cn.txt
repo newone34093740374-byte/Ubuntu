@@ -1,1 +1,3 @@
 www.manuscriptcentral.cn
+*.manuscriptcentral.cn
+www.manuscriptcentral.cn
