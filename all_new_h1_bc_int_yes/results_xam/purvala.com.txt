@@ -1,0 +1,6 @@
+mail.purvala.com
+*.purvala.com
+cpanel.purvala.com
+mta-sts.purvala.com
+www.purvala.com
+webdisk.purvala.com
