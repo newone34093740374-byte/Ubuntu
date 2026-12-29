@@ -1,0 +1,5 @@
+mcp.tt-trestle.com
+lyncdiscover.tt-trestle.com
+webmail.tt-trestle.com
+www.tt-trestle.com
+autodiscover.tt-trestle.com

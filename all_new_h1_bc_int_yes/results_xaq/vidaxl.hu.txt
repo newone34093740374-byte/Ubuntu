@@ -9,3 +9,12 @@ att.test.vidaxl.hu
 acc.vidaxl.hu
 metrics.vidaxl.hu
 pwa-qas.vidaxl.hu
+acc.vidaxl.hu
+***.vidaxl.hu
+staging.vidaxl.hu
+test.vidaxl.hu
+www.vidaxl.hu
+development.vidaxl.hu
+sbmwgj.vidaxl.hu
+att.test.vidaxl.hu
+pwa-qas.vidaxl.hu
