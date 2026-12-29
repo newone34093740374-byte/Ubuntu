@@ -1,0 +1,7 @@
+mail.statebnk.com
+newcustomer-admin.statebnk.com
+newcustomer.statebnk.com
+vpn.statebnk.com
+my.statebnk.com
+autodiscover.statebnk.com
+www.statebnk.com
