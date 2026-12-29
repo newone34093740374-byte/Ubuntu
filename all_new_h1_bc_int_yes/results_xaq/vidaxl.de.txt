@@ -8,3 +8,13 @@ mail.vidaxl.de
 staging.vidaxl.de
 development.vidaxl.de
 ***.vidaxl.de
+test.vidaxl.de
+cvzvun.vidaxl.de
+pwa-qas.vidaxl.de
+staging.vidaxl.de
+att.test.vidaxl.de
+acc.vidaxl.de
+development.vidaxl.de
+***.vidaxl.de
+mail.vidaxl.de
+www.vidaxl.de

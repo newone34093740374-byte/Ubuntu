@@ -9,3 +9,14 @@ staging.vidaxl.cz
 www.vidaxl.cz
 ***.vidaxl.cz
 development.vidaxl.cz
+test.vidaxl.cz
+pwa-qas.vidaxl.cz
+*.vidaxl.cz
+metrics.vidaxl.cz
+***.vidaxl.cz
+att.test.vidaxl.cz
+stliom.vidaxl.cz
+staging.vidaxl.cz
+development.vidaxl.cz
+acc.vidaxl.cz
+www.vidaxl.cz

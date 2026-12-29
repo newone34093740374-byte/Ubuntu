@@ -1,0 +1,12 @@
+corda-docs-prod.awsdev.r3.com
+developer.r3.com
+marketplace.r3.com
+partnerportal.r3.com
+customerhub.r3.com
+docs-cbdc.r3.com
+*******.***********.r3.com
+docs.r3.com
+corda-docs-prod-aliases.awsdev.r3.com
+*************.r3.com
+*********.r3.com
+support.r3.com

@@ -8,3 +8,13 @@ chk.oceanfinancial.org
 newaccounts.oceanfinancial.org
 mx02.oceanfinancial.org
 newaccounts-admin.oceanfinancial.org
+smtp.oceanfinancial.org
+autodiscover.oceanfinancial.org
+chk.oceanfinancial.org
+www.oceanfinancial.org
+newaccounts-admin.oceanfinancial.org
+newaccounts.oceanfinancial.org
+online.oceanfinancial.org
+mx02.oceanfinancial.org
+cert.oceanfinancial.org
+mx01.oceanfinancial.org
