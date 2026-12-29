@@ -39,3 +39,4 @@ inference.prod.lovable.net
 *.cloud.nats.prod.lovable.net
 fabric.prod.lovable.net
 camille-link.lovable.net
+www.lovable.net

@@ -13,3 +13,10 @@ www.en.normbau.de
 *.normbau.de
 wwww.normbau.de
 es.normbau.de
+www.normbau.de
+stats.normbau.de
+extranet.normbau.de
+shop.normbau.de
+www.shop.normbau.de
+files.normbau.de
+www.files.normbau.de
