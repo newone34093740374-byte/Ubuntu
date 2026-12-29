@@ -4,3 +4,9 @@
 *.rhapollo.net
 *.pd2.rhapollo.net
 *.pd1.rhapollo.net
+*.pd4.rhapollo.net
+*.pd2.rhapollo.net
+*.pd3.rhapollo.net
+*.pd1.rhapollo.net
+*.rhapollo.net
+*.pd5.rhapollo.net
