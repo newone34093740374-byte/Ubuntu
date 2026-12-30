@@ -33,3 +33,16 @@ cpanel.admin.server.logitechgchallenge.com
 assets.logitechgchallenge.com
 webmail.admin.server.logitechgchallenge.com
 webdisk.logitechgchallenge.com
+mail.logitechgchallenge.com
+italy.logitechgchallenge.com
+server.logitechgchallenge.com
+cpanel.admin.server.logitechgchallenge.com
+whm.admin.server.logitechgchallenge.com
+www.logitechgchallenge.com
+cpanel.logitechgchallenge.com
+webmail.logitechgchallenge.com
+webmail.admin.server.logitechgchallenge.com
+webdisk.admin.server.logitechgchallenge.com
+mail.admin.server.logitechgchallenge.com
+webdisk.logitechgchallenge.com
+admin.server.logitechgchallenge.com
