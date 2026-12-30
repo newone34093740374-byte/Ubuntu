@@ -12,3 +12,11 @@ collect.nordaccount.com
 auth.nordaccount.com
 my.nordaccount.com
 ***.**.nordaccount.com
+collect.nordaccount.com
+s1.nordaccount.com
+***.**.nordaccount.com
+**.nordaccount.com
+my.nordaccount.com
+d.nordaccount.com
+***.nordaccount.com
+auth.nordaccount.com

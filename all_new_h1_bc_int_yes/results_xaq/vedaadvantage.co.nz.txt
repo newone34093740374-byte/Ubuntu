@@ -1,2 +1,5 @@
 www.vedaadvantage.co.nz
 www.vedaadvantage.co.nz
+iqconnect.vedaadvantage.co.nz
+iqconnect.test.vedaadvantage.co.nz
+www.vedaadvantage.co.nz
