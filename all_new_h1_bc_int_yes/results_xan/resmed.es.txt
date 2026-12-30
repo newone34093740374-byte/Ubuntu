@@ -19,3 +19,7 @@ autodiscover.resmed.es
 origin.resmed.es
 www.resmed.es
 mail.resmed.es
+mail.resmed.es
+eudev-www.resmed.es
+www.resmed.es
+autodiscover.resmed.es
