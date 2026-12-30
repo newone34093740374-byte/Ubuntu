@@ -34,3 +34,15 @@ rdweb.veraz.com.ar
 ***.veraz.com.ar
 sp.ignitemarketplace.veraz.com.ar
 st.veraz.com.ar
+***.veraz.com.ar
+online.org.veraz.com.ar
+www.st.veraz.com.ar
+www.veraz.com.ar
+sp.ignitemarketplace.veraz.com.ar
+******.***.veraz.com.ar
+st.veraz.com.ar
+dr.online.org.veraz.com.ar
+rdweb.veraz.com.ar
+prepro.online.org.veraz.com.ar
+sm.ignitemarketplace.veraz.com.ar
+test.online.org.veraz.com.ar

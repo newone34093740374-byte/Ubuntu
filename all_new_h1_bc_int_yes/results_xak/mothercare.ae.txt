@@ -15,3 +15,11 @@ mail.mothercare.ae
 www.mothercare.ae
 qtorzy.mothercare.ae
 *.mothercare.ae
+www.mothercare.ae
+qtorzy.mothercare.ae
+data.mothercare.ae
+mail.mothercare.ae
+***.mothercare.ae
+ip2.mail.mothercare.ae
+ip1.mail.mothercare.ae
+links.mail.mothercare.ae
