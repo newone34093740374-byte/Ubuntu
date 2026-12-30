@@ -2,3 +2,5 @@ mail.resmed.vn
 www.resmed.vn
 mail.resmed.vn
 www.resmed.vn
+www.resmed.vn
+mail.resmed.vn
