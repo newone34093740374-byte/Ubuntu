@@ -14,3 +14,16 @@ point.moony.com
 app.moony.com
 publish-jp.moony.com
 publish-vn.moony.com
+smetrics.moony.com
+jp.moony.com
+app.moony.com
+ww6.moony.com
+ru.moony.com
+publish-jp.moony.com
+vn.moony.com
+www.www.moony.com
+ww42.moony.com
+point.moony.com
+publish-vn.moony.com
+www.moony.com
+test-publish-jp.moony.com
