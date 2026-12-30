@@ -2461,3 +2461,12 @@ nc-mqtt.nordlocker.com
 dev-79be467c1e.api.activity-log.global.nordlocker.com
 dev-971286b40176.webviewer-fonts.global.nordlocker.com
 dev-5e0f9d2df44e.api.activity-log.global.nordlocker.com
+*****.nordlocker.com
+cloud.nordlocker.com
+join.nordlocker.com
+www.nordlocker.com
+****.nordlocker.com
+platform-analytics.nordlocker.com
+***.nordlocker.com
+ucp.nordlocker.com
+api.nordlocker.com
