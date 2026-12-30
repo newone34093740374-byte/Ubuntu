@@ -1,0 +1,2 @@
+www.mpago.la
+*.mpago.la

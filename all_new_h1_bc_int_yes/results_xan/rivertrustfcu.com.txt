@@ -24,3 +24,10 @@ itm.rivertrustfcu.com
 newaccount.rivertrustfcu.com
 info.rivertrustfcu.com
 online.rivertrustfcu.com
+itm.rivertrustfcu.com
+www.rivertrustfcu.com
+online.rivertrustfcu.com
+cert.rivertrustfcu.com
+info.rivertrustfcu.com
+newaccount-admin.rivertrustfcu.com
+newaccount.rivertrustfcu.com
