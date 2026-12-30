@@ -14,3 +14,11 @@ live.lucra.live
 api.lucra.live
 beta.lucra.live
 www.lucra.live
+www.lucra.live
+beta.lucra.live
+stream.lucra.live
+support.lucra.live
+api.lucra.live
+email.lucra.live
+cdn.lucra.live
+live.lucra.live

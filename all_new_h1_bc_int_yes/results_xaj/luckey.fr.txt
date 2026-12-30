@@ -2,3 +2,6 @@ www.luckey.fr
 alpha.luckey.fr
 release.luckey.fr
 www.luckey.fr
+release.luckey.fr
+alpha.luckey.fr
+www.luckey.fr

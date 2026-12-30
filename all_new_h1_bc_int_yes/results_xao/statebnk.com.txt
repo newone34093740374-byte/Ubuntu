@@ -5,3 +5,13 @@ vpn.statebnk.com
 my.statebnk.com
 autodiscover.statebnk.com
 www.statebnk.com
+autodiscover.statebnk.com
+my.statebnk.com
+newcustomer-admin.statebnk.com
+www.statebnk.com
+my-admin.statebnk.com
+newcustomer.statebnk.com
+my-ip.statebnk.com
+vpn.statebnk.com
+mail.statebnk.com
+beta.statebnk.com
