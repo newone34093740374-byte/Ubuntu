@@ -6,3 +6,5 @@ www.treasuryauctions.gov
 *.treasuryauctions.gov
 ns2.treasuryauctions.gov
 ns1.treasuryauctions.gov
+www.treasuryauctions.gov
+*.treasuryauctions.gov
