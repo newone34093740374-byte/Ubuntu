@@ -26,3 +26,8 @@ w.northwesternbank.com
 autodiscover.northwesternbank.com
 newapplications.northwesternbank.com
 customerapplications-admin.northwesternbank.com
+www.northwesternbank.com
+newapplications.northwesternbank.com
+autodiscover.northwesternbank.com
+customerapplications-admin.northwesternbank.com
+mail.northwesternbank.com

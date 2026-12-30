@@ -1,2 +1,4 @@
 www.starbucks.com.tr
 ***.starbucks.com.tr
+www.starbucks.com.tr
+***.starbucks.com.tr
