@@ -7,3 +7,11 @@ hcplussec.psft.biz
 peabodysec.psft.biz
 meg.psft.biz
 nissansec.psft.biz
+peabodysec.psft.biz
+nissansec.psft.biz
+peabodytestsec.psft.biz
+astrasec.psft.biz
+pscolo1.psft.biz
+hcplussec.psft.biz
+astra2009sec.psft.biz
+meg.psft.biz
