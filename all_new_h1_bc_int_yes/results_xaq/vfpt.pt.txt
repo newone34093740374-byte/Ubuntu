@@ -19,3 +19,5 @@ status.securenet.vfpt.pt
 chat.test.securenet.vfpt.pt
 app.vfpt.pt
 test.securenet.vfpt.pt
+test.securenet.vfpt.pt
+app.vfpt.pt

@@ -14,3 +14,7 @@ demo.ntcusa.com
 *.ntcusa.com
 api-uat.ntcusa.com
 smtp.ntcusa.com
+smtp.ntcusa.com
+www.ntcusa.com
+demo.ntcusa.com
+hms.ntcusa.com
