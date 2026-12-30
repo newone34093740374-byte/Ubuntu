@@ -10,3 +10,5 @@ sst.resmedshop.de
 ecom.resmedshop.de
 www.resmedshop.de
 load.sst.resmedshop.de
+www.resmedshop.de
+***.resmedshop.de

@@ -4,3 +4,6 @@ shop.resmed.sg
 shop.resmed.sg
 www.resmed.sg
 mail.resmed.sg
+shop.resmed.sg
+mail.resmed.sg
+www.resmed.sg

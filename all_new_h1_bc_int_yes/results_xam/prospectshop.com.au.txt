@@ -3,3 +3,4 @@ www.blog.prospectshop.com.au
 secure.prospectshop.com.au
 blog.prospectshop.com.au
 www.secure.prospectshop.com.au
+blog.prospectshop.com.au
