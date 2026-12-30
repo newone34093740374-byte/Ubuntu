@@ -1,3 +1,4 @@
 api.moralis-streams.com
 *.moralis-streams.com
 api.moralis-streams.com
+api.moralis-streams.com
