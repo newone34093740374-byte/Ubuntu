@@ -28,3 +28,17 @@ assets.cadelam.be
 sip2.cadelam.be
 connect.cadelam.be
 autodiscover.cadelam.be
+cdn.cadelam.be
+sip2.cadelam.be
+meet.cadelam.be
+Lyncdiscover.cadelam.be
+connect.acpt.cadelam.be
+lyncdiscover.cadelam.be
+autodiscover.cadelam.be
+connect.cadelam.be
+www.cadelam.be
+connect.dvlp.cadelam.be
+mail.cadelam.be
+assets.cadelam.be
+sip.cadelam.be
+*.cadelam.be
