@@ -4,3 +4,4 @@ o1.ptr4993.movilepay.com.br
 o1.ptr4993.movilepay.com.br
 www.movilepay.com.br
 *.movilepay.com.br
+o1.ptr4993.movilepay.com.br

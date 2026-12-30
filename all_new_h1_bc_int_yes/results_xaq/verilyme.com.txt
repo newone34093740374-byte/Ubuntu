@@ -48,3 +48,7 @@ dev.auth.verilyme.com
 dev-unstable.auth.verilyme.com
 dev.enroll.verilyme.com
 vercel-dev.verilyme.com
+auth.verilyme.com
+enroll.verilyme.com
+app.verilyme.com
+www.verilyme.com
