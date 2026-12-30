@@ -34,3 +34,16 @@ packages.npmjs.org
 aaa.npmjs.org
 blog.npmjs.org
 status.npmjs.org
+couch.npmjs.org
+status.npmjs.org
+www.npmjs.org
+yarn.npmjs.org
+blog-test-2.npmjs.org
+blog.npmjs.org
+api.npmjs.org
+blog-test.npmjs.org
+*.npmjs.org
+scratch.npmjs.org
+packages.npmjs.org
+docs.npmjs.org
+registry.npmjs.org
