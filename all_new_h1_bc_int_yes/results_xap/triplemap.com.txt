@@ -9,3 +9,12 @@ webapp.triplemap.com
 licensing.triplemap.com
 download.triplemap.com
 www.triplemap.com
+trbeta4.triplemap.com
+trbeta1.triplemap.com
+sanofi-beta.triplemap.com
+download.triplemap.com
+trbeta5.triplemap.com
+www.triplemap.com
+licensing.triplemap.com
+trbeta3.triplemap.com
+trbeta2.triplemap.com
