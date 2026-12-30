@@ -4,3 +4,7 @@ www.busch-jaeger.com
 www.busch-jaeger.com
 smarterhome.busch-jaeger.com
 my.busch-jaeger.com
+my.busch-jaeger.com
+smarterhome.busch-jaeger.com
+www.busch-jaeger.com
+*.busch-jaeger.com

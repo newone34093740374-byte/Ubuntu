@@ -2,3 +2,9 @@ staging.trdusa.com
 www.trdusa.com
 origin.staging.trdusa.com
 origin.www.trdusa.com
+origin.www.trdusa.com
+staging.trdusa.com
+w.trdusa.com
+www.trdusa.com
+*.trdusa.com
+origin.staging.trdusa.com
