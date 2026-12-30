@@ -6,3 +6,8 @@ site.rewire.com
 webmail.rewire.com
 www.rewire.com
 rates.rewire.com
+www.rewire.com
+*.rewire.com
+webmail.rewire.com
+rates.rewire.com
+site.rewire.com

@@ -3,3 +3,5 @@ sso.veeamgov.com
 sso.veeamgov.com
 mail.veeamgov.com
 www.veeamgov.com
+mail.veeamgov.com
+sso.veeamgov.com
