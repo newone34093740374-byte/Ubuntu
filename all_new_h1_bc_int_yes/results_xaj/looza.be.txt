@@ -2,3 +2,5 @@ www.looza.be
 mail.looza.be
 www.looza.be
 mail.looza.be
+mail.looza.be
+www.looza.be
