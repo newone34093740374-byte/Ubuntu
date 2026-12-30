@@ -5,3 +5,8 @@ newaccounts.montgomerybankoriginate.com
 admin.montgomerybankoriginate.com
 newaccounts.montgomerybankoriginate.com
 admin.montgomerybankoriginate.com
+www.admin.montgomerybankoriginate.com
+www.newaccounts.montgomerybankoriginate.com
+www.montgomerybankoriginate.com
+admin.montgomerybankoriginate.com
+newaccounts.montgomerybankoriginate.com
