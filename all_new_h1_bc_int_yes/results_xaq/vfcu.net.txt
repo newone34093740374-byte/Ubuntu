@@ -11,3 +11,6 @@ smtp.vfcu.net
 colb.vfcu.net
 cert.vfcu.net
 www.colb.vfcu.net
+www.vfcu.net
+cert.vfcu.net
+colb.vfcu.net
