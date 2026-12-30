@@ -6,3 +6,7 @@ www.roadclub.info
 alt.roadclub.info
 staging.roadclub.info
 news.roadclub.info
+staging.roadclub.info
+alt.roadclub.info
+www.roadclub.info
+news.roadclub.info
