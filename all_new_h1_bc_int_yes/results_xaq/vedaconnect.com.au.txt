@@ -4,3 +4,6 @@ anz-prod.vedaconnect.com.au
 anz-cta.vedaconnect.com.au
 www.vedaconnect.com.au
 anz-prod.vedaconnect.com.au
+anz-cta.vedaconnect.com.au
+www.vedaconnect.com.au
+anz-prod.vedaconnect.com.au
