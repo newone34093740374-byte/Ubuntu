@@ -4,3 +4,5 @@ account.nordcheckout.com
 *.nordcheckout.com
 account.nordcheckout.com
 portal.nordcheckout.com
+account.nordcheckout.com
+portal.nordcheckout.com

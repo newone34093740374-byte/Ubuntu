@@ -94,3 +94,11 @@ cp-review.nordlayer.com
 dlp-review.nordlayer.com
 tp.nordlayer.com
 *.stag.us.nordlayer.com
+mixmaxtracking.nordlayer.com
+content.nordlayer.com
+cp.nordlayer.com
+**.nordlayer.com
+partner.nordlayer.com
+help.nordlayer.com
+status.nordlayer.com
+www.nordlayer.com
