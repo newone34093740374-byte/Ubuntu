@@ -20,3 +20,10 @@ shop.normbau.de
 www.shop.normbau.de
 files.normbau.de
 www.files.normbau.de
+files.normbau.de
+shop.normbau.de
+extranet.normbau.de
+www.normbau.de
+stats.normbau.de
+www.shop.normbau.de
+www.files.normbau.de

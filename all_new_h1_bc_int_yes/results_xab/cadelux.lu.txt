@@ -20,3 +20,14 @@ cdn.cadelux.lu
 sip2.cadelux.lu
 meet.cadelux.lu
 connect.acpt.cadelux.lu
+connect.cadelux.lu
+lyncdiscover.cadelux.lu
+meet.cadelux.lu
+connect.acpt.cadelux.lu
+sip.cadelux.lu
+autodiscover.cadelux.lu
+sip2.cadelux.lu
+assets.cadelux.lu
+www.cadelux.lu
+cdn.cadelux.lu
+connect.dvlp.cadelux.lu
