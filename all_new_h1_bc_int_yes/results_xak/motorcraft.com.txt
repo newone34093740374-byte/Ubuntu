@@ -10,3 +10,10 @@ origin.motorcraft.com
 mackit.motorcraft.com
 www.motorcraft.com
 wwwqa.motorcraft.com
+origin.motorcraft.com
+www.origin.motorcraft.com
+www.mackit.motorcraft.com
+wwwqa.motorcraft.com
+mackit.motorcraft.com
+www.motorcraft.com
+e.motorcraft.com

@@ -24,3 +24,12 @@ originate-admin.lsfcu.org
 remote.lsfcu.org
 cert.lsfcu.org
 libertylink.lsfcu.org
+originate-admin.lsfcu.org
+cor-cert.lsfcu.org
+libertylink.lsfcu.org
+remote.lsfcu.org
+originate.lsfcu.org
+online.lsfcu.org
+cert.lsfcu.org
+www.lsfcu.org
+autodiscover.lsfcu.org
