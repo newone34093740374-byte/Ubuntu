@@ -1,2 +1,4 @@
 www.verdia.com
 www.verdia.com
+en.verdia.com
+www.verdia.com
