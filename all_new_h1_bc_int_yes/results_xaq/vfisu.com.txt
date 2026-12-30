@@ -2,3 +2,7 @@ www.vfisu.com
 ***.vfisu.com
 ***.vfisu.com
 www.vfisu.com
+test.vfisu.com
+*.vfisu.com
+***.vfisu.com
+www.vfisu.com
