@@ -10,3 +10,9 @@ mail.monitormyidentity.com
 mail1.mail.monitormyidentity.com
 www.monitormyidentity.com
 beta-enrollment.monitormyidentity.com
+mail.monitormyidentity.com
+enrollment.monitormyidentity.com
+mail2.mail.monitormyidentity.com
+beta-enrollment.monitormyidentity.com
+mail1.mail.monitormyidentity.com
+www.monitormyidentity.com

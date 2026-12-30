@@ -43,3 +43,11 @@ autodiscover.resmed.fr
 origin.resmed.fr
 www.resmed.fr
 partners.resmed.fr
+gpvpnfr1.resmed.fr
+www.partners.resmed.fr
+mail.resmed.fr
+autodiscover.resmed.fr
+www.resmed.fr
+eudev-www.resmed.fr
+dev.resmed.fr
+partners.resmed.fr

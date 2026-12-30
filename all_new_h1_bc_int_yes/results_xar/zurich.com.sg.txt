@@ -15,3 +15,15 @@ w.zurich.com.sg
 claims-uat.zurich.com.sg
 engage.zurich.com.sg
 www.flyeasy.zurich.com.sg
+travel.zurich.com.sg
+travelclaims.zurich.com.sg
+web.edge.zurich.com.sg
+www.zurich.com.sg
+flyeasy.zurich.com.sg
+w.zurich.com.sg
+claims.zurich.com.sg
+www.flyeasy.zurich.com.sg
+claims-uat.zurich.com.sg
+engage.zurich.com.sg
+image.engage.zurich.com.sg
+retail.zurich.com.sg

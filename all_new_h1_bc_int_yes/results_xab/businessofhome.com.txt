@@ -12,3 +12,14 @@ news.businessofhome.com
 r.news.businessofhome.com
 stg.businessofhome.com
 link.businessofhome.com
+dsar.businessofhome.com
+*.businessofhome.com
+stg.businessofhome.com
+*.pr.businessofhome.com
+img.news.businessofhome.com
+www.businessofhome.com
+nextcloud.businessofhome.com
+r.news.businessofhome.com
+news.businessofhome.com
+prd.businessofhome.com
+link.businessofhome.com
