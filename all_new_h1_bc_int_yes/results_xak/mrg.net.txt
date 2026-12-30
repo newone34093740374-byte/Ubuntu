@@ -13,3 +13,7 @@ pf.mrg.net
 www.mrg.net
 dataminer2.mrg.net
 *.mrg.net
+svsptest.text.mrg.net
+www.mrg.net
+upsilon.mrg.net
+support.mrg.net
