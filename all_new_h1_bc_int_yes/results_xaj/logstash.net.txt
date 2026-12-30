@@ -1,3 +1,7 @@
 www.logstash.net
 *.logstash.net
 www.logstash.net
+www.logstash.net
+cookbook.logstash.net
+demo3.logstash.net
+demo.logstash.net
