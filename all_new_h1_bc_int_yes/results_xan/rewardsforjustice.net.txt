@@ -7,3 +7,5 @@ www.rewardsforjustice.net
 go.rewardsforjustice.net
 static.rewardsforjustice.net
 www.rewardsforjustice.net
+www.rewardsforjustice.net
+static.rewardsforjustice.net
