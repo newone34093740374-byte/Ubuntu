@@ -1,3 +1,7 @@
 api.qualified-dev.com
 app.qualified-dev.com
 ws.qualified-dev.com
+*.qualified-dev.com
+app.qualified-dev.com
+ws.qualified-dev.com
+api.qualified-dev.com
