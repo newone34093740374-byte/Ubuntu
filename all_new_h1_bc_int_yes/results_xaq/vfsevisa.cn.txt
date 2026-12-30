@@ -4,3 +4,8 @@ phlportal.vfsevisa.cn
 phlonline.vfsevisa.cn
 phlapi.vfsevisa.cn
 phlonline.vfsevisa.cn
+*.vfsevisa.cn
+brazil.vfsevisa.cn
+phlportal.vfsevisa.cn
+phlonline.vfsevisa.cn
+phlapi.vfsevisa.cn
