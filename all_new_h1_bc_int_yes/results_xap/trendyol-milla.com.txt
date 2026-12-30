@@ -10,3 +10,15 @@ stage.trendyol-milla.com
 smars.trendyol-milla.com
 moon.trendyol-milla.com
 venus.trendyol-milla.com
+stage.trendyol-milla.com
+preprod.trendyol-milla.com
+smars.trendyol-milla.com
+earth.trendyol-milla.com
+venus.trendyol-milla.com
+dev.trendyol-milla.com
+svenus.trendyol-milla.com
+www.trendyol-milla.com
+searth.trendyol-milla.com
+mars.trendyol-milla.com
+abc.trendyol-milla.com
+moon.trendyol-milla.com
