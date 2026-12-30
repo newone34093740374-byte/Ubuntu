@@ -1,1 +1,3 @@
 www.ps-radiocom.com
+*.ps-radiocom.com
+www.ps-radiocom.com
