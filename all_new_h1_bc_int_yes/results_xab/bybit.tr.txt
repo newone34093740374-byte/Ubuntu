@@ -31,3 +31,17 @@ static.bybit.tr
 api.bybit.tr
 *.unify-test-1.bybit.tr
 www.bybit.tr
+announcements.bybit.tr
+public.bybit.tr
+i.bybit.tr
+learn.bybit.tr
+partner.bybit.tr
+ws2.bybit.tr
+testnet.bybit.tr
+static.bybit.tr
+api2.bybit.tr
+www.bybit.tr
+api.bybit.tr
+stream.bybit.tr
+api2-testnet.bybit.tr
+ws2-testnet.bybit.tr
