@@ -22,3 +22,15 @@ business-remote.luminor.lv
 onboarding.luminor.lv
 ib.luminor.lv
 www.luminor.lv
+old.luminor.lv
+remote.luminor.lv
+ib.luminor.lv
+www.luminor.lv
+stage.luminor.lv
+business-remote.luminor.lv
+onboarding.luminor.lv
+trade.luminor.lv
+business-onboarding.luminor.lv
+join.luminor.lv
+test.luminor.lv
+business-videocall.luminor.lv

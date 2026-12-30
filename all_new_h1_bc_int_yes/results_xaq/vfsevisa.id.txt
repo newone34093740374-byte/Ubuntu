@@ -16,3 +16,12 @@ idnportal.vfsevisa.id
 indonesiavoa.vfsevisa.id
 idnonline.vfsevisa.id
 indonesia-uat.vfsevisa.id
+idnportal.vfsevisa.id
+idn-api-ops.vfsevisa.id
+indonesia-uat-ops.vfsevisa.id
+www.vfsevisa.id
+idnonline.vfsevisa.id
+idn-api-app.vfsevisa.id
+indonesia-uat.vfsevisa.id
+indonesiavoa.vfsevisa.id
+indonesia-uat-app.vfsevisa.id
