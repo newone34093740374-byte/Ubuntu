@@ -23,3 +23,6 @@ lists.verifycv.com.au
 commbank.verifycv.com.au
 downeredi.verifycv.com.au
 www.w.verifycv.com.au
+secure.verifycv.com.au
+www.verifycv.com.au
+lists.verifycv.com.au

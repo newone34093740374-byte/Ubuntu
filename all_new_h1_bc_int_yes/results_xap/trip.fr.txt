@@ -1,2 +1,3 @@
 *.trip.fr
 www.trip.fr
+www.trip.fr
