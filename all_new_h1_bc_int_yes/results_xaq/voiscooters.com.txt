@@ -6,3 +6,11 @@ privacy.voiscooters.com
 shop.voiscooters.com
 club.voiscooters.com
 docs.voiscooters.com
+club.voiscooters.com
+www.voiscooters.com
+www.mecenat.voiscooters.com
+shop.voiscooters.com
+privacy.voiscooters.com
+docs.voiscooters.com
+mecenat.voiscooters.com
+brand.voiscooters.com

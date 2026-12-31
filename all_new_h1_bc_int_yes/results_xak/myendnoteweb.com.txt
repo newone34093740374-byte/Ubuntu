@@ -6,3 +6,11 @@ us.myendnoteweb.com
 stable.myendnoteweb.com
 account.myendnoteweb.com
 www.myendnoteweb.com
+account.myendnoteweb.com
+services.myendnoteweb.com
+***.myendnoteweb.com
+*.myendnoteweb.com
+malcolm.myendnoteweb.com
+stable.myendnoteweb.com
+us.myendnoteweb.com
+www.myendnoteweb.com
