@@ -1,0 +1,8 @@
+cs.securegatewayaccess.com
+secure.securegatewayaccess.com
+www.securegatewayaccess.com
+customerservice.securegatewayaccess.com
+rps.securegatewayaccess.com
+ns1.securegatewayaccess.com
+ns2.securegatewayaccess.com
+beta.securegatewayaccess.com

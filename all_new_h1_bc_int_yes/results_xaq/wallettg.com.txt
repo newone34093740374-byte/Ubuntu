@@ -1,0 +1,7 @@
+alectryon.wallettg.com
+p2p.wallettg.com
+events-gateway.wallettg.com
+*.wallettg.com
+www.wallettg.com
+daos.wallettg.com
+toncenter.wallettg.com

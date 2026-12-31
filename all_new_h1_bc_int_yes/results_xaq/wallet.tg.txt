@@ -1,0 +1,5 @@
+help.wallet.tg
+docs.wallet.tg
+help.ru.wallet.tg
+pay.wallet.tg
+www.wallet.tg
