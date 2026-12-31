@@ -1,0 +1,12 @@
+dev.mymoney.gov
+stg.mymoney.gov
+www.mymoney.gov
+test.mymoney.gov
+uat.mymoney.gov
+auth.mymoney.gov
+*.mymoney.gov
+auth2.mymoney.gov
+edit.mymoney.gov
+origins.mymoney.gov
+stg2.mymoney.gov
+ci.mymoney.gov

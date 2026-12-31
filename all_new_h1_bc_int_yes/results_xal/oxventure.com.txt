@@ -1,0 +1,2 @@
+cmpsp.oxventure.com
+*.oxventure.com
