@@ -1,0 +1,2 @@
+*.wc-frisch.de
+wiesenpiesler.wc-frisch.de
