@@ -1,0 +1,10 @@
+map.twinmotion.com
+support.twinmotion.com
+***.twinmotion.com
+*****.twinmotion.com
+www.twinmotion.com
+plugin.twinmotion.com
+www2.twinmotion.com
+forum.twinmotion.com
+launcher.twinmotion.com
+tracking.twinmotion.com
