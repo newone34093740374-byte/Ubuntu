@@ -1,1 +1,3 @@
 www.mtnusatopup.com
+*.mtnusatopup.com
+www.mtnusatopup.com
