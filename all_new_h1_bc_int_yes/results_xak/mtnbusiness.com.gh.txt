@@ -8,3 +8,12 @@ www.mtnbusiness.com.gh
 smtp4.mtnbusiness.com.gh
 smtp.mtnbusiness.com.gh
 smtp3.mtnbusiness.com.gh
+autodiscover.mtnbusiness.com.gh
+*.qa.mtnbusiness.com.gh
+smtp3.mtnbusiness.com.gh
+smtp.mtnbusiness.com.gh
+panel.mtnbusiness.com.gh
+*.dev.mtnbusiness.com.gh
+www.mtnbusiness.com.gh
+smtp4.mtnbusiness.com.gh
+smtp2.mtnbusiness.com.gh
