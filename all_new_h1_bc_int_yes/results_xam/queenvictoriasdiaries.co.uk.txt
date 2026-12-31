@@ -1,2 +1,4 @@
 *.queenvictoriasdiaries.co.uk
 www.queenvictoriasdiaries.co.uk
+*.queenvictoriasdiaries.co.uk
+www.queenvictoriasdiaries.co.uk
