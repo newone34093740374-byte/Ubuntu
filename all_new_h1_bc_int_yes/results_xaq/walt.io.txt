@@ -1,0 +1,15 @@
+link.walt.io
+ar.test.walt.io
+help.walt.io
+help.uz.ru.walt.io
+live.walt.io
+help.ru.walt.io
+www.m.walt.io
+www.walt.io
+pay.walt.io
+docs.walt.io
+en-test.walt.io
+m.walt.io
+help.uz.walt.io
+*.walt.io
+en.test.walt.io
