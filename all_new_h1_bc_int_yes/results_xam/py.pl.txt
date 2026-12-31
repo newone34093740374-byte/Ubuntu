@@ -3,3 +3,5 @@ zakupy.py.pl
 www.py.pl
 zakupy.py.pl
 xxx.py.pl
+zakupy.py.pl
+xxx.py.pl
