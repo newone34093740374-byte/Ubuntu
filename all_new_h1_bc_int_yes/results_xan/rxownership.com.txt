@@ -4,3 +4,6 @@ www.rxownership.com
 www.rxownership.com
 *.rxownership.com
 m.rxownership.com
+www.rxownership.com
+m.rxownership.com
+*.rxownership.com

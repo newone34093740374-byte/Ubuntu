@@ -13,3 +13,11 @@ hostmaster.mapmr.com
 ****.mapmr.com
 www.mapmr.com
 vfretail.mapmr.com
+*.mapmr.com
+hostmaster.mapmr.com
+***.mapmr.com
+www.mapmr.com
+veon.mapmr.com
+vfretail.mapmr.com
+****.mapmr.com
+sonae.mapmr.com
