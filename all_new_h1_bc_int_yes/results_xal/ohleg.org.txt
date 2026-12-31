@@ -33,3 +33,13 @@ smartrms2013.ohleg.org
 *****.ohleg.org
 *******.ohleg.org
 fwww.ohleg.org
+seweb.ohleg.org
+******.ohleg.org
+***********.ohleg.org
+selfservice.ohleg.org
+m.ohleg.org
+*.ohleg.org
+*****.ohleg.org
+www.ohleg.org
+***.ohleg.org
+*******.ohleg.org

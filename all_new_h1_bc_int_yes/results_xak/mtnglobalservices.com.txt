@@ -1,3 +1,5 @@
 *.mtnglobalservices.com
 www.mtnglobalservices.com
 www.mtnglobalservices.com
+www.mtnglobalservices.com
+*.mtnglobalservices.com
