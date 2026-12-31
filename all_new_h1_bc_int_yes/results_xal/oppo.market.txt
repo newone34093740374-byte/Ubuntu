@@ -1,0 +1,5 @@
+ns1.oppo.market
+com.oppo.market
+ns4.oppo.market
+ns3.oppo.market
+ns2.oppo.market
