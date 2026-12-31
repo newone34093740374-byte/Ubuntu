@@ -4,3 +4,9 @@ assistenza.multigestionale.com
 adminmotori.multigestionale.com
 motori.multigestionale.com
 cdn.multigestionale.com
+*.multigestionale.com
+motori.multigestionale.com
+staging.multigestionale.com
+cdn.multigestionale.com
+assistenza.multigestionale.com
+adminmotori.multigestionale.com
