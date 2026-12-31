@@ -1,0 +1,15 @@
+*.myra.gov
+www.get.myra.gov
+college.myra.gov
+www.refund.myra.gov
+www.save.myra.gov
+www.college.myra.gov
+www.info.myra.gov
+info.myra.gov
+save.myra.gov
+refund.myra.gov
+www.myra.gov
+get.myra.gov
+tax.myra.gov
+about.myra.gov
+www.about.myra.gov
