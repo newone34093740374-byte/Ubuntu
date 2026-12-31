@@ -9,3 +9,14 @@ lansweeper.mybankfirst.bank
 www.mybankfirst.bank
 ncritmapp.mybankfirst.bank
 link.mybankfirst.bank
+www.newaccts.mybankfirst.bank
+newaccts.mybankfirst.bank
+www.mybankfirst.bank
+www.newaccts-admin.mybankfirst.bank
+www.ncritmapp.mybankfirst.bank
+www.lansweeper.mybankfirst.bank
+*.mybankfirst.bank
+lansweeper.mybankfirst.bank
+ncritmapp.mybankfirst.bank
+link.mybankfirst.bank
+newaccts-admin.mybankfirst.bank
