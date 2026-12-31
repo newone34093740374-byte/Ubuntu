@@ -10,3 +10,10 @@ news.marionnaud.paris
 res.news.marionnaud.paris
 mta-sts.marionnaud.paris
 m.news.marionnaud.paris
+*.marionnaud.paris
+mta-sts.news.marionnaud.paris
+m.news.marionnaud.paris
+news.marionnaud.paris
+mta-sts.marionnaud.paris
+t.news.marionnaud.paris
+res.news.marionnaud.paris
