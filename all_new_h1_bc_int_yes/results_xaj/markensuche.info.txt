@@ -1,2 +1,12 @@
 ww99.markensuche.info
 www.markensuche.info
+cache.markensuche.info
+www.markensuche.info
+m.markensuche.info
+dev.markensuche.info
+cdn.markensuche.info
+ww7.markensuche.info
+test.markensuche.info
+search.markensuche.info
+admin.markensuche.info
+api.markensuche.info
