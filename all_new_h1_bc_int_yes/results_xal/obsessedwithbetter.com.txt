@@ -3,3 +3,6 @@ www.obsessedwithbetter.com
 *.obsessedwithbetter.com
 mail.obsessedwithbetter.com
 www.obsessedwithbetter.com
+*.obsessedwithbetter.com
+www.obsessedwithbetter.com
+mail.obsessedwithbetter.com
