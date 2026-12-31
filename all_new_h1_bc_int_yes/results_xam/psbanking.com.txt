@@ -16,3 +16,12 @@ olb-test.psbanking.com
 www.olb-test.psbanking.com
 www.psbanking.com
 dev.psbanking.com
+lending.psbanking.com
+*.psbanking.com
+olb-test.psbanking.com
+olb.psbanking.com
+www.psbanking.com
+mortgage.psbanking.com
+dev.psbanking.com
+www.olb-test.psbanking.com
+www.olb.psbanking.com
