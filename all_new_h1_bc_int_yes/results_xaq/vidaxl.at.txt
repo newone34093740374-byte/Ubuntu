@@ -17,3 +17,14 @@ mail.vidaxl.at
 wozdcc.vidaxl.at
 *.vidaxl.at
 ***.vidaxl.at
+metrics.vidaxl.at
+pwa-qas.vidaxl.at
+wozdcc.vidaxl.at
+www.vidaxl.at
+home.vidaxl.at
+development.vidaxl.at
+***.vidaxl.at
+staging.vidaxl.at
+att.test.vidaxl.at
+mail.vidaxl.at
+*.vidaxl.at
