@@ -1,0 +1,15 @@
+core-api.dev.myndr.nl
+bibliotheek.myndr.nl
+status.myndr.nl
+www-dev.myndr.nl
+mc.myndr.nl
+kb.myndr.nl
+tracking.myndr.nl
+dashboard.dev.myndr.nl
+mob-dev.myndr.nl
+links.support.myndr.nl
+www.myndr.nl
+forum.myndr.nl
+osd.myndr.nl
+support.myndr.nl
+help.myndr.nl
