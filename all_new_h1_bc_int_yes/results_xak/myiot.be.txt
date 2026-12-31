@@ -1,0 +1,2 @@
+halo.myiot.be
+nimbus.myiot.be

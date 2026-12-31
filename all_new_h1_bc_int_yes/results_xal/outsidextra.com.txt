@@ -1,0 +1,4 @@
+www.outsidextra.com
+store.outsidextra.com
+cmpsp.outsidextra.com
+*.outsidextra.com
