@@ -3,3 +3,8 @@ pp.onsexprime.fr
 admin-pp.onsexprime.fr
 adm.onsexprime.fr
 admin.onsexprime.fr
+adm.onsexprime.fr
+admin.onsexprime.fr
+admin-pp.onsexprime.fr
+pp.onsexprime.fr
+www.onsexprime.fr
