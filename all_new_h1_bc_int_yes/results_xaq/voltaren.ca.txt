@@ -1,0 +1,5 @@
+testing-data-ca.voltaren.ca
+www.voltaren.ca
+uat-data-ca.voltaren.ca
+*.voltaren.ca
+ca-data.voltaren.ca
