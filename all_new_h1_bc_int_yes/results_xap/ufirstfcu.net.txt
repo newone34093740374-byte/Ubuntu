@@ -1,0 +1,14 @@
+ufirst-mbg-01.ufirstfcu.net
+www.micc.ufirstfcu.net
+www.ufirstfcu.net
+cert.ufirstfcu.net
+www.ufirst-mbg-01.ufirstfcu.net
+estateplanning.ufirstfcu.net
+www.cert.ufirstfcu.net
+www.online.ufirstfcu.net
+lk.ufirstfcu.net
+text.ufirstfcu.net
+remote.ufirstfcu.net
+*.ufirstfcu.net
+micc.ufirstfcu.net
+online.ufirstfcu.net

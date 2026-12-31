@@ -1,2 +1,4 @@
 www.muji.com.sa
 data.muji.com.sa
+www.muji.com.sa
+data.muji.com.sa
