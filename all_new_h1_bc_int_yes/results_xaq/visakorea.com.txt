@@ -4,3 +4,9 @@ staging.visakorea.com
 www.visakorea.com
 localhost.visakorea.com
 6912567-origin.staging.visakorea.com
+6912567-origin.staging.visakorea.com
+staging.visakorea.com
+www.visakorea.com
+881347-origin.www.visakorea.com
+localhost.visakorea.com
+dev.visakorea.com
