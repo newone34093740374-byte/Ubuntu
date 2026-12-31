@@ -3,3 +3,8 @@ www.tshis.com
 info.tshis.com
 qapdrhealth.tshis.com
 ns1.tshis.com
+ns2.tshis.com
+info.tshis.com
+ns1.tshis.com
+www.tshis.com
+qapdrhealth.tshis.com
