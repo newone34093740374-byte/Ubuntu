@@ -1,0 +1,9 @@
+forum.opera.news
+eg.opera.news
+ke.opera.news
+za.opera.news
+gh.opera.news
+ng.opera.news
+shoppingadvice.opera.news
+*.opera.news
+ci.opera.news
