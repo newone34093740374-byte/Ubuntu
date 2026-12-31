@@ -1,0 +1,6 @@
+origin.royalcaninclub.hr
+stage.v2.royalcaninclub.hr
+www.royalcaninclub.hr
+origin.stage.v2.royalcaninclub.hr
+origin.stage.royalcaninclub.hr
+stage.royalcaninclub.hr
