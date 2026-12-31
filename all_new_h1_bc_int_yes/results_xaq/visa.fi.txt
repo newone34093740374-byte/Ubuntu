@@ -3,3 +3,8 @@ mail.visa.fi
 www.visa.fi
 promo.visa.fi
 7282343-rackspaceorgin.visa.fi
+www.visa.fi
+7282343-rackspaceorgin.visa.fi
+email.promo.visa.fi
+mail.visa.fi
+promo.visa.fi
