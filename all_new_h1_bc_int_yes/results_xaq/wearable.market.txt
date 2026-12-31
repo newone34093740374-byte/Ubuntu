@@ -1,0 +1,2 @@
+www.wearable.market
+*.wearable.market
