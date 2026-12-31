@@ -4,3 +4,14 @@ www.saratogafcu.org
 online.saratogafcu.org
 vpn.saratogafcu.org
 mail.saratogafcu.org
+mail.saratogafcu.org
+vpn.saratogafcu.org
+www.online.saratogafcu.org
+www.cert.saratogafcu.org
+online.saratogafcu.org
+server-exchange.saratogafcu.org
+autodiscover.saratogafcu.org
+cert.saratogafcu.org
+www.saratogafcu.org
+w.saratogafcu.org
+mail2.saratogafcu.org
