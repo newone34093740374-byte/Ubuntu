@@ -1,1 +1,2 @@
 doc.openvela.com
+*.openvela.com
