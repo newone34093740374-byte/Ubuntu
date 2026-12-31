@@ -2,3 +2,9 @@
 *.b-us.rtbscale.com
 res.rtbscale.com
 b-us.rtbscale.com
+px.rtbscale.com
+t.rtbscale.com
+gramme.rtbscale.com
+res.rtbscale.com
+davidrubenstein.rtbscale.com
+b-us.rtbscale.com

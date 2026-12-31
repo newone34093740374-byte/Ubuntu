@@ -6,3 +6,7 @@ mailsafe.oldsouthfcu.com
 www.oldsouthfcu.com
 autodiscover.oldsouthfcu.com
 securetext.oldsouthfcu.com
+autodiscover.oldsouthfcu.com
+mailsafe.oldsouthfcu.com
+securetext.oldsouthfcu.com
+www.oldsouthfcu.com
