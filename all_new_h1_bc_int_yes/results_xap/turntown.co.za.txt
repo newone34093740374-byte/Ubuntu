@@ -1,3 +1,6 @@
 lyncdiscover.turntown.co.za
 www.turntown.co.za
 autodiscover.turntown.co.za
+autodiscover.turntown.co.za
+www.turntown.co.za
+lyncdiscover.turntown.co.za
