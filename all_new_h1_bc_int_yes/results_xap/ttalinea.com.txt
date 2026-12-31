@@ -1,1 +1,4 @@
 www.ttalinea.com
+www.ttalinea.com
+staging6.ttalinea.com
+www.staging6.ttalinea.com
