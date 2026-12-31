@@ -18,3 +18,12 @@ www.online.rutgersfcu.org
 virtuoso.rutgersfcu.org
 online.rutgersfcu.org
 mortgages.rutgersfcu.org
+w.rutgersfcu.org
+virtuoso.rutgersfcu.org
+www.w.rutgersfcu.org
+www.rutgersfcu.org
+cert.rutgersfcu.org
+virttest.rutgersfcu.org
+fonline.rutgersfcu.org
+mortgages.rutgersfcu.org
+online.rutgersfcu.org
