@@ -20,3 +20,13 @@ staging.vidaxl.ee
 metrics.vidaxl.ee
 att.test.vidaxl.ee
 www.vidaxl.ee
+development.vidaxl.ee
+home.vidaxl.ee
+staging.vidaxl.ee
+bbwqcs.vidaxl.ee
+att.test.vidaxl.ee
+acc.vidaxl.ee
+www.vidaxl.ee
+test.vidaxl.ee
+***.vidaxl.ee
+pwa-qas.vidaxl.ee

@@ -18,3 +18,14 @@ staging.vidaxl.dk
 pwa-qas.vidaxl.dk
 www.vidaxl.dk
 development.vidaxl.dk
+staging.vidaxl.dk
+acc.vidaxl.dk
+metrics.vidaxl.dk
+test.vidaxl.dk
+www.vidaxl.dk
+yszedg.vidaxl.dk
+***.vidaxl.dk
+att.test.vidaxl.dk
+*.vidaxl.dk
+development.vidaxl.dk
+pwa-qas.vidaxl.dk

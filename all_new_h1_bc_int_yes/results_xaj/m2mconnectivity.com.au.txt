@@ -14,3 +14,15 @@ cpcalendars.m2mconnectivity.com.au
 cpcontacts.m2mconnectivity.com.au
 www.3gshutdown.m2mconnectivity.com.au
 webmail.m2mconnectivity.com.au
+mail.m2mconnectivity.com.au
+cpcalendars.m2mconnectivity.com.au
+link.m2mconnectivity.com.au
+www.3gshutdown.m2mconnectivity.com.au
+cpanel.m2mconnectivity.com.au
+www.m2mconnectivity.com.au
+cpcontacts.m2mconnectivity.com.au
+proxy-ssl.webflow.com.m2mconnectivity.com.au
+webmail.m2mconnectivity.com.au
+blog.m2mconnectivity.com.au
+webdisk.m2mconnectivity.com.au
+3gshutdown.m2mconnectivity.com.au
