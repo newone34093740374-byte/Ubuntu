@@ -4,3 +4,9 @@ e.tucarro.com
 w3.tucarro.com
 ad.tucarro.com
 *.tucarro.com
+www.tucarro.com
+w4.tucarro.com
+e.tucarro.com
+w3.tucarro.com
+ad.tucarro.com
+*.tucarro.com
