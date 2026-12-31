@@ -20,3 +20,15 @@ att.test.vidaxl.hr
 home.vidaxl.hr
 development.vidaxl.hr
 acc.vidaxl.hr
+acc.vidaxl.hr
+pwa-qas.vidaxl.hr
+metrics.vidaxl.hr
+***.vidaxl.hr
+*.vidaxl.hr
+att.test.vidaxl.hr
+development.vidaxl.hr
+test.vidaxl.hr
+home.vidaxl.hr
+sqtivj.vidaxl.hr
+www.vidaxl.hr
+staging.vidaxl.hr

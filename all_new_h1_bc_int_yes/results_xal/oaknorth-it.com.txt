@@ -16,3 +16,11 @@ acorn-website.oaknorth-it.com
 websitetest.oaknorth-it.com
 smartfiles.oaknorth-it.com
 bank-website.oaknorth-it.com
+smartfiles.oaknorth-it.com
+web01.oaknorth-it.com
+bank-website.oaknorth-it.com
+websitetest.oaknorth-it.com
+newweb-test.oaknorth-it.com
+jira.oaknorth-it.com
+oaknorth-pwsdelme.oaknorth-it.com
+acorn-website.oaknorth-it.com
