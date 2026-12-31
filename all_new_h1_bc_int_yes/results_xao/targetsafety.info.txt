@@ -1,0 +1,16 @@
+alpha2.targetsafety.info
+mgralpha.targetsafety.info
+bioinfogate.alpha.targetsafety.info
+www.targetsafety.info
+bioinfogate.beta.targetsafety.info
+apialpha.targetsafety.info
+mgr.targetsafety.info
+alpha.targetsafety.info
+api.targetsafety.info
+www.alpha.targetsafety.info
+alphafw.targetsafety.info
+beta.targetsafety.info
+www.alpha2.targetsafety.info
+www.api.targetsafety.info
+*.internal.targetsafety.info
+*.targetsafety.info
