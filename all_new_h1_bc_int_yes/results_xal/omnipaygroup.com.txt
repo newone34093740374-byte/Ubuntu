@@ -17,3 +17,17 @@ cn3-syd1.omnipaygroup.com
 esh-www.omnipaygroup.com
 autodiscover.omnipaygroup.com
 cn3-syd2.omnipaygroup.com
+lyncext.omnipaygroup.com
+cn3-syd1.omnipaygroup.com
+esh-www.omnipaygroup.com
+www2-cat.omnipaygroup.com
+cn3.omnipaygroup.com
+dialin.omnipaygroup.com
+meet.omnipaygroup.com
+www.gslb.omnipaygroup.com
+lyncdiscover.omnipaygroup.com
+www.omnipaygroup.com
+cn3-syd2.omnipaygroup.com
+www2.omnipaygroup.com
+equ-www.omnipaygroup.com
+autodiscover.omnipaygroup.com

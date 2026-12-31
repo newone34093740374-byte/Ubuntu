@@ -4,3 +4,6 @@ www.turntown.co.uk
 www.remote.turntown.co.uk
 lyncdiscover.turntown.co.uk
 srv1.turntown.co.uk
+autodiscover.turntown.co.uk
+srv1.turntown.co.uk
+www.turntown.co.uk
