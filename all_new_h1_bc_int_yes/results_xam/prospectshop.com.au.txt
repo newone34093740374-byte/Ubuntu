@@ -4,3 +4,8 @@ secure.prospectshop.com.au
 blog.prospectshop.com.au
 www.secure.prospectshop.com.au
 blog.prospectshop.com.au
+www.blog.prospectshop.com.au
+blog.prospectshop.com.au
+www.prospectshop.com.au
+www.secure.prospectshop.com.au
+secure.prospectshop.com.au

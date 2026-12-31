@@ -42,3 +42,13 @@ www.prous.com
 downloads.prous.com
 integritymetrics.prous.com
 journals.prous.com
+rtmp.prous.com
+downloads.prous.com
+integritymetrics.prous.com
+www.prous.com
+*.prous.com
+buy.journals.prous.com
+journals.prous.com
+cmsportal.prous.com
+webcasts.prous.com
+integrity.prous.com

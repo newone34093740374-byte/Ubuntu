@@ -1,1 +1,6 @@
 in.opr.news
+id.opr.news
+www.opr.news
+in.opr.news
+s.opr.news
+*.opr.news

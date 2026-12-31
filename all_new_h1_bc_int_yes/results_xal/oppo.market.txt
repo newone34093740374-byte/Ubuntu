@@ -3,3 +3,15 @@ com.oppo.market
 ns4.oppo.market
 ns3.oppo.market
 ns2.oppo.market
+www.oppo.market
+id.oppo.market
+*.android.packageinstaller-com.oppo.market
+packageinstaller-com.oppo.market
+*.com.oppo.market
+*.packageinstaller-com.oppo.market
+*.google.android.packageinstaller-com.oppo.market
+*.oppo.market
+com.oppo.market
+android.packageinstaller-com.oppo.market
+google.android.packageinstaller-com.oppo.market
+*.id.oppo.market

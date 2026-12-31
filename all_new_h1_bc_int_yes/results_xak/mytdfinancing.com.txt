@@ -1,0 +1,6 @@
+rh.mytdfinancing.com
+www.mytdfinancing.com
+secure.mytdfinancing.com
+www1.mytdfinancing.com
+test.dev.mytdfinancing.com
+www.secure.mytdfinancing.com

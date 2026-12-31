@@ -7,3 +7,12 @@ covid-singa.operanewsapp.com
 sea-test.operanewsapp.com
 *.operanewsapp.com
 us.operanewsapp.com
+covid-singa.operanewsapp.com
+www-test.operanewsapp.com
+covid-ams.operanewsapp.com
+us.operanewsapp.com
+sea-test.operanewsapp.com
+*.operanewsapp.com
+sea.operanewsapp.com
+www.operanewsapp.com
+mail.operanewsapp.com

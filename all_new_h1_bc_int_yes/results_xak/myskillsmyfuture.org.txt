@@ -1,0 +1,8 @@
+*.myskillsmyfuture.org
+webservices-dc4.myskillsmyfuture.org
+www.community.myskillsmyfuture.org
+stagepreview.myskillsmyfuture.org
+stage.myskillsmyfuture.org
+community.myskillsmyfuture.org
+www-dc4.myskillsmyfuture.org
+www.myskillsmyfuture.org

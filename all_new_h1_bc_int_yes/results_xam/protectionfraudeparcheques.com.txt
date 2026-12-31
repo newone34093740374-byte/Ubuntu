@@ -2,3 +2,6 @@ www.protectionfraudeparcheques.com
 dh.protectionfraudeparcheques.com
 www.protectionfraudeparcheques.com
 dh.protectionfraudeparcheques.com
+www.protectionfraudeparcheques.com
+dh.protectionfraudeparcheques.com
+*.protectionfraudeparcheques.com
