@@ -1,0 +1,10 @@
+mx.scpcnet.com.br
+ns2.scpcnet.com.br
+php2bvs.scpcnet.com.br
+phpcorph.scpcnet.com.br
+web.scpcnet.com.br
+www.scpcnet.com.br
+phpcorp.scpcnet.com.br
+www1.scpcnet.com.br
+ns.scpcnet.com.br
+autodiscover.scpcnet.com.br
