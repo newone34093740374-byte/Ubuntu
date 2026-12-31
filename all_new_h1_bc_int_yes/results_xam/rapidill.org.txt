@@ -4,3 +4,9 @@ newsite.rapidill.org
 *.rapidill.org
 www.rapidill.org
 chase.rapidill.org
+mail.rapidill.org
+chase.rapidill.org
+*.rapidill.org
+www.rapidill.org
+newsite.rapidill.org
+*.dev.bedrock.rapidill.org
