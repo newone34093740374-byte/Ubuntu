@@ -22,3 +22,16 @@ mail.psa.gov
 voltage-pp-0000.psa.gov
 www.pueblo.gsa.psa.gov
 mws.psa.gov
+mail.psa.gov
+www.mws-uat.psa.gov
+intactws.psa.gov
+services.psa.gov
+voltage-pp-0000.psa.gov
+www.mws.psa.gov
+www.mws-dev.psa.gov
+mws-uat.psa.gov
+voltage-ps-0000.psa.gov
+*.psa.gov
+mws-dev.psa.gov
+mws.psa.gov
+www.psa.gov
