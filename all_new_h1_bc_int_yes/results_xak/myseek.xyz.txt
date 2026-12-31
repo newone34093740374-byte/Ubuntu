@@ -1,0 +1,16 @@
+autodiscover.myseek.xyz
+toc.myseek.xyz
+forms.myseek.xyz
+sy-oob.myseek.xyz
+vendor.myseek.xyz
+m1-vpngw01.myseek.xyz
+go.myseek.xyz
+citrix.myseek.xyz
+reports.myseek.xyz
+m1-oob.myseek.xyz
+pki.myseek.xyz
+spam.sec.myseek.xyz
+mdm.myseek.xyz
+sts.myseek.xyz
+ndes.myseek.xyz
+prtg.myseek.xyz
