@@ -3,3 +3,14 @@ status.saltlabs.com
 www.saltlabs.com
 help.saltlabs.com
 app.staging.saltlabs.com
+*.staging.saltlabs.com
+status.saltlabs.com
+*.demo.saltlabs.com
+*.saltlabs.com
+help.saltlabs.com
+app.staging.saltlabs.com
+www.saltlabs.com
+app.saltlabs.com
+cent-api.staging.saltlabs.com
+cent-api.saltlabs.com
+app.demo.saltlabs.com
