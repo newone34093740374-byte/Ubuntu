@@ -1,1 +1,3 @@
 www.vodafoneempresa.es
+*.vodafoneempresa.es
+www.vodafoneempresa.es
