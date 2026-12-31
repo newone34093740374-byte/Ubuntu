@@ -1,1 +1,17 @@
 stage.optifyr.com
+autopilot-dev.optifyr.com
+autopilot-stage.optifyr.com
+picsart-apple.optifyr.com
+draw.optifyr.com
+*.optifyr.com
+dev.optifyr.com
+durable-test.optifyr.com
+draw-dev.optifyr.com
+admin.optifyr.com
+picsart-dev-android.optifyr.com
+stage.optifyr.com
+picsart-android.optifyr.com
+geo.optifyr.com
+autopilot.optifyr.com
+qwik-demo.optifyr.com
+ap-worker.optifyr.com
