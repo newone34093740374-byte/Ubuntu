@@ -6,3 +6,7 @@ www.royal-canin.co.kr
 smtp.royal-canin.co.kr
 mta-sts.smtp.royal-canin.co.kr
 account.royal-canin.co.kr
+www.royal-canin.co.kr
+smtp.royal-canin.co.kr
+account.royal-canin.co.kr
+mta-sts.smtp.royal-canin.co.kr

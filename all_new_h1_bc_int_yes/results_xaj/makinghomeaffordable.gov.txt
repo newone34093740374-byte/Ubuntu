@@ -41,3 +41,11 @@ edit.makinghomeaffordable.gov
 dev.makinghomeaffordable.gov
 www.makinghomeaffordable.gov
 ci.makinghomeaffordable.gov
+test.makinghomeaffordable.gov
+auth.makinghomeaffordable.gov
+uat.makinghomeaffordable.gov
+stg.makinghomeaffordable.gov
+edit.makinghomeaffordable.gov
+dev.makinghomeaffordable.gov
+www.makinghomeaffordable.gov
+ci.makinghomeaffordable.gov

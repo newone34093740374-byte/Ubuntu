@@ -1,2 +1,15 @@
 www.storebrandfonder.se
 observe.storebrandfonder.se
+www-ft.onprem.storebrandfonder.se
+www-az-at.storebrandfonder.se
+*.storebrandfonder.se
+www.storebrandfonder.se
+observe.storebrandfonder.se
+www-az-ft.storebrandfonder.se
+www-st.onprem.storebrandfonder.se
+www-at.storebrandfonder.se
+www-at.onprem.storebrandfonder.se
+www.onprem.storebrandfonder.se
+www-st.storebrandfonder.se
+www-ft.storebrandfonder.se
+2www.storebrandfonder.se
