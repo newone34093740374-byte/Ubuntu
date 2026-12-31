@@ -1,0 +1,11 @@
+wbapi.walletbot.me
+p2p.walletbot.me
+sentry.walletbot.me
+toncenter.walletbot.me
+events-gateway.walletbot.me
+sentry-relay.walletbot.me
+wapi.walletbot.me
+support-bot.walletbot.me
+learn.walletbot.me
+support-bot-wp.walletbot.me
+vaultwarden.walletbot.me
