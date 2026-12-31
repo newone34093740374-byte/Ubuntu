@@ -21,3 +21,15 @@ mymail.sabal.com
 *.sabal.com
 autodiscover.sabal.com
 viewpoint.sabal.com
+sip.sabal.com
+login.sabal.com
+mymail.sabal.com
+viewpoint.sabal.com
+enterpriseenrollment.sabal.com
+auth.sabal.com
+lending.sabal.com
+autodiscover.sabal.com
+snapcrm.sabal.com
+*.sabal.com
+www.sabal.com
+disc.sabal.com
