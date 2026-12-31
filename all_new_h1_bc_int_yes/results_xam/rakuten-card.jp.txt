@@ -3,3 +3,8 @@ stg-ekyc.rakuten-card.jp
 ekyc.rakuten-card.jp
 stg.residencecard.rakuten-card.jp
 residencecard.rakuten-card.jp
+residencecard.rakuten-card.jp
+support.rakuten-card.jp
+ekyc.rakuten-card.jp
+stg.residencecard.rakuten-card.jp
+stg-ekyc.rakuten-card.jp
