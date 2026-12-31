@@ -4,3 +4,4 @@ dev.myhf.ca
 stagging.myhf.ca
 www.myhf.ca
 www.stagging.myhf.ca
+www.myhf.ca
