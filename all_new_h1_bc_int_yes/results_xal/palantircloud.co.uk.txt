@@ -1,0 +1,4 @@
+skiddaw-compute.palantircloud.co.uk
+beech-compute.palantircloud.co.uk
+skiddaw.palantircloud.co.uk
+ellis-compute.palantircloud.co.uk
