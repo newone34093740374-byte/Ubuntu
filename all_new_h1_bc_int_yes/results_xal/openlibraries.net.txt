@@ -1,2 +1,4 @@
 mta-sts.mail.openlibraries.net
 mail.openlibraries.net
+mta-sts.mail.openlibraries.net
+mail.openlibraries.net
