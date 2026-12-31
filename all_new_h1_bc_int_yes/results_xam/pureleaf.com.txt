@@ -37,3 +37,10 @@ caerieon.pureleaf.com
 misaki.pureleaf.com
 para-old.pureleaf.com
 croizel.pureleaf.com
+foodservice.pureleaf.com
+doc.pureleaf.com
+www.pureleaf.com
+*.pureleaf.com
+smartlabel.pureleaf.com
+offers.pureleaf.com
+dtm.pureleaf.com
