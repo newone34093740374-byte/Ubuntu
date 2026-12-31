@@ -1,0 +1,3 @@
+*.schwarzkopfpalette.com
+www.schwarzkopfpalette.com
+backend.schwarzkopfpalette.com

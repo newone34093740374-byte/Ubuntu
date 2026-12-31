@@ -1,0 +1,14 @@
+staging.tastyrewards.ca
+qa.tastyrewards.ca
+shop.tastyrewards.ca
+csr.shop.tastyrewards.ca
+dev.tastyrewards.ca
+***.tastyrewards.ca
+autodiscover.tastyrewards.ca
+www.csr.shop.tastyrewards.ca
+static.tastyrewards.ca
+www.tastyrewards.ca
+www.shop.tastyrewards.ca
+cron.tastyrewards.ca
+*.tastyrewards.ca
+media.tastyrewards.ca
