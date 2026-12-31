@@ -35,3 +35,12 @@ qa.vidaxl.io
 www.drone.vidaxl.io
 *.ai.vidaxl.io
 www.apigateway.vidaxl.io
+qa-db.vidaxl.io
+staging-db.vidaxl.io
+qa1-apigateway.vidaxl.io
+drone.vidaxl.io
+apigateway.vidaxl.io
+app.vidaxl.io
+staging.vidaxl.io
+qa.vidaxl.io
+staging-apigateway.vidaxl.io
