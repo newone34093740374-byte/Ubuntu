@@ -12,3 +12,11 @@ www.royalcaninmalaysia.my
 cpanel.royalcaninmalaysia.my
 mail.royalcaninmalaysia.my
 cpcalendars.royalcaninmalaysia.my
+webdisk.royalcaninmalaysia.my
+webmail.royalcaninmalaysia.my
+cpanel.royalcaninmalaysia.my
+www.royalcaninmalaysia.my
+mail.royalcaninmalaysia.my
+cpcalendars.royalcaninmalaysia.my
+*.royalcaninmalaysia.my
+cpcontacts.royalcaninmalaysia.my

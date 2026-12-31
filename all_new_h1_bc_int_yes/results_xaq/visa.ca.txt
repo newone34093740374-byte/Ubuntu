@@ -17,3 +17,13 @@ d.ns.em.visa.ca
 9173130-origin.visa.ca
 review.visa.ca
 apps.visa.ca
+mail.visa.ca
+www.apps.visa.ca
+review.visa.ca
+9173130-origin.visa.ca
+56512910-origin.review.visa.ca
+www.visa.ca
+d.ns.em.visa.ca
+apps.visa.ca
+link.em.visa.ca
+em.visa.ca
