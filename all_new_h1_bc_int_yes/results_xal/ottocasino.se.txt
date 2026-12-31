@@ -1,0 +1,9 @@
+payment.ottocasino.se
+www.ottocasino.se
+support-qa1.ottocasino.se
+*.email.ottocasino.se
+support.ottocasino.se
+*.ottocasino.se
+valkommen.ottocasino.se
+*.service.ottocasino.se
+support-si1.ottocasino.se
