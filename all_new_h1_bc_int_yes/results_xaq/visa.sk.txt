@@ -5,3 +5,13 @@ promo.visa.sk
 enterpriseregistration.visa.sk
 enterpriseenrollment.visa.sk
 www.visa.sk
+my.visa.sk
+enterpriseenrollment.visa.sk
+my-preprod.visa.sk
+promo.visa.sk
+email.promo.visa.sk
+7282343-rackspaceorgin.visa.sk
+my-preprod-next.visa.sk
+enterpriseregistration.visa.sk
+www.visa.sk
+msoid.visa.sk
