@@ -1,0 +1,5 @@
+cpanel.vogele.ir
+mail.vogele.ir
+webdisk.vogele.ir
+www.vogele.ir
+webmail.vogele.ir
