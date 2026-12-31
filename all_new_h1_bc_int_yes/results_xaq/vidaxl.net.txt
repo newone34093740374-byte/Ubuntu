@@ -37,3 +37,11 @@ support.vidaxl.net
 cs-services-test.vidaxl.net
 cs-docs-test.vidaxl.net
 cs-docs-acc.vidaxl.net
+cs-docs.vidaxl.net
+cs-services-acc.vidaxl.net
+cs-services-test.vidaxl.net
+cs-docs-acc.vidaxl.net
+cs-docs-test.vidaxl.net
+support.vidaxl.net
+extr.vidaxl.net
+cs-services.vidaxl.net

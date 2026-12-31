@@ -18,3 +18,14 @@ gfgcwf.vidaxl.lv
 www.vidaxl.lv
 staging.vidaxl.lv
 development.vidaxl.lv
+metrics.vidaxl.lv
+gfgcwf.vidaxl.lv
+***.vidaxl.lv
+staging.vidaxl.lv
+pwa-qas.vidaxl.lv
+*.vidaxl.lv
+att.test.vidaxl.lv
+development.vidaxl.lv
+www.vidaxl.lv
+test.vidaxl.lv
+acc.vidaxl.lv
