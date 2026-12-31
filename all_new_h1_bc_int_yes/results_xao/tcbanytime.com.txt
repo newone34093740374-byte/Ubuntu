@@ -1,0 +1,11 @@
+www.newapplications.tcbanytime.com
+autodiscover.tcbanytime.com
+vpn.tcbanytime.com
+www.customerapplications-admin.tcbanytime.com
+newapplications.tcbanytime.com
+www.tcbanytime.com
+outbound.tcbanytime.com
+mail.tcbanytime.com
+exchange.tcbanytime.com
+customerapplications-admin.tcbanytime.com
+securemail.tcbanytime.com
