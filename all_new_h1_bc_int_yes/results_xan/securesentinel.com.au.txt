@@ -1,0 +1,4 @@
+comms.securesentinel.com.au
+securemail.securesentinel.com.au
+*.securesentinel.com.au
+www.securesentinel.com.au
