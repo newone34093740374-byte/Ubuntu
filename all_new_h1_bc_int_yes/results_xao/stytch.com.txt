@@ -10,3 +10,13 @@ elements.stytch.com
 luxuriant-poetry-1700.customers.stytch.com
 js.stytch.com
 eml.stytch.com
+test-customer-public-assets.stytch.com
+www.stytch.com
+test.stytch.com
+js.stytch.com
+api.staging.stytch.com
+api.stytch.com
+staging.stytch.com
+eml.stytch.com
+elements.stytch.com
+web.stytch.com
