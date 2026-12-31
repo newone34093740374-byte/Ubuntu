@@ -1,0 +1,16 @@
+secure.syndetics.com
+fbapp.syndetics.com
+proquest.syndetics.com
+admin.syndetics.com
+www.syndetics.com
+preprod.syndetics.com
+lib.syndetics.com
+librarian.syndetics.com
+beta.syndetics.com
+stats.syndetics.com
+unbound.syndetics.com
+plus.syndetics.com
+dyn.syndetics.com
+images.syndetics.com
+preprod.stats.syndetics.com
+origin.syndetics.com
