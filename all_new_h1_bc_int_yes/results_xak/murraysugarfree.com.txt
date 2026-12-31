@@ -1,3 +1,9 @@
 prod.murraysugarfree.com
 qa.murraysugarfree.com
 www.murraysugarfree.com
+www.murraysugarfree.com
+qa.murraysugarfree.com
+link.murraysugarfree.com
+prod.murraysugarfree.com
+*.murraysugarfree.com
+wheretobuy.murraysugarfree.com
