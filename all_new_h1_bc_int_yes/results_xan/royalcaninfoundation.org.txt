@@ -6,3 +6,8 @@ test.royalcaninfoundation.org
 dev.royalcaninfoundation.org
 www.royalcaninfoundation.org
 test.royalcaninfoundation.org
+dev.royalcaninfoundation.org
+www.royalcaninfoundation.org
+qa.royalcaninfoundation.org
+live.royalcaninfoundation.org
+test.royalcaninfoundation.org
