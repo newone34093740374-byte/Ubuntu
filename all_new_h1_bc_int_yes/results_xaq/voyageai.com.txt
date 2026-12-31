@@ -50,3 +50,7 @@ prometheus.prod2.internal.voyageai.com
 dash.voyageai.com
 prod.dashboardbackend.voyageai.com
 v1.devdashboardbackend.voyageai.com
+docs.voyageai.com
+www.voyageai.com
+www.blog.voyageai.com
+blog.voyageai.com
