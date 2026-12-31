@@ -1,0 +1,6 @@
+www.optimuscards.com
+cms.optimuscards.com
+docs.optimuscards.com
+*.optimuscards.com
+3ds.optimuscards.com
+uatcms.optimuscards.com
