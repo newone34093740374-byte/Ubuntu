@@ -1,0 +1,7 @@
+cert2.ubisoftconnect.com
+www.ubisoftconnect.com
+ncsa.ubisoftconnect.com
+*.ubisoftconnect.com
+***.ubisoftconnect.com
+qr.ubisoftconnect.com
+emea.ubisoftconnect.com
