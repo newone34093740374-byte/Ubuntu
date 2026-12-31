@@ -32,3 +32,7 @@ bouger.mangerbouger.fr
 prerecette-fam.mangerbouger.fr
 comwww.mangerbouger.fr
 recette.mangerbouger.fr
+***.mangerbouger.fr
+sso.mangerbouger.fr
+www.mangerbouger.fr
+enquetefm.mangerbouger.fr

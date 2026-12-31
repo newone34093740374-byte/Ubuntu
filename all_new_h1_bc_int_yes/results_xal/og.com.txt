@@ -4,3 +4,6 @@ ns2.og.com
 ns2.og.com
 www.og.com
 ns1.og.com
+www.og.com
+ns1.og.com
+ns2.og.com

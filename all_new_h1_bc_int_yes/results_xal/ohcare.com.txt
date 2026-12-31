@@ -21,3 +21,14 @@ da.ohcare.com
 rds.ohcare.com
 mobile.ohcare.com
 shoavpn.ohcare.com
+connect.ohcare.com
+wcceca.ohcare.com
+www.ohcare.com
+slx.ohcare.com
+citrix.ohcare.com
+da.ohcare.com
+sslvpn.ohcare.com
+mobile.ohcare.com
+shoavpn.ohcare.com
+mail.ohcare.com
+rds.ohcare.com
