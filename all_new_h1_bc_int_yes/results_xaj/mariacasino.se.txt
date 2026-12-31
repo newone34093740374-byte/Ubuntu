@@ -13,3 +13,7 @@ evolivecasino.mariacasino.se
 support.mariacasino.se
 welcome.mariacasino.se
 *.mariacasino.se
+payment.mariacasino.se
+www.mariacasino.se
+welcome.mariacasino.se
+evolivecasino.mariacasino.se
