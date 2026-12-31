@@ -1,3 +1,8 @@
 www.muji.ae
 app.muji.ae
 data.muji.ae
+www.muji.ae
+data.muji.ae
+*.muji.ae
+*.www.muji.ae
+app.muji.ae

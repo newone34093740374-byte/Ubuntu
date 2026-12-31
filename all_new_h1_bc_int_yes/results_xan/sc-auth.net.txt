@@ -1,2 +1,4 @@
 *.sc-auth.net
 www.sc-auth.net
+www.sc-auth.net
+*.sc-auth.net
