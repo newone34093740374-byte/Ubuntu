@@ -18,3 +18,14 @@ metrics.vidaxl.fi
 www.vidaxl.fi
 home.vidaxl.fi
 acc.vidaxl.fi
+*.vidaxl.fi
+acc.vidaxl.fi
+development.vidaxl.fi
+home.vidaxl.fi
+staging.vidaxl.fi
+www.vidaxl.fi
+mqvyob.vidaxl.fi
+metrics.vidaxl.fi
+pwa-qas.vidaxl.fi
+test.vidaxl.fi
+att.test.vidaxl.fi

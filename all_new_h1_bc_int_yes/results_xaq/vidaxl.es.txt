@@ -20,3 +20,16 @@ test.vidaxl.es
 acc.vidaxl.es
 pwa-qas.vidaxl.es
 ***.vidaxl.es
+pwa-qas.vidaxl.es
+test.vidaxl.es
+www.vidaxl.es
+staging.vidaxl.es
+acc.vidaxl.es
+mail.vidaxl.es
+hmvbmf.vidaxl.es
+metrics.vidaxl.es
+att.test.vidaxl.es
+development.vidaxl.es
+***.vidaxl.es
+home.vidaxl.es
+*.vidaxl.es
