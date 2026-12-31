@@ -11,3 +11,16 @@ konkurs.visa.pl
 my.visa.pl
 email.oferty.visa.pl
 my-preprod-next.visa.pl
+my-preprod-next.visa.pl
+my-preprod.visa.pl
+nagrody.visa.pl
+www.visa.pl
+7282343-rackspaceorgin.visa.pl
+email.oferty.visa.pl
+email.promo.visa.pl
+konkurs.visa.pl
+www.kino.visa.pl
+***.visa.pl
+kino.visa.pl
+promo.visa.pl
+my.visa.pl
