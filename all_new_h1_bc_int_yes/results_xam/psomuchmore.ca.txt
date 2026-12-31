@@ -2,3 +2,4 @@ www.psomuchmore.ca
 *.psomuchmore.ca
 *.psomuchmore.ca
 www.psomuchmore.ca
+www.psomuchmore.ca

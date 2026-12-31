@@ -6,3 +6,15 @@ ftp.myclinicalprofile.com.au
 preprod.myclinicalprofile.com.au
 www.myclinicalprofile.com.au
 demo.myclinicalprofile.com.au
+preprod.myclinicalprofile.com.au
+*.myclinicalprofile.com.au
+***.myclinicalprofile.com.au
+directdemo.myclinicalprofile.com.au
+dev.myclinicalprofile.com.au
+ftp.myclinicalprofile.com.au
+demowebservices.myclinicalprofile.com.au
+demo.myclinicalprofile.com.au
+webservices.myclinicalprofile.com.au
+www.myclinicalprofile.com.au
+qa.myclinicalprofile.com.au
+direct.myclinicalprofile.com.au
