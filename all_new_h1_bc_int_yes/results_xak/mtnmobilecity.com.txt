@@ -3,3 +3,8 @@ webmail.mtnmobilecity.com
 mail.mtnmobilecity.com
 cpanel.mtnmobilecity.com
 www.mtnmobilecity.com
+webmail.mtnmobilecity.com
+www.mtnmobilecity.com
+cpanel.mtnmobilecity.com
+webdisk.mtnmobilecity.com
+mail.mtnmobilecity.com
