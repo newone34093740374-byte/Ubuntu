@@ -18,3 +18,14 @@ www.vidaxl.si
 att.test.vidaxl.si
 test.vidaxl.si
 wyelmp.vidaxl.si
+pwa-qas.vidaxl.si
+att.test.vidaxl.si
+***.vidaxl.si
+wyelmp.vidaxl.si
+home.vidaxl.si
+test.vidaxl.si
+www.vidaxl.si
+metrics.vidaxl.si
+acc.vidaxl.si
+development.vidaxl.si
+staging.vidaxl.si

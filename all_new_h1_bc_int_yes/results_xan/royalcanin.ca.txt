@@ -38,3 +38,11 @@ www.royalcanin.ca
 cms.royalcanin.ca
 view.exact.royalcanin.ca
 stage.royalcanin.ca
+atlantic.royalcanin.ca
+contact.royalcanin.ca
+shop.royalcanin.ca
+events.royalcanin.ca
+sponsorship.royalcanin.ca
+retail.royalcanin.ca
+www.royalcanin.ca
+pro.royalcanin.ca
