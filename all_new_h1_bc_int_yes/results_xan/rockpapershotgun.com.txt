@@ -14,3 +14,17 @@ forum.rockpapershotgun.com
 rps-uk.rockpapershotgun.com
 ***.rockpapershotgun.com
 cdn.rockpapershotgun.com
+*.rockpapershotgun.com
+assets.rockpapershotgun.com
+www.assets.rockpapershotgun.com
+www.forum.rockpapershotgun.com
+assets2.rockpapershotgun.com
+cdn.rockpapershotgun.com
+rps-p2.rockpapershotgun.com
+***.rockpapershotgun.com
+cmpsp.rockpapershotgun.com
+tollbit.rockpapershotgun.com
+www.rockpapershotgun.com
+forum.rockpapershotgun.com
+rps-uk.rockpapershotgun.com
+*****.rockpapershotgun.com

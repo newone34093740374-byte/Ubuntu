@@ -1,1 +1,3 @@
 www.queenvictoriasletters.com
+*.queenvictoriasletters.com
+www.queenvictoriasletters.com
