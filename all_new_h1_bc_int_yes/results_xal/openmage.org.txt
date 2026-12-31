@@ -6,3 +6,7 @@ www.openmage.org
 nginxdemo.openmage.org
 docs.openmage.org
 demo.openmage.org
+www.openmage.org
+migrate.openmage.org
+mail.openmage.org
+demo.openmage.org
