@@ -14,3 +14,16 @@ bombardier.myepros.com
 bsh.myepros.com
 www.myepros.com
 *.myepros.com
+mtu.myepros.com
+demo.sales.myepros.com
+akzonobel.myepros.com
+bombardier.myepros.com
+xplant.myepros.com
+iepros.myepros.com
+aisin.myepros.com
+bhpb.myepros.com
+abb-demo.myepros.com
+bsh.myepros.com
+nexans.myepros.com
+abb.myepros.com
+*.myepros.com
