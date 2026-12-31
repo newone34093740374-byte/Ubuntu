@@ -36,3 +36,7 @@ edge-login.vintia.cloud
 edgeupdate-packages.vintia.cloud
 infoplay.vintia.cloud
 edgeupdate-api.vintia.cloud
+edge-login.vintia.cloud
+infoplay.vintia.cloud
+edgeupdate-packages.vintia.cloud
+edgeupdate-api.vintia.cloud
