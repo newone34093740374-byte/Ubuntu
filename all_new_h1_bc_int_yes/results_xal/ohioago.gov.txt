@@ -7,3 +7,11 @@ vpn.ohioago.gov
 charitable.ohioago.gov
 *.ohioago.gov
 autodiscover.ohioago.gov
+charitable.ohioago.gov
+charitableregistration.ohioago.gov
+*.ohioago.gov
+vpn.ohioago.gov
+www.vpn.ohioago.gov
+autodiscover.ohioago.gov
+usw.ohioago.gov
+charitableportal.ohioago.gov
