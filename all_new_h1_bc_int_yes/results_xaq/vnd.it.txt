@@ -5,3 +5,14 @@ mondo.vnd.it
 online.vnd.it
 *****.vnd.it
 www.vnd.it
+online.vnd.it
+mdmtest.vnd.it
+*****.vnd.it
+www.vnd.it
+www.mga.vnd.it
+*.vnd.it
+******.vnd.it
+mondo.vnd.it
+www.mdmtest.vnd.it
+myvnd.vnd.it
+mga.vnd.it
