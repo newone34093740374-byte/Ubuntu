@@ -2,3 +2,6 @@ www.myidmanager.ca
 *.myidmanager.ca
 ui.myidmanager.ca
 api.myidmanager.ca
+www.myidmanager.ca
+ui.myidmanager.ca
+api.myidmanager.ca

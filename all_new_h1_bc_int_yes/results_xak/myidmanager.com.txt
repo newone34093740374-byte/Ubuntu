@@ -22,3 +22,16 @@ tuui.myidmanager.com
 adminstaging.myidmanager.com
 agents.myidmanager.com
 admin.myidmanager.com
+***.myidmanager.com
+tuui.myidmanager.com
+**.myidmanager.com
+app.myidmanager.com
+test.myidmanager.com
+apitest.myidmanager.com
+staging.myidmanager.com
+www.myidmanager.com
+tuapi.myidmanager.com
+apistaging.myidmanager.com
+api.myidmanager.com
+ui.myidmanager.com
+tu.myidmanager.com
