@@ -12,3 +12,7 @@ hr-online.radford.com
 survey.radford.com
 radnet.radford.com
 www.radford.com
+secureremote.radford.com
+blog.radford.com
+explore.radford.com
+www.radford.com
