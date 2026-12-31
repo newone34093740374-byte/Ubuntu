@@ -1,0 +1,14 @@
+apistaging.vorexlogin.com
+*.vorexlogin.com
+www.vorexlogin.com
+*******.vorexlogin.com
+scheduler.vorexlogin.com
+autodiscover.vorexlogin.com
+staging.vorexlogin.com
+ftp.vorexlogin.com
+email.vorexlogin.com
+sip.vorexlogin.com
+lyncdiscover.vorexlogin.com
+msoid.vorexlogin.com
+api.vorexlogin.com
+***.vorexlogin.com
