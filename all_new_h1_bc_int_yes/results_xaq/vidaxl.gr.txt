@@ -18,3 +18,13 @@ staging.vidaxl.gr
 development.vidaxl.gr
 att.test.vidaxl.gr
 pwa-qas.vidaxl.gr
+acc.vidaxl.gr
+att.test.vidaxl.gr
+development.vidaxl.gr
+www.vidaxl.gr
+test.vidaxl.gr
+home.vidaxl.gr
+pwa-qas.vidaxl.gr
+***.vidaxl.gr
+staging.vidaxl.gr
+fzeidx.vidaxl.gr
