@@ -1,0 +1,8 @@
+shop.tastyrewards.com
+www.tastyrewards.com
+www.shop.tastyrewards.com
+ct-prod.tastyrewards.com
+autodiscover.shop.tastyrewards.com
+segmanta.tastyrewards.com
+ct-sand.tastyrewards.com
+***.tastyrewards.com
