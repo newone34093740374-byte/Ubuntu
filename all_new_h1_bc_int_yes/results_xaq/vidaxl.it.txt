@@ -18,3 +18,17 @@ pwa-qas.vidaxl.it
 test.vidaxl.it
 staging.vidaxl.it
 development.vidaxl.it
+*.vidaxl.it
+metrics.vidaxl.it
+pwa-qas.vidaxl.it
+acc.vidaxl.it
+home.vidaxl.it
+sprint.vidaxl.it
+test.vidaxl.it
+staging.vidaxl.it
+www.vidaxl.it
+att.test.vidaxl.it
+wevbgr.vidaxl.it
+development.vidaxl.it
+w.vidaxl.it
+***.vidaxl.it
