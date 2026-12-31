@@ -3,3 +3,13 @@ www.mydentitycolor.com
 www.shop.mydentitycolor.com
 shop.mydentitycolor.com
 store.mydentitycolor.com
+shop.mydentitycolor.com
+smstest.mydentitycolor.com
+www.smstest.mydentitycolor.com
+www.shop.mydentitycolor.com
+www.sms.mydentitycolor.com
+autodiscover.mydentitycolor.com
+mta-sts.mydentitycolor.com
+store.mydentitycolor.com
+sms.mydentitycolor.com
+www.mydentitycolor.com
