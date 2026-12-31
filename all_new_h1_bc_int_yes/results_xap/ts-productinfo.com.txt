@@ -1,2 +1,4 @@
 mail1.ts-productinfo.com
 mail.ts-productinfo.com
+mail1.ts-productinfo.com
+mail.ts-productinfo.com
