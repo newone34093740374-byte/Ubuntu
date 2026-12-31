@@ -14,3 +14,14 @@ test.vidaxl.co.uk
 www.vidaxl.co.uk
 development.vidaxl.co.uk
 ***.vidaxl.co.uk
+staging.vidaxl.co.uk
+acc.vidaxl.co.uk
+att.test.vidaxl.co.uk
+kyvpze.vidaxl.co.uk
+pwa-qas.vidaxl.co.uk
+***.vidaxl.co.uk
+*.vidaxl.co.uk
+test.vidaxl.co.uk
+www.vidaxl.co.uk
+metrics.vidaxl.co.uk
+development.vidaxl.co.uk
