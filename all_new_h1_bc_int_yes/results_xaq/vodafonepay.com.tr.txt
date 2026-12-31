@@ -1,2 +1,4 @@
 mail.vodafonepay.com.tr
 www.vodafonepay.com.tr
+mail.vodafonepay.com.tr
+www.vodafonepay.com.tr

@@ -1,1 +1,3 @@
 www.vodafonepark.com.tr
+www.vodafonepark.com.tr
+*.vodafonepark.com.tr
