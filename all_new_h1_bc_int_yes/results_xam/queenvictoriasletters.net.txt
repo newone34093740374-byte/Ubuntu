@@ -1,1 +1,2 @@
 *.queenvictoriasletters.net
+*.queenvictoriasletters.net

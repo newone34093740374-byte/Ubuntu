@@ -1,3 +1,17 @@
 ***.tryloctite.in
 www.tryloctite.in
 beta.tryloctite.in
+admin.beta.tryloctite.in
+loyalty.tryloctite.in
+oms.tryloctite.in
+www.seller.beta.tryloctite.in
+www.tryloctite.in
+recommendation.tryloctite.in
+beta.tryloctite.in
+***.tryloctite.in
+cms-api.tryloctite.in
+seller.tryloctite.in
+uat.tryloctite.in
+search.tryloctite.in
+admin.tryloctite.in
+cms.tryloctite.in

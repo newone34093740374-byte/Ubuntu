@@ -18,3 +18,13 @@ mail.rockstarnorth.com
 glengoyne.rockstarnorth.com
 sip.rockstarnorth.com
 discoverreceiver.rockstarnorth.com
+lyncdiscover.rockstarnorth.com
+dev.rockstarnorth.com
+glengoyne.rockstarnorth.com
+owa.rockstarnorth.com
+mail.rockstarnorth.com
+www.rockstarnorth.com
+discoverreceiver.rockstarnorth.com
+sip.rockstarnorth.com
+autodiscover.rockstarnorth.com
+stage.rockstarnorth.com
