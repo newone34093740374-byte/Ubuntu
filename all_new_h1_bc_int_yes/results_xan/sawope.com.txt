@@ -7,3 +7,13 @@ prod.sawope.com
 email.sawope.com
 mail.sawope.com
 new.sawope.com
+email.sawope.com
+webmail.sawope.com
+admin.sawope.com
+prod.sawope.com
+old.sawope.com
+status.sawope.com
+munin.sawope.com
+mail.sawope.com
+www.sawope.com
+new.sawope.com
