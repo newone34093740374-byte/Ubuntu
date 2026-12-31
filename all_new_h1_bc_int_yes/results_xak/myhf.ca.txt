@@ -1,0 +1,6 @@
+www.dev.myhf.ca
+mail.myhf.ca
+dev.myhf.ca
+stagging.myhf.ca
+www.myhf.ca
+www.stagging.myhf.ca
