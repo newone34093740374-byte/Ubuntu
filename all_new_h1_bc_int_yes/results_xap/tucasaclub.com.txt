@@ -8,3 +8,7 @@ data.email.tucasaclub.com
 ***.tucasaclub.com
 member-es.tucasaclub.com
 testaclub.tucasaclub.com
+www.tucasaclub.com
+*********.tucasaclub.com
+testaclub.tucasaclub.com
+***.tucasaclub.com

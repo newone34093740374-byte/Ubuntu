@@ -7,3 +7,12 @@ www.checkout.stripe.dev
 checkout.stripe.dev
 roastery.stripe.dev
 www.roastery.stripe.dev
+www.roastery.stripe.dev
+c.stripe.dev
+roastery.stripe.dev
+insiders.stripe.dev
+www.checkout.stripe.dev
+baas.stripe.dev
+www.stripe.dev
+checkout.stripe.dev
+bfcm.stripe.dev
