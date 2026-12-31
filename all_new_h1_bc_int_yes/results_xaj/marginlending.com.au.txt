@@ -1,3 +1,7 @@
 forms.marginlending.com.au
 www.marginlending.com.au
 forms.marginlending.com.au
+uat-forms.marginlending.com.au
+forms.marginlending.com.au
+www.marginlending.com.au
+dev-forms.marginlending.com.au
