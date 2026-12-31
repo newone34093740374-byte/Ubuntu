@@ -1,0 +1,8 @@
+demowebservices.myclinicalprofile.com.au
+directdemo.myclinicalprofile.com.au
+direct.myclinicalprofile.com.au
+ftp.myclinicalprofile.com.au
+***.myclinicalprofile.com.au
+preprod.myclinicalprofile.com.au
+www.myclinicalprofile.com.au
+demo.myclinicalprofile.com.au
