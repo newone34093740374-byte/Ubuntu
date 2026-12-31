@@ -1,0 +1,14 @@
+annuaire.tabac-info-service.fr
+pro.tabac-info-service.fr
+partenaires-mois-sans-tabac.tabac-info-service.fr
+***************.tabac-info-service.fr
+***.tabac-info-service.fr
+www.tabac-info-service.fr
+mois-sans-tabac.tabac-info-service.fr
+admin.tabac-info-service.fr
+coaching.tabac-info-service.fr
+*.tabac-info-service.fr
+********.tabac-info-service.fr
+pr-adm.tabac-info-service.fr
+***************************.tabac-info-service.fr
+www.mois-sans-tabac.tabac-info-service.fr
