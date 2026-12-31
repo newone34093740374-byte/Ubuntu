@@ -18,3 +18,13 @@ development.vidaxl.de
 ***.vidaxl.de
 mail.vidaxl.de
 www.vidaxl.de
+pwa-qas.vidaxl.de
+test.vidaxl.de
+***.vidaxl.de
+acc.vidaxl.de
+att.test.vidaxl.de
+cvzvun.vidaxl.de
+mail.vidaxl.de
+staging.vidaxl.de
+development.vidaxl.de
+www.vidaxl.de
