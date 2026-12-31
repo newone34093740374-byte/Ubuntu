@@ -16,3 +16,12 @@ development.vidaxl.ae
 development-en.vidaxl.ae
 staging-ar.vidaxl.ae
 staging.vidaxl.ae
+ar.vidaxl.ae
+development-en.vidaxl.ae
+development.vidaxl.ae
+development-ar.vidaxl.ae
+staging-en.vidaxl.ae
+staging.vidaxl.ae
+staging-ar.vidaxl.ae
+www.vidaxl.ae
+en.vidaxl.ae
