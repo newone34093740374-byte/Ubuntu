@@ -32,3 +32,15 @@ svbt-vcenter2.svbt.com
 mail.svbt.com
 www.clearpass2.svbt.com
 www.svbmag.svbt.com
+webmail.svbt.com
+accounts-admin.svbt.com
+remote.svbt.com
+mail.svbt.com
+svbt.com.svbt.com
+accounts.svbt.com
+www.svbt.com
+intranet.svbt.com
+server.svbt.com
+autodiscover.svbt.com
+ir.svbt.com
+micronotes.svbt.com
