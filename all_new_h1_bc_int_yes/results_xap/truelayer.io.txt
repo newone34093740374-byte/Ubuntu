@@ -4,3 +4,9 @@ rancher.truelayer.io
 qsys-core.truelayer.io
 atlantis.truelayer.io
 tl-av-dsp.truelayer.io
+rancher.truelayer.io
+qsys-core.truelayer.io
+tl-av-dsp.truelayer.io
+atlantis.truelayer.io
+rancher-test.truelayer.io
+sso-auth.atlantis.truelayer.io
