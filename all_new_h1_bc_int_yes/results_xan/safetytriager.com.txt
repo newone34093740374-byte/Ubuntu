@@ -1,0 +1,13 @@
+dev.safetytriager.com
+*.dev.safetytriager.com
+*.safetytriager.com
+*.test.safetytriager.com
+*.infra.safetytriager.com
+*.uat.safetytriager.com
+*.val.safetytriager.com
+*.internal.safetytriager.com
+*.qa.safetytriager.com
+*.sandbox.safetytriager.com
+*.demo.safetytriager.com
+*.prod.safetytriager.com
+*.poc.safetytriager.com

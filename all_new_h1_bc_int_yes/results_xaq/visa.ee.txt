@@ -1,1 +1,3 @@
 www.visa.ee
+www.visa.ee
+*.visa.ee
