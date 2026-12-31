@@ -2,3 +2,12 @@ forms.mycreditfile.com.au
 www.mycreditfile.com.au
 uat.mycreditfile.com.au
 tmx.forms.mycreditfile.com.au
+uat.mycreditfile.com.au
+forms.mycreditfile.com.au
+www.report.mycreditfile.com.au
+tmx.forms.mycreditfile.com.au
+*.mycreditfile.com.au
+wwww.mycreditfile.com.au
+www.mycreditfile.com.au
+report.mycreditfile.com.au
+campaign.mycreditfile.com.au

@@ -1,2 +1,4 @@
 forms.mycreditfile.co.nz
 www.mycreditfile.co.nz
+forms.mycreditfile.co.nz
+www.mycreditfile.co.nz
