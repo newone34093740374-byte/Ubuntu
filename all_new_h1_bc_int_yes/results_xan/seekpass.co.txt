@@ -1,0 +1,5 @@
+help.seekpass.co
+app.seekpass.co
+business.seekpass.co
+internal.seekpass.co
+auth.seekpass.co
