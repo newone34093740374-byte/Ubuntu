@@ -4,3 +4,6 @@ www.pubeasyschool.com
 estore.pubeasyschool.com
 www.pubeasyschool.com
 test.pubeasyschool.com
+estore.pubeasyschool.com
+test.pubeasyschool.com
+www.pubeasyschool.com
