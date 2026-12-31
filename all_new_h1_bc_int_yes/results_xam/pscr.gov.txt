@@ -6,3 +6,5 @@ portal.pscr.gov
 portal.pscr.gov
 vpn.pscr.gov
 www.pscr.gov
+www.pscr.gov
+vpn.pscr.gov
