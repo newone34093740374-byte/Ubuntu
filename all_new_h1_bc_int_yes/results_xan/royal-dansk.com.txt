@@ -3,3 +3,5 @@ www.royal-dansk.com
 prod.royal-dansk.com
 prod.royal-dansk.com
 www.royal-dansk.com
+www.royal-dansk.com
+prod.royal-dansk.com
