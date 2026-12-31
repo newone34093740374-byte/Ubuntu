@@ -8,3 +8,13 @@ ns4.rakutentrade.my
 uat.rakutentrade.my
 ns3.rakutentrade.my
 mat.rakutentrade.my
+ns4.rakutentrade.my
+feed01.rakutentrade.my
+*******.rakutentrade.my
+sit.rakutentrade.my
+musashi.rakutentrade.my
+***.rakutentrade.my
+www.rakutentrade.my
+mat.rakutentrade.my
+uat.rakutentrade.my
+ns3.rakutentrade.my
