@@ -1,0 +1,9 @@
+s3ns3.tdafdealer.com
+s2ns2.tdafdealer.com
+s4ns4.tdafdealer.com
+test-www.tdafdealer.com
+w.tdafdealer.com
+demo-www.tdafdealer.com
+www.tdafdealer.com
+s1ns1.tdafdealer.com
+dev-www.tdafdealer.com

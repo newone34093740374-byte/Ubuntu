@@ -1,0 +1,6 @@
+webmail.oppo.store
+webdisk.oppo.store
+autodiscover.oppo.store
+mail.oppo.store
+www.oppo.store
+cpanel.oppo.store
