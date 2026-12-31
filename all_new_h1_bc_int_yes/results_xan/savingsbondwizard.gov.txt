@@ -4,3 +4,7 @@ ns2.savingsbondwizard.gov
 *.savingsbondwizard.gov
 www.savingsbondwizard.gov
 ns1.savingsbondwizard.gov
+ns2.savingsbondwizard.gov
+*.savingsbondwizard.gov
+www.savingsbondwizard.gov
+ns1.savingsbondwizard.gov
