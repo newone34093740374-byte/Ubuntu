@@ -4,3 +4,12 @@ docs.optimuscards.com
 *.optimuscards.com
 3ds.optimuscards.com
 uatcms.optimuscards.com
+cms.optimuscards.com
+openvpn.optimuscards.com
+docs.optimuscards.com
+www.optimuscards.com
+portal.optimuscards.com
+uatopenvpn.optimuscards.com
+uatportal.optimuscards.com
+uatcms.optimuscards.com
+3ds.optimuscards.com

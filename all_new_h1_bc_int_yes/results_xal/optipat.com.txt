@@ -2,3 +2,7 @@ print.optipat.com
 www.optipat.com
 alex.optipat.com
 optinet.optipat.com
+www.optipat.com
+print.optipat.com
+optinet.optipat.com
+alex.optipat.com
