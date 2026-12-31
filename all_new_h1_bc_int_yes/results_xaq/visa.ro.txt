@@ -5,3 +5,11 @@ email.promo.visa.ro
 www.visa.ro
 my-preprod-next.visa.ro
 my-preprod.visa.ro
+email.promo.visa.ro
+my-preprod.visa.ro
+www.visa.ro
+w.visa.ro
+promo.visa.ro
+my-preprod-next.visa.ro
+7282343-rackspaceorgin.visa.ro
+my.visa.ro
