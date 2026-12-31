@@ -1,0 +1,4 @@
+www.mynmcu.com
+newapplications.mynmcu.com
+customerapplication-admin.mynmcu.com
+start.mynmcu.com
