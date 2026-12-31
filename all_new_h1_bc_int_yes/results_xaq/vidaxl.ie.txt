@@ -19,3 +19,13 @@ acc.vidaxl.ie
 metrics.vidaxl.ie
 home.vidaxl.ie
 www.vidaxl.ie
+home.vidaxl.ie
+ltqpej.vidaxl.ie
+***.vidaxl.ie
+staging.vidaxl.ie
+test.vidaxl.ie
+development.vidaxl.ie
+att.test.vidaxl.ie
+www.vidaxl.ie
+pwa-qas.vidaxl.ie
+acc.vidaxl.ie

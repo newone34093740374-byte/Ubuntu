@@ -3,3 +3,8 @@ newaccounts.sterbank.bank
 enc4.sterbank.bank
 www.sterbank.bank
 enc3.sterbank.bank
+enc4.sterbank.bank
+enc3.sterbank.bank
+www.sterbank.bank
+newaccounts.sterbank.bank
+newaccounts-admin.sterbank.bank

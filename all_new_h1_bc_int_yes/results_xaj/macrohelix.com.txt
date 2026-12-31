@@ -10,3 +10,5 @@ skypeae.macrohelix.com
 Lyncdiscover.macrohelix.com
 *.macrohelix.com
 webcon.macrohelix.com
+ideas.macrohelix.com
+www.macrohelix.com
