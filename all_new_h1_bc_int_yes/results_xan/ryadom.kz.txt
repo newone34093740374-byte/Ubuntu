@@ -5,3 +5,5 @@ job.ryadom.kz
 web.ryadom.kz
 api.ryadom.kz
 imgproxy.ryadom.kz
+job.ryadom.kz
+api.ryadom.kz
