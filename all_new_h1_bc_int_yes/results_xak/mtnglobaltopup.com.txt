@@ -1,3 +1,5 @@
 *.mtnglobaltopup.com
 www.mtnglobaltopup.com
 www.mtnglobaltopup.com
+*.mtnglobaltopup.com
+www.mtnglobaltopup.com

@@ -1,2 +1,7 @@
 www.manufacturing.gov
 www.manufacturing.gov
+www.manufacturing.gov
+dev.manufacturing.gov
+stg.manufacturing.gov
+*.manufacturing.gov
+edit.manufacturing.gov
