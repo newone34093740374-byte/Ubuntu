@@ -3,3 +3,8 @@ mail.vogele.ir
 webdisk.vogele.ir
 www.vogele.ir
 webmail.vogele.ir
+mail.vogele.ir
+www.vogele.ir
+webmail.vogele.ir
+cpanel.vogele.ir
+webdisk.vogele.ir
