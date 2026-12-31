@@ -1,2 +1,6 @@
 store.openmesh.com
 www.openmesh.com
+*.openmesh.com
+store.openmesh.com
+www.store.openmesh.com
+www.openmesh.com

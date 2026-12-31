@@ -1,2 +1,4 @@
 mail.openmusiclibrary.com
 mta-sts.mail.openmusiclibrary.com
+mta-sts.mail.openmusiclibrary.com
+mail.openmusiclibrary.com
