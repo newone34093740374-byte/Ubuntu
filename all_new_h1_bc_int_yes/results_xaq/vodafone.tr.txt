@@ -1,1 +1,2 @@
 app.vodafone.tr
+app.vodafone.tr
