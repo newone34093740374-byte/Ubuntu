@@ -11,3 +11,11 @@ www.newaccounts.tsbdirect.bank
 www.tsbdirect.bank
 mta-sts.tsbdirect.bank
 live.tsbdirect.bank
+live.tsbdirect.bank
+newaccounts-admin.tsbdirect.bank
+www.newaccounts.tsbdirect.bank
+tsbsecuredocs.tsbdirect.bank
+newaccounts.tsbdirect.bank
+www.tsbdirect.bank
+www.newaccounts-admin.tsbdirect.bank
+mta-sts.tsbdirect.bank
