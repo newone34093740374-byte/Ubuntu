@@ -2,3 +2,7 @@ www.saphotonics.com
 saexch02.saphotonics.com
 transfer.saphotonics.com
 secure.saphotonics.com
+transfer.saphotonics.com
+www.saphotonics.com
+saexch02.saphotonics.com
+secure.saphotonics.com
