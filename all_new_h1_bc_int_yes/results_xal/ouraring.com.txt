@@ -1,0 +1,16 @@
+assa.ouraring.com
+support.ouraring.com
+partnersupport.ouraring.com
+*****.ouraring.com
+mlops.ouraring.com
+**********.ouraring.com
+api.ouraring.com
+assa-userdata-store.internal-eks.ouraring.com
+cloud.ouraring.com
+monitoring.ouraring.com
+myorder.ouraring.com
+blog-proxy-eks.ouraring.com
+********.ouraring.com
+signup.ouraring.com
+membership.ouraring.com
+service-cloud-management-internal.ouraring.com
