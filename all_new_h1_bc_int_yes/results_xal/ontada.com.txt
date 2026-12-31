@@ -32,3 +32,9 @@ prepdev.ontada.com
 iknowmed.help.ontada.com
 ontadahealth.help.ontada.com
 discover.ontada.com
+local.ontada.com
+info.ontada.com
+interopio.ontada.com
+ikm.ontada.com
+prep.ontada.com
+www.ontada.com
