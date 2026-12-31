@@ -15,3 +15,12 @@ pscolo1.psft.biz
 hcplussec.psft.biz
 astra2009sec.psft.biz
 meg.psft.biz
+peabodysec.psft.biz
+astra2009sec.psft.biz
+pscolo1.psft.biz
+help.psft.biz
+astrasec.psft.biz
+nissansec.psft.biz
+peabodytestsec.psft.biz
+hcplussec.psft.biz
+meg.psft.biz
