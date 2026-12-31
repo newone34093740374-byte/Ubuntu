@@ -1,1 +1,3 @@
 www.superbeatsports.com
+www.superbeatsports.com
+*.superbeatsports.com
