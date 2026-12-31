@@ -1,2 +1,3 @@
 *.t-t.info
 www.t-t.info
+*.t-t.info
