@@ -1,0 +1,7 @@
+cat-b2s-pscu.my-curewards.com
+cat-als-pscu.my-curewards.com
+cat-afs.my-curewards.com
+afs.my-curewards.com
+als-pscu.my-curewards.com
+b2s-pscu.my-curewards.com
+www.my-curewards.com
