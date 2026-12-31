@@ -1,1 +1,3 @@
 www.queenvictoriasjournals.org.uk
+www.queenvictoriasjournals.org.uk
+*.queenvictoriasjournals.org.uk

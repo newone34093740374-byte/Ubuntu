@@ -2,3 +2,8 @@ store.rocketnow.co.jp
 on-boarding.rocketnow.co.jp
 store.rocketnow.co.jp
 on-boarding.rocketnow.co.jp
+store.rocketnow.co.jp
+share.rocketnow.co.jp
+*.rocketnow.co.jp
+on-boarding.rocketnow.co.jp
+rnhelpcenter.rocketnow.co.jp
