@@ -5,3 +5,10 @@ old.surfdome.fr
 new.surfdome.fr
 www.dev.surfdome.fr
 staging.surfdome.fr
+new.surfdome.fr
+staging.surfdome.fr
+old.surfdome.fr
+www.surfdome.fr
+***.surfdome.fr
+dev.surfdome.fr
+www.dev.surfdome.fr
