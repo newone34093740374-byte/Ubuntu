@@ -1,0 +1,9 @@
+mail.wakatime.com
+s.wakatime.com
+ww35.wakatime.com
+eu.wakatime.com
+status.wakatime.com
+api.wakatime.com
+www.wakatime.com
+email.mailgun.wakatime.com
+email.wakatime.com
