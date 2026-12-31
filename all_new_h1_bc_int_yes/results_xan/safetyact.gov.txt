@@ -5,3 +5,12 @@ workspace.safetyact.gov
 home.safetyact.gov
 www.safetyact.gov
 media.safetyact.gov
+home.safetyact.gov
+w.safetyact.gov
+media.safetyact.gov
+https://www.safetyact.gov
+www.safetyact.gov
+bpm.safetyact.gov
+www.workspace.safetyact.gov
+workspace.safetyact.gov
+app.safetyact.gov
