@@ -1,1 +1,2 @@
 *.mtnmail.com.gh
+*.mtnmail.com.gh
