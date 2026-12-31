@@ -1,1 +1,10 @@
 www.supamac.com.au
+www.supamac.com.au
+webmail.supamac.com.au
+cpcontacts.supamac.com.au
+cpanel.supamac.com.au
+mail.supamac.com.au
+autoconfig.supamac.com.au
+webdisk.supamac.com.au
+cpcalendars.supamac.com.au
+*.supamac.com.au
