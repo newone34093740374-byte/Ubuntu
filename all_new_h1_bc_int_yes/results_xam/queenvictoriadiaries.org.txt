@@ -1,2 +1,3 @@
 www.queenvictoriadiaries.org
 *.queenvictoriadiaries.org
+www.queenvictoriadiaries.org

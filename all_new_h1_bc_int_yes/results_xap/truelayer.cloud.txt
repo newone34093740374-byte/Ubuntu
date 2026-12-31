@@ -2,3 +2,8 @@ kibana-monitoring.truelayer.cloud
 kibana.truelayer.cloud
 www.truelayer.cloud
 es.truelayer.cloud
+www.truelayer.cloud
+kibana-monitoring.truelayer.cloud
+*.truelayer.cloud
+es.truelayer.cloud
+kibana.truelayer.cloud
