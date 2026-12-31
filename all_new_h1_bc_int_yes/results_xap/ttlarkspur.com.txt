@@ -1,3 +1,5 @@
 autodiscover.ttlarkspur.com
 mail.ttlarkspur.com
 lyncdiscover.ttlarkspur.com
+autodiscover.ttlarkspur.com
+mail.ttlarkspur.com

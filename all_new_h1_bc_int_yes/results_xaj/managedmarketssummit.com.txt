@@ -2,3 +2,6 @@ www.managedmarketssummit.com
 event.managedmarketssummit.com
 www.managedmarketssummit.com
 event.managedmarketssummit.com
+*.managedmarketssummit.com
+event.managedmarketssummit.com
+www.managedmarketssummit.com
