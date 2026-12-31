@@ -12,3 +12,17 @@ lyncdiscover.vorexlogin.com
 msoid.vorexlogin.com
 api.vorexlogin.com
 ***.vorexlogin.com
+msoid.vorexlogin.com
+*.vorexlogin.com
+***.vorexlogin.com
+sip.vorexlogin.com
+scheduler.vorexlogin.com
+autodiscover.vorexlogin.com
+api.vorexlogin.com
+email.vorexlogin.com
+apistaging.vorexlogin.com
+ftp.vorexlogin.com
+lyncdiscover.vorexlogin.com
+staging.vorexlogin.com
+www.vorexlogin.com
+*******.vorexlogin.com
