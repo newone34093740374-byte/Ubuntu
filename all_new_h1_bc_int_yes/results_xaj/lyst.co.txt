@@ -12,3 +12,12 @@ sentry.lyst.co
 ab-1.lyst.co
 graphite.lyst.co
 packages.lyst.co
+git.lyst.co
+graphite-2019-internal.lyst.co
+jenkins-master.lyst.co
+office.lyst.co
+chef-master.lyst.co
+packages.lyst.co
+ab-1.lyst.co
+graphite.lyst.co
+sentry.lyst.co
