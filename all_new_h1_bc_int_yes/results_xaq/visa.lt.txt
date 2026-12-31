@@ -1,1 +1,3 @@
 www.visa.lt
+*.visa.lt
+www.visa.lt

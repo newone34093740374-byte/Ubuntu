@@ -1,2 +1,4 @@
 *.mtnrates.com
 www.mtnrates.com
+*.mtnrates.com
+www.mtnrates.com

@@ -1,2 +1,4 @@
 *.visa.lv
 www.visa.lv
+*.visa.lv
+www.visa.lv
