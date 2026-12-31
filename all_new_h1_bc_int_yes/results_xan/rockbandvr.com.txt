@@ -4,3 +4,6 @@ www.rockbandvr.com
 cdn.rockbandvr.com
 *.rockbandvr.com
 www.rockbandvr.com
+cdn.rockbandvr.com
+www.rockbandvr.com
+*.rockbandvr.com
