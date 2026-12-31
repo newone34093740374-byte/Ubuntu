@@ -5,3 +5,10 @@ staging.quikbib.com
 www.quikbib.com
 prep.quikbib.com
 temp-as.quikbib.com
+temp.quikbib.com
+*.quikbib.com
+temp-as.quikbib.com
+prep.quikbib.com
+www.quikbib.com
+ms.quikbib.com
+staging.quikbib.com
