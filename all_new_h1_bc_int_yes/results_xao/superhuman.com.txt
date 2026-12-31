@@ -12,3 +12,13 @@ emojis.superhuman.com
 be.superhuman.com
 billing.mail.superhuman.com
 mops.superhuman.com
+metabase.superhuman.com
+admin.superhuman.com
+blog.superhuman.com
+be.superhuman.com
+id.superhuman.com
+accounts.superhuman.com
+www.superhuman.com
+mail.superhuman.com
+media.superhuman.com
+emojis.superhuman.com
