@@ -16,3 +16,14 @@ autodiscover.maldenfcu.com
 www.maldenfcu.com
 webdisk.maldenfcu.com
 cert.maldenfcu.com
+cpanel.maldenfcu.com
+autodiscover.maldenfcu.com
+www.cert.maldenfcu.com
+webmail.maldenfcu.com
+cpcontacts.maldenfcu.com
+www.maldenfcu.com
+mail.maldenfcu.com
+online.maldenfcu.com
+cpcalendars.maldenfcu.com
+webdisk.maldenfcu.com
+cert.maldenfcu.com

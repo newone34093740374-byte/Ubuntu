@@ -10,3 +10,10 @@ email.ttfr.com
 lyncdiscover.ttfr.com
 www.ttfr.com
 mobilemail.ttfr.com
+mail.ttfr.com
+pda.ttfr.com
+autodiscover.ttfr.com
+www.ttfr.com
+lyncdiscover.ttfr.com
+sip.ttfr.com
+msoid.ttfr.com

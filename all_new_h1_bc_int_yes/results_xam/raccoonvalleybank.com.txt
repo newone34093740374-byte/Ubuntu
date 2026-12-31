@@ -12,3 +12,10 @@ www.originate-admin.raccoonvalleybank.com
 *.raccoonvalleybank.com
 vpn.raccoonvalleybank.com
 blog.raccoonvalleybank.com
+vpn.raccoonvalleybank.com
+www.raccoonvalleybank.com
+mail.raccoonvalleybank.com
+blog.raccoonvalleybank.com
+autodiscover.raccoonvalleybank.com
+originate-admin.raccoonvalleybank.com
+originate.raccoonvalleybank.com
