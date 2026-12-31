@@ -1,0 +1,12 @@
+*.wardinc.com
+w.wardinc.com
+benchmarking-temp.wardinc.com
+mail.wardinc.com
+www.agency.wardinc.com
+www.benchmarking.wardinc.com
+www.wardinc.com
+benchmaring.wardinc.com
+benchmarking.wardinc.com
+dev.wardinc.com
+www.mail.wardinc.com
+agency.wardinc.com
