@@ -1,1 +1,3 @@
 www.visa.mn
+www.visa.mn
+*.visa.mn
