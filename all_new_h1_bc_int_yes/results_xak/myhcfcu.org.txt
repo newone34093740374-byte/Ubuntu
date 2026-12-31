@@ -1,0 +1,4 @@
+originate.myhcfcu.org
+mail.myhcfcu.org
+www.myhcfcu.org
+originate-admin.myhcfcu.org
