@@ -1,0 +1,4 @@
+athens.myilibrary.com
+www.myilibrary.com
+lib.myilibrary.com
+***.myilibrary.com
