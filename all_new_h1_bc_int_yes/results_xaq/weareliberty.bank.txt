@@ -1,0 +1,10 @@
+mail.weareliberty.bank
+autodiscover.weareliberty.bank
+www.weareliberty.bank
+newacctadmin.weareliberty.bank
+www.newacctadmin.weareliberty.bank
+highway.weareliberty.bank
+newacct.weareliberty.bank
+www.newacct.weareliberty.bank
+www.highway.weareliberty.bank
+www.mail.weareliberty.bank
