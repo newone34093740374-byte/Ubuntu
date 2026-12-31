@@ -1,0 +1,3 @@
+*.oyocircle.com
+www.oyocircle.com
+partner.oyocircle.com
