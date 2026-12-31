@@ -1,0 +1,3 @@
+autodiscover.tapfcu.coop
+remote.tapfcu.coop
+www.tapfcu.coop

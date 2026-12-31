@@ -1,0 +1,9 @@
+cams-new.scholaruniverse.com
+www.scholaruniverse.com
+cams.scholaruniverse.com
+*.scholaruniverse.com
+api.scholaruniverse.com
+www-test.scholaruniverse.com
+beta.scholaruniverse.com
+cams2.scholaruniverse.com
+webtest.scholaruniverse.com
