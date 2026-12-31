@@ -1,0 +1,2 @@
+*.vtlseurope.com
+www.vtlseurope.com
