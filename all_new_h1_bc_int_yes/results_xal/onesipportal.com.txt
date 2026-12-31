@@ -3,3 +3,4 @@ quicksight.onesipportal.com
 *.onesipportal.com
 www.onesipportal.com
 dev.onesipportal.com
+www.onesipportal.com
