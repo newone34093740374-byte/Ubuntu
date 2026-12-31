@@ -1,1 +1,2 @@
 *.mtneuropeantopup.com
+*.mtneuropeantopup.com
