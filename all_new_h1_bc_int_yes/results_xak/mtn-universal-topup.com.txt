@@ -1,1 +1,3 @@
 www.mtn-universal-topup.com
+*.mtn-universal-topup.com
+www.mtn-universal-topup.com
